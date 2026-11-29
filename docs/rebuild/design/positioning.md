@@ -447,6 +447,8 @@ prices, with a code that works only inside the window (`App\Support\Pricing\Camp
 - **Where, while it is live:** the banner slot on every page but the sale's own, and the plan cards of the cycles it
   covers. No band above a page's hero (owner, 2026-11-23). Checkout from the site attaches the code.
   Before and after the window, only the sale's own page mentions it.
+- **The banner** (owner, 2026-11-29): the accent fill in both themes, `--accent-foreground` text, the call to action
+  underlined. It is the one ground the accent fills; on `--surface` it read quieter than the license banner.
 - **The notice** (owner, 2026-11-28, `CampaignNotice`): once per page load, as the page opens. From 640px a modal
   dialog in the reader's theme: the percentage off, the two offers as ruled rows with their struck prices, the
   countdown, a button that buys Pro one-time at its sale price, a link to the sale's page and "Not now". Below

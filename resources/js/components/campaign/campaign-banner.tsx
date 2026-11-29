@@ -48,7 +48,7 @@ export default function CampaignBanner() {
     }
 
     return (
-        <div role="region" aria-label={copy.label} className="campaign-banner relative border-b border-rule bg-surface">
+        <div role="region" aria-label={copy.label} className="campaign-banner relative">
             <div aria-hidden="true" className="campaign-rails">
                 <div />
             </div>
@@ -56,21 +56,21 @@ export default function CampaignBanner() {
                 <LocaleLink
                     href={banner.href}
                     onClick={() => trackEvent('campaign_banner_click')}
-                    className="type-small flex h-full min-w-0 flex-1 items-center gap-x-2 whitespace-nowrap no-underline sm:gap-x-3"
+                    className="group type-small flex h-full min-w-0 flex-1 items-center gap-x-2 whitespace-nowrap no-underline focus-visible:-outline-offset-2 sm:gap-x-3"
                 >
                     <span className="font-semibold">{m.campaign.name}</span>
                     <span className="max-lg:hidden">{fmt(copy.message, { percent: campaign.percent })}</span>
                     {/* Below 360px the name and the call to action are what fits. */}
                     <span className="max-[359px]:hidden lg:hidden">{fmt(copy.short, { percent: campaign.percent })}</span>
-                    <Countdown to="end" variant="inline" className="text-muted-foreground max-sm:hidden" />
+                    <Countdown to="end" variant="inline" className="max-sm:hidden" />
                     {/* Written out at every width, with no arrow or dot: the words say where it leads. */}
-                    <span className="ml-auto font-medium text-accent-text">{copy.cta}</span>
+                    <span className="ml-auto font-semibold underline decoration-1 underline-offset-3 group-hover:decoration-2">{copy.cta}</span>
                 </LocaleLink>
                 <button
                     type="button"
                     onClick={close}
                     aria-label={copy.close}
-                    className="relative -mr-1 inline-flex size-8 shrink-0 cursor-pointer items-center justify-center rounded-control text-foreground transition-colors duration-(--dur-tap) ease-(--ease-feedback) after:absolute after:-inset-1.5 hover:bg-surface-strong"
+                    className="relative -mr-1 inline-flex size-8 shrink-0 cursor-pointer items-center justify-center rounded-control transition-colors duration-(--dur-tap) ease-(--ease-feedback) after:absolute after:-inset-1.5 hover:bg-accent-active"
                 >
                     <X className="size-4" aria-hidden="true" />
                 </button>
