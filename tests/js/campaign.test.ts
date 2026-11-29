@@ -108,3 +108,46 @@ test('the language bar takes the slot from the sale\'s banner, so the two never 
     assert.ok(shows !== undefined && hides !== undefined, 'both rules exist');
     assert.ok(specificity(hides) > specificity(shows), `${hides} must outweigh ${shows}`);
 });
+
+const oklchLuminance = (value: string): number => {
+    const [l, c, h] = value.match(/oklch\(([\d.]+) ([\d.]+) ([\d.]+)\)/)!.slice(1).map(Number);
+    const a = c * Math.cos((h * Math.PI) / 180);
+    const b = c * Math.sin((h * Math.PI) / 180);
+    const [lms1, lms2, lms3] = [l + 0.3963377774 * a + 0.2158037573 * b, l - 0.1055613458 * a - 0.0638541728 * b, l - 0.0894841775 * a - 1.291485548 * b].map((x) => x ** 3);
+    const linear = [
+        4.0767416621 * lms1 - 3.3077115913 * lms2 + 0.2309699292 * lms3,
+        -1.2684380046 * lms1 + 2.6097574011 * lms2 - 0.3413193965 * lms3,
+        -0.0041960863 * lms1 - 0.7034186147 * lms2 + 1.707614701 * lms3,
+    ].map((x) => Math.min(Math.max(x, 0), 1));
+
+    return 0.2126 * linear[0] + 0.7152 * linear[1] + 0.0722 * linear[2];
+};
+
+const contrast = (one: string, two: string): number => {
+    const [high, low] = [oklchLuminance(one), oklchLuminance(two)].sort((x, y) => y - x);
+
+    return (high + 0.05) / (low + 0.05);
+};
+
+// The banner is the accent fill in both themes: its text and its focus ring must read on it in each.
+test('the sale\'s banner text and focus ring read on its accent ground in both themes', () => {
+    const read = (path: string): string => readFileSync(new URL(path, import.meta.url), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '');
+    const tokens = read('../../resources/css/tokens.css');
+    const css = read('../../resources/css/app.css');
+    const block = (selector: string, source: string): string => [...source.matchAll(/([^{}]+)\{([^{}]*)\}/g)].find(([, name]) => name.trim() === selector)![2];
+    const banner = [...css.matchAll(/([^{}]+)\{([^{}]*)\}/g)].find(([, selector, body]) => selector.trim() === '.campaign-banner' && body.includes('background-color'))?.[2];
+
+    assert.ok(banner !== undefined, 'the banner sets its own ground');
+
+    const uses = (property: string): string => banner.match(new RegExp(`(?:^|[;\\s])${property}: var\\(--([\\w-]+)\\)`))![1];
+
+    assert.equal(contrast('oklch(1 0 0)', 'oklch(0 0 0)').toFixed(1), '21.0', 'the contrast helper itself');
+
+    for (const theme of [':root', '.dark']) {
+        const token = (name: string): string => block(theme, tokens).match(new RegExp(`--${name}: (oklch\\([^)]+\\))`))![1];
+        const ground = token(uses('background-color'));
+
+        assert.ok(contrast(token(uses('color')), ground) >= 4.5, `${theme}: the banner's text`);
+        assert.ok(contrast(token(uses('--focus')), ground) >= 3, `${theme}: the banner's focus ring`);
+    }
+});

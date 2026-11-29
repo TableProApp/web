@@ -82,9 +82,10 @@ server (`docs/architecture.md`, "The language bar").
   every call through `useApi()` with `credentials: 'omit'`, so no cookie lands
   on a public page.
 - The theme follows the OS by default; `localStorage.theme` holds an explicit
-  choice. Every page follows it, `/black-friday` and the sale's banner and notice
-  included: light mode is light throughout, with no dark island. The portal is
-  another origin and keeps its own.
+  choice. Every page follows it, `/black-friday` and the sale's notice
+  included: light mode is light throughout, with no dark island. The sale's
+  banner is the accent fill in both themes, like a primary button. The portal
+  is another origin and keeps its own.
 
 ## Conventions
 
