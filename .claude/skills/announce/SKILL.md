@@ -52,6 +52,23 @@ Once it is live, link it from the version's `<Update>` block in `../tablepro-doc
 `[Read the announcement](https://tablepro.app/blog/<slug>)` on its own line before the first `###`,
 committed as `docs(changelog): link the <version> announcement`.
 
+## The roadmap
+
+After every stable release, announced or not, bring `/roadmap` up to date in
+`resources/data/content/en/roadmap.json`, through its own pull request. A stale
+roadmap reads as an abandoned project, which is the one thing the page exists to
+disprove.
+
+- An item the release finished leaves the file. Recently shipped fills itself
+  from the release posts, so nothing else lists it.
+- A Now item whose state changed gets its new `status` (`in-progress`, `beta`).
+- An item that starts moves from `next` or `later` to `now`, with a `status` and
+  `vote: false`. Its votes stay stored and stop showing.
+- `updatedAt` becomes the release date, even when nothing else changed.
+- Never rename an `id`: tablepro-cloud keeps votes by it.
+- Moving an item between Next and Later, adding one, or dropping one that did
+  not ship is the maintainer's call. Propose it in the pull request instead.
+
 ## 2. The newsletter, 3. the X posts
 
 `references/newsletter-and-x.md`. Drafts go in the session scratchpad, named by version
