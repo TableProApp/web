@@ -1,14 +1,14 @@
 ---
 title: Politique de confidentialité
 description: Les données recueillies par TablePro, leurs usages, destinataires et durées de conservation, vos choix et droits.
-updatedAt: "2026-11-25"
+updatedAt: "2026-11-30"
 ---
 
 Cette politique couvre TablePro sur Mac, Linux, iPhone et iPad ; tablepro.app ; docs.tablepro.app ; et nos services de compte, achats, assistance et newsletter. L'[inventaire technique](https://docs.tablepro.app/security/privacy) précise champs, destinations et réglages. Le code figure dans le [dépôt public]({github}).
 
 ## En bref {#summary}
 
-Les requêtes et résultats ordinaires passent entre votre appareil et votre base. Les données d'utilisation ne contiennent ni SQL, ni lignes, ni identifiants secrets. Le contenu publié dans Team Library, envoyé à l'assistance ou partagé avec l'IA et des outils externes parvient à ces destinataires.
+Les requêtes et résultats ordinaires passent entre votre appareil et votre base. Les données d'utilisation ne contiennent ni SQL, ni lignes, ni identifiants secrets. Le contenu que vous choisissez de synchroniser avec TablePro Sync ou de publier dans Team Library est différent : il est stocké sur notre serveur, ou sur celui de votre organisation si vous en utilisez un. Les mots de passe et l'historique des requêtes y arrivent chiffrés de bout en bout, contrairement aux détails des connexions, aux réglages et aux requêtes enregistrées, que nous pouvons lire. Le contenu envoyé à l'assistance ou partagé avec l'IA et des outils externes parvient à ces destinataires.
 
 Les données d'utilisation sont activées par défaut sur Mac et Linux, avec un interrupteur. L'app iPhone et iPad publiée attend votre accord. L'analyse directe peut être liée à votre compte et vos achats. La désactiver n'arrête pas les requêtes du compte ni l'analyse du serveur.
 
@@ -54,7 +54,17 @@ Le fichier attend dans un bucket Cloudflare R2 dédié, non sauvegardé, jusqu'�
 
 L'auteur d'une invitation fournit e-mail, rôle et place. Propriétaires et administrateurs voient noms, e-mails, invitations et changements d'équipe, adresses invitées comprises, mais pas les IP ou navigateurs du journal. Les membres voient équipe, formule, nombre de places et leur rôle. Ces dossiers servent à exécuter le contrat d'équipe.
 
-Sur Mac, publier dans Team Library envoie réglages de connexion et requêtes enregistrées au serveur pour les membres autorisés. Sont inclus hôte, port, base, utilisateur, SSH/SSL, commandes de démarrage, Tunnel Command et réglages IA. Les requêtes comprennent nom, SQL, mots-clés et dossiers. Les champs de mot de passe sont exclus ; les secrets écrits en SQL ou texte libre ne sont pas retirés. La bibliothèque affiche le dernier auteur. Quitter l'équipe n'efface pas son contenu. Voir les [délais](#retention). Team Catalog écrit plutôt dans un dossier partagé choisi.
+Sur Mac, publier dans Team Library envoie réglages de connexion et requêtes enregistrées au serveur pour les membres autorisés. Sont inclus hôte, port, base, utilisateur, SSH/SSL, commandes de démarrage, Tunnel Command et réglages IA. Les requêtes comprennent nom, SQL, mots-clés et dossiers. Nous pouvons lire ces réglages et requêtes. Le mot de passe, le mot de passe SSH et le secret TOTP d'une connexion partent chiffrés de bout en bout avec la clé de l'équipe, transmise à un membre une fois qu'un propriétaire ou un administrateur l'a confirmé ; nous les stockons sous forme de texte chiffré. Ils ne partent que tant que l'équipe synchronise les mots de passe, et désactiver cette option retire de notre serveur les mots de passe stockés de l'équipe. Les phrases secrètes des clés restent sur le Mac. Les secrets écrits en SQL ou autre texte libre ne sont pas retirés et restent lisibles. La bibliothèque affiche le dernier auteur. Quitter l'équipe n'efface pas son contenu. Voir les [délais](#retention). Team Catalog écrit plutôt dans un dossier partagé choisi.
+
+### TablePro Sync {#sync}
+
+TablePro Sync reste désactivé tant que vous ne le choisissez pas dans l'app Mac, et nécessite Pro, une place Team ou une place sur le serveur de votre organisation. Il envoie ce que vous synchronisez à notre serveur, ou au serveur de votre organisation si vous vous y êtes connecté. Cette organisation exploite son serveur et décide combien de temps les données y restent ; cette section couvre le nôtre.
+
+Il synchronise connexions, groupes et tags, projets, profils SSH et d'identifiants, requêtes enregistrées et leurs dossiers, favoris, dossiers de tables, réglages et historique des requêtes. Les connexions marquées Local only restent sur l'appareil. Les mots de passe se synchronisent sauf si vous désactivez cette option : mots de passe des connexions, de SSH et des profils d'identifiants, phrases secrètes des clés et secrets TOTP.
+
+Les mots de passe, les autres secrets et l'historique des requêtes sont chiffrés de bout en bout sur votre appareil, avec des clés que détiennent vos appareils approuvés et que restaure votre clé de récupération. Nous les stockons sous forme de texte chiffré. Tout le reste est stocké sous une forme que nous pouvons lire : hôtes, ports, noms d'utilisateur, noms de bases et chemins de fichiers, commandes de démarrage, profils, requêtes enregistrées avec leur SQL, réglages et favoris. Nous gardons aussi ce dont le service a besoin pour fonctionner : vos appareils et leurs approbations, vos clés publiques et la date de leurs changements, les enregistrements qui contiennent un secret, la taille des enregistrements, l'heure de chaque synchronisation et l'appareil qui a modifié chaque enregistrement. Les journaux serveur consignent l'adresse IP et l'agent utilisateur de chaque requête, et les actions importantes, comme approuver un appareil ou réinitialiser les clés, sont consignées avec ces informations dans les événements d'audit de votre compte.
+
+Le but et la base sont de fournir le service de synchronisation que vous choisissez, au titre du contrat. Les données synchronisées restent jusqu'à ce que vous les supprimiez, réinitialisiez vos clés ou supprimiez votre compte, y compris après la fin de votre formule ; voir la [conservation](#retention). L'export du compte dans le portail n'inclut pas les données synchronisées ; vos appareils les détiennent.
 
 ### Analyse d'utilisation et du service {#analytics}
 
@@ -84,7 +94,7 @@ Messages, pièces jointes et diagnostics parviennent à nous et au service chois
 
 ### Données sur l'appareil {#local-data}
 
-Connexions, historique, journaux locaux et onglets restent sur l'appareil sauf partage choisi. Le trafic des bases va à vos serveurs. Les mots de passe utilisent le stockage d'identifiants de la plateforme. Mac référence les clés SSH à leur emplacement. L'analyse exclut hôtes, utilisateurs, SQL, lignes et secrets. Les [intégrations](#integrations), Team Library et l'assistance ont les exceptions décrites ici.
+Journaux locaux et onglets restent sur l'appareil. Connexions et historique y restent aussi, sauf si vous activez [TablePro Sync](#sync), qui envoie l'historique des requêtes chiffré de bout en bout, ou choisissez un partage. Le trafic des bases va à vos serveurs. Les mots de passe utilisent le stockage d'identifiants de la plateforme ; TablePro Sync et Team Library les envoient aussi, chiffrés de bout en bout. Mac référence les clés SSH à leur emplacement. L'analyse exclut hôtes, utilisateurs, SQL, lignes et secrets. TablePro Sync, Team Library, les [intégrations](#integrations) et l'assistance ont les exceptions décrites ici.
 
 ### Mac {#mac-app}
 
@@ -175,7 +185,7 @@ Modifiez l'accord analytique avec Cookie settings au pied de page ou ici :
 
 | Destinataire | Données et but |
 | --- | --- |
-| [OVH]({ovhPrivacy}) | Serveur et dossiers du service |
+| [OVH]({ovhPrivacy}) | Serveur, dossiers du service et données TablePro Sync |
 | [Cloudflare]({cloudflarePrivacy}) | DNS/proxy, R2 et sauvegardes, documents scolaires en attente d'examen, Turnstile, Cloudflare Web Analytics |
 | [Amazon Web Services]({awsPrivacy}) | E-mails Amazon SES, livraison et engagement ; liens CloudFront, événements SNS/SQS |
 | [PostHog EU]({posthogPrivacy}) | Analyse app/serveur ; IDs sans noms/e-mails ; requêtes directes avec IP |
@@ -204,6 +214,7 @@ Aucune limite n'est fixée là où le tableau le dit. Supprimer le compte n'effa
 | Appareils | Même retirés, jusqu'à suppression du compte |
 | Compte et audit | Compte, accès, appareils, licences et adhésions sont supprimés. Les audits restent sans limite ; champs e-mail et IP/agent de l'acteur sont retirés, mais des adresses en texte libre peuvent rester. |
 | Commandes et avis fournisseurs | Commandes pour fiscalité/comptabilité sans limite fixée. Les liens compte/e-mail sont retirés. Les événements {merchant}, Amazon SES et Apple restent ; données personnelles d'achat et de destinataire/engagement sont nettoyées pour le compte supprimé. |
+| TablePro Sync | Les enregistrements synchronisés et l'historique des requêtes restent jusqu'à ce que vous les supprimiez, réinitialisiez vos clés ou supprimiez votre compte, y compris après la fin de votre formule. Un élément supprimé laisse un marqueur sans son contenu, pour que vos autres appareils le suppriment aussi. Une réinitialisation des clés qui repart à vide supprime vos enregistrements synchronisés et votre historique. Supprimer votre compte les supprime immédiatement, avec vos clés et vos appareils ; vos modifications de la bibliothèque d'une équipe restent à l'équipe, sans votre nom. Les sauvegardes gardent des copies antérieures. |
 | Team Library | Un élément supprimé garde sa dernière version pour sync. Suppression ordinaire d'équipe : bibliothèque effacée après 30 jours, restaurable avant. Suppression du compte du seul propriétaire : équipe/bibliothèque effacées immédiatement. Fin de licence sans effacement. |
 | Authentification | Liens/codes expirent après 15 minutes, effacés 7 jours plus tard. Sessions : 30 jours. Jetons : expirent 90 jours après usage, effacés 30 jours après. Tâches e-mail gardent le texte clair jusqu'au nettoyage : un jour après envoi ou 7 après abandon. |
 | Newsletter | Nouvelles adresses non confirmées : 30 jours. Confirmées/migrées jusqu'à demande ou suppression du compte de cette adresse. Désinscription garde l'adresse marquée désinscrite. |
@@ -216,7 +227,7 @@ Aucune limite n'est fixée là où le tableau le dit. Supprimer le compte n'effa
 
 ## Choix et droits {#rights}
 
-Utilisez les interrupteurs, Cookie settings site/docs et désinscription. Retirer le consentement agit pour l'avenir sans invalider le passé. Les interrupteurs n'effacent rien et n'arrêtent pas l'analyse serveur. Dans [Settings du portail]({account}), exportez ou supprimez le compte ; cela ne couvre pas tous les dossiers conservés.
+Utilisez les interrupteurs, Cookie settings site/docs et désinscription. Retirer le consentement agit pour l'avenir sans invalider le passé. Les interrupteurs n'effacent rien et n'arrêtent pas l'analyse serveur. Dans [Settings du portail]({account}), exportez ou supprimez le compte ; cela ne couvre pas tous les dossiers conservés. L'export omet les données TablePro Sync, que détiennent vos appareils.
 
 Selon votre résidence, demandez accès, correction, effacement, restriction, portabilité ou opposition à l'intérêt légitime. Aucun compte requis : écrivez via [contact](#controller). Nous pouvons demander des détails pour retrouver les dossiers, comme l'ID d'installation. N'envoyez jamais une clé de licence en clair par e-mail. Nous répondons sous un mois. Vous pouvez saisir votre autorité de protection des données. Les obligations légales peuvent limiter l'effacement.
 
@@ -230,7 +241,7 @@ Les comptes TablePro sont destinés aux personnes de 13 ans ou plus. Avant 18 an
 
 ## Sécurité {#security}
 
-Nos services utilisent HTTPS. Les comptes n'ont pas de mots de passe. Identifiants de connexion et jetons API d'équipe sont hachés, sauf la tâche e-mail temporaire en [conservation](#retention). L'accès est limité à {publisherName} et aux [destinataires](#sharing). Aucun système n'est parfaitement sûr. Signalez les failles via la [page sécurité](/fr/security#report).
+Nos services utilisent HTTPS. TablePro Sync chiffre les mots de passe, les autres secrets et l'historique des requêtes, et Team Library chiffre les mots de passe, sur votre appareil avant qu'ils ne le quittent. Les comptes n'ont pas de mots de passe. Identifiants de connexion et jetons API d'équipe sont hachés, sauf la tâche e-mail temporaire en [conservation](#retention). L'accès est limité à {publisherName} et aux [destinataires](#sharing). Aucun système n'est parfaitement sûr. Signalez les failles via la [page sécurité](/fr/security#report).
 
 ## Modifications {#changes}
 

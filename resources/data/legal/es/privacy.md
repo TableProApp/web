@@ -1,14 +1,14 @@
 ---
 title: Política de privacidad
 description: Qué recoge TablePro, para qué, quién lo recibe, cuánto se conserva y tus opciones y derechos.
-updatedAt: "2026-11-25"
+updatedAt: "2026-11-30"
 ---
 
 Esta política cubre TablePro para Mac, Linux, iPhone y iPad; tablepro.app; docs.tablepro.app; y los servicios de cuentas, compras, soporte y boletines. El [inventario técnico](https://docs.tablepro.app/security/privacy) enumera campos, destinos y controles. El código está en el [repositorio público]({github}).
 
 ## Resumen {#summary}
 
-Las consultas y resultados habituales viajan entre tu dispositivo y tu base de datos. Los datos de uso no contienen SQL, filas ni credenciales. El contenido que publiques en Team Library, envíes a soporte o compartas con IA y herramientas externas sí llega a esos destinatarios.
+Las consultas y resultados habituales viajan entre tu dispositivo y tu base de datos. Los datos de uso no contienen SQL, filas ni credenciales. El contenido que eliges sincronizar con TablePro Sync o publicar en Team Library es distinto: se guarda en nuestro servidor, o en el de tu organización si usas uno. Las contraseñas y el historial de consultas llegan allí con cifrado de extremo a extremo; los datos de conexión, los ajustes y las consultas guardadas no, y podemos leerlos. El contenido que envíes a soporte o compartas con IA y herramientas externas llega a esos destinatarios.
 
 Los datos de uso de Mac y Linux están activados por defecto y tienen un interruptor. La aplicación publicada para iPhone y iPad solo envía informes si aceptas. La analítica directa puede vincularse a tu cuenta y compras. Desactivarla no detiene las solicitudes de cuenta ni la analítica del servidor.
 
@@ -54,7 +54,17 @@ El archivo espera en un bucket propio de Cloudflare R2, sin copias de seguridad,
 
 Quien invita aporta correo, rol y plaza. Propietarios y administradores ven nombres y correos, invitaciones y cambios del equipo, incluidas las direcciones invitadas, pero no IP ni navegadores del registro. Los miembros ven equipo, plan, plazas y su rol. Usamos estos registros para prestar el servicio bajo contrato.
 
-En Mac, publicar en Team Library envía ajustes de conexión y consultas guardadas al servidor para miembros autorizados. Incluye host, puerto, base, usuario, SSH/SSL, comandos iniciales, Tunnel Command y ajustes de IA. Las consultas incluyen nombres, SQL, palabras clave y carpetas. Se excluyen campos de contraseña; los secretos escritos en SQL u otro texto libre no se eliminan. Se muestra quién cambió cada elemento por última vez. Salir del equipo no borra su contenido. Consulta los [plazos de borrado](#retention). Team Catalog escribe archivos en la carpeta compartida que elijas.
+En Mac, publicar en Team Library envía ajustes de conexión y consultas guardadas al servidor para miembros autorizados. Incluye host, puerto, base, usuario, SSH/SSL, comandos iniciales, Tunnel Command y ajustes de IA. Las consultas incluyen nombres, SQL, palabras clave y carpetas. Podemos leer estos datos. La contraseña de la conexión, la contraseña SSH y el secreto TOTP van con cifrado de extremo a extremo mediante la clave del equipo, que llega a un miembro cuando un propietario o administrador lo confirma; los guardamos como texto cifrado. Solo se envían mientras el equipo sincroniza contraseñas, y desactivarlo elimina de nuestro servidor las contraseñas guardadas del equipo. Las frases de contraseña de las claves quedan en el Mac. Los secretos escritos en SQL u otro texto libre no se eliminan y siguen siendo legibles. Se muestra quién cambió cada elemento por última vez. Salir del equipo no borra su contenido. Consulta los [plazos de borrado](#retention). Team Catalog escribe archivos en la carpeta compartida que elijas.
+
+### TablePro Sync {#sync}
+
+TablePro Sync está desactivado hasta que lo elijas en la aplicación de Mac, y necesita Pro, una plaza de Team o una plaza en el servidor de tu organización. Envía lo que sincronizas a nuestro servidor, o al servidor de tu organización si accediste a uno. Esa organización gestiona su servidor y decide cuánto tiempo se conservan allí los datos; esta sección cubre el nuestro.
+
+Sincroniza conexiones, grupos y etiquetas, proyectos, perfiles SSH y de credenciales, consultas guardadas y sus carpetas, favoritos, carpetas de tablas, ajustes e historial de consultas. Las conexiones que marques como Local only quedan en el dispositivo. Las contraseñas se sincronizan salvo que lo desactives: contraseñas de conexión, SSH y perfiles de credenciales, frases de contraseña de claves y secretos TOTP.
+
+Las contraseñas, otros secretos y el historial de consultas se cifran de extremo a extremo en tu dispositivo, con claves que tienen tus dispositivos aprobados y que tu clave de recuperación restaura. Los guardamos como texto cifrado. Todo lo demás se guarda de forma que podemos leerlo: hosts, puertos, nombres de usuario, nombres de bases de datos y rutas de archivo, comandos iniciales, perfiles, consultas guardadas con su SQL, ajustes y favoritos. También guardamos lo que el servicio necesita para funcionar: tus dispositivos y sus aprobaciones, tus claves públicas y cuándo cambian, qué registros contienen un secreto, el tamaño de los registros, la hora de cada sincronización y qué dispositivo cambió cada registro. Los registros del servidor anotan la IP y el agente de usuario de cada solicitud, y las acciones clave, como aprobar un dispositivo o restablecer las claves, quedan registradas con esos datos en los eventos de auditoría de tu cuenta.
+
+El fin y la base son prestar el servicio de sincronización que eliges, mediante contrato. Los datos sincronizados se conservan hasta que los borres, restablezcas tus claves o borres tu cuenta, también después de que termine tu plan; consulta la [conservación](#retention). La exportación de la cuenta en el portal no incluye los datos sincronizados; los guardan tus dispositivos.
 
 ### Analítica de uso y servicio {#analytics}
 
@@ -84,7 +94,7 @@ Tus mensajes, adjuntos y diagnósticos llegan a nosotros y al servicio de soport
 
 ### Datos en tu dispositivo {#local-data}
 
-Conexiones, historial, registros locales y pestañas quedan en el dispositivo salvo que elijas compartir. El tráfico de base de datos va a tus servidores. Las contraseñas usan el almacén de credenciales de la plataforma. Mac referencia las claves SSH donde están en disco. La analítica nunca incluye hosts, usuarios, SQL, filas ni credenciales. Las [integraciones](#integrations), Team Library y soporte tienen las excepciones descritas.
+Los registros locales y las pestañas abiertas quedan en el dispositivo. Las listas de conexiones y el historial de consultas también quedan allí, salvo que actives [TablePro Sync](#sync), que envía el historial de consultas con cifrado de extremo a extremo, o elijas una función para compartir. El tráfico de base de datos va a tus servidores. Las contraseñas usan el almacén de credenciales de la plataforma; TablePro Sync y Team Library también las envían, con cifrado de extremo a extremo. Mac referencia las claves SSH donde están en disco. La analítica nunca incluye hosts, usuarios, SQL, filas ni credenciales. TablePro Sync, Team Library, las [integraciones](#integrations) y soporte tienen las excepciones descritas.
 
 ### Mac {#mac-app}
 
@@ -175,7 +185,7 @@ Cambia el consentimiento con Cookie settings en el pie o aquí:
 
 | Destinatario | Datos y fin |
 | --- | --- |
-| [OVH]({ovhPrivacy}) | Servidor y registros del servicio |
+| [OVH]({ovhPrivacy}) | Servidor, registros del servicio y datos de TablePro Sync |
 | [Cloudflare]({cloudflarePrivacy}) | DNS/proxy, almacenamiento R2/copias, documentos de instituciones educativas pendientes de revisión, Turnstile, Cloudflare Web Analytics |
 | [Amazon Web Services]({awsPrivacy}) | Amazon SES: correo, entrega e interacción; enlaces CloudFront, eventos SNS/SQS |
 | [PostHog EU]({posthogPrivacy}) | Analítica de aplicación/servidor; IDs sin nombres/correos; solicitudes directas con IP |
@@ -204,6 +214,7 @@ No hemos fijado límite donde así se indica. Borrar la cuenta no borra PostHog 
 | Dispositivos | Incluidos los retirados, hasta borrar la cuenta |
 | Cuenta y auditoría | Se borran cuenta, acceso, dispositivos, licencias y pertenencias. La auditoría queda sin límite; se quitan campos de correo e IP/agente del actor, pero pueden quedar direcciones en texto libre. |
 | Pedidos y avisos de proveedores | Pedidos por impuestos/contabilidad sin límite fijado. Se quitan enlaces de cuenta/correo. Quedan eventos de {merchant}, Amazon SES y Apple; se limpian datos personales de compra y destinatario/interacción de correo de la cuenta borrada. |
+| TablePro Sync | Los registros sincronizados y el historial de consultas se conservan hasta que los borres, restablezcas tus claves o borres la cuenta, también tras terminar el plan. Un elemento borrado deja una marca sin su contenido, para que tus otros dispositivos también lo borren. Un restablecimiento de claves que empieza sin datos borra tus registros sincronizados y tu historial. Borrar la cuenta los borra al momento, junto con tus claves y dispositivos; tus cambios en la biblioteca de un equipo quedan en el equipo sin tu nombre. Las copias de seguridad conservan copias anteriores. |
 | Team Library | Elementos borrados conservan última versión para sincronizar. Borrado normal de equipo elimina biblioteca a los 30 días, restaurable antes. Borrar cuenta del único propietario elimina ambos al momento. Fin de licencia no la borra. |
 | Autenticación | Enlaces/códigos caducan en 15 minutos, se borran 7 días después. Sesión: 30 días. Tokens: caducan 90 días tras uso, se borran 30 días después. Tareas de correo guardan texto claro hasta limpieza: un día tras enviar o 7 tras abandonar. |
 | Boletín | Direcciones nuevas no confirmadas: 30 días. Confirmadas/migradas hasta petición o borrado de cuenta con ese correo. La baja conserva dirección como dada de baja. |
@@ -216,7 +227,7 @@ No hemos fijado límite donde así se indica. Borrar la cuenta no borra PostHog 
 
 ## Opciones y derechos {#rights}
 
-Usa interruptores, Cookie settings de web/docs y baja del boletín. Retirar consentimiento afecta al futuro, sin invalidar el tratamiento previo. Los interruptores no borran datos ni detienen analítica del servidor. En [Settings del portal]({account}) exportas o borras cuenta; no cubre todos los registros de conservación.
+Usa interruptores, Cookie settings de web/docs y baja del boletín. Retirar consentimiento afecta al futuro, sin invalidar el tratamiento previo. Los interruptores no borran datos ni detienen analítica del servidor. En [Settings del portal]({account}) exportas o borras cuenta; no cubre todos los registros de conservación. La exportación omite los datos de TablePro Sync, que guardan tus dispositivos.
 
 Según tu residencia, pide acceso, corrección, borrado, restricción, portabilidad u oposición al interés legítimo. No necesitas cuenta: escribe mediante [contacto](#controller). Podemos pedir detalles para localizar registros, como ID de instalación. Nunca envíes una clave de licencia en texto claro por correo. Respondemos en un mes. Puedes reclamar ante tu autoridad de protección de datos. Obligaciones legales pueden limitar el borrado.
 
@@ -230,7 +241,7 @@ Las cuentas de TablePro son para personas de 13 años o más. Si tienes menos de
 
 ## Seguridad {#security}
 
-El tráfico a nuestros servicios usa HTTPS. Las cuentas no tienen contraseñas. Credenciales y tokens API de equipo se guardan con hash, salvo la tarea temporal de correo en [conservación](#retention). Solo {publisherName} y los [destinatarios](#sharing) acceden a los sistemas. Ningún sistema es perfectamente seguro. Informa vulnerabilidades en [seguridad](/es/security#report).
+El tráfico a nuestros servicios usa HTTPS. TablePro Sync cifra contraseñas, otros secretos e historial de consultas, y Team Library cifra contraseñas, en tu dispositivo antes de que salgan de él. Las cuentas no tienen contraseñas. Credenciales y tokens API de equipo se guardan con hash, salvo la tarea temporal de correo en [conservación](#retention). Solo {publisherName} y los [destinatarios](#sharing) acceden a los sistemas. Ningún sistema es perfectamente seguro. Informa vulnerabilidades en [seguridad](/es/security#report).
 
 ## Cambios {#changes}
 

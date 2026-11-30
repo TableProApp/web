@@ -1,14 +1,14 @@
 ---
 title: Datenschutzerklärung
 description: Welche Daten TablePro erhebt, wofür, wer sie erhält, wie lange sie bleiben und welche Rechte du hast.
-updatedAt: "2026-11-25"
+updatedAt: "2026-11-30"
 ---
 
 Diese Erklärung gilt für TablePro auf Mac, Linux, iPhone und iPad; tablepro.app; docs.tablepro.app; sowie Konto, Käufe, Support und Newsletter. Das [technische Verzeichnis](https://docs.tablepro.app/security/privacy) nennt Felder, Ziele und Einstellungen. Der Code steht im [öffentlichen Repository]({github}).
 
 ## Kurz erklärt {#summary}
 
-Normale Abfragen und Ergebnisse gehen zwischen deinem Gerät und deiner Datenbank hin und her. Nutzungsdaten enthalten weder SQL noch Zeilen oder Zugangsdaten. Was du in Team Library veröffentlichst, dem Support sendest oder mit KI und externen Werkzeugen teilst, erreicht diese Empfänger.
+Normale Abfragen und Ergebnisse gehen zwischen deinem Gerät und deiner Datenbank hin und her. Nutzungsdaten enthalten weder SQL noch Zeilen oder Zugangsdaten. Anders ist es bei Inhalten, die du mit TablePro Sync synchronisierst oder in Team Library veröffentlichst: Sie werden auf unserem Server gespeichert oder, falls du einen nutzt, auf dem deiner Organisation. Passwörter und Abfrageverlauf gehen Ende-zu-Ende-verschlüsselt dorthin, im Gegensatz zu Verbindungsdetails, Einstellungen und gespeicherten Abfragen, die wir lesen können. Was du dem Support sendest oder mit KI und externen Werkzeugen teilst, erreicht diese Empfänger.
 
 Nutzungsdaten sind auf Mac und Linux standardmäßig eingeschaltet und abschaltbar. Die veröffentlichte iPhone/iPad-App sendet erst nach Zustimmung. Direkte Analysen können mit Konto und Käufen verknüpft werden. Abschalten stoppt weder Kontoanfragen noch Serveranalysen.
 
@@ -54,7 +54,17 @@ Die Datei liegt bis zu unserer Entscheidung in einem eigenen Cloudflare-R2-Bucke
 
 Einladende geben E-Mail, Rolle und Arbeitsplatzwahl an. Eigentümer und Admins sehen Namen, E-Mails, Einladungen und Teamänderungen samt eingeladener Adressen, aber keine Audit-IP oder Browser. Mitglieder sehen Team, Tarif, Arbeitsplätze und eigene Rolle. Diese Daten dienen dem vertraglichen Teamdienst.
 
-Auf Mac sendet Veröffentlichen in Team Library Verbindungseinstellungen und gespeicherte Abfragen an unseren Server für berechtigte Mitglieder. Dazu gehören Host, Port, Datenbank, Benutzer, SSH/SSL, Startbefehle, Tunnel Command und KI-Einstellungen. Abfragen enthalten Namen, SQL, Schlüsselwörter und Ordner. Passwortfelder werden ausgeschlossen; Geheimnisse in SQL oder Freitext werden nicht entfernt. Der letzte Bearbeiter wird angezeigt. Ein Teamaustritt löscht gemeinsame Inhalte nicht. Siehe [Löschfristen](#retention). Team Catalog schreibt stattdessen Dateien in einen gewählten gemeinsamen Ordner.
+Auf Mac sendet Veröffentlichen in Team Library Verbindungseinstellungen und gespeicherte Abfragen an unseren Server für berechtigte Mitglieder. Dazu gehören Host, Port, Datenbank, Benutzer, SSH/SSL, Startbefehle, Tunnel Command und KI-Einstellungen. Abfragen enthalten Namen, SQL, Schlüsselwörter und Ordner. Diese Einstellungen und Abfragen können wir lesen. Passwort, SSH-Passwort und TOTP-Geheimnis einer Verbindung gehen Ende-zu-Ende-verschlüsselt mit dem Schlüssel des Teams, den ein Mitglied erhält, sobald ein Eigentümer oder Admin es bestätigt; wir speichern sie als Chiffrat. Sie werden nur gesendet, solange das Team Passwörter synchronisiert, und das Abschalten entfernt die gespeicherten Passwörter des Teams von unserem Server. Passphrasen von Schlüsseln bleiben auf dem Mac. Geheimnisse in SQL oder anderem Freitext werden nicht entfernt und bleiben lesbar. Der letzte Bearbeiter wird angezeigt. Ein Teamaustritt löscht gemeinsame Inhalte nicht. Siehe [Löschfristen](#retention). Team Catalog schreibt stattdessen Dateien in einen gewählten gemeinsamen Ordner.
+
+### TablePro Sync {#sync}
+
+TablePro Sync ist aus, bis du es in der Mac-App wählst, und braucht Pro, einen Team-Arbeitsplatz oder einen Arbeitsplatz auf dem Server deiner Organisation. Es sendet, was du synchronisierst, an unseren Server oder an den Server deiner Organisation, wenn du dich dort angemeldet hast. Diese Organisation betreibt ihren Server und entscheidet, wie lange Daten dort bleiben; dieser Abschnitt behandelt unseren.
+
+Es synchronisiert Verbindungen, Gruppen und Tags, Projekte, SSH- und Anmeldedatenprofile, gespeicherte Abfragen und ihre Ordner, Favoriten, Tabellenordner, Einstellungen und Abfrageverlauf. Verbindungen, die du als Local only markierst, bleiben auf dem Gerät. Passwörter werden synchronisiert, außer du schaltest das aus: Passwörter von Verbindungen, SSH und Anmeldedatenprofilen, Passphrasen von Schlüsseln und TOTP-Geheimnisse.
+
+Passwörter, andere Geheimnisse und Abfrageverlauf werden auf deinem Gerät Ende-zu-Ende-verschlüsselt, mit Schlüsseln, die deine freigegebenen Geräte halten und dein Wiederherstellungsschlüssel wiederherstellt. Wir speichern sie als Chiffrat. Alles andere wird so gespeichert, dass wir es lesen können: Hosts, Ports, Benutzernamen, Datenbanknamen und Dateipfade, Startbefehle, Profile, gespeicherte Abfragen mit ihrem SQL, Einstellungen und Favoriten. Außerdem speichern wir, was der Dienst für den Betrieb braucht: deine Geräte und deren Freigaben, deine öffentlichen Schlüssel und wann sie sich ändern, welche Datensätze ein Geheimnis enthalten, Datensatzgrößen, den Zeitpunkt jeder Synchronisierung und welches Gerät jeden Datensatz geändert hat. Serverlogs erfassen IP-Adresse und User-Agent jeder Anfrage, und wichtige Aktionen wie das Freigeben eines Geräts oder das Zurücksetzen von Schlüsseln werden mit diesen Angaben in den Audit-Ereignissen deines Kontos erfasst.
+
+Zweck und Grundlage sind die Bereitstellung des von dir gewählten Sync-Dienstes nach Vertrag. Synchronisierte Daten bleiben, bis du sie löschst, deine Schlüssel zurücksetzt oder dein Konto löschst, auch nach Ende deines Tarifs; siehe [Aufbewahrung](#retention). Der Kontoexport im Portal enthält keine synchronisierten Daten; sie liegen auf deinen Geräten.
 
 ### Nutzungs- und Dienstanalysen {#analytics}
 
@@ -84,7 +94,7 @@ Nachrichten, Anhänge und Diagnosen erreichen uns und den gewählten Supportdien
 
 ### Daten auf dem Gerät {#local-data}
 
-Verbindungen, Abfrageverlauf, lokale Protokolle und Tabs bleiben auf dem Gerät, außer bei gewählter Freigabe. Datenbankverkehr geht an deine Server. Passwörter nutzen den Anmeldedatenspeicher der Plattform. Mac verweist auf SSH-Schlüssel an ihrem Speicherort. Analysen enthalten keine Hosts, Benutzernamen, SQL, Zeilen oder Zugangsdaten. [Integrationen](#integrations), Team Library und Support haben die beschriebenen Ausnahmen.
+Lokale Protokolle und Tabs bleiben auf dem Gerät. Verbindungen und Abfrageverlauf bleiben ebenfalls dort, außer du schaltest [TablePro Sync](#sync) ein, das den Abfrageverlauf Ende-zu-Ende-verschlüsselt sendet, oder wählst eine Freigabe. Datenbankverkehr geht an deine Server. Passwörter nutzen den Anmeldedatenspeicher der Plattform; TablePro Sync und Team Library senden sie zusätzlich, Ende-zu-Ende-verschlüsselt. Mac verweist auf SSH-Schlüssel an ihrem Speicherort. Analysen enthalten keine Hosts, Benutzernamen, SQL, Zeilen oder Zugangsdaten. TablePro Sync, Team Library, [Integrationen](#integrations) und Support haben die beschriebenen Ausnahmen.
 
 ### Mac {#mac-app}
 
@@ -175,7 +185,7 @@ Cloudflare Web Analytics speichert nichts im Browser. Öffentliche Seiten setzen
 
 | Empfänger | Daten und Zweck |
 | --- | --- |
-| [OVH]({ovhPrivacy}) | Server und Dienstdaten |
+| [OVH]({ovhPrivacy}) | Server, Dienstdaten und Daten von TablePro Sync |
 | [Cloudflare]({cloudflarePrivacy}) | DNS/Proxy, R2 und Backups, Schul- und Hochschuldokumente in Prüfung, Turnstile, Cloudflare Web Analytics |
 | [Amazon Web Services]({awsPrivacy}) | Amazon SES Mail, Zustellung und Newsletterinteraktion; CloudFront-Links, SNS/SQS-Ereignisse |
 | [PostHog EU]({posthogPrivacy}) | App-/Serveranalyse; IDs ohne Namen/E-Mail; direkte Anfragen mit IP |
@@ -204,6 +214,7 @@ Wo angegeben, haben wir keine Zeitgrenze festgelegt. Kontolöschung löscht nich
 | Geräte | Auch entfernte, bis Kontolöschung |
 | Konto und Audit | Konto, Anmeldung, Geräte, Lizenzen und Mitgliedschaften werden gelöscht. Audits bleiben ohne Grenze; E-Mail-Felder und Akteur-IP/User-Agent verschwinden, Adressen im Freitext können bleiben. |
 | Bestellungen und Anbieterhinweise | Steuer-/Buchhaltungsbestellungen ohne feste Grenze. Konto-/E-Mail-Verknüpfung wird entfernt. {merchant}-, Amazon-SES- und Apple-Ereignisse bleiben; persönliche Kauf- und Mail-Empfänger/Interaktionsdaten werden für das gelöschte Konto bereinigt. |
+| TablePro Sync | Synchronisierte Datensätze und Abfrageverlauf bleiben, bis du sie löschst, deine Schlüssel zurücksetzt oder dein Konto löschst, auch nach Ende deines Tarifs. Ein gelöschtes Element hinterlässt eine Markierung ohne Inhalt, damit deine anderen Geräte es ebenfalls löschen. Setzt du die Schlüssel zurück und beginnst leer, werden deine synchronisierten Datensätze und dein Verlauf gelöscht. Kontolöschung löscht sie sofort, zusammen mit deinen Schlüsseln und Geräten; deine Änderungen an der Bibliothek eines Teams bleiben ohne deinen Namen beim Team. Backups behalten frühere Kopien. |
 | Team Library | Gelöschtes Element behält letzte Version für Sync. Normale Teamlöschung entfernt Bibliothek nach 30 Tagen, davor wiederherstellbar. Konto des einzigen Eigentümers löschen entfernt beides sofort. Lizenzende löscht nicht. |
 | Authentifizierung | Links/Codes verfallen nach 15 Minuten, Löschung 7 Tage später. Portalsitzung 30 Tage. Apptokens verfallen 90 Tage nach Nutzung, Löschung 30 Tage danach. Mailjobs behalten Klartext bis Bereinigung: einen Tag nach Versand oder 7 nach Aufgabe. |
 | Newsletter | Neue unbestätigte Adressen nach 30 Tagen gelöscht. Bestätigte/migrierte bis Anfrage oder Löschung des zugehörigen Kontos. Abmeldung behält Adresse als abgemeldet. |
@@ -216,7 +227,7 @@ Wo angegeben, haben wir keine Zeitgrenze festgelegt. Kontolöschung löscht nich
 
 ## Wahl und Rechte {#rights}
 
-Nutze Appschalter, Cookie settings auf Website/Docs und Newsletterabmeldung. Widerruf wirkt künftig, ohne frühere Verarbeitung ungültig zu machen. Schalter löschen keine Altdaten und stoppen keine Serveranalyse. In [Portal-Settings]({account}) exportierst oder löschst du das Konto; das deckt nicht alle aufbewahrten Daten ab.
+Nutze Appschalter, Cookie settings auf Website/Docs und Newsletterabmeldung. Widerruf wirkt künftig, ohne frühere Verarbeitung ungültig zu machen. Schalter löschen keine Altdaten und stoppen keine Serveranalyse. In [Portal-Settings]({account}) exportierst oder löschst du das Konto; das deckt nicht alle aufbewahrten Daten ab. Der Export enthält keine Daten von TablePro Sync; diese liegen auf deinen Geräten.
 
 Je nach Wohnort kannst du Auskunft, Berichtigung, Löschung, Einschränkung, Übertragung oder Widerspruch gegen berechtigtes Interesse verlangen. Kein Konto nötig: schreibe über [Kontakt](#controller). Wir können zum Auffinden nötige Angaben wie Installations-ID erfragen. Sende nie einen Lizenzschlüssel unverschlüsselt per E-Mail. Wir antworten binnen eines Monats. Du kannst dich bei deiner Datenschutzbehörde beschweren. Gesetzliche Pflichten können Löschung begrenzen.
 
@@ -230,7 +241,7 @@ TablePro-Konten sind für Personen ab 13 Jahren. Bist du unter 18 oder an deinem
 
 ## Sicherheit {#security}
 
-Unsere Dienste nutzen HTTPS. Konten haben keine Passwörter. Anmeldedaten und Team-API-Tokens werden gehasht gespeichert, außer dem zeitweiligen Mailjob laut [Aufbewahrung](#retention). Zugriff haben nur {publisherName} und die [Empfänger](#sharing). Kein System ist vollkommen sicher. Melde Schwachstellen auf der [Sicherheitsseite](/de/security#report).
+Unsere Dienste nutzen HTTPS. TablePro Sync verschlüsselt Passwörter, andere Geheimnisse und Abfrageverlauf, Team Library Passwörter, jeweils auf deinem Gerät, bevor sie es verlassen. Konten haben keine Passwörter. Anmeldedaten und Team-API-Tokens werden gehasht gespeichert, außer dem zeitweiligen Mailjob laut [Aufbewahrung](#retention). Zugriff haben nur {publisherName} und die [Empfänger](#sharing). Kein System ist vollkommen sicher. Melde Schwachstellen auf der [Sicherheitsseite](/de/security#report).
 
 ## Änderungen {#changes}
 
