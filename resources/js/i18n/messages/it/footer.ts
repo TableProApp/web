@@ -21,6 +21,7 @@ export default {
             "faq": "Domande frequenti",
             "about": "Informazioni",
             "brand": "Marchio (inglese)",
+            "roadmap": "Roadmap (inglese)",
             "source": "Codice sorgente",
             "reportBug": "Segnala un bug"
         },

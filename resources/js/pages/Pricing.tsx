@@ -207,6 +207,20 @@ export default function Pricing({ content, paidFeatures, featuredEngines, compar
                         <span aria-hidden="true">→</span>
                     </LocaleLink>
                 </p>
+                {/* The roadmap is English only, so other languages link the English page and say so. */}
+                <p className="mt-3">
+                    {locale === 'en' ? (
+                        <LocaleLink href="/roadmap" className={textLinkClasses('standalone')}>
+                            {content.faq.roadmap}
+                            <span aria-hidden="true">→</span>
+                        </LocaleLink>
+                    ) : (
+                        <a href="/roadmap" hrefLang="en" className={textLinkClasses('standalone')}>
+                            {`${content.faq.roadmap} ${m.common.englishOnly}`}
+                            <span aria-hidden="true">→</span>
+                        </a>
+                    )}
+                </p>
             </Section>
         </LandingLayout>
     );

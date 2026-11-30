@@ -2,16 +2,23 @@
 
 use App\Services\Legal\LegalDocuments;
 use App\Support\Content\MarkdownRenderer;
+use App\Support\Seo\StaticPages;
 use Illuminate\Support\Arr;
 use Spatie\YamlFrontMatter\YamlFrontMatter;
 
+// The pages the owner keeps in the default locale alone are the one content the other locales do not mirror.
 function translationsContentFiles(string $locale): array
 {
     $root = resource_path("data/content/{$locale}");
     $files = [];
+    $defaultOnly = array_map(static fn(string $route): string => StaticPages::PAGES[$route] . '.json', StaticPages::DEFAULT_LOCALE_ONLY);
 
     foreach (new RecursiveIteratorIterator(new RecursiveDirectoryIterator($root, FilesystemIterator::SKIP_DOTS)) as $file) {
-        $files[] = substr($file->getPathname(), strlen($root) + 1);
+        $name = substr($file->getPathname(), strlen($root) + 1);
+
+        if (! in_array($name, $defaultOnly, true)) {
+            $files[] = $name;
+        }
     }
 
     sort($files);

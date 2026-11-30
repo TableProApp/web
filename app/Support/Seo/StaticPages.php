@@ -8,11 +8,13 @@ use App\Support\Localization\Locales;
 use App\Support\Pricing\Campaign;
 
 /**
- * The one-off pages: home, download, iOS, pricing, teams, FAQ, about, security, sponsors, the dated sale and the blog index.
+ * The one-off pages: home, download, iOS, pricing, teams, FAQ, about, security, sponsors, the roadmap, the dated sale and the blog index.
  *
  * Each renders in a locale when `resources/data/content/{locale}/{page}.json`
  * exists, and is indexable there unless that file sets `seo.indexable` to
- * false. That flag is how `/de/blog`, which lists only English posts, renders
+ * false. A page in `DEFAULT_LOCALE_ONLY` renders in the default locale alone,
+ * whatever other files exist, and is the one kind of content file the other
+ * locales do not mirror. That flag is how `/de/blog`, which lists only English posts, renders
  * without being indexed: it lives in the content file, not in code.
  *
  * A page with no content file in any locale is not a page: `find()` returns
@@ -33,6 +35,7 @@ final class StaticPages implements PageFamily
         'landing.about' => 'about',
         'landing.security' => 'security',
         'landing.sponsors' => 'sponsors',
+        'landing.roadmap' => 'roadmap',
         'landing.black-friday' => 'black-friday',
         'landing.blog.index' => 'blog',
     ];
@@ -50,7 +53,16 @@ final class StaticPages implements PageFamily
         'landing.about' => 'page',
         'landing.security' => 'page',
         'landing.sponsors' => 'page',
+        'landing.roadmap' => 'page',
         'landing.blog.index' => 'page',
+    ];
+
+    /**
+     * Base route names of the pages written in the default locale only, by the
+     * owner's decision: the roadmap changes too often to translate (2026-11-30).
+     */
+    public const DEFAULT_LOCALE_ONLY = [
+        'landing.roadmap',
     ];
 
     public function __construct(
@@ -95,7 +107,9 @@ final class StaticPages implements PageFamily
         $indexable = [];
         $sources = [];
 
-        foreach (Locales::codes() as $locale) {
+        $locales = in_array($route, self::DEFAULT_LOCALE_ONLY, true) ? [Locales::default()] : Locales::codes();
+
+        foreach ($locales as $locale) {
             if (! $this->content->has($name, $locale)) {
                 continue;
             }

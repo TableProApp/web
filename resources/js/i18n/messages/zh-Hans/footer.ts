@@ -21,6 +21,7 @@ export default {
             "faq": "常见问题",
             "about": "关于",
             "brand": "品牌（英语）",
+            "roadmap": "路线图（英语）",
             "source": "源代码",
             "reportBug": "报告问题"
         },

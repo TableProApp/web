@@ -917,3 +917,26 @@ html {
     transform: none;
   }
 }
+
+/*
+ * /roadmap's Later list: a phone shows its first rows and the rest behind a native "Show all" (pages/Roadmap.tsx).
+ * From 768px there is room for every row, so the rows show and the summary goes. Only where the browser can style
+ * `::details-content`; elsewhere the summary stays and still opens the rest.
+ */
+/* The summary is a row of the list, so its rule runs square to the cell walls like the rows above it. */
+.roadmap-more > summary {
+  border-radius: 0;
+}
+
+@supports selector(::details-content) {
+  @media (min-width: 48rem) {
+    .roadmap-more > summary {
+      display: none;
+    }
+
+    .roadmap-more::details-content {
+      content-visibility: visible;
+      block-size: auto;
+    }
+  }
+}

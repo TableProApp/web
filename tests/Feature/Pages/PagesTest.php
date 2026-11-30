@@ -26,6 +26,7 @@ function pageFamilies(): array
         'landing.about' => ['About', ['content', 'repositoryCreated', 'links']],
         'landing.security' => ['Security', ['content.bands.0.text', 'facts.macSafeModeLevels', 'links.securityEmail', 'replyDays']],
         'landing.sponsors' => ['Sponsors', ['content.header.title', 'content.tiers.items.name.benefit', 'organizationProfiles']],
+        'landing.roadmap' => ['Roadmap', ['content.promises.items', 'items.0.id', 'items.0.status', 'updated.date', 'activity', 'shipped', 'organizationProfiles']],
         'landing.black-friday' => ['BlackFriday', ['content.hero.title', 'paidFeatures', 'organizationProfiles', 'campaign.phase']],
         'landing.privacy' => ['Privacy', ['document.title', 'document.html', 'document.toc']],
         'landing.terms' => ['Terms', ['document.title', 'document.html', 'document.toc']],

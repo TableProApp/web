@@ -21,6 +21,7 @@ export default {
             "faq": "よくある質問",
             "about": "TablePro について",
             "brand": "ブランド（英語）",
+            "roadmap": "ロードマップ（英語）",
             "source": "ソースコード",
             "reportBug": "不具合を報告"
         },

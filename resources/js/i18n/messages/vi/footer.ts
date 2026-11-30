@@ -21,6 +21,7 @@ export default {
             faq: 'Câu hỏi thường gặp',
             about: 'Giới thiệu',
             brand: 'Thương hiệu (tiếng Anh)',
+            roadmap: 'Lộ trình (tiếng Anh)',
             source: 'Mã nguồn',
             reportBug: 'Báo lỗi',
         },

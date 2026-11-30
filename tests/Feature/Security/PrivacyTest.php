@@ -190,6 +190,7 @@ it('calls only tablepro-cloud\'s public /v2 endpoints and Cloudflare\'s trace', 
         "api('/v2/pricing')",
         "api('/v2/newsletter/subscriptions')",
         "api('/v2/newsletter/stats')",
+        "api('/v2/roadmap/votes')",
         "'/cdn-cgi/trace'",
     ];
     $calls = 0;

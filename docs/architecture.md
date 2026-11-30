@@ -9,6 +9,7 @@ database and no credentials: every page is built from markdown in
 ```
 /                          homepage
 /download  /ios  /pricing  /faq  /about  /security
+/roadmap                   English only: content/en/roadmap.json (StaticPages::DEFAULT_LOCALE_ONLY)
 /features  /features/{slug}
 /databases /{database}-client  /{database}-gui
 /compare   /compare/{slug}
@@ -22,6 +23,7 @@ database and no credentials: every page is built from markdown in
 /vi/…                      every page above, in Vietnamese, where it exists
 /robots.txt  /sitemap.xml
 /llms.txt                  llmstxt.org, English, built from the page registry
+/roadmap.json              the roadmap's items, English, for the account portal (CORS for account.tablepro.app only)
 /.well-known/security.txt  RFC 9116: security@ then a private GitHub advisory; `SecurityTxtController::EXPIRES` is moved by hand
 ```
 
@@ -124,6 +126,17 @@ derived, never typed. A feature newer than the oldest Mac build still served
 carries a "0.77"-style label from its `sinceAppVersion`; bumping the floor
 removes every such label at once.
 
+The roadmap is the one page written in English alone, by the owner's choice:
+`StaticPages::DEFAULT_LOCALE_ONLY` keeps it to the default locale, and it is
+the one content file the other locales do not mirror. Its item ids are a
+contract with tablepro-cloud, which stores votes under them: `/roadmap.json`
+serves them with their column, status and platforms, the portal links each
+vote back to `/roadmap#{id}`, and `GET /v2/roadmap/votes` answers with them.
+A vote control shows a count from one vote up, once that call has answered;
+before, after a failure, and for an item with no votes it reads "Vote". The
+order stays the file's, never sorted by votes. Its Vote link goes to `accountHref(locale, '/roadmap?item={id}')`, where the reader signs
+in and votes. The page cannot know whether they already voted and never says.
+
 A database, comparison or feature page exists when its slug is in the constant
 class in `app/Support/Content/Slugs/` (the route constraint) and its content
 file exists in a locale. `LocaleRoutingTest` holds the two lists together.
@@ -221,6 +234,7 @@ in production, shared with every page as the `apiOrigin` prop and read through
 | `POST /v2/discounts/preview` | `{code}` | `{valid, amount_type?, amount?, currency?}` |
 | `POST /v2/newsletter/subscriptions` | `{email, locale, turnstile_token}` | 202, whether or not the address was new |
 | `GET /v2/newsletter/stats` | nothing | `{subscribers}` |
+| `GET /v2/roadmap/votes` | nothing | `{votes: [{item, count}]}`, only items with votes |
 
 Every call is a plain `fetch` with `credentials: 'omit'`, so no cookie is sent
 or kept. tablepro-cloud answers CORS for `https://tablepro.app` only, without

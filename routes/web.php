@@ -1,6 +1,7 @@
 <?php
 
 use App\Http\Controllers\LlmsTxtController;
+use App\Http\Controllers\RoadmapItemsController;
 use App\Http\Controllers\SecurityTxtController;
 use App\Support\Localization\Locales;
 use Illuminate\Support\Facades\Route;
@@ -48,3 +49,6 @@ Route::get('/robots.txt', function () {
 Route::get(SecurityTxtController::PATH, SecurityTxtController::class)->name('web.security');
 
 Route::get(LlmsTxtController::PATH, LlmsTxtController::class)->name('web.llms');
+
+// English, for the account portal, which reads it from the browser.
+Route::get(RoadmapItemsController::PATH, RoadmapItemsController::class)->name('web.roadmap.items');

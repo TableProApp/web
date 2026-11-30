@@ -275,11 +275,14 @@ in front of it anyone could stop it. Check with
 
 ## The scheduler
 
-Three jobs run on the server's schedule (`routes/console.php`): `release:refresh`
+These jobs run on the server's schedule (`routes/console.php`): `release:refresh`
 every 15 minutes, which fetches the current Mac release from GitHub (or the
 Sparkle appcast) for the download buttons, `stars:refresh` hourly, which
 fetches the star count the header shows into
-`storage/app/private/github/stars.json`, and `sitemap:generate` daily.
+`storage/app/private/github/stars.json`, `activity:refresh` every six hours,
+which stores the dates of the recent stable releases and the contributor count
+`/roadmap` shows in `storage/app/private/github/activity.json`, and
+`sitemap:generate` daily.
 
 A page never calls GitHub: `/download` reads what the last refresh stored, so
 no reader waits on a slow or failing API. If the stored copy is missing (after
@@ -299,6 +302,9 @@ Check it with `sudo -u www-data php artisan schedule:list`, and that
 `sudo -u www-data php artisan release:refresh` prints the current version.
 Run `sudo -u www-data php artisan stars:refresh` once after the first deploy
 of the star count, or the header reads "GitHub" until the next full hour.
+Run `sudo -u www-data php artisan activity:refresh` once after the first deploy
+of `/roadmap`, or its release and contributor rows stay hidden for up to six
+hours.
 
 ## The deploy key
 

@@ -21,6 +21,7 @@ export default {
             "faq": "Häufige Fragen",
             "about": "Über TablePro",
             "brand": "Marke (Englisch)",
+            "roadmap": "Roadmap (Englisch)",
             "source": "Quellcode",
             "reportBug": "Fehler melden"
         },

@@ -42,6 +42,14 @@ class SiteFacts
         ];
     }
 
+    // The account portal's origin, which `/roadmap.json` answers CORS for.
+    public function accountOrigin(): ?string
+    {
+        $url = $this->url($this->json('facts.json')['links']['account'] ?? null);
+
+        return $url === null ? null : rtrim($url, '/');
+    }
+
     // `/security` and security.txt, apart from the support address.
     public function securityEmail(): ?string
     {
@@ -98,6 +106,26 @@ class SiteFacts
         }
 
         return CarbonImmutable::createFromFormat('!Y-m-d', $date) ?: null;
+    }
+
+    /**
+     * The monthly users the owner read from PostHog, with the day it was read.
+     *
+     * @return array{count: int, verifiedAt: CarbonImmutable}|null
+     */
+    public function monthlyUsers(): ?array
+    {
+        $usage = $this->json('facts.json')['usage'] ?? null;
+        $count = is_array($usage) ? $this->int($usage['monthlyUsers'] ?? null) : null;
+        $date = is_array($usage) ? ($usage['verifiedAt'] ?? null) : null;
+
+        if ($count === null || $count <= 0 || ! is_string($date) || preg_match('/^\d{4}-\d{2}-\d{2}$/', $date) !== 1) {
+            return null;
+        }
+
+        $verifiedAt = CarbonImmutable::createFromFormat('!Y-m-d', $date);
+
+        return $verifiedAt === false ? null : ['count' => $count, 'verifiedAt' => $verifiedAt];
     }
 
     // In the order organizationProfiles() in lib/structured-data.ts uses.

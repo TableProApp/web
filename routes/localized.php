@@ -13,6 +13,7 @@ use App\Http\Controllers\IntegrationController;
 use App\Http\Controllers\IosController;
 use App\Http\Controllers\LegalController;
 use App\Http\Controllers\PricingController;
+use App\Http\Controllers\RoadmapController;
 use App\Http\Controllers\SecurityController;
 use App\Http\Controllers\SponsorsController;
 use App\Http\Controllers\TeamsController;
@@ -63,6 +64,7 @@ Route::get('/about', AboutController::class)->name('landing.about');
 Route::get('/security', SecurityController::class)->name('landing.security');
 Route::get('/sponsors', SponsorsController::class)->name('landing.sponsors');
 Route::get('/teams', TeamsController::class)->name('landing.teams');
+Route::get('/roadmap', RoadmapController::class)->name('landing.roadmap');
 Route::get('/black-friday', CampaignController::class)->name('landing.black-friday');
 
 Route::get('/privacy', [LegalController::class, 'privacy'])->name('landing.privacy');

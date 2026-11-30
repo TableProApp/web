@@ -82,9 +82,10 @@ export const EXTERNAL = {
 
 export const SUPPORT_EMAIL: string = facts.support.email;
 
-// tablepro-cloud's portal, another origin with no locale prefix: the page's language crosses in the query.
-export function accountHref(locale: string): string {
-    return `${facts.links.account}/?locale=${encodeURIComponent(locale)}`;
+// tablepro-cloud's portal, another origin with no locale prefix: the page's language crosses in the query, after any
+// query of the portal page's own (`/roadmap?item=sync`).
+export function accountHref(locale: string, page: `/${string}` = '/'): string {
+    return `${facts.links.account}${page}${page.includes('?') ? '&' : '?'}locale=${encodeURIComponent(locale)}`;
 }
 
 export type Section = 'features' | 'databases' | 'pricing' | 'blog' | null;

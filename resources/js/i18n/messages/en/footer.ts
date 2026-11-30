@@ -27,6 +27,7 @@ export default {
             faq: 'FAQ',
             about: 'About',
             brand: 'Brand',
+            roadmap: 'Roadmap',
             source: 'Source code',
             reportBug: 'Report a bug',
         },
