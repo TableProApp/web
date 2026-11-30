@@ -1,7 +1,7 @@
 ---
 title: 隱私政策
 description: TablePro 收集的資料、用途、接收方、儲存時間，以及您的選擇和權利。
-updatedAt: "2026-11-25"
+updatedAt: "2026-11-30"
 ---
 
 本政策涵蓋 Mac、Linux、iPhone 和 iPad 上的 TablePro；tablepro.app；docs.tablepro.app；以及帳戶、購買、支援和郵件訂閱服務。[技術清單](https://docs.tablepro.app/security/privacy)列出欄位、端點和控制選項。App原始碼位於[公開倉庫]({github})。
