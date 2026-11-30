@@ -21,6 +21,7 @@ export default {
             "faq": "Pertanyaan umum",
             "about": "Tentang",
             "brand": "Merek (bahasa Inggris)",
+            "roadmap": "Peta jalan (bahasa Inggris)",
             "source": "Kode sumber",
             "reportBug": "Laporkan bug"
         },

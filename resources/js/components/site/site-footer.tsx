@@ -248,6 +248,18 @@ export default function SiteFooter({ newsletter = true }: { newsletter?: boolean
                             </LocaleLink>
                         </li>
                         <li>
+                            {/* English only, like Brand below. */}
+                            {locale === 'en' ? (
+                                <LocaleLink href="/roadmap" className={LINK}>
+                                    {groups.resources.roadmap}
+                                </LocaleLink>
+                            ) : (
+                                <a href="/roadmap" hrefLang="en" className={LINK}>
+                                    {groups.resources.roadmap}
+                                </a>
+                            )}
+                        </li>
+                        <li>
                             {/* English only, so other languages link the English page and say so in the label. */}
                             {locale === 'en' ? (
                                 <LocaleLink href="/brand" className={LINK}>

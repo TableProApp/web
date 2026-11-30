@@ -38,6 +38,7 @@ class LlmsTxtController extends Controller
             'landing.security',
             'landing.about',
             'landing.sponsors',
+            'landing.roadmap',
         ],
         'Databases' => ['landing.databases.index', 'landing.databaseClient'],
         'Comparisons' => ['landing.compare.index', 'landing.compare'],

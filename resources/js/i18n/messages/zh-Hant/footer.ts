@@ -21,6 +21,7 @@ export default {
             "faq": "常見問題",
             "about": "關於",
             "brand": "品牌（英文）",
+            "roadmap": "路線圖（英文）",
             "source": "原始碼",
             "reportBug": "回報錯誤"
         },
