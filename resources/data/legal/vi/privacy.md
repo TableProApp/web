@@ -8,7 +8,7 @@ Chính sách này áp dụng cho TablePro trên Mac, Linux, iPhone và iPad; tab
 
 ## Tóm tắt {#summary}
 
-Query và kết quả thông thường đi giữa thiết bị và database của bạn. Dữ liệu sử dụng không chứa SQL, hàng dữ liệu hay thông tin xác thực. Nội dung bạn chủ động đăng lên Team Library, gửi hỗ trợ hoặc chia sẻ với AI và công cụ ngoài sẽ đến những bên nhận đó.
+Query và kết quả thông thường đi giữa thiết bị và database của bạn. Dữ liệu sử dụng không chứa SQL, hàng dữ liệu hay thông tin xác thực. Nội dung bạn chủ động sync qua TablePro Sync hoặc đăng lên Team Library thì khác: nội dung đó được lưu trên máy chủ của chúng tôi, hoặc máy chủ của tổ chức bạn nếu bạn dùng máy chủ đó. Mật khẩu và lịch sử query được gửi lên đó ở dạng mã hóa đầu cuối; thông tin connection, cài đặt và query đã lưu thì không, và chúng tôi đọc được chúng. Nội dung bạn gửi hỗ trợ hoặc chia sẻ với AI và công cụ ngoài sẽ đến những bên nhận đó.
 
 Dữ liệu sử dụng trên Mac và Linux được bật mặc định, có công tắc tắt. Ứng dụng iPhone và iPad đã phát hành chỉ gửi báo cáo sau khi bạn đồng ý. Analytics gửi trực tiếp từ ứng dụng có thể liên kết với tài khoản và giao dịch. Tắt công tắc không dừng lưu lượng tài khoản hay analytics từ máy chủ.
 
@@ -54,7 +54,17 @@ File chờ trong một bucket Cloudflare R2 riêng, không được backup, cho 
 
 Người mời cung cấp email, vai trò và lựa chọn seat. Chủ sở hữu và admin thấy tên/email thành viên, lời mời và thay đổi trong nhóm, gồm địa chỉ được mời, nhưng không thấy IP hay trình duyệt trong audit log. Thành viên thấy nhóm, gói, số seat và vai trò của mình. Chúng tôi dùng các bản ghi để cung cấp dịch vụ nhóm theo hợp đồng.
 
-Trên Mac, đăng lên Team Library gửi cài đặt connection và query đã lưu đến máy chủ cho thành viên có quyền. Cài đặt gồm host, port, database, username, tùy chọn SSH/SSL, lệnh khởi động, Tunnel Command và AI. Query gồm tên, SQL, từ khóa và thư mục. Các trường mật khẩu có cấu trúc bị loại; bí mật gõ vào SQL hay văn bản tự do không được loại bỏ. Thư viện hiển thị người sửa cuối. Rời nhóm không tự xóa nội dung chung. Xem [thời điểm xóa](#retention). Team Catalog ghi file vào thư mục chia sẻ bạn chọn.
+Trên Mac, đăng lên Team Library gửi cài đặt connection và query đã lưu đến máy chủ cho thành viên có quyền. Cài đặt gồm host, port, database, username, tùy chọn SSH/SSL, lệnh khởi động, Tunnel Command và AI. Query gồm tên, SQL, từ khóa và thư mục. Chúng tôi đọc được các thông tin này. Mật khẩu connection, mật khẩu SSH và bí mật TOTP được gửi ở dạng mã hóa đầu cuối bằng key của nhóm; key này đến với một thành viên khi chủ sở hữu hoặc admin xác nhận thành viên đó. Chúng tôi lưu chúng dưới dạng ciphertext. Chúng chỉ được gửi khi nhóm đang bật sync mật khẩu, và tắt tùy chọn đó sẽ xóa các mật khẩu đã lưu của nhóm khỏi máy chủ của chúng tôi. Passphrase của key vẫn nằm trên Mac. Bí mật gõ vào SQL hay văn bản tự do khác không được loại bỏ và vẫn đọc được. Thư viện hiển thị người sửa cuối. Rời nhóm không tự xóa nội dung chung. Xem [thời điểm xóa](#retention). Team Catalog ghi file vào thư mục chia sẻ bạn chọn.
+
+### TablePro Sync {#sync}
+
+TablePro Sync tắt cho đến khi bạn chọn bật trong ứng dụng Mac, và cần Pro, một seat Team hoặc một seat trên máy chủ của tổ chức bạn. Nó gửi những gì bạn sync đến máy chủ của chúng tôi, hoặc đến máy chủ của tổ chức bạn nếu bạn đã đăng nhập vào máy chủ đó. Tổ chức đó vận hành máy chủ của mình và quyết định dữ liệu được giữ ở đó bao lâu; mục này nói về máy chủ của chúng tôi.
+
+Nó sync connection, nhóm và tag, project, SSH profile và credential profile, query đã lưu cùng thư mục của chúng, mục yêu thích, thư mục bảng, cài đặt và lịch sử query. Connection bạn đánh dấu Local only nằm lại trên thiết bị. Mật khẩu được sync trừ khi bạn tắt tùy chọn này: mật khẩu connection, SSH và credential profile, passphrase của key và bí mật TOTP.
+
+Mật khẩu, các bí mật khác và lịch sử query được mã hóa đầu cuối trên thiết bị của bạn, bằng các key do những thiết bị bạn đã duyệt nắm giữ và recovery key của bạn khôi phục được. Chúng tôi lưu chúng dưới dạng ciphertext. Mọi thứ khác được lưu ở dạng chúng tôi đọc được: host, port, username, tên database và đường dẫn file, lệnh khởi động, profile, query đã lưu cùng SQL của chúng, cài đặt và mục yêu thích. Chúng tôi cũng giữ những gì dịch vụ cần để hoạt động: các thiết bị của bạn và việc duyệt chúng, khóa công khai của bạn và thời điểm chúng thay đổi, bản ghi nào chứa bí mật, kích thước bản ghi, thời điểm của mỗi lần sync và thiết bị nào đã thay đổi từng bản ghi. Log máy chủ ghi IP và user agent của mỗi yêu cầu, và các thao tác chính như duyệt thiết bị hay đặt lại key được ghi kèm IP và user agent đó trong audit event của tài khoản bạn.
+
+Mục đích và cơ sở là cung cấp dịch vụ sync bạn chọn theo hợp đồng. Dữ liệu đã sync được giữ đến khi bạn xóa, đặt lại key hoặc xóa tài khoản, kể cả sau khi gói của bạn kết thúc; xem [lưu giữ](#retention). Bản xuất dữ liệu tài khoản trong cổng không gồm dữ liệu đã sync; thiết bị của bạn giữ dữ liệu đó.
 
 ### Analytics ứng dụng và dịch vụ {#analytics}
 
@@ -84,7 +94,7 @@ Tin nhắn, file đính kèm và chẩn đoán bạn gửi đến chúng tôi v�
 
 ### Dữ liệu trên thiết bị {#local-data}
 
-Danh sách connection, lịch sử query, log cục bộ và tab mở nằm trên thiết bị trừ khi bạn chọn chia sẻ. Lưu lượng database đến máy chủ bạn chọn. Mật khẩu dùng kho thông tin xác thực của nền tảng. Trên Mac, SSH key được tham chiếu tại vị trí trên đĩa. Analytics không chứa hostname, username, SQL, hàng hay thông tin xác thực. [Tích hợp](#integrations), Team Library và hỗ trợ có các ngoại lệ mô tả ở đây.
+Log cục bộ và tab mở nằm trên thiết bị. Danh sách connection và lịch sử query cũng vậy, trừ khi bạn bật [TablePro Sync](#sync), tính năng gửi lịch sử query ở dạng mã hóa đầu cuối, hoặc chọn một tính năng chia sẻ. Lưu lượng database đến máy chủ bạn chọn. Mật khẩu dùng kho thông tin xác thực của nền tảng; TablePro Sync và Team Library cũng gửi mật khẩu, ở dạng mã hóa đầu cuối. Trên Mac, SSH key được tham chiếu tại vị trí trên đĩa. Analytics không chứa hostname, username, SQL, hàng hay thông tin xác thực. TablePro Sync, Team Library, [tích hợp](#integrations) và hỗ trợ có các ngoại lệ mô tả ở đây.
 
 ### Mac {#mac-app}
 
@@ -175,7 +185,7 @@ Cloudflare Web Analytics không lưu gì trong trình duyệt. Trang công khai 
 
 | Bên nhận | Dữ liệu và mục đích |
 | --- | --- |
-| [OVH]({ovhPrivacy}) | Máy chủ và bản ghi dịch vụ |
+| [OVH]({ovhPrivacy}) | Máy chủ, bản ghi dịch vụ và dữ liệu TablePro Sync |
 | [Cloudflare]({cloudflarePrivacy}) | DNS/proxy, R2 và backup, giấy tờ do trường cấp đang chờ xem xét, Turnstile, Cloudflare Web Analytics |
 | [Amazon Web Services]({awsPrivacy}) | Email Amazon SES, giao thư và tương tác newsletter; link CloudFront, sự kiện SNS/SQS |
 | [PostHog EU]({posthogPrivacy}) | Analytics ứng dụng/máy chủ; ID tài khoản, không tên/email; yêu cầu trực tiếp kèm IP |
@@ -204,6 +214,7 @@ Chúng tôi chưa đặt giới hạn thời gian tại những mục ghi như v
 | Thiết bị | Gồm thiết bị đã gỡ, đến khi xóa tài khoản |
 | Tài khoản và audit | Xóa ngay tài khoản, cách đăng nhập, thiết bị, license và tư cách thành viên. Audit còn vô thời hạn; xóa trường email và IP/user agent của người thực hiện, nhưng địa chỉ trong văn bản tự do có thể còn. |
 | Đơn hàng và thông báo nhà cung cấp | Đơn hàng giữ cho thuế/kế toán, chưa có giới hạn. Xóa bỏ liên kết tài khoản/email. Sự kiện {merchant}, Amazon SES và Apple còn; thông tin cá nhân mua hàng và người nhận/tương tác email được xóa cho tài khoản đã xóa. |
+| TablePro Sync | Bản ghi đã sync và lịch sử query được giữ đến khi bạn xóa, đặt lại key hoặc xóa tài khoản, kể cả sau khi gói kết thúc. Mục đã xóa để lại một dấu xóa không kèm nội dung, để các thiết bị khác của bạn cũng xóa mục đó. Đặt lại key theo kiểu bắt đầu trống sẽ xóa bản ghi đã sync và lịch sử của bạn. Xóa tài khoản xóa chúng ngay, cùng key và thiết bị của bạn; thay đổi bạn đã làm trong thư viện của một nhóm vẫn ở lại với nhóm, không kèm tên bạn. Backup giữ các bản sao trước đó. |
 | Team Library | Mục đã xóa giữ phiên bản cuối để sync. Xóa nhóm thường xóa thư viện sau 30 ngày, trong thời gian đó có thể khôi phục. Xóa tài khoản chủ sở hữu duy nhất xóa nhóm/thư viện ngay. License hết không xóa thư viện. |
 | Xác thực | Link/mã hết hạn sau 15 phút, xóa 7 ngày sau. Session cổng 30 ngày. Token ứng dụng hết hạn 90 ngày sau lần dùng cuối, xóa 30 ngày sau. Job email giữ link/mã rõ đến cleanup: một ngày sau gửi hoặc 7 ngày sau bỏ gửi. |
 | Newsletter | Địa chỉ mới chưa xác nhận bị xóa sau 30 ngày. Địa chỉ đã xác nhận/chuyển sang giữ đến khi yêu cầu xóa hoặc xóa tài khoản dùng địa chỉ đó. Hủy vẫn giữ địa chỉ với trạng thái đã hủy. |
@@ -216,7 +227,7 @@ Chúng tôi chưa đặt giới hạn thời gian tại những mục ghi như v
 
 ## Lựa chọn và quyền của bạn {#rights}
 
-Dùng công tắc ứng dụng, Cookie settings trên website/docs và hủy newsletter để đổi xử lý tùy chọn. Rút đồng ý có hiệu lực về sau, không làm mất tính hợp lệ của xử lý trước đó. Công tắc không xóa dữ liệu cũ hay dừng analytics máy chủ. Trong [Settings của cổng]({account}), xuất hoặc xóa tài khoản; các nút này không bao gồm mọi bản ghi trong bảng lưu giữ.
+Dùng công tắc ứng dụng, Cookie settings trên website/docs và hủy newsletter để đổi xử lý tùy chọn. Rút đồng ý có hiệu lực về sau, không làm mất tính hợp lệ của xử lý trước đó. Công tắc không xóa dữ liệu cũ hay dừng analytics máy chủ. Trong [Settings của cổng]({account}), xuất hoặc xóa tài khoản; các nút này không bao gồm mọi bản ghi trong bảng lưu giữ. Bản xuất không gồm dữ liệu TablePro Sync; dữ liệu này do thiết bị của bạn giữ.
 
 Tùy nơi sống, yêu cầu truy cập, sửa, xóa, hạn chế, di chuyển hoặc phản đối xử lý theo lợi ích chính đáng. Yêu cầu được tiếp nhận kể cả khi chưa có tài khoản: email qua [liên hệ](#controller). Chúng tôi có thể hỏi thông tin cần để tìm bản ghi, như ID bản cài. Không gửi license key rõ qua email. Chúng tôi trả lời trong một tháng. Bạn có thể khiếu nại với cơ quan bảo vệ dữ liệu. Nghĩa vụ lưu giữ pháp lý có thể giới hạn quyền xóa.
 
@@ -230,7 +241,7 @@ Tài khoản TablePro dành cho người từ 13 tuổi trở lên. Người dư
 
 ## Bảo mật {#security}
 
-Lưu lượng đến dịch vụ dùng HTTPS. Tài khoản không có mật khẩu. Thông tin đăng nhập và API token của nhóm được lưu dạng hash, với ngoại lệ job email tạm thời tại mục [lưu giữ](#retention). Chỉ {publisherName} và nhà cung cấp trong [Bên nhận dữ liệu](#sharing) có quyền truy cập hệ thống. Không hệ thống nào an toàn tuyệt đối. Báo lỗ hổng qua [trang bảo mật](/vi/security#report).
+Lưu lượng đến dịch vụ dùng HTTPS. TablePro Sync mã hóa mật khẩu, các bí mật khác và lịch sử query, còn Team Library mã hóa mật khẩu, trên thiết bị của bạn trước khi chúng rời khỏi thiết bị. Tài khoản không có mật khẩu. Thông tin đăng nhập và API token của nhóm được lưu dạng hash, với ngoại lệ job email tạm thời tại mục [lưu giữ](#retention). Chỉ {publisherName} và nhà cung cấp trong [Bên nhận dữ liệu](#sharing) có quyền truy cập hệ thống. Không hệ thống nào an toàn tuyệt đối. Báo lỗ hổng qua [trang bảo mật](/vi/security#report).
 
 ## Thay đổi {#changes}
 

@@ -8,7 +8,7 @@ This policy covers TablePro for Mac, Linux, iPhone and iPad; tablepro.app; docs.
 
 ## In brief {#summary}
 
-Ordinary database queries and results travel between your device and your database. Usage data contains no SQL, rows or credentials. Content you choose to publish to Team Library, send to support, or share with AI and external tools is different: those recipients receive it.
+Ordinary database queries and results travel between your device and your database. Usage data contains no SQL, rows or credentials. Content you choose to sync with TablePro Sync or publish to Team Library is different: it is stored on our server, or your organization's if you use one. Passwords and query history go there end-to-end encrypted; connection details, settings and saved queries do not, and we can read them. Content you send to support or share with AI and external tools reaches those recipients.
 
 Mac and Linux usage data is on by default, with an off switch. The shipped iPhone and iPad app sends its usage report only after you opt in. Direct app analytics can link to your account and purchases. Turning it off does not stop account traffic or server analytics.
 
@@ -54,7 +54,17 @@ The file waits in a Cloudflare R2 bucket of its own, which is not backed up, unt
 
 An inviter supplies an email, role and seat choice. Owners and admins see member names and emails, invitations and team changes, including invited addresses, but no audit IP addresses or browsers. Members see the team, plan, seat counts and their own role. We use these records to provide the team service under contract.
 
-On Mac, publishing to Team Library sends connection settings and saved queries to our server for members with access. Settings include host, port, database, username, SSH/SSL options, startup commands, Tunnel Command and AI settings. Queries include names, SQL text, keywords and folders. Structured password fields are excluded; secrets typed into SQL or other free text are not removed. The library shows who last changed an item. Leaving a team does not by itself erase its shared content. See [deletion timing](#retention). Team Catalog instead writes files to a shared folder you choose.
+On Mac, publishing to Team Library sends connection settings and saved queries to our server for members with access. Settings include host, port, database, username, SSH/SSL options, startup commands, Tunnel Command and AI settings. Queries include names, SQL text, keywords and folders. We can read these. A connection's password, SSH password and TOTP secret go end-to-end encrypted with the team's key, which reaches a member once an owner or admin confirms them; we store them as ciphertext. They go only while the team syncs passwords, and turning that off removes the team's stored passwords from our server. Key passphrases stay on the Mac. Secrets typed into SQL or other free text are not removed and stay readable. The library shows who last changed an item. Leaving a team does not by itself erase its shared content. See [deletion timing](#retention). Team Catalog instead writes files to a shared folder you choose.
+
+### TablePro Sync {#sync}
+
+TablePro Sync is off until you choose it in the Mac app, and needs Pro, a Team seat or a seat on your organization's server. It sends what you sync to our server, or to your organization's server if you signed in to one. That organization runs its server and decides how long data stays there; this section covers ours.
+
+It syncs connections, groups and tags, projects, SSH and credential profiles, saved queries and their folders, favorites, table folders, settings and query history. Connections you mark Local only stay on the device. Passwords sync unless you turn that off: connection, SSH and credential profile passwords, key passphrases and TOTP secrets.
+
+Passwords, other secrets and query history are end-to-end encrypted on your device, with keys that your approved devices hold and your recovery key restores. We store them as ciphertext. Everything else is stored so that we can read it: hosts, ports, usernames, database names and file paths, startup commands, profiles, saved queries with their SQL, settings and favorites. We also keep what the service needs to run: your devices and their approvals, your public keys and when they change, which records hold a secret, record sizes, the time of each sync and which device changed each record. Server logs record the IP address and user agent of each request, and actions such as approving a device or resetting keys are recorded with them in your account's audit events.
+
+The purpose and basis are providing the sync service you choose, under contract. Synced data stays until you delete it, reset your keys or delete your account, including after your plan ends; see [retention](#retention). The account export in the portal does not include synced data; your devices hold it.
 
 ### Usage and service analytics {#analytics}
 
@@ -84,7 +94,7 @@ Messages, attachments and diagnostics you send reach us and the support service 
 
 ### Data on your device {#local-data}
 
-Connection lists, query history, local logs and open tabs stay on the device unless you choose a sharing feature. Database traffic goes to your chosen servers. Passwords use the platform's credential store. On Mac, SSH keys are referenced where they are on disk. Usage analytics never includes hostnames, usernames, SQL, rows or credentials. Sharing through [integrations](#integrations), Team Library or support has the exceptions described here.
+Local logs and open tabs stay on the device. Connection lists and query history stay there too unless you turn on [TablePro Sync](#sync), which sends query history end-to-end encrypted, or choose a sharing feature. Database traffic goes to your chosen servers. Passwords use the platform's credential store; TablePro Sync and Team Library also send them, end-to-end encrypted. On Mac, SSH keys are referenced where they are on disk. Usage analytics never includes hostnames, usernames, SQL, rows or credentials. TablePro Sync, Team Library, [integrations](#integrations) and support have the exceptions described here.
 
 ### Mac {#mac-app}
 
@@ -175,7 +185,7 @@ Change analytics consent with Cookie settings in the footer or here:
 
 | Recipient | Data and purpose |
 | --- | --- |
-| [OVH]({ovhPrivacy}) | Hosts our server and service records |
+| [OVH]({ovhPrivacy}) | Hosts our server, service records and TablePro Sync data |
 | [Cloudflare]({cloudflarePrivacy}) | DNS/proxy traffic, R2 storage and backups, school documents awaiting review, Turnstile, Web Analytics |
 | [Amazon Web Services]({awsPrivacy}) | Amazon SES emails, delivery and newsletter engagement; CloudFront tracking links, SNS/SQS delivery events |
 | [PostHog EU]({posthogPrivacy}) | App and server analytics; account IDs, no names/emails; direct requests include IP addresses |
@@ -204,6 +214,7 @@ We have not set a time limit where the table says so. Deleting an account does n
 | Devices | Including removed devices, until account deletion |
 | Account and audit records | Account, sign-in methods, devices, licenses and memberships are removed on deletion. Audit events remain without a time limit; email fields and the actor's IP/user agent are removed, but addresses embedded in free text can remain. |
 | Orders and provider notifications | Orders stay for tax/accounting, without a set time limit. Deletion removes account/email links. {merchant}, Amazon SES and Apple event records remain; personal purchase details and email recipient/engagement details are scrubbed for the deleted account. |
+| TablePro Sync | Synced records and query history stay until you delete them, reset your keys or delete your account, including after your plan ends. A deleted item leaves a marker without its content, so your other devices delete it too. A key reset that starts empty deletes your synced records and history. Deleting your account deletes them, with your keys and devices, at once; your changes to a team's library stay with the team without your name. Backups keep earlier copies. |
 | Team Library | A deleted item keeps its last version for sync. Ordinary team deletion removes its library after 30 days, during which it is restorable. Deleting its sole owner's account removes the team and library at once. A license ending does not delete the library. |
 | Authentication | Sign-in links/codes expire after 15 minutes and are deleted 7 days later. Portal sessions last 30 days. App tokens expire 90 days after last use and are deleted 30 days later. Email jobs retain plain-text codes/links until cleanup: a day after sending, or 7 days after giving up. |
 | Newsletter | Unconfirmed new addresses are deleted after 30 days. Confirmed and migrated addresses stay until deletion on request or deletion of the account using that address. Unsubscribe keeps the address marked unsubscribed. |
@@ -216,7 +227,7 @@ We have not set a time limit where the table says so. Deleting an account does n
 
 ## Your choices and rights {#rights}
 
-Use app privacy switches, website/docs Cookie settings and newsletter unsubscribe to change optional processing. Consent withdrawal applies going forward and does not invalidate earlier processing. App switches do not erase prior data or stop server analytics. In [portal Settings]({account}), export account data or delete the account; these controls do not cover every record in the retention table.
+Use app privacy switches, website/docs Cookie settings and newsletter unsubscribe to change optional processing. Consent withdrawal applies going forward and does not invalidate earlier processing. App switches do not erase prior data or stop server analytics. In [portal Settings]({account}), export account data or delete the account; these controls do not cover every record in the retention table. The export leaves out TablePro Sync data, which your devices hold.
 
 Depending on where you live, request access, correction, erasure, restriction, portability or object to legitimate-interest processing. Requests are accepted without an account: email [contact](#controller). We may ask for details needed to locate records, such as an installation ID. Never send a license key in plain text by email. We answer within one month. You may complain to your data protection authority. Legal retention duties can limit erasure.
 
@@ -230,7 +241,7 @@ TablePro accounts are for people aged 13 or older. Under 18, or under the age of
 
 ## Security {#security}
 
-Traffic to our services uses HTTPS. Accounts have no passwords. Sign-in credentials and team API tokens are stored as hashes, with the temporary email-job exception in [retention](#retention). Access to our systems is limited to {publisherName} and the providers under [Who receives data](#sharing). No system is perfectly secure. Report vulnerabilities through the [security page](/security#report).
+Traffic to our services uses HTTPS. TablePro Sync encrypts passwords, other secrets and query history, and Team Library encrypts passwords, on your device before they leave it. Accounts have no passwords. Sign-in credentials and team API tokens are stored as hashes, with the temporary email-job exception in [retention](#retention). Access to our systems is limited to {publisherName} and the providers under [Who receives data](#sharing). No system is perfectly secure. Report vulnerabilities through the [security page](/security#report).
 
 ## Changes {#changes}
 

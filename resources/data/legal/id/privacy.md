@@ -8,7 +8,7 @@ Kebijakan ini mencakup TablePro untuk Mac, Linux, iPhone dan iPad; tablepro.app;
 
 ## Ringkasan {#summary}
 
-Kueri dan hasil biasa berjalan antara perangkat dan database Anda. Data penggunaan tidak memuat SQL, baris atau kredensial. Konten yang Anda terbitkan ke Team Library, kirim ke dukungan, atau bagikan ke AI dan alat eksternal diterima oleh pihak tersebut.
+Kueri dan hasil biasa berjalan antara perangkat dan database Anda. Data penggunaan tidak memuat SQL, baris atau kredensial. Konten yang Anda pilih untuk disinkronkan dengan TablePro Sync atau diterbitkan ke Team Library berbeda: konten itu disimpan di server kami, atau di server organisasi Anda bila Anda memakainya. Kata sandi dan riwayat kueri dikirim ke sana terenkripsi end-to-end; detail koneksi, pengaturan dan kueri tersimpan tidak, dan kami dapat membacanya. Konten yang Anda kirim ke dukungan atau bagikan ke AI dan alat eksternal diterima oleh pihak tersebut.
 
 Data penggunaan Mac dan Linux aktif secara bawaan, dengan sakelar untuk mematikannya. Aplikasi iPhone/iPad yang dirilis hanya mengirim setelah persetujuan. Analitik langsung dapat dikaitkan dengan akun dan pembelian. Mematikannya tidak menghentikan permintaan akun atau analitik server.
 
@@ -54,7 +54,17 @@ File menunggu di bucket Cloudflare R2 tersendiri, yang tidak di-backup, sampai k
 
 Pengundang memberikan email, peran dan seat. Pemilik/admin melihat nama/email, undangan dan perubahan tim termasuk alamat undangan, tetapi bukan IP atau browser audit. Anggota melihat tim, paket, jumlah seat dan peran sendiri. Catatan digunakan untuk layanan tim berdasarkan kontrak.
 
-Di Mac, menerbitkan ke Team Library mengirim pengaturan koneksi dan kueri tersimpan ke server untuk anggota berizin. Isinya host, port, database, nama pengguna, SSH/SSL, perintah awal, Tunnel Command dan AI. Kueri memuat nama, SQL, kata kunci dan folder. Kolom kata sandi dikecualikan; rahasia dalam SQL atau teks bebas tidak dihapus. Pustaka menunjukkan pengubah terakhir. Keluar dari tim tidak menghapus kontennya. Lihat [waktu penghapusan](#retention). Team Catalog menulis file ke folder bersama pilihan Anda.
+Di Mac, menerbitkan ke Team Library mengirim pengaturan koneksi dan kueri tersimpan ke server untuk anggota berizin. Isinya host, port, database, nama pengguna, SSH/SSL, perintah awal, Tunnel Command dan AI. Kueri memuat nama, SQL, kata kunci dan folder. Kami dapat membacanya. Kata sandi koneksi, kata sandi SSH dan rahasia TOTP dikirim terenkripsi end-to-end dengan kunci tim, yang sampai ke anggota setelah pemilik atau admin mengonfirmasi anggota itu; kami menyimpannya sebagai ciphertext. Semua itu hanya dikirim selama tim menyinkronkan kata sandi, dan mematikannya menghapus kata sandi tim yang tersimpan dari server kami. Frasa sandi kunci tetap di Mac. Rahasia yang diketik dalam SQL atau teks bebas lain tidak dihapus dan tetap dapat dibaca. Pustaka menunjukkan pengubah terakhir. Keluar dari tim tidak menghapus kontennya. Lihat [waktu penghapusan](#retention). Team Catalog menulis file ke folder bersama pilihan Anda.
+
+### TablePro Sync {#sync}
+
+TablePro Sync mati sampai Anda memilihnya di aplikasi Mac, dan memerlukan Pro, seat Team atau seat di server organisasi Anda. TablePro Sync mengirim apa yang Anda sinkronkan ke server kami, atau ke server organisasi Anda bila Anda masuk ke server itu. Organisasi itu menjalankan servernya dan menentukan berapa lama data disimpan di sana; bagian ini membahas server kami.
+
+TablePro Sync menyinkronkan koneksi, grup dan tag, proyek, profil SSH dan profil kredensial, kueri tersimpan beserta foldernya, favorit, folder tabel, pengaturan dan riwayat kueri. Koneksi yang Anda tandai Local only tetap di perangkat. Kata sandi ikut disinkronkan kecuali Anda mematikannya: kata sandi koneksi, SSH dan profil kredensial, frasa sandi kunci dan rahasia TOTP.
+
+Kata sandi, rahasia lain dan riwayat kueri dienkripsi end-to-end di perangkat Anda, dengan kunci yang dipegang perangkat Anda yang disetujui dan dapat dipulihkan dengan kunci pemulihan Anda. Kami menyimpannya sebagai ciphertext. Semua yang lain disimpan dalam bentuk yang dapat kami baca: host, port, nama pengguna, nama database dan jalur file, perintah awal, profil, kueri tersimpan beserta SQL-nya, pengaturan dan favorit. Kami juga menyimpan apa yang diperlukan agar layanan berjalan: perangkat Anda dan persetujuannya, kunci publik Anda dan kapan kunci itu berubah, catatan mana yang memuat rahasia, ukuran catatan, waktu setiap sinkronisasi dan perangkat mana yang mengubah setiap catatan. Log server mencatat alamat IP dan user agent setiap permintaan, dan tindakan penting seperti menyetujui perangkat atau mengatur ulang kunci dicatat bersama keduanya dalam peristiwa audit akun Anda.
+
+Tujuan dan dasarnya ialah menyediakan layanan sinkronisasi yang Anda pilih berdasarkan kontrak. Data yang disinkronkan tetap disimpan sampai Anda menghapusnya, mengatur ulang kunci atau menghapus akun, termasuk setelah paket Anda berakhir; lihat [penyimpanan](#retention). Ekspor akun di portal tidak mencakup data yang disinkronkan; perangkat Anda yang menyimpannya.
 
 ### Analitik penggunaan dan layanan {#analytics}
 
@@ -84,7 +94,7 @@ Pesan, lampiran dan diagnostik diterima kami dan layanan pilihan Anda. Isinya da
 
 ### Data di perangkat {#local-data}
 
-Daftar koneksi, riwayat, log lokal dan tab tetap di perangkat kecuali Anda memilih berbagi. Lalu lintas database menuju server pilihan. Kata sandi memakai penyimpanan kredensial platform. Mac merujuk kunci SSH di lokasi disk. Analitik tidak memuat host, pengguna, SQL, baris atau kredensial. [Integrasi](#integrations), Team Library dan dukungan memiliki pengecualian yang dijelaskan.
+Log lokal dan tab tetap di perangkat. Daftar koneksi dan riwayat kueri juga tetap di sana kecuali Anda mengaktifkan [TablePro Sync](#sync), yang mengirim riwayat kueri terenkripsi end-to-end, atau memilih fitur berbagi. Lalu lintas database menuju server pilihan. Kata sandi memakai penyimpanan kredensial platform; TablePro Sync dan Team Library juga mengirimnya, terenkripsi end-to-end. Mac merujuk kunci SSH di lokasi disk. Analitik tidak memuat host, pengguna, SQL, baris atau kredensial. TablePro Sync, Team Library, [integrasi](#integrations) dan dukungan memiliki pengecualian yang dijelaskan.
 
 ### Mac {#mac-app}
 
@@ -175,7 +185,7 @@ Ubah persetujuan dengan Cookie settings di footer atau di sini:
 
 | Penerima | Data dan tujuan |
 | --- | --- |
-| [OVH]({ovhPrivacy}) | Server dan catatan layanan |
+| [OVH]({ovhPrivacy}) | Server, catatan layanan dan data TablePro Sync |
 | [Cloudflare]({cloudflarePrivacy}) | DNS/proxy, R2/backup, dokumen sekolah yang menunggu tinjauan, Turnstile, Cloudflare Web Analytics |
 | [Amazon Web Services]({awsPrivacy}) | Email Amazon SES, pengiriman dan interaksi; tautan CloudFront, peristiwa SNS/SQS |
 | [PostHog EU]({posthogPrivacy}) | Analitik aplikasi/server; ID tanpa nama/email; permintaan langsung memuat IP |
@@ -204,6 +214,7 @@ Kami belum menetapkan batas bila tabel menyatakan demikian. Menghapus akun tidak
 | Perangkat | Termasuk yang dilepas, sampai akun dihapus |
 | Akun dan audit | Akun, cara masuk, perangkat, lisensi dan keanggotaan dihapus. Audit tetap tanpa batas; kolom email dan IP/user agent pelaku dihapus, alamat dalam teks bebas bisa tetap. |
 | Pesanan dan notifikasi penyedia | Pesanan pajak/akuntansi tanpa batas. Tautan akun/email dihapus. Peristiwa {merchant}, Amazon SES dan Apple tetap; data pribadi pembelian dan penerima/interaksi email dibersihkan untuk akun yang dihapus. |
+| TablePro Sync | Catatan tersinkron dan riwayat kueri disimpan sampai Anda menghapusnya, mengatur ulang kunci atau menghapus akun, termasuk setelah paket berakhir. Item yang dihapus meninggalkan penanda tanpa isinya, sehingga perangkat Anda yang lain juga menghapusnya. Pengaturan ulang kunci yang dimulai kosong menghapus catatan tersinkron dan riwayat Anda. Menghapus akun menghapus semuanya segera, beserta kunci dan perangkat Anda; perubahan Anda pada pustaka tim tetap di tim tanpa nama Anda. Backup menyimpan salinan sebelumnya. |
 | Team Library | Item dihapus mempertahankan versi terakhir untuk sync. Penghapusan tim biasa menghapus pustaka setelah 30 hari, dapat dipulihkan sebelumnya. Menghapus akun pemilik tunggal menghapus keduanya segera. Lisensi berakhir tidak menghapus. |
 | Autentikasi | Link/kode kedaluwarsa 15 menit, dihapus 7 hari kemudian. Sesi 30 hari. Token kedaluwarsa 90 hari setelah dipakai, dihapus 30 hari kemudian. Job email menyimpan teks biasa sampai pembersihan: sehari setelah kirim atau 7 hari setelah menyerah. |
 | Newsletter | Alamat baru belum dikonfirmasi dihapus setelah 30 hari. Terkonfirmasi/migrasi sampai diminta atau akun dengan alamat itu dihapus. Berhenti tetap menyimpan alamat sebagai berhenti. |
@@ -216,7 +227,7 @@ Kami belum menetapkan batas bila tabel menyatakan demikian. Menghapus akun tidak
 
 ## Pilihan dan hak {#rights}
 
-Gunakan sakelar, Cookie settings situs/docs dan berhenti newsletter. Penarikan persetujuan berlaku ke depan, tidak membatalkan pemrosesan sebelumnya. Sakelar tidak menghapus data lama atau menghentikan analitik server. Di [Settings portal]({account}) ekspor/hapus akun; ini tidak mencakup setiap catatan tersimpan.
+Gunakan sakelar, Cookie settings situs/docs dan berhenti newsletter. Penarikan persetujuan berlaku ke depan, tidak membatalkan pemrosesan sebelumnya. Sakelar tidak menghapus data lama atau menghentikan analitik server. Di [Settings portal]({account}) ekspor/hapus akun; ini tidak mencakup setiap catatan tersimpan. Ekspor tidak menyertakan data TablePro Sync, yang disimpan di perangkat Anda.
 
 Menurut tempat tinggal, minta akses, koreksi, penghapusan, pembatasan, portabilitas atau penolakan kepentingan sah. Tanpa akun pun: email [kontak](#controller). Kami dapat meminta detail untuk menemukan catatan, seperti ID instalasi. Jangan pernah mengirim kunci lisensi teks biasa lewat email. Kami menjawab dalam satu bulan. Anda dapat mengadu ke otoritas perlindungan data. Kewajiban hukum dapat membatasi penghapusan.
 
@@ -230,7 +241,7 @@ Akun TablePro ditujukan bagi orang berusia 13 tahun ke atas. Di bawah 18 tahun, 
 
 ## Keamanan {#security}
 
-Layanan memakai HTTPS. Akun tidak memiliki kata sandi. Kredensial masuk/token API tim disimpan sebagai hash, kecuali job email sementara pada [penyimpanan](#retention). Akses terbatas untuk {publisherName} dan [penerima](#sharing). Tidak ada sistem sempurna aman. Laporkan celah lewat [halaman keamanan](/id/security#report).
+Layanan memakai HTTPS. TablePro Sync mengenkripsi kata sandi, rahasia lain dan riwayat kueri, dan Team Library mengenkripsi kata sandi, di perangkat Anda sebelum data itu keluar dari perangkat. Akun tidak memiliki kata sandi. Kredensial masuk/token API tim disimpan sebagai hash, kecuali job email sementara pada [penyimpanan](#retention). Akses terbatas untuk {publisherName} dan [penerima](#sharing). Tidak ada sistem sempurna aman. Laporkan celah lewat [halaman keamanan](/id/security#report).
 
 ## Perubahan {#changes}
 

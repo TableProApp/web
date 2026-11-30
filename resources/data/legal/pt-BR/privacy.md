@@ -8,7 +8,7 @@ Esta política cobre TablePro para Mac, Linux, iPhone e iPad; tablepro.app; docs
 
 ## Resumo {#summary}
 
-Consultas e resultados comuns passam entre seu dispositivo e seu banco de dados. Dados de uso não contêm SQL, linhas ou credenciais. Conteúdo publicado na Team Library, enviado ao suporte ou compartilhado com IA e ferramentas externas chega a esses destinatários.
+Consultas e resultados comuns passam entre seu dispositivo e seu banco de dados. Dados de uso não contêm SQL, linhas ou credenciais. Conteúdo que você escolhe sincronizar com o TablePro Sync ou publicar na Team Library é diferente: é armazenado no nosso servidor, ou no da sua organização, se você usar um. Senhas e histórico de consultas vão para lá com criptografia ponta a ponta; detalhes de conexão, configurações e consultas salvas não, e podemos lê-los. Conteúdo enviado ao suporte ou compartilhado com IA e ferramentas externas chega a esses destinatários.
 
 Dados de uso vêm ativados no Mac e Linux, com opção de desativar. O app publicado para iPhone e iPad só envia após consentimento. A análise direta pode se ligar à conta e às compras. Desativar não interrompe solicitações da conta ou análises do servidor.
 
@@ -54,7 +54,17 @@ O arquivo aguarda em um bucket próprio do Cloudflare R2, sem backup, até decid
 
 Quem convida fornece e-mail, função e assento. Proprietários e administradores veem nomes/e-mails, convites e mudanças, incluindo endereços convidados, mas não IPs ou navegadores do log. Membros veem equipe, plano, assentos e própria função. Usamos os registros para cumprir o serviço contratado.
 
-No Mac, publicar na Team Library envia configurações de conexão e consultas salvas ao servidor para membros autorizados. Inclui host, porta, banco, usuário, SSH/SSL, comandos iniciais, Tunnel Command e IA. Consultas incluem nomes, SQL, palavras-chave e pastas. Campos de senha são excluídos; segredos escritos em SQL ou texto livre não são removidos. A biblioteca mostra o último autor. Sair da equipe não apaga o conteúdo. Veja [prazos de exclusão](#retention). Team Catalog grava arquivos na pasta compartilhada escolhida.
+No Mac, publicar na Team Library envia configurações de conexão e consultas salvas ao servidor para membros autorizados. Inclui host, porta, banco, usuário, SSH/SSL, comandos iniciais, Tunnel Command e IA. Consultas incluem nomes, SQL, palavras-chave e pastas. Podemos ler esses dados. A senha da conexão, a senha SSH e o segredo TOTP vão com criptografia ponta a ponta usando a chave da equipe, que chega a um membro quando um proprietário ou administrador o confirma; nós os guardamos como texto criptografado. Eles só vão enquanto a equipe sincroniza senhas, e desativar isso remove do nosso servidor as senhas guardadas da equipe. Frases secretas de chaves ficam no Mac. Segredos escritos em SQL ou texto livre não são removidos e continuam legíveis. A biblioteca mostra o último autor. Sair da equipe não apaga o conteúdo. Veja [prazos de exclusão](#retention). Team Catalog grava arquivos na pasta compartilhada escolhida.
+
+### TablePro Sync {#sync}
+
+O TablePro Sync fica desativado até você escolhê-lo no app para Mac e exige Pro, um assento Team ou um assento no servidor da sua organização. Ele envia o que você sincroniza ao nosso servidor, ou ao servidor da sua organização, se você fez login em um. Essa organização opera o próprio servidor e decide por quanto tempo os dados ficam lá; esta seção cobre o nosso.
+
+Ele sincroniza conexões, grupos e tags, projetos, perfis SSH e de credenciais, consultas salvas e suas pastas, favoritos, pastas de tabelas, configurações e histórico de consultas. Conexões que você marca como Local only ficam no dispositivo. Senhas sincronizam a menos que você desative isso: senhas de conexão, SSH e perfis de credenciais, frases secretas de chaves e segredos TOTP.
+
+Senhas, outros segredos e histórico de consultas são criptografados ponta a ponta no seu dispositivo, com chaves que seus dispositivos aprovados guardam e sua chave de recuperação restaura. Nós os guardamos como texto criptografado. Todo o resto é guardado de modo que podemos lê-lo: hosts, portas, nomes de usuário, nomes de bancos de dados e caminhos de arquivos, comandos iniciais, perfis, consultas salvas com seu SQL, configurações e favoritos. Também mantemos o que o serviço precisa para funcionar: seus dispositivos e suas aprovações, suas chaves públicas e quando mudam, quais registros contêm um segredo, tamanhos dos registros, o horário de cada sincronização e qual dispositivo alterou cada registro. Logs do servidor registram o endereço IP e o user agent de cada solicitação, e ações-chave, como aprovar um dispositivo ou redefinir chaves, ficam registradas com esses dados nos eventos de auditoria da sua conta.
+
+A finalidade e a base são fornecer o serviço de sincronização que você escolhe, por contrato. Dados sincronizados ficam até você excluí-los, redefinir suas chaves ou excluir sua conta, inclusive após o fim do seu plano; veja [retenção](#retention). A exportação da conta no portal não inclui dados sincronizados; seus dispositivos os guardam.
 
 ### Análise de uso e serviço {#analytics}
 
@@ -84,7 +94,7 @@ Mensagens, anexos e diagnósticos chegam a nós e ao serviço escolhido. Podem c
 
 ### Dados no dispositivo {#local-data}
 
-Conexões, histórico, logs locais e abas ficam no dispositivo salvo compartilhamento escolhido. Tráfego de banco vai aos seus servidores. Senhas usam o armazenamento de credenciais da plataforma. Mac referencia chaves SSH onde estão no disco. Análise não inclui hosts, usuários, SQL, linhas ou credenciais. [Integrações](#integrations), Team Library e suporte têm as exceções descritas.
+Logs locais e abas abertas ficam no dispositivo. Listas de conexões e histórico de consultas também ficam lá, salvo se você ativar o [TablePro Sync](#sync), que envia o histórico de consultas com criptografia ponta a ponta, ou escolher um recurso de compartilhamento. Tráfego de banco vai aos seus servidores. Senhas usam o armazenamento de credenciais da plataforma; TablePro Sync e Team Library também as enviam, com criptografia ponta a ponta. Mac referencia chaves SSH onde estão no disco. Análise não inclui hosts, usuários, SQL, linhas ou credenciais. TablePro Sync, Team Library, [integrações](#integrations) e suporte têm as exceções descritas.
 
 ### Mac {#mac-app}
 
@@ -175,7 +185,7 @@ Mude o consentimento com Cookie settings no rodapé ou aqui:
 
 | Destinatário | Dados e finalidade |
 | --- | --- |
-| [OVH]({ovhPrivacy}) | Servidor e registros do serviço |
+| [OVH]({ovhPrivacy}) | Servidor, registros do serviço e dados do TablePro Sync |
 | [Cloudflare]({cloudflarePrivacy}) | DNS/proxy, R2/backups, documentos de instituições de ensino aguardando análise, Turnstile, Cloudflare Web Analytics |
 | [Amazon Web Services]({awsPrivacy}) | E-mail Amazon SES, entrega e interação; links CloudFront, eventos SNS/SQS |
 | [PostHog EU]({posthogPrivacy}) | Análise app/servidor; IDs sem nomes/e-mails; pedidos diretos com IP |
@@ -204,6 +214,7 @@ Não fixamos limite onde indicado. Excluir conta não exclui PostHog ou Crisp. E
 | Dispositivos | Inclusive removidos, até excluir conta |
 | Conta e auditoria | Conta, acessos, dispositivos, licenças e vínculos removidos. Auditoria fica sem limite; campos e-mail e IP/user agent do autor removidos, mas endereços em texto livre podem ficar. |
 | Pedidos e avisos provedores | Pedidos fiscais/contábeis sem limite. Vínculos conta/e-mail removidos. Eventos {merchant}, Amazon SES e Apple ficam; dados pessoais de compra e destinatário/interação de e-mail são limpos para a conta excluída. |
+| TablePro Sync | Registros sincronizados e histórico de consultas ficam até você excluí-los, redefinir suas chaves ou excluir a conta, inclusive após o fim do plano. Item excluído deixa um marcador sem o conteúdo, para que seus outros dispositivos também o excluam. Uma redefinição de chaves que começa sem dados exclui seus registros sincronizados e histórico. Excluir a conta os exclui imediatamente, com suas chaves e dispositivos; suas alterações na biblioteca de uma equipe ficam com a equipe sem seu nome. Backups mantêm cópias anteriores. |
 | Team Library | Item excluído mantém última versão para sync. Exclusão normal de equipe remove biblioteca após 30 dias, restaurável antes. Excluir conta do único proprietário remove ambos imediatamente. Fim da licença não exclui. |
 | Autenticação | Links/códigos expiram em 15 minutos, excluídos 7 dias depois. Sessões 30 dias. Tokens expiram 90 dias após uso, excluídos 30 depois. Jobs e-mail guardam texto claro até limpeza: um dia após enviar ou 7 após desistir. |
 | Newsletter | Novos endereços não confirmados após 30 dias. Confirmados/migrados até solicitação ou exclusão da conta com o endereço. Cancelar mantém endereço marcado cancelado. |
@@ -216,7 +227,7 @@ Não fixamos limite onde indicado. Excluir conta não exclui PostHog ou Crisp. E
 
 ## Escolhas e direitos {#rights}
 
-Use interruptores, Cookie settings site/docs e cancelamento newsletter. Retirar consentimento vale para o futuro sem invalidar tratamento anterior. Opções não excluem dados antigos ou param análise servidor. Em [Settings do portal]({account}), exporte ou exclua conta; não cobre todos os registros retidos.
+Use interruptores, Cookie settings site/docs e cancelamento newsletter. Retirar consentimento vale para o futuro sem invalidar tratamento anterior. Opções não excluem dados antigos ou param análise servidor. Em [Settings do portal]({account}), exporte ou exclua conta; não cobre todos os registros retidos. A exportação deixa de fora os dados do TablePro Sync, que seus dispositivos guardam.
 
 Conforme residência, solicite acesso, correção, exclusão, restrição, portabilidade ou oposição ao interesse legítimo. Sem conta: escreva em [contato](#controller). Podemos pedir detalhes para encontrar registros, como ID instalação. Nunca envie chave de licença em texto claro por e-mail. Respondemos em um mês. Você pode reclamar à autoridade de proteção de dados. Obrigações legais podem limitar exclusão.
 
@@ -230,7 +241,7 @@ As contas TablePro são para pessoas com 13 anos ou mais. Com menos de 18 anos, 
 
 ## Segurança {#security}
 
-Os serviços usam HTTPS. Contas não têm senhas. Credenciais e tokens API de equipe são hashes, salvo job e-mail temporário em [retenção](#retention). Acesso limitado a {publisherName} e [destinatários](#sharing). Nenhum sistema é perfeitamente seguro. Informe vulnerabilidades na [página segurança](/pt-BR/security#report).
+Os serviços usam HTTPS. O TablePro Sync criptografa senhas, outros segredos e histórico de consultas, e a Team Library criptografa senhas, no seu dispositivo antes que saiam dele. Contas não têm senhas. Credenciais e tokens API de equipe são hashes, salvo job e-mail temporário em [retenção](#retention). Acesso limitado a {publisherName} e [destinatários](#sharing). Nenhum sistema é perfeitamente seguro. Informe vulnerabilidades na [página segurança](/pt-BR/security#report).
 
 ## Mudanças {#changes}
 

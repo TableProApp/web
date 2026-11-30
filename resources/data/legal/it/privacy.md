@@ -8,7 +8,7 @@ Questa informativa copre TablePro per Mac, Linux, iPhone e iPad; tablepro.app; d
 
 ## In breve {#summary}
 
-Query e risultati ordinari viaggiano tra dispositivo e database. I dati di utilizzo non contengono SQL, righe o credenziali. I contenuti pubblicati in Team Library, inviati all'assistenza o condivisi con IA e strumenti esterni raggiungono quei destinatari.
+Query e risultati ordinari viaggiano tra dispositivo e database. I dati di utilizzo non contengono SQL, righe o credenziali. I contenuti che scegli di sincronizzare con TablePro Sync o pubblicare in Team Library sono diversi: sono conservati sul nostro server, o su quello della tua organizzazione se ne usi uno. Password e cronologia query vi arrivano cifrate end-to-end; dettagli di connessione, impostazioni e query salvate no, e possiamo leggerli. I contenuti inviati all'assistenza o condivisi con IA e strumenti esterni raggiungono quei destinatari.
 
 Su Mac e Linux i dati di utilizzo sono attivi per impostazione iniziale, con un interruttore. L'app iPhone e iPad distribuita invia rapporti solo dopo il consenso. L'analisi diretta può collegarsi ad account e acquisti. Disattivarla non ferma richieste dell'account o analisi del server.
 
@@ -54,7 +54,17 @@ Il file attende in un bucket Cloudflare R2 dedicato, senza backup, fino alla dec
 
 Chi invita fornisce e-mail, ruolo e posto. Proprietari e amministratori vedono nomi/e-mail, inviti e modifiche al gruppo, indirizzi invitati compresi, ma non IP o browser del registro. I membri vedono gruppo, piano, posti e proprio ruolo. Usiamo questi dati per il servizio contrattuale.
 
-Su Mac, pubblicare in Team Library invia impostazioni di connessione e query salvate al server per membri autorizzati. Include host, porta, database, utente, SSH/SSL, comandi iniziali, Tunnel Command e IA. Le query includono nomi, SQL, parole chiave e cartelle. I campi password sono esclusi; segreti in SQL o testo libero non vengono rimossi. La libreria mostra l'ultimo autore. Lasciare il gruppo non cancella i contenuti. Vedi [tempi di eliminazione](#retention). Team Catalog scrive invece nella cartella condivisa scelta.
+Su Mac, pubblicare in Team Library invia impostazioni di connessione e query salvate al server per membri autorizzati. Include host, porta, database, utente, SSH/SSL, comandi iniziali, Tunnel Command e IA. Le query includono nomi, SQL, parole chiave e cartelle. Possiamo leggere questi dati. Password della connessione, password SSH e segreto TOTP viaggiano cifrati end-to-end con la chiave del gruppo, che raggiunge un membro quando un proprietario o amministratore lo conferma; li conserviamo come testo cifrato. Partono solo mentre il gruppo sincronizza le password, e disattivare questa opzione rimuove dal nostro server le password memorizzate del gruppo. Le passphrase delle chiavi restano sul Mac. Segreti scritti in SQL o altro testo libero non vengono rimossi e restano leggibili. La libreria mostra l'ultimo autore. Lasciare il gruppo non cancella i contenuti. Vedi [tempi di eliminazione](#retention). Team Catalog scrive invece nella cartella condivisa scelta.
+
+### TablePro Sync {#sync}
+
+TablePro Sync è disattivato finché non lo scegli nell'app Mac e richiede Pro, un posto Team o un posto sul server della tua organizzazione. Invia ciò che sincronizzi al nostro server, o al server della tua organizzazione se vi hai effettuato l'accesso. Quell'organizzazione gestisce il proprio server e decide per quanto tempo vi restano i dati; questa sezione copre il nostro.
+
+Sincronizza connessioni, gruppi e tag, progetti, profili SSH e di credenziali, query salvate e le loro cartelle, preferiti, cartelle di tabelle, impostazioni e cronologia query. Le connessioni che segni come Local only restano sul dispositivo. Le password si sincronizzano salvo che tu lo disattivi: password di connessioni, SSH e profili di credenziali, passphrase delle chiavi e segreti TOTP.
+
+Password, altri segreti e cronologia query sono cifrati end-to-end sul tuo dispositivo, con chiavi che i tuoi dispositivi approvati conservano e che la tua chiave di recupero ripristina. Li conserviamo come testo cifrato. Tutto il resto è conservato in modo che possiamo leggerlo: host, porte, nomi utente, nomi di database e percorsi di file, comandi iniziali, profili, query salvate con il loro SQL, impostazioni e preferiti. Conserviamo anche ciò che serve al funzionamento del servizio: i tuoi dispositivi e le loro approvazioni, le tue chiavi pubbliche e quando cambiano, quali record contengono un segreto, le dimensioni dei record, l'ora di ogni sincronizzazione e quale dispositivo ha modificato ogni record. I log del server registrano indirizzo IP e user agent di ogni richiesta, e le azioni chiave, come approvare un dispositivo o reimpostare le chiavi, sono registrate con questi dati negli eventi di audit del tuo account.
+
+Scopo e base sono fornire il servizio di sincronizzazione che scegli, tramite contratto. I dati sincronizzati restano finché non li elimini, reimposti le chiavi o elimini l'account, anche dopo la fine del piano; vedi [conservazione](#retention). L'esportazione dell'account nel portale non include i dati sincronizzati; li conservano i tuoi dispositivi.
 
 ### Analisi d'uso e servizio {#analytics}
 
@@ -84,7 +94,7 @@ Messaggi, allegati e diagnostica raggiungono noi e il servizio scelto. Possono c
 
 ### Dati sul dispositivo {#local-data}
 
-Connessioni, cronologia query, registri locali e schede restano sul dispositivo salvo condivisione scelta. Il traffico database va ai tuoi server. Le password usano l'archivio credenziali della piattaforma. Mac riferisce le chiavi SSH nella posizione su disco. L'analisi non include host, utenti, SQL, righe o credenziali. [Integrazioni](#integrations), Team Library e assistenza hanno le eccezioni descritte.
+Registri locali e schede aperte restano sul dispositivo. Anche elenchi delle connessioni e cronologia query vi restano, a meno che tu non attivi [TablePro Sync](#sync), che invia la cronologia query cifrata end-to-end, o scelga una funzione di condivisione. Il traffico database va ai tuoi server. Le password usano l'archivio credenziali della piattaforma; anche TablePro Sync e Team Library le inviano, cifrate end-to-end. Mac riferisce le chiavi SSH nella posizione su disco. L'analisi non include host, utenti, SQL, righe o credenziali. TablePro Sync, Team Library, [integrazioni](#integrations) e assistenza hanno le eccezioni descritte.
 
 ### Mac {#mac-app}
 
@@ -175,7 +185,7 @@ Modifica il consenso con Cookie settings nel piè di pagina o qui:
 
 | Destinatario | Dati e scopo |
 | --- | --- |
-| [OVH]({ovhPrivacy}) | Server e dati del servizio |
+| [OVH]({ovhPrivacy}) | Server, dati del servizio e dati TablePro Sync |
 | [Cloudflare]({cloudflarePrivacy}) | DNS/proxy, R2 e backup, documenti scolastici in attesa di verifica, Turnstile, Cloudflare Web Analytics |
 | [Amazon Web Services]({awsPrivacy}) | E-mail Amazon SES, consegna e interazione; link CloudFront, eventi SNS/SQS |
 | [PostHog EU]({posthogPrivacy}) | Analisi app/server; ID senza nomi/e-mail; richieste dirette con IP |
@@ -204,6 +214,7 @@ Non abbiamo fissato limiti dove indicato. Eliminare l'account non elimina PostHo
 | Dispositivi | Anche rimossi, fino alla cancellazione account |
 | Account e audit | Rimossi account, accessi, dispositivi, licenze e appartenenze. Audit senza limite; rimossi campi e-mail e IP/user agent dell'autore, ma indirizzi nel testo libero possono restare. |
 | Ordini e avvisi fornitori | Ordini per fisco/contabilità senza limite. Rimossi legami account/e-mail. Eventi {merchant}, Amazon SES e Apple restano; dati personali d'acquisto e destinatario/interazione e-mail sono ripuliti per l'account eliminato. |
+| TablePro Sync | Record sincronizzati e cronologia query restano finché non li elimini, reimposti le chiavi o elimini l'account, anche dopo la fine del piano. Un elemento eliminato lascia un indicatore senza contenuto, così anche gli altri tuoi dispositivi lo eliminano. Una reimpostazione delle chiavi che parte senza dati elimina record sincronizzati e cronologia. Eliminare l'account li elimina subito, con chiavi e dispositivi; le tue modifiche alla libreria di un gruppo restano al gruppo senza il tuo nome. I backup conservano copie precedenti. |
 | Team Library | Elementi cancellati mantengono ultima versione per sync. Cancellazione normale gruppo: libreria dopo 30 giorni, prima ripristinabile. Eliminare account dell'unico proprietario rimuove entrambi subito. Fine licenza non elimina. |
 | Autenticazione | Link/codici scadono in 15 minuti, cancellati 7 giorni dopo. Sessioni 30 giorni. Token scadono 90 giorni dopo uso, cancellati 30 dopo. Job e-mail mantengono testo chiaro fino alla pulizia: un giorno dopo invio o 7 dopo rinuncia. |
 | Newsletter | Nuovi indirizzi non confermati dopo 30 giorni. Confermati/migrati fino a richiesta o eliminazione account con quell'indirizzo. Disiscrizione conserva indirizzo segnato come tale. |
@@ -216,7 +227,7 @@ Non abbiamo fissato limiti dove indicato. Eliminare l'account non elimina PostHo
 
 ## Scelte e diritti {#rights}
 
-Usa interruttori, Cookie settings sito/docs e disiscrizione. Revocare consenso vale per il futuro senza invalidare il passato. Gli interruttori non eliminano dati né fermano analisi server. In [Settings del portale]({account}) esporti o elimini account; non copre tutti i record conservati.
+Usa interruttori, Cookie settings sito/docs e disiscrizione. Revocare consenso vale per il futuro senza invalidare il passato. Gli interruttori non eliminano dati né fermano analisi server. In [Settings del portale]({account}) esporti o elimini account; non copre tutti i record conservati. L'esportazione esclude i dati TablePro Sync, conservati sui tuoi dispositivi.
 
 Secondo residenza, chiedi accesso, rettifica, cancellazione, limitazione, portabilità o opposizione al legittimo interesse. Nessun account necessario: scrivi via [contatto](#controller). Possiamo chiedere dettagli per trovare i record, come ID installazione. Non inviare mai una chiave di licenza in chiaro per e-mail. Rispondiamo entro un mese. Puoi reclamare all'autorità di protezione dati. Obblighi legali possono limitare la cancellazione.
 
@@ -230,7 +241,7 @@ Gli account TablePro sono per persone dai 13 anni in su. Sotto i 18 anni, o sott
 
 ## Sicurezza {#security}
 
-I servizi usano HTTPS. Gli account non hanno password. Credenziali e token API di gruppo sono hash, salvo il job e-mail temporaneo in [conservazione](#retention). Accesso limitato a {publisherName} e [destinatari](#sharing). Nessun sistema è perfettamente sicuro. Segnala vulnerabilità nella [pagina sicurezza](/it/security#report).
+I servizi usano HTTPS. TablePro Sync cifra password, altri segreti e cronologia query, e Team Library cifra le password, sul tuo dispositivo prima che lo lascino. Gli account non hanno password. Credenziali e token API di gruppo sono hash, salvo il job e-mail temporaneo in [conservazione](#retention). Accesso limitato a {publisherName} e [destinatari](#sharing). Nessun sistema è perfettamente sicuro. Segnala vulnerabilità nella [pagina sicurezza](/it/security#report).
 
 ## Modifiche {#changes}
 
