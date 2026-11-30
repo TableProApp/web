@@ -1,4 +1,5 @@
 {
+    "updatedAt": "2026-11-30",
     "seo": {
         "title": "Roadmap",
         "description": "What TablePro is building now and next, what it will not do, and the promises behind every license. Vote on what comes first."
@@ -10,165 +11,228 @@
     "breadcrumb": "Roadmap",
     "header": {
         "title": "Roadmap",
-        "lead": "TablePro is free and open source, with a native app on each platform. This page shows what is being built now, what comes next, what will not be done, and how to vote."
+        "lead": "TablePro is free and open source, with a native app on each platform. Here is what is being built, what comes next and what will not be done.",
+        "updated": "Updated {date}",
+        "jump": "On this page",
+        "jumps": { "now": "Now", "nextAndLater": "Next and later", "notDoing": "Not doing", "shipped": "Shipped" },
+        "statuses": "In progress: being built. In beta: you can try it now."
+    },
+    "statuses": {
+        "in-progress": "In progress",
+        "beta": "In beta"
+    },
+    "platforms": {
+        "mac": "Mac",
+        "linux": "Linux",
+        "windows": "Windows",
+        "ios": "iPhone & iPad"
     },
     "promises": {
         "title": "Promises",
         "items": [
-            { "id": "license-terms", "name": "Your license", "text": "A Pro one-time license gets every update, and the terms of a license you bought never change." },
-            { "id": "free-features", "name": "Free features", "text": "No feature that is free today becomes paid, and there are no tab or window limits." },
-            { "id": "open-source", "name": "Open source", "text": "TablePro stays open source under the {license}." },
-            { "id": "release-train", "name": "Release train", "text": "Each Monday, the newest beta becomes the stable release once it has run for 72 hours with no open regression, and the next beta starts." }
+            { "id": "license-terms", "name": "Pro one-time gets every update", "text": "The terms of a license you bought never change." },
+            { "id": "free-features", "name": "Nothing free becomes paid", "text": "No feature that is free today becomes paid, and there are no tab or window limits." },
+            { "id": "open-source", "name": "Stays open source", "text": "All of the code stays on GitHub under the {license}, paid features included." },
+            { "id": "release-train", "name": "Stable releases on Mondays", "text": "The newest beta ships once it has run 72 hours with no open regression, and the next beta starts." }
         ]
     },
     "activity": {
         "title": "Activity",
-        "releases": "Stable releases in the last {days} days",
-        "latest": "Latest stable release",
-        "latestText": "<notes>{version}</notes>, {date}",
+        "releases": "Stable releases in {days} days",
+        "latest": "Latest release, {date}",
         "stars": "GitHub stars",
         "contributors": "Contributors",
-        "users": "Monthly users",
-        "usersText": "{count}, as of {date}"
+        "users": "Monthly users, as of {date}"
+    },
+    "shipped": {
+        "title": "Recently shipped",
+        "changelog": "Every release in the changelog"
     },
     "columns": {
-        "now": { "title": "Now", "lead": "Being built today." },
-        "next": { "title": "Next", "lead": "Planned after the work above. Votes help decide the order." },
-        "later": { "title": "Later", "lead": "Wanted, not started yet. Votes help decide what moves up." }
+        "now": "Now",
+        "next": "Next",
+        "later": "Later",
+        "count": "{title} · {count}",
+        "nextAndLater": "Next and later",
+        "more": "Show all {count}"
     },
+    "issue": "Issue #{number} on GitHub",
     "vote": {
         "label": "Vote",
         "accessible": "Vote for {title}",
-        "count": { "one": "{count} vote", "other": "{count} votes" },
-        "how": "Vote opens your TablePro account, where you sign in and vote.",
+        "accessibleCount": { "one": "Vote for {title}, {count} vote so far", "other": "Vote for {title}, {count} votes so far" },
+        "note": "Votes help us choose. They do not decide the order alone. Vote opens your TablePro account, where you sign in.",
         "suggest": "Something missing? Suggest it in the Ideas category of <discussions>GitHub Discussions</discussions>."
     },
     "items": [
         {
             "id": "mac-speed",
             "column": "now",
+            "status": "in-progress",
             "vote": false,
+            "platforms": ["mac"],
+            "issues": [4559],
             "title": "Faster everywhere on the Mac",
-            "body": "Big and wide tables, many tabs and long sessions. The data path is moving to the shared Rust core."
+            "body": "Big and wide tables, many tabs and long sessions, on a data path in the shared Rust core."
         },
         {
             "id": "sync",
             "column": "now",
+            "status": "in-progress",
             "vote": false,
+            "platforms": [],
+            "issues": [],
             "title": "TablePro Sync",
-            "body": "Connections, saved queries, history and settings on Mac, iPhone, Linux and Windows. Passwords are encrypted on your device before they leave it. It can also run on your own servers. iCloud sync stays on Apple devices."
+            "body": "Connections, queries, history and settings on all your devices. Passwords are encrypted first."
         },
         {
             "id": "linux-stable",
             "column": "now",
+            "status": "beta",
             "vote": false,
+            "platforms": ["linux"],
+            "issues": [],
             "title": "Linux 0.1.0",
-            "body": "The first stable Linux release. Linux is in beta now."
+            "body": "The first stable Linux release, after the beta you can install today."
         },
         {
             "id": "windows",
             "column": "now",
+            "status": "in-progress",
             "vote": false,
+            "platforms": ["windows"],
+            "issues": [],
             "title": "Windows",
             "body": "The first public release of TablePro for Windows."
         },
         {
             "id": "team-everywhere",
             "column": "next",
+            "status": null,
             "vote": true,
+            "platforms": [],
+            "issues": [],
             "title": "Team on each platform",
             "body": "Shared connections and queries, with roles, on each platform TablePro runs on."
         },
         {
             "id": "ios-app",
             "column": "next",
+            "status": null,
             "vote": true,
+            "platforms": ["ios"],
+            "issues": [],
             "title": "A fuller iPhone and iPad app",
-            "body": "Starting with a table view closer to the one on the Mac."
+            "body": "More of the Mac's tools on iPhone and iPad."
         },
         {
             "id": "data-insights",
             "column": "next",
+            "status": null,
             "vote": true,
+            "platforms": [],
+            "issues": [],
             "title": "Understand your data",
-            "body": "Column profiles (nulls, distinct values, distribution), pivot tables and hints for missing indexes."
+            "body": "Column profiles (nulls, distinct values, distribution) and pivot tables."
         },
         {
             "id": "notebooks-and-jobs",
             "column": "next",
+            "status": null,
             "vote": true,
+            "platforms": [],
+            "issues": [3618, 3621],
             "title": "SQL notebooks and scheduled jobs",
-            "body": "Notebooks with SQL and Markdown cells. Scheduled jobs that export, back up or run SQL, and notify you."
+            "body": "Notebooks with SQL and Markdown cells. Jobs that export, back up or run SQL and notify you."
         },
         {
             "id": "sql-navigation",
             "column": "later",
+            "status": null,
             "vote": true,
+            "platforms": [],
+            "issues": [],
             "title": "Navigate SQL",
-            "body": "Go to definition, find usages and rename in SQL."
+            "body": "Go to definition, find usages and rename."
         },
         {
             "id": "object-dependencies",
             "column": "later",
+            "status": null,
             "vote": true,
+            "platforms": [],
+            "issues": [],
             "title": "Object dependencies",
-            "body": "See what an object uses and what uses it."
+            "body": "What an object uses, and what uses it."
         },
         {
             "id": "schema-version-control",
             "column": "later",
+            "status": null,
             "vote": true,
+            "platforms": [],
+            "issues": [],
             "title": "Schema version control",
             "body": "Compare a database with SQL files or migrations."
         },
         {
             "id": "server-logs",
             "column": "later",
+            "status": null,
             "vote": true,
+            "platforms": [],
+            "issues": [],
             "title": "Server logs and live traces",
-            "body": "Read a server's logs and follow live traces in the app."
+            "body": "Read logs and follow traces in the app."
         },
         {
             "id": "query-monitor",
             "column": "later",
+            "status": null,
             "vote": true,
+            "platforms": [],
+            "issues": [],
             "title": "Query monitor",
-            "body": "Run a query every few seconds and chart the result."
+            "body": "Run a query every few seconds and chart it."
         },
         {
             "id": "edit-without-primary-key",
             "column": "later",
+            "status": null,
             "vote": true,
+            "platforms": [],
+            "issues": [],
             "title": "Edit tables without a primary key",
-            "body": "Edit tables that have no primary key, with a warning first."
+            "body": "With a warning first."
         },
         {
             "id": "linux-windows-parity",
             "column": "later",
+            "status": null,
             "vote": true,
+            "platforms": ["linux", "windows"],
+            "issues": [],
             "title": "Linux and Windows catch up with the Mac",
             "body": "Server admin, schema compare, charts and more."
         },
         {
             "id": "new-engines",
             "column": "later",
+            "status": null,
             "vote": true,
+            "platforms": [],
+            "issues": [],
             "title": "New database engines",
-            "body": "Which engines come next is decided by votes."
+            "body": "Which engines come next, picked with the help of your votes."
         }
     ],
     "notDoing": {
         "title": "Not doing",
         "items": [
-            { "id": "forced-ai-or-sign-in", "name": "No forced AI or sign-in", "text": "AI is optional and runs on your own AI account, API key or local model. The app works without an account; only Sync, Team and a paid plan need one." },
-            { "id": "electron", "name": "No Electron or web app", "text": "Each platform gets a native app." },
-            { "id": "android", "name": "No Android app for now", "text": "On mobile, the work goes into the iPhone and iPad app." },
-            { "id": "subscription-only", "name": "Never subscription-only", "text": "A one-time license stays on offer beside the subscriptions." }
+            { "id": "forced-ai-or-sign-in", "name": "No forced AI or sign-in", "text": "Your data and queries stay yours. AI is optional and uses your own AI account, API key or local model, and only Sync, Team and a paid plan need an account." },
+            { "id": "electron", "name": "No Electron or web app", "text": "Native apps start fast, use less memory and behave like the rest of your system." },
+            { "id": "android", "name": "No Android app for now", "text": "The mobile work goes into finishing the iPhone and iPad app first." },
+            { "id": "subscription-only", "name": "Never subscription-only", "text": "Many people want to pay once, so a one-time license stays on offer." }
         ]
-    },
-    "shipped": {
-        "title": "Recently shipped",
-        "notes": "Release notes on GitHub",
-        "changelog": "Every release in the changelog"
     }
 }

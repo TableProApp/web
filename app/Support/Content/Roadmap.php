@@ -28,16 +28,27 @@ final class Roadmap
 
     public const VOTING_COLUMNS = ['next', 'later'];
 
+    /**
+     * What an item in `now` is doing. The other columns have no status.
+     */
+    public const STATUSES = ['in-progress', 'beta'];
+
+    /**
+     * An item lists the platforms it is limited to; an empty list means every one.
+     */
+    public const PLATFORMS = ['mac', 'linux', 'windows', 'ios'];
+
     public function __construct(
         private readonly ContentRepository $content,
     ) {}
 
     /**
      * Every well-formed item, in file order. An item with a bad id, an unknown
-     * column, or a vote flag that disagrees with its column is left out, and
-     * the data test fails on it.
+     * column, a vote flag or status that disagrees with its column, an unknown
+     * platform or an issue that is not a number is left out, and the data test
+     * fails on it.
      *
-     * @return list<array{id: string, column: string, vote: bool, title: string, body: string}>
+     * @return list<array{id: string, column: string, status: string|null, vote: bool, platforms: list<string>, issues: list<int>, title: string, body: string}>
      */
     public function items(): array
     {
@@ -57,7 +68,10 @@ final class Roadmap
             $items[] = [
                 'id' => $item['id'],
                 'column' => $item['column'],
+                'status' => $item['status'] ?? null,
                 'vote' => $item['vote'],
+                'platforms' => array_values($item['platforms']),
+                'issues' => array_values($item['issues']),
                 'title' => $item['title'],
                 'body' => $item['body'],
             ];
@@ -69,7 +83,7 @@ final class Roadmap
     /**
      * What `/roadmap.json` serves: each item with its anchor on the page.
      *
-     * @return array{items: list<array{id: string, title: string, column: string, vote: bool, url: string}>}
+     * @return array{items: list<array{id: string, title: string, column: string, status: string|null, vote: bool, platforms: list<string>, url: string}>}
      */
     public function feed(): array
     {
@@ -80,7 +94,9 @@ final class Roadmap
                 'id' => $item['id'],
                 'title' => $item['title'],
                 'column' => $item['column'],
+                'status' => $item['status'],
                 'vote' => $item['vote'],
+                'platforms' => $item['platforms'],
                 'url' => $page . '#' . $item['id'],
             ], $this->items()),
         ];
@@ -93,10 +109,16 @@ final class Roadmap
     {
         $id = $item['id'] ?? null;
         $column = $item['column'] ?? null;
+        $status = $item['status'] ?? null;
+        $platforms = $item['platforms'] ?? null;
+        $issues = $item['issues'] ?? null;
 
         return is_string($id) && preg_match('/^[a-z0-9]+(?:-[a-z0-9]+)*$/', $id) === 1
             && in_array($column, self::COLUMNS, true)
             && ($item['vote'] ?? null) === in_array($column, self::VOTING_COLUMNS, true)
+            && ($column === 'now' ? in_array($status, self::STATUSES, true) : $status === null)
+            && is_array($platforms) && array_is_list($platforms) && array_diff($platforms, self::PLATFORMS) === [] && count(array_unique($platforms)) === count($platforms)
+            && is_array($issues) && array_is_list($issues) && array_all($issues, static fn(mixed $issue): bool => is_int($issue) && $issue > 0)
             && is_string($item['title'] ?? null) && trim($item['title']) !== ''
             && is_string($item['body'] ?? null) && trim($item['body']) !== '';
     }

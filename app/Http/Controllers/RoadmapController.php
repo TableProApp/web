@@ -44,13 +44,14 @@ class RoadmapController extends Controller
         PageRegistry $registry,
     ): Response {
         $locale = Locales::default();
+        $page = $content->page(Roadmap::PAGE, $locale);
 
         return Inertia::render('Roadmap', [
-            'content' => Arr::except($content->page(Roadmap::PAGE, $locale), ['items']),
+            'content' => Arr::except($page, ['items', 'updatedAt']),
+            'updated' => $this->updated($page['updatedAt'] ?? null, $locale),
             'items' => $roadmap->items(),
             'activity' => $this->activity($facts, $activity, $stars, $releases, $locale),
             'shipped' => $this->shipped($blog, $postRelease, $registry, $locale),
-            'links' => $facts->links(),
             'organizationProfiles' => $facts->organizationProfiles(),
         ]);
     }
@@ -85,9 +86,22 @@ class RoadmapController extends Controller
     }
 
     /**
+     * When the roadmap was last reviewed, from its `updatedAt`, or null when
+     * the file has no such date.
+     *
+     * @return array{date: string, formatted: string}|null
+     */
+    private function updated(mixed $date, string $locale): ?array
+    {
+        $parsed = is_string($date) && preg_match('/^\d{4}-\d{2}-\d{2}$/', $date) === 1 ? CarbonImmutable::createFromFormat('!Y-m-d', $date) : false;
+
+        return $parsed === false ? null : ['date' => $parsed->toDateString(), 'formatted' => $parsed->locale($locale)->isoFormat('LL')];
+    }
+
+    /**
      * The latest Mac release posts, newest first, each with its GitHub release.
      *
-     * @return list<array{title: string, description: string, date: string, dateFormatted: string, url: string, notes: string|null}>
+     * @return list<array{version: string, headline: string, description: string, date: string, dateFormatted: string, url: string}>
      */
     private function shipped(BlogService $blog, PostRelease $postRelease, PageRegistry $registry, string $locale): array
     {
@@ -97,13 +111,14 @@ class RoadmapController extends Controller
                 && ($registry->find('landing.blog.show', ['slug' => $post->slug])?->renders($locale) ?? false),
         );
 
+        // "TablePro 0.88: Share Links and Export on iPhone" reads as the version, then its headline.
         return array_map(fn(Post $post): array => [
-            'title' => $post->title,
+            'version' => (string) ($postRelease->of($post)['version'] ?? ''),
+            'headline' => str_contains($post->title, ': ') ? explode(': ', $post->title, 2)[1] : $post->title,
             'description' => $post->description,
             'date' => $post->date->toDateString(),
             'dateFormatted' => $post->dateFormatted($locale),
             'url' => $post->url(),
-            'notes' => $postRelease->notes($post)['github'] ?? null,
         ], array_slice(array_values($posts), 0, self::SHIPPED_POSTS));
     }
 }

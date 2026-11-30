@@ -130,10 +130,11 @@ The roadmap is the one page written in English alone, by the owner's choice:
 `StaticPages::DEFAULT_LOCALE_ONLY` keeps it to the default locale, and it is
 the one content file the other locales do not mirror. Its item ids are a
 contract with tablepro-cloud, which stores votes under them: `/roadmap.json`
-serves them, the portal links each vote back to `/roadmap#{id}`, and
-`GET /v2/roadmap/votes` answers with them. The page shows a count only once
-that call has answered; before, or after a failure, it shows none. Its Vote
-link goes to `accountHref(locale, '/roadmap?item={id}')`, where the reader signs
+serves them with their column, status and platforms, the portal links each
+vote back to `/roadmap#{id}`, and `GET /v2/roadmap/votes` answers with them.
+A vote control shows a count from one vote up, once that call has answered;
+before, after a failure, and for an item with no votes it reads "Vote". The
+order stays the file's, never sorted by votes. Its Vote link goes to `accountHref(locale, '/roadmap?item={id}')`, where the reader signs
 in and votes. The page cannot know whether they already voted and never says.
 
 A database, comparison or feature page exists when its slug is in the constant

@@ -9,7 +9,9 @@ use App\Support\Content\ContentRepository;
 use App\Support\Content\Roadmap;
 use App\Support\Localization\LocalizedUrl;
 use App\Support\Seo\PageRegistry;
+use Carbon\CarbonImmutable;
 use Dom\HTMLDocument;
+use Illuminate\Support\Arr;
 use Illuminate\Support\Facades\Cache;
 use Illuminate\Support\Facades\File;
 use Illuminate\Support\Facades\Http;
@@ -46,7 +48,7 @@ it('keeps the item ids, columns and votes tablepro-cloud relies on', function ()
 
     foreach ($items as $item) {
         expect(Roadmap::wellFormed($item))->toBeTrue("{$item['id']} is malformed")
-            ->and(array_keys($item))->toEqualCanonicalizing(['id', 'column', 'vote', 'title', 'body']);
+            ->and(array_keys($item))->toEqualCanonicalizing(['id', 'column', 'status', 'vote', 'platforms', 'issues', 'title', 'body']);
     }
 
     $byColumn = [];
@@ -57,6 +59,34 @@ it('keeps the item ids, columns and votes tablepro-cloud relies on', function ()
 
     expect($byColumn)->toBe(ROADMAP_ITEMS)
         ->and(app(Roadmap::class)->items())->toHaveCount(count($items));
+});
+
+it('gives each item in Now a status, limits platforms to the ones that differ, and links only the agreed issues', function (): void {
+    $items = collect(roadmapContent()['items'])->keyBy('id');
+
+    expect($items->map(fn(array $item): ?string => $item['status'])->filter()->all())->toBe([
+        'mac-speed' => 'in-progress',
+        'sync' => 'in-progress',
+        'linux-stable' => 'beta',
+        'windows' => 'in-progress',
+    ])
+        ->and($items->map(fn(array $item): array => $item['platforms'])->filter()->all())->toBe([
+            'mac-speed' => ['mac'],
+            'linux-stable' => ['linux'],
+            'windows' => ['windows'],
+            'ios-app' => ['ios'],
+            'linux-windows-parity' => ['linux', 'windows'],
+        ])
+        ->and($items->map(fn(array $item): array => $item['issues'])->filter()->all())->toBe([
+            'mac-speed' => [4559],
+            'notebooks-and-jobs' => [3618, 3621],
+        ]);
+
+    foreach (['status' => 'shipped', 'platforms' => ['android'], 'issues' => ['#4559']] as $key => $bad) {
+        expect(Roadmap::wellFormed([...$items['mac-speed'], $key => $bad]))->toBeFalse("{$key} accepted a bad value");
+    }
+
+    expect(Roadmap::wellFormed([...$items['ios-app'], 'status' => 'beta']))->toBeFalse('a status outside Now was accepted');
 });
 
 it('renders and is indexed in English only', function (): void {
@@ -115,6 +145,8 @@ it('sends the copy, the items, the activity and the latest Mac release posts', f
         ->where('activity.contributors', '1,234')
         ->where('activity.users.count', number_format($usage['monthlyUsers']))
         ->where('activity.users.date', $usage['verifiedAt'])
+        ->where('updated', ['date' => roadmapContent()['updatedAt'], 'formatted' => CarbonImmutable::parse(roadmapContent()['updatedAt'])->isoFormat('LL')])
+        ->missing('content.updatedAt')
         ->has('shipped', RoadmapController::SHIPPED_POSTS)
         ->where('shipped.0.url', fn(string $url): bool => str_starts_with($url, '/blog/tablepro-'))
         ->where('shipped', fn($posts): bool => collect($posts)->pluck('date')->sortDesc()->values()->all() === collect($posts)->pluck('date')->all()));
@@ -137,26 +169,29 @@ it('leaves out every number nothing has stored yet', function (): void {
 
 it('lists only Mac release posts as shipped', function (): void {
     get('/roadmap')->assertOk()->assertInertia(fn(AssertableInertia $page) => $page
-        ->where('shipped', fn($posts): bool => collect($posts)->every(fn(array $post): bool => preg_match('#^/blog/tablepro-\d+-\d+$#', $post['url']) === 1
-            && str_starts_with((string) $post['notes'], 'https://github.com/TableProApp/TablePro/releases/tag/v'))));
+        ->where('shipped', fn($posts): bool => collect($posts)->every(fn(array $post): bool => preg_match('#^/blog/tablepro-(\d+)-(\d+)$#', $post['url'], $slug) === 1
+            && $post['version'] === "{$slug[1]}.{$slug[2]}"
+            && $post['headline'] !== '' && ! str_contains($post['headline'], 'TablePro '))));
 });
 
 it('names only the tokens Roadmap.tsx fills, and dates nothing it has not shipped', function (): void {
-    $copy = roadmapContent();
+    $copy = Arr::except(roadmapContent(), ['updatedAt']);
 
     preg_match_all('/\{([A-Za-z]+)\}/', json_encode($copy, JSON_UNESCAPED_UNICODE), $tokens);
 
-    expect(array_values(array_diff(array_unique($tokens[1]), ['license', 'days', 'version', 'date', 'count', 'title'])))->toBe([])
+    expect(array_values(array_diff(array_unique($tokens[1]), ['license', 'days', 'date', 'count', 'title', 'number'])))->toBe([])
         ->and(json_encode($copy, JSON_UNESCAPED_UNICODE))->not->toMatch('/\b20\d\d\b|\b(January|February|March|April|May|June|July|August|September|October|November|December)\b|\bQ[1-4]\b|coming soon/i')
         ->and(json_encode($copy, JSON_UNESCAPED_UNICODE))->not->toContain('—');
 });
 
-it('gives every item its anchor and a vote link to the portal for the next and later columns', function (): void {
+it('gives every item its anchor, a vote control only in Next and Later, and the rest of Later behind Show all', function (): void {
     $document = HTMLDocument::createFromString(ssrHtml('/roadmap'), LIBXML_NOERROR);
 
-    foreach (ROADMAP_ITEMS as $column => $ids) {
-        expect($document->getElementById($column))->not->toBeNull("#{$column} is missing");
+    foreach (['now', 'next', 'later', 'next-and-later', 'promises', 'activity', 'shipped', 'not-doing'] as $id) {
+        expect($document->getElementById($id))->not->toBeNull("#{$id} is missing");
+    }
 
+    foreach (ROADMAP_ITEMS as $column => $ids) {
         foreach ($ids as $id) {
             $item = $document->getElementById($id);
             $vote = $item?->querySelector('a[href^="https://account.tablepro.app/"]');
@@ -164,15 +199,23 @@ it('gives every item its anchor and a vote link to the portal for the next and l
             expect($item)->not->toBeNull("#{$id} is missing");
 
             if ($column === 'now') {
-                expect($vote)->toBeNull("#{$id} must not take votes");
+                expect($vote)->toBeNull("#{$id} must not take votes")
+                    ->and(trim((string) $item->querySelector('h3')?->previousElementSibling?->textContent))->toBeIn(['In progress', 'In beta']);
             } else {
-                expect($vote?->getAttribute('href'))->toBe("https://account.tablepro.app/roadmap?item={$id}&locale=en");
+                // The server cannot know the counts, so the control reads "Vote" until tablepro-cloud answers.
+                expect($vote?->getAttribute('href'))->toBe("https://account.tablepro.app/roadmap?item={$id}&locale=en")
+                    ->and(trim($vote->textContent))->toBe('Vote');
             }
         }
     }
 
-    expect($document->querySelector('main')->textContent)->not->toMatch('/\{[A-Za-z]+\}/')
-        ->and($document->querySelector('main')->textContent)->not->toMatch('/\d+ votes?\b/');
+    $more = $document->querySelector('#later details.roadmap-more');
+
+    expect(trim($more?->querySelector('summary')?->textContent ?? ''))->toBe('Show all 8')
+        ->and(array_map(fn(Dom\Element $row): string => $row->id, iterator_to_array($more->querySelectorAll('li'))))->toBe(array_slice(ROADMAP_ITEMS['later'], 4))
+        ->and($document->getElementById('mac-speed')->querySelector('a[href="https://github.com/TableProApp/TablePro/issues/4559"]'))->not->toBeNull()
+        ->and($document->querySelector('main')->textContent)->not->toMatch('/\{[A-Za-z]+\}/')
+        ->and($document->querySelector('main')->textContent)->not->toMatch('/\b0 votes?\b/');
 })->group('ssr');
 
 it('is linked from the footer and from pricing, as the English page in other languages', function (string $prefix, string $selector): void {
@@ -191,7 +234,9 @@ it('serves the items as JSON from the same file, for the account portal only', f
         'id' => $item['id'],
         'title' => $item['title'],
         'column' => $item['column'],
+        'status' => $item['status'],
         'vote' => $item['vote'],
+        'platforms' => $item['platforms'],
         'url' => LocalizedUrl::route(Roadmap::ROUTE, [], 'en') . '#' . $item['id'],
     ], roadmapContent()['items']);
 
@@ -206,9 +251,9 @@ it('follows the content file when it changes', function (): void {
     $directory = sys_get_temp_dir() . '/roadmap-feed-' . uniqid();
     $copy = roadmapContent();
     $copy['items'] = [
-        ['id' => 'sync', 'column' => 'now', 'vote' => false, 'title' => 'TablePro Sync', 'body' => 'Body.'],
-        ['id' => 'Bad Id', 'column' => 'now', 'vote' => false, 'title' => 'Left out', 'body' => 'Body.'],
-        ['id' => 'voting-now', 'column' => 'now', 'vote' => true, 'title' => 'Left out', 'body' => 'Body.'],
+        ['id' => 'sync', 'column' => 'now', 'status' => 'in-progress', 'vote' => false, 'platforms' => [], 'issues' => [], 'title' => 'TablePro Sync', 'body' => 'Body.'],
+        ['id' => 'Bad Id', 'column' => 'now', 'status' => 'in-progress', 'vote' => false, 'platforms' => [], 'issues' => [], 'title' => 'Left out', 'body' => 'Body.'],
+        ['id' => 'voting-now', 'column' => 'now', 'status' => 'in-progress', 'vote' => true, 'platforms' => [], 'issues' => [], 'title' => 'Left out', 'body' => 'Body.'],
     ];
     File::ensureDirectoryExists("{$directory}/en");
     File::put("{$directory}/en/roadmap.json", json_encode($copy));
@@ -216,7 +261,7 @@ it('follows the content file when it changes', function (): void {
 
     try {
         expect(get('/roadmap.json')->assertOk()->json())->toBe(['items' => [
-            ['id' => 'sync', 'title' => 'TablePro Sync', 'column' => 'now', 'vote' => false, 'url' => LocalizedUrl::route(Roadmap::ROUTE, [], 'en') . '#sync'],
+            ['id' => 'sync', 'title' => 'TablePro Sync', 'column' => 'now', 'status' => 'in-progress', 'vote' => false, 'platforms' => [], 'url' => LocalizedUrl::route(Roadmap::ROUTE, [], 'en') . '#sync'],
         ]]);
     } finally {
         File::deleteDirectory($directory);

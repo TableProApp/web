@@ -30,11 +30,10 @@ export function parseVotes(body: unknown, ids: readonly string[]): VoteCounts | 
     return counts;
 }
 
-// An item the answer leaves out has no votes yet. Before the answer, or after a failed one, there is no count to show.
+// The number a vote control shows: one or more votes. Before the answer, after a failed one, and for an item with no
+// votes yet (the answer leaves it out), there is none, and the control reads "Vote". "0 votes" is never shown.
 export function voteCount(counts: VoteCounts | null, id: string): number | null {
-    if (counts === null) {
-        return null;
-    }
+    const count = counts?.[id] ?? 0;
 
-    return counts[id] ?? 0;
+    return count >= 1 ? count : null;
 }
