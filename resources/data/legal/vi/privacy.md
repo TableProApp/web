@@ -4,7 +4,7 @@ description: Dữ liệu TablePro thu thập, mục đích, bên nhận, thời 
 updatedAt: "2026-11-30"
 ---
 
-Chính sách này áp dụng cho TablePro trên Mac, Linux, iPhone và iPad; tablepro.app; docs.tablepro.app; cùng dịch vụ tài khoản, mua hàng, hỗ trợ và newsletter. [Danh mục kỹ thuật](https://docs.tablepro.app/security/privacy) liệt kê trường dữ liệu, endpoint và cách kiểm soát. Mã nguồn ứng dụng nằm trong [repository công khai]({github}).
+Chính sách này áp dụng cho TablePro trên Mac, Linux, iPhone và iPad; tablepro.app; docs.tablepro.app; cùng dịch vụ tài khoản, mua hàng, hỗ trợ và newsletter. [Danh mục kỹ thuật](https://docs.tablepro.app/security/privacy) liệt kê trường dữ liệu, endpoint và cách kiểm soát. Mã nguồn ứng dụng nằm trong [repository công khai]({github}). Tài khoản TablePro cũng là tài khoản cho OSMates, nên chính sách này bao gồm những gì OSMates gửi tới tài khoản và việc mua OSMates. [Chính sách quyền riêng tư của OSMates](https://osmates.com/privacy) áp dụng cho ứng dụng và website của OSMates.
 
 ## Tóm tắt {#summary}
 
@@ -14,11 +14,13 @@ Dữ liệu sử dụng trên Mac và Linux được bật mặc định, có c�
 
 Website dùng analytics và tải Crisp trên mọi trang. Cookie Google Analytics cần lựa chọn của bạn. Newsletter đo lượt mở và nhấp. Xóa tài khoản vẫn để lại một số bản ghi, gồm dữ liệu tại PostHog và Crisp. Đọc [thời gian lưu giữ](#retention) và [quyền của bạn](#rights) trước khi chọn. [Bên kiểm soát](#controller) tiếp nhận yêu cầu quyền riêng tư, kể cả khi bạn không có tài khoản.
 
+Một tài khoản TablePro dùng cho cả TablePro và OSMates. Dữ liệu tài khoản của hai sản phẩm nằm trong một database, sự kiện máy chủ ghi rõ sản phẩm, và việc xuất dữ liệu hay xóa tài khoản áp dụng cho cả hai. Xem [một tài khoản cho cả hai sản phẩm](#osmates).
+
 <span id="contact"></span>
 
 ## Bên chịu trách nhiệm {#controller}
 
-{publisherName}, lập trình viên cá nhân tại {publisherCountry}, là bên kiểm soát dữ liệu cá nhân mô tả ở đây. Liên hệ [{email}](mailto:{email}). Chúng tôi không có cán bộ bảo vệ dữ liệu. Với nhóm, chúng tôi kiểm soát bản ghi tài khoản, lời mời và dịch vụ. Nội dung Team Library được xử lý theo chỉ dẫn của nhóm; nhóm quyết định nội dung đăng và người được truy cập.
+{publisherName}, lập trình viên cá nhân tại {publisherCountry}, là bên kiểm soát dữ liệu cá nhân mô tả ở đây. Liên hệ [{email}](mailto:{email}). Chúng tôi không có cán bộ bảo vệ dữ liệu. Với nhóm, chúng tôi kiểm soát bản ghi tài khoản, lời mời và dịch vụ. Nội dung Team Library được xử lý theo chỉ dẫn của nhóm; nhóm quyết định nội dung đăng và người được truy cập. {publisherName} cũng làm OSMates và là bên kiểm soát dữ liệu của OSMates trong tài khoản TablePro.
 
 <span id="lawful-basis"></span>
 
@@ -34,13 +36,21 @@ Việc dùng miễn phí trên máy không yêu cầu tài khoản. Dịch vụ 
 
 Đăng nhập dùng link và mã qua email, passkey, hoặc Apple, GitHub hay Google. Bản ghi passkey gồm khóa công khai, tên, trạng thái sync và ngày dùng. Nhà cung cấp danh tính gửi ID và email đã xác minh; Apple có thể gửi thêm tên. Token Apple được mã hóa và thu hồi khi bạn bỏ liên kết hoặc xóa tài khoản. Chúng tôi ghi thay đổi tài khoản kèm IP và user agent. Lợi ích chính đáng là bảo vệ tài khoản và điều tra lạm dụng.
 
-[Cổng tài khoản]({account}) cho phép sửa hồ sơ và cách đăng nhập, quản lý thiết bị, xuất dữ liệu JSON và xóa tài khoản. Bạn chưa thể xóa khi sở hữu nhóm còn thành viên khác. Xóa chấm dứt subscription mà không hoàn tiền. [Thời gian lưu giữ](#retention) giải thích phần còn lại.
+[Cổng tài khoản]({account}) cho phép sửa hồ sơ và cách đăng nhập, quản lý thiết bị, xuất dữ liệu JSON và xóa tài khoản. Bạn chưa thể xóa khi sở hữu nhóm còn thành viên khác. Xuất dữ liệu và xóa tài khoản áp dụng cho cả TablePro và OSMates: bản xuất gắn sản phẩm cho từng license, thiết bị và seat, và trước khi xóa, cổng tài khoản nêu từng sản phẩm tài khoản đang có. Việc xóa hủy mọi subscription đang hoạt động của cả hai sản phẩm, không hoàn tiền. [Thời gian lưu giữ](#retention) giải thích phần còn lại.
+
+### Một tài khoản cho TablePro và OSMates {#osmates}
+
+Tài khoản TablePro là một tài khoản duy nhất cho TablePro và OSMates, trên cùng máy chủ. Dữ liệu tài khoản của hai sản phẩm nằm trong một database. Hồ sơ, phương thức đăng nhập và tư cách thành viên nhóm dùng chung cho cả hai; license, đơn hàng, thiết bị và seat thì mỗi thứ thuộc một sản phẩm, và seat ở sản phẩm này không phải seat ở sản phẩm kia. Team Library, Pro cho học sinh, sinh viên và giáo viên, và newsletter chỉ có ở TablePro.
+
+Đăng nhập trong OSMates sẽ đăng ký máy Mac như mô tả ở [tài khoản](#account), với mã định danh suy ra từ UUID phần cứng của máy, không bao giờ là chính UUID đó. Sau đó máy Mac nhận các license OSMates của nó dưới dạng quyền sử dụng có chữ ký. Máy Mac không có internet kích hoạt bằng tệp kích hoạt tạo cho mã định danh của máy, chứa ID tài khoản của bạn và các license của máy; chúng tôi lưu bản ghi cho từng tệp. AWS KMS ký quyền sử dụng và tệp kích hoạt của OSMates, nên nhận nội dung của chúng.
+
+Các tài khoản từ dịch vụ tài khoản trước đây của OSMates tại account.osmates.com chuyển vào tài khoản TablePro theo các quy tắc sau. Tài khoản có email trùng với email của một tài khoản TablePro sẽ được gộp vào tài khoản đó khi cả hai địa chỉ đều đã xác minh. Tài khoản không trùng với tài khoản nào được chuyển thành một tài khoản riêng. Nếu chỉ trùng một địa chỉ chưa xác minh hoặc một cách đăng nhập đã liên kết, chúng tôi gộp thủ công tài khoản vào tài khoản đó hoặc không chuyển nó; tài khoản không được chuyển sẽ bị xóa cùng cơ sở dữ liệu cũ. Chúng tôi giữ ID tài khoản cũ liên kết với tài khoản để tìm khi hỗ trợ, kể cả từ tệp kích hoạt cấp trước khi chuyển. Passkey tạo cho osmates.com không được chuyển; hãy tạo passkey mới trong cổng tài khoản. Việc chuyển và gộp tài khoản dựa trên lợi ích chính đáng của chúng tôi là giữ mỗi người một tài khoản, cùng license và thiết bị của họ; bạn có thể phản đối qua [quyền của bạn](#rights).
 
 ### Mua hàng {#purchases}
 
-{merchant} (Polar Software, Inc.) là merchant of record và bên bán lại. Họ thu tên, email, địa chỉ thanh toán và thông tin trả tiền theo điều khoản riêng. Họ xử lý thanh toán, thuế, biên nhận và tranh chấp. Chúng tôi không nhận đầy đủ thông tin thẻ.
+{merchant} (Polar Software, Inc.) là merchant of record và bên bán lại. Họ thu tên, email, địa chỉ thanh toán và thông tin trả tiền theo điều khoản riêng. Họ xử lý thanh toán, thuế, biên nhận và tranh chấp. Chúng tôi không nhận đầy đủ thông tin thẻ. {merchant} bán cả TablePro và OSMates. Họ giữ một bản ghi khách hàng cho mỗi tài khoản, và một cho mỗi nhóm, dùng cho cả hai sản phẩm, và cổng khách hàng của họ hiển thị đơn hàng của cả hai.
 
-Chúng tôi gửi mặt hàng, ngôn ngữ, nguồn truy cập và IP để checkout, tính thuế và chọn tiền tệ. Chúng tôi nhận thông tin người mua/thanh toán, số tiền, ID đơn hàng/subscription, gia hạn, hủy và hoàn tiền. Đơn hàng giữ email, quốc gia thanh toán, số tiền và nguồn truy cập. Mua khi chưa đăng nhập tạo tài khoản chưa xác minh cho email đó nếu chưa có. Lý do hủy và bình luận đến {merchant} và được lưu với subscription. Xử lý thực hiện hợp đồng mua hàng; bản ghi thuế/kế toán đáp ứng nghĩa vụ pháp lý. Thiếu thông tin bắt buộc thì checkout không hoàn tất. Quản lý thanh toán ở [cổng {merchant}]({portal}); xem [điều khoản](/vi/terms) và [hoàn tiền](/vi/refund-policy).
+Chúng tôi gửi mặt hàng, ngôn ngữ, nguồn truy cập và IP để checkout, tính thuế và chọn tiền tệ. Chúng tôi nhận thông tin người mua/thanh toán, số tiền, ID đơn hàng/subscription, gia hạn, hủy và hoàn tiền. Đơn hàng giữ email, quốc gia thanh toán, số tiền và nguồn truy cập. Mua khi chưa đăng nhập tạo tài khoản chưa xác minh cho email đó nếu chưa có. Lý do hủy và bình luận đến {merchant} và được lưu với subscription. Xử lý thực hiện hợp đồng mua hàng; bản ghi thuế/kế toán đáp ứng nghĩa vụ pháp lý. Thiếu thông tin bắt buộc thì checkout không hoàn tất. Quản lý thanh toán ở [cổng {merchant}]({portal}); xem [điều khoản](/vi/terms) và [hoàn tiền](/vi/refund-policy). Mua OSMates cần tài khoản đã đăng nhập; [điều khoản](https://osmates.com/terms) và [chính sách hoàn tiền](https://osmates.com/refund) của OSMates áp dụng cho các giao dịch này.
 
 ### Pro cho học sinh, sinh viên và giáo viên {#education}
 
@@ -68,11 +78,11 @@ Mục đích và cơ sở là cung cấp dịch vụ sync bạn chọn theo hợ
 
 ### Analytics ứng dụng và dịch vụ {#analytics}
 
-Lợi ích chính đáng của chúng tôi là hiểu cách sử dụng, sửa lỗi và đo giao dịch. Mac và Linux gửi dữ liệu mô tả ở [Ứng dụng](#apps). Máy chủ cũng gửi PostHog sự kiện đăng nhập, mua hàng, thiết bị và nhóm, với ID tài khoản nhưng không có tên/email. ID nối hoạt động ứng dụng với dịch vụ. Công tắc chỉ dừng sự kiện sử dụng từ ứng dụng; không dừng yêu cầu tài khoản bắt buộc hay sự kiện máy chủ. Dùng [quyền của bạn](#rights) để phản đối hoặc yêu cầu xóa.
+Lợi ích chính đáng của chúng tôi là hiểu cách sử dụng, sửa lỗi và đo giao dịch. Mac và Linux gửi dữ liệu mô tả ở [Ứng dụng](#apps). Máy chủ cũng gửi PostHog sự kiện đăng nhập, mua hàng, thiết bị và nhóm, với ID tài khoản nhưng không có tên/email. ID nối hoạt động ứng dụng với dịch vụ. Các sự kiện máy chủ gồm cả TablePro và OSMates: mỗi sự kiện về một sản phẩm ghi rõ sản phẩm đó, và tài khoản dùng cả hai là một người trong PostHog. Công tắc chỉ dừng sự kiện sử dụng từ ứng dụng; không dừng yêu cầu tài khoản bắt buộc hay sự kiện máy chủ. Dùng [quyền của bạn](#rights) để phản đối hoặc yêu cầu xóa.
 
 ### Newsletter và email {#newsletter}
 
-Amazon SES gửi mã đăng nhập, lời mời, thông báo tài khoản và newsletter. Email dịch vụ thực hiện dịch vụ bạn yêu cầu. Đăng ký newsletter mới cần xác nhận và dựa trên sự đồng ý. Chúng tôi lưu email, ngôn ngữ, ngày đăng ký/xác nhận, IP, user agent, trang đăng ký và phiên bản nội dung đồng ý.
+Amazon SES gửi mã đăng nhập, lời mời, thông báo tài khoản và newsletter. Email đăng nhập, tài khoản và license dùng cho cả TablePro và OSMates; newsletter chỉ của TablePro. Email dịch vụ thực hiện dịch vụ bạn yêu cầu. Đăng ký newsletter mới cần xác nhận và dựa trên sự đồng ý. Chúng tôi lưu email, ngôn ngữ, ngày đăng ký/xác nhận, IP, user agent, trang đăng ký và phiên bản nội dung đồng ý.
 
 Mỗi newsletter đo lượt mở và nhấp của mọi người nhận qua ảnh và `links.news.tablepro.app`. Amazon SES nhận thời gian, link nhấp, IP và user agent, rồi gửi về máy chủ để đếm. Chặn ảnh dừng đo mở, không dừng đo nhấp. Link hủy đăng ký và link email không được theo dõi. Không có công tắc riêng cho việc đo. Hủy trong newsletter hoặc qua nút một lần nhấp của ứng dụng email để dừng nhận; không có email xác nhận sau đó. Đăng ký lại cần xác nhận. Email trả lại vĩnh viễn và báo spam dừng gửi tiếp. Yêu cầu xóa địa chỉ qua [liên hệ](#controller).
 
@@ -80,7 +90,7 @@ Danh sách máy chủ cũ chuyển mọi địa chỉ chưa hủy đăng ký san
 
 ### Hỗ trợ {#support}
 
-Tin nhắn, file đính kèm và chẩn đoán bạn gửi đến chúng tôi và dịch vụ hỗ trợ bạn dùng. Chúng có thể chứa dữ liệu database hoặc bí mật bạn thêm vào. Crisp nhận IP, thông tin trình duyệt và trang đã xem khi chat tải trên website và cổng tài khoản. Họ giữ IP nếu bạn bắt đầu trò chuyện. Chúng tôi cung cấp ngôn ngữ trang và, khi đăng nhập cổng, email/ID tài khoản. Tải chat trên mọi trang phục vụ lợi ích chính đáng về hỗ trợ. Cuộc trò chuyện bạn bắt đầu dựa trên sự đồng ý.
+Tin nhắn, file đính kèm và chẩn đoán bạn gửi đến chúng tôi và dịch vụ hỗ trợ bạn dùng. Chúng có thể chứa dữ liệu database hoặc bí mật bạn thêm vào. Crisp nhận IP, thông tin trình duyệt và trang đã xem khi chat tải trên website và cổng tài khoản. Họ giữ IP nếu bạn bắt đầu trò chuyện. Chúng tôi cung cấp ngôn ngữ trang và, khi đăng nhập cổng, email/ID tài khoản. Trong cổng tài khoản, chat còn mang theo sản phẩm của trang, TablePro hoặc OSMates. Tải chat trên mọi trang phục vụ lợi ích chính đáng về hỗ trợ. Cuộc trò chuyện bạn bắt đầu dựa trên sự đồng ý.
 
 ## Ứng dụng của bạn {#apps}
 
@@ -187,10 +197,10 @@ Cloudflare Web Analytics không lưu gì trong trình duyệt. Trang công khai 
 | --- | --- |
 | [OVH]({ovhPrivacy}) | Máy chủ, bản ghi dịch vụ và dữ liệu TablePro Sync |
 | [Cloudflare]({cloudflarePrivacy}) | DNS/proxy, R2 và backup, giấy tờ do trường cấp đang chờ xem xét, Turnstile, Cloudflare Web Analytics |
-| [Amazon Web Services]({awsPrivacy}) | Email Amazon SES, giao thư và tương tác newsletter; link CloudFront, sự kiện SNS/SQS |
-| [PostHog EU]({posthogPrivacy}) | Analytics ứng dụng/máy chủ; ID tài khoản, không tên/email; yêu cầu trực tiếp kèm IP |
-| [{merchant}]({merchantPrivacy}) | Merchant of record độc lập; checkout, thanh toán và đơn hàng |
-| [Crisp]({crispPrivacy}) | Chat, dữ liệu trình duyệt/trang, danh tính tài khoản đăng nhập |
+| [Amazon Web Services]({awsPrivacy}) | Email Amazon SES, giao thư và tương tác newsletter; link CloudFront, sự kiện SNS/SQS; KMS ký quyền sử dụng và tệp kích hoạt của OSMates |
+| [PostHog EU]({posthogPrivacy}) | Analytics ứng dụng/máy chủ; ID tài khoản, không tên/email; yêu cầu trực tiếp kèm IP; sự kiện máy chủ ghi rõ TablePro hoặc OSMates |
+| [{merchant}]({merchantPrivacy}) | Merchant of record độc lập; checkout, thanh toán và đơn hàng; bán TablePro và OSMates |
+| [Crisp]({crispPrivacy}) | Chat, dữ liệu trình duyệt/trang, danh tính tài khoản đăng nhập; sản phẩm trong chat ở cổng tài khoản |
 | [Google]({googlePrivacy}) | Analytics website/docs và font docs; đăng nhập tài khoản nếu chọn |
 | [Mintlify]({mintlifyPrivacy}) | Lưu trữ docs và đo khách đã đồng ý |
 | [GitHub]({githubPrivacy}) | Tải về, cập nhật, plugin, sao docs, issue công khai và đăng nhập tùy chọn |
@@ -201,7 +211,7 @@ Thành viên nhóm nhận nội dung chung và thông tin tài khoản theo vai 
 
 ## Nơi xử lý dữ liệu {#transfers}
 
-Máy chủ OVH và Amazon SES ở Singapore (`ap-southeast-1` cho SES). PostHog ở EU. Crisp đặt tại Pháp. {publisherName} hoạt động từ Việt Nam. Các nhà cung cấp Mỹ, gồm {merchant}, Google, GitHub, Cloudflare, Amazon Web Services và Mintlify, xử lý tại Mỹ. Lưu trữ và backup có thể ở quốc gia khác của bạn. Biện pháp EEA/Anh bắt buộc dựa vào Standard Contractual Clauses hoặc cơ chế được chấp thuận của từng nhà cung cấp; Google còn dùng EU-US Data Privacy Framework. Hỏi qua [liên hệ](#controller) về biện pháp áp dụng.
+Máy chủ OVH và Amazon SES ở Singapore (`ap-southeast-1` cho SES). Các khóa AWS KMS ký quyền sử dụng của OSMates cũng ở đó. PostHog ở EU. Crisp đặt tại Pháp. {publisherName} hoạt động từ Việt Nam. Các nhà cung cấp Mỹ, gồm {merchant}, Google, GitHub, Cloudflare, Amazon Web Services và Mintlify, xử lý tại Mỹ. Lưu trữ và backup có thể ở quốc gia khác của bạn. Biện pháp EEA/Anh bắt buộc dựa vào Standard Contractual Clauses hoặc cơ chế được chấp thuận của từng nhà cung cấp; Google còn dùng EU-US Data Privacy Framework. Hỏi qua [liên hệ](#controller) về biện pháp áp dụng.
 
 ## Thời gian lưu giữ {#retention}
 
@@ -212,7 +222,7 @@ Chúng tôi chưa đặt giới hạn thời gian tại những mục ghi như v
 | Analytics PostHog | Chưa đặt giới hạn. Tắt để lại sự kiện trước đó. Yêu cầu xóa. |
 | Job xử lý và log máy chủ | Job có thể giữ báo cáo khi gửi/thử lại. Log dùng cho bảo mật và xử lý lỗi. Chưa đặt giới hạn tổng; không cam kết máy chủ không giữ bản sao. |
 | Thiết bị | Gồm thiết bị đã gỡ, đến khi xóa tài khoản |
-| Tài khoản và audit | Xóa ngay tài khoản, cách đăng nhập, thiết bị, license và tư cách thành viên. Audit còn vô thời hạn; xóa trường email và IP/user agent của người thực hiện, nhưng địa chỉ trong văn bản tự do có thể còn. |
+| Tài khoản và audit | Xóa ngay tài khoản, cách đăng nhập, thiết bị, bản ghi tệp kích hoạt, license và tư cách thành viên. Áp dụng cho cả hai sản phẩm và ID cũ của tài khoản OSMates đã chuyển. Audit còn vô thời hạn; xóa trường email và IP/user agent của người thực hiện, nhưng địa chỉ trong văn bản tự do có thể còn. |
 | Đơn hàng và thông báo nhà cung cấp | Đơn hàng giữ cho thuế/kế toán, chưa có giới hạn. Xóa bỏ liên kết tài khoản/email. Sự kiện {merchant}, Amazon SES và Apple còn; thông tin cá nhân mua hàng và người nhận/tương tác email được xóa cho tài khoản đã xóa. |
 | TablePro Sync | Bản ghi đã sync và lịch sử query được giữ đến khi bạn xóa, đặt lại key hoặc xóa tài khoản, kể cả sau khi gói kết thúc. Mục đã xóa để lại một dấu xóa không kèm nội dung, để các thiết bị khác của bạn cũng xóa mục đó. Đặt lại key theo kiểu bắt đầu trống sẽ xóa bản ghi đã sync và lịch sử của bạn. Xóa tài khoản xóa chúng ngay, cùng key và thiết bị của bạn; thay đổi bạn đã làm trong thư viện của một nhóm vẫn ở lại với nhóm, không kèm tên bạn. Backup giữ các bản sao trước đó. |
 | Team Library | Mục đã xóa giữ phiên bản cuối để sync. Xóa nhóm thường xóa thư viện sau 30 ngày, trong thời gian đó có thể khôi phục. Xóa tài khoản chủ sở hữu duy nhất xóa nhóm/thư viện ngay. License hết không xóa thư viện. |
@@ -223,7 +233,7 @@ Chúng tôi chưa đặt giới hạn thời gian tại những mục ghi như v
 | Cloudflare Web Analytics | Chúng tôi xem được tổng lượt xem sáu tháng gần nhất |
 | Hỗ trợ | Crisp và email giữ đến khi xóa, gồm theo yêu cầu. Chưa có giới hạn. |
 | Pro cho học sinh, sinh viên và giáo viên | Giấy tờ do trường cấp bị xóa khi có quyết định, hoặc 14 ngày sau khi gửi nếu chưa ai xem xét, và không bao giờ vào backup. Bản ghi quyết định (tên, trường, vai trò, nhóm tuổi, hash mã số học sinh/sinh viên, fingerprint giấy tờ, quốc gia của yêu cầu, sự đồng ý và quyết định) được giữ đến 12 tháng sau khi License đã cấp kết thúc, hoặc 12 tháng sau khi bị từ chối, và bị xóa cùng tài khoản. Nhóm tuổi được giữ đến khi xóa tài khoản. |
-| Backup và bản lưu chuyển đổi | Chưa có giới hạn. Xóa tài khoản không xóa các bản này. Bản lưu toàn database cũ gồm tên/email, license, đơn hàng, nhóm, tên thiết bị, subscriber, beta signup, email, báo cáo sử dụng và log license kèm IP. |
+| Backup và bản lưu chuyển đổi | Chưa có giới hạn. Xóa tài khoản không xóa các bản này. Bản lưu toàn database cũ gồm tên/email, license, đơn hàng, nhóm, tên thiết bị, subscriber, beta signup, email, báo cáo sử dụng và log license kèm IP. Database tài khoản trước đây của OSMates bị xóa 14 ngày sau khi các tài khoản chuyển đi; một bản sao cuối cùng ở lại cùng các backup. |
 
 ## Lựa chọn và quyền của bạn {#rights}
 

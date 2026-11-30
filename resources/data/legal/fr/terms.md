@@ -1,10 +1,10 @@
 ---
 title: Conditions d’utilisation
 description: Conditions du site web, du portail de comptes, du serveur de licences et de Team Library de TablePro, et d’achat d’une licence Pro ou Team.
-updatedAt: "2026-11-25"
+updatedAt: "2026-11-30"
 ---
 
-Ces conditions régissent le site web tablepro.app, le portail de comptes, notre serveur de licences, Team Library ainsi que les Licences et Clés de licence payantes décrites ci-dessous. En les utilisant, ou en achetant ou activant une Licence, vous acceptez ces conditions. TablePro pour Mac, TablePro pour Linux et TablePro pour iPhone et iPad sont distribués sous la seule licence AGPLv3 : vous n’avez pas besoin d’accepter ces conditions pour les télécharger, les installer ou les exécuter.
+Ces conditions régissent le site web tablepro.app, le portail de comptes, notre serveur de licences, Team Library ainsi que les Licences et Clés de licence payantes décrites ci-dessous. En les utilisant, ou en achetant ou activant une Licence, vous acceptez ces conditions. TablePro pour Mac, TablePro pour Linux et TablePro pour iPhone et iPad sont distribués sous la seule licence AGPLv3 : vous n’avez pas besoin d’accepter ces conditions pour les télécharger, les installer ou les exécuter. Votre compte dans le portail de comptes, le Compte TablePro, est aussi votre compte OSMates. Pour OSMates, ces conditions couvrent ce compte ; les [conditions d’OSMates](https://osmates.com/terms) régissent son application, ses offres et ses achats.
 
 ## Définitions {#definitions}
 
@@ -12,7 +12,8 @@ Ces conditions régissent le site web tablepro.app, le portail de comptes, notre
 - **« Application »** désigne TablePro pour Mac, TablePro pour Linux et TablePro pour iPhone et iPad, y compris leurs mises à jour et plugins.
 - **« Site web »** désigne tablepro.app, docs.tablepro.app et les autres domaines que nous exploitons.
 - **« Services »** désigne le Site web, le portail de comptes et le serveur que les applications Mac et Linux contactent pour les vérifications de licence et Team Library.
-- **« Licence »** désigne une offre payante Pro ou Team, et **« Clé de licence »** l’identifiant avec lequel les versions de l’application Mac antérieures aux comptes TablePro activent une Licence.
+- **« Licence »** désigne une offre payante Pro ou Team, et **« Clé de licence »** l’identifiant avec lequel les versions de l’application Mac antérieures au Compte TablePro activent une Licence.
+- **« Compte TablePro »** désigne votre compte dans le portail de comptes. C’est aussi votre compte OSMates, l’application d’osmates.com que nous publions également.
 - **« Vous »** désigne la personne ou l’organisation utilisant les Services ou titulaire d’une Licence.
 
 ## Licence open source {#open-source}
@@ -29,28 +30,28 @@ TablePro™, le logo TablePro et l’icône de l’application TablePro sont des
 
 ## Acheter une licence {#purchases}
 
-Les licences sont vendues par {merchant} (Polar Software, Inc.), notre merchant of record et revendeur. Vous achetez une Licence auprès de {merchant}, selon les conditions d’achat de {merchant}, et TablePro vous accorde le droit de l’utiliser selon les présentes conditions. {merchant} encaisse le paiement, calcule et reverse la taxe sur les ventes ou la TVA, et envoie reçus et factures. Les prix sont en dollars américains et figurent sur la [page des tarifs](/fr/pricing).
+Les licences sont vendues par {merchant} (Polar Software, Inc.), notre merchant of record et revendeur. Vous achetez une Licence auprès de {merchant}, selon les conditions d’achat de {merchant}, et TablePro vous accorde le droit de l’utiliser selon les présentes conditions. {merchant} encaisse le paiement, calcule et reverse la taxe sur les ventes ou la TVA, et envoie reçus et factures. Les prix sont en dollars américains et figurent sur la [page des tarifs](/fr/pricing). {merchant} vend aussi les offres d’OSMates, selon les conditions d’OSMates, et son portail client montre vos commandes des deux produits.
 
 Les offres mensuelles et annuelles se renouvellent automatiquement jusqu’à résiliation. Vous pouvez les résilier dans le portail de comptes ou le portail client de {merchant} ; une offre résiliée n’est plus facturée et reste active jusqu’à la fin de la période payée. Un achat à paiement unique est facturé une seule fois et ne se renouvelle pas.
 
-Les remboursements sont décrits dans la [politique de remboursement](/fr/refund-policy).
+Les remboursements sont décrits dans la [politique de remboursement](/fr/refund-policy). Elle couvre les Licences TablePro ; les offres d’OSMates suivent la [politique de remboursement d’OSMates](https://osmates.com/refund).
 
 ## Utiliser une licence {#license}
 
-Une Licence vous accorde un droit non exclusif et non transférable d’utiliser les fonctionnalités payantes de l’Application sur les ordinateurs connectés à votre compte TablePro ou, dans les versions de l’application Mac antérieures aux comptes TablePro, activés avec sa Clé de licence, dans la limite du nombre et de la période prévus par votre offre. Un ordinateur connecté à votre compte dans TablePro pour Linux compte aussi dans ce nombre :
+Une Licence vous accorde un droit non exclusif et non transférable d’utiliser les fonctionnalités payantes de l’Application sur les ordinateurs connectés à votre Compte TablePro ou, dans les versions de l’application Mac antérieures au Compte TablePro, activés avec sa Clé de licence, dans la limite du nombre et de la période prévus par votre offre. Un ordinateur connecté à votre compte dans TablePro pour Linux compte aussi dans ce nombre :
 
 - Une Licence **Pro** est destinée à une personne, sur un maximum de {deviceLimit} ordinateurs, Mac ou Linux.
-- Une Licence **Team** est facturée par poste, avec au minimum {teamMinSeats} postes. Chaque poste est destiné à une personne, sur un maximum de {deviceLimit} ordinateurs, Mac ou Linux. Le propriétaire et les administrateurs de l’équipe invitent ses membres, qui la rejoignent via un lien d’invitation reçu par e-mail.
+- Une Licence **Team** est facturée par poste, avec au minimum {teamMinSeats} postes. Chaque poste est destiné à une personne, sur un maximum de {deviceLimit} ordinateurs, Mac ou Linux. Le propriétaire et les administrateurs de l’équipe invitent ses membres, qui la rejoignent via un lien d’invitation reçu par e-mail. Une équipe peut aussi détenir des offres OSMates, dont les postes sont distincts.
 
-La limite de {deviceLimit} ordinateurs s’applique par compte, pour l’ensemble des Licences qu’il utilise. Vous ne pouvez pas partager votre compte ou une Clé de licence au-delà des personnes et des ordinateurs couverts par votre offre, ni sous-licencier, vendre, louer ou transférer autrement une Licence ou une Clé de licence sans notre autorisation écrite.
+La limite de {deviceLimit} ordinateurs s’applique par compte, pour l’ensemble des Licences qu’il utilise. Les Mac connectés à OSMates comptent pour la limite propre d’OSMates, pas pour celle-ci. Vous ne pouvez pas partager votre compte ou une Clé de licence au-delà des personnes et des ordinateurs couverts par votre offre, ni sous-licencier, vendre, louer ou transférer autrement une Licence ou une Clé de licence sans notre autorisation écrite.
 
 Une Licence mensuelle ou annuelle court pendant la période que vous avez payée, et une Licence à paiement unique n’a pas de date de fin. Tant qu’elle court, une Licence couvre toutes les versions de l’Application que nous publions et toutes les fonctionnalités que nous ajoutons à son offre, sans frais supplémentaires. Pour une Licence à paiement unique, cela signifie toutes les versions et fonctionnalités ultérieures, nouvelles versions majeures comprises, sur toute plateforme de bureau pour laquelle nous publierons TablePro. Cela vaut pour toutes les Licences à paiement unique, quelle que soit leur date d’achat.
 
-Les applications renouvellent votre offre auprès de notre serveur une fois par jour. Si le serveur est inaccessible, les fonctionnalités payantes continuent de fonctionner jusqu’à {offlineDays} jours après le dernier renouvellement ou, sur un Mac qui utilise un fichier hors ligne du portail du compte, jusqu’à l’expiration de ce fichier. Les versions antérieures aux comptes TablePro vérifient plutôt une Clé de licence tous les {revalidateDays} jours et gardent les fonctionnalités payantes pendant {graceDays} jours après la dernière vérification réussie. Lorsqu’une offre mensuelle ou annuelle prend fin, ses fonctionnalités s’arrêtent et les applications continuent de fonctionner sans elles.
+Les applications renouvellent votre offre auprès de notre serveur une fois par jour. Si le serveur est inaccessible, les fonctionnalités payantes continuent de fonctionner jusqu’à {offlineDays} jours après le dernier renouvellement ou, sur un Mac qui utilise un fichier hors ligne du portail du compte, jusqu’à l’expiration de ce fichier. Les versions antérieures au Compte TablePro vérifient plutôt une Clé de licence tous les {revalidateDays} jours et gardent les fonctionnalités payantes pendant {graceDays} jours après la dernière vérification réussie. Lorsqu’une offre mensuelle ou annuelle prend fin, ses fonctionnalités s’arrêtent et les applications continuent de fonctionner sans elles.
 
 ## Portail de comptes {#account}
 
-Vous gérez vos Licences dans le [portail de comptes]({account}), auquel vous vous connectez avec un lien ou un code envoyé à votre adresse e-mail, avec une clé d’accès, ou avec Apple, GitHub ou Google. Protégez-les : nous ne sommes pas responsables de l’accès à votre compte via une messagerie, un appareil ou un compte de fournisseur compromis.
+Vous gérez vos Licences dans le [portail de comptes]({account}), auquel vous vous connectez avec un lien ou un code envoyé à votre adresse e-mail, avec une clé d’accès, ou avec Apple, GitHub ou Google. Protégez-les : nous ne sommes pas responsables de l’accès à votre compte via une messagerie, un appareil ou un compte de fournisseur compromis. Le même compte, la même connexion et les mêmes équipes servent à OSMates. Supprimer le compte le supprime pour les deux produits et annule tout abonnement actif des deux.
 
 Vous devez avoir au moins 13 ans pour créer un compte. Si vous avez moins de 18 ans, ou n’avez pas atteint l’âge de la majorité là où vous vivez, l’un de vos parents ou votre tuteur légal doit accepter ces conditions en votre nom, et le confirme lorsque vous demandez Pro pour les élèves, étudiants et enseignants.
 

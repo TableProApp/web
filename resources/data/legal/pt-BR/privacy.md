@@ -4,7 +4,7 @@ description: Dados coletados pelo TablePro, finalidades, destinatários, retenç
 updatedAt: "2026-11-30"
 ---
 
-Esta política cobre TablePro para Mac, Linux, iPhone e iPad; tablepro.app; docs.tablepro.app; e serviços de conta, compras, suporte e newsletter. O [inventário técnico](https://docs.tablepro.app/security/privacy) lista campos, destinos e controles. O código está no [repositório público]({github}).
+Esta política cobre TablePro para Mac, Linux, iPhone e iPad; tablepro.app; docs.tablepro.app; e serviços de conta, compras, suporte e newsletter. O [inventário técnico](https://docs.tablepro.app/security/privacy) lista campos, destinos e controles. O código está no [repositório público]({github}). A conta TablePro também é a conta do OSMates, então esta política cobre o que o OSMates envia a ela e as compras do OSMates. A [política de privacidade do OSMates](https://osmates.com/privacy) cobre o app e o site dele.
 
 ## Resumo {#summary}
 
@@ -14,11 +14,13 @@ Dados de uso vêm ativados no Mac e Linux, com opção de desativar. O app publi
 
 O site mede visitas e carrega Crisp em todas as páginas. Cookies do Google Analytics dependem da sua escolha. Newsletters medem aberturas e cliques. Excluir a conta deixa alguns registros, inclusive no PostHog e Crisp. Leia [retenção](#retention) e [direitos](#rights). O [controlador](#controller) atende solicitações mesmo sem conta.
 
+Uma conta TablePro serve TablePro e OSMates. Os dados de conta dos dois produtos ficam em um banco de dados, eventos do servidor indicam seu produto, e exportação e exclusão cobrem ambos. Veja [uma conta para os dois produtos](#osmates).
+
 <span id="contact"></span>
 
 ## Responsável {#controller}
 
-{publisherName}, desenvolvedor individual no {publisherCountry}, é o controlador dos dados pessoais descritos. Contato: [{email}](mailto:{email}). Não temos encarregado de proteção de dados. Para equipes, controlamos registros de conta, convites e serviço. Processamos conteúdo da Team Library conforme instruções da equipe, que decide o que publicar e quem acessa.
+{publisherName}, desenvolvedor individual no {publisherCountry}, é o controlador dos dados pessoais descritos. Contato: [{email}](mailto:{email}). Não temos encarregado de proteção de dados. Para equipes, controlamos registros de conta, convites e serviço. Processamos conteúdo da Team Library conforme instruções da equipe, que decide o que publicar e quem acessa. {publisherName} também desenvolve o OSMates e é o controlador dos dados do OSMates na conta TablePro.
 
 <span id="lawful-basis"></span>
 
@@ -34,13 +36,21 @@ O uso local gratuito dispensa conta. Serviços de conta precisam do seu e-mail. 
 
 O acesso usa links e códigos por e-mail, passkeys, Apple, GitHub ou Google. Passkeys incluem chave pública, nome, estado de sincronização e datas de uso. Provedores de identidade fornecem ID e e-mail verificado; Apple pode fornecer nome. Seu token é criptografado e revogado ao desvincular Apple ou excluir conta. Mudanças são registradas com IP e user agent. O interesse legítimo é proteger contas e investigar abusos.
 
-O [portal]({account}) permite editar perfil e acesso, gerenciar dispositivos, exportar JSON e excluir a conta. Não é possível excluir enquanto você possui equipe com outros membros. A exclusão encerra assinaturas sem reembolso. [Retenção](#retention) explica o que fica.
+O [portal]({account}) permite editar perfil e acesso, gerenciar dispositivos, exportar JSON e excluir a conta. Não é possível excluir enquanto você possui equipe com outros membros. Exportação e exclusão cobrem TablePro e OSMates: a exportação marca cada licença, dispositivo e assento com seu produto, e antes da exclusão o portal indica cada produto da conta. A exclusão cancela toda assinatura ativa dos dois produtos, sem reembolso. [Retenção](#retention) explica o que fica.
+
+### Uma conta para TablePro e OSMates {#osmates}
+
+A conta TablePro é uma única conta para TablePro e OSMates, no mesmo servidor. Os dados de conta dos dois produtos ficam em um banco de dados. Perfil, métodos de acesso e participação em equipes valem para ambos; licenças, pedidos, dispositivos e assentos pertencem cada um a um produto, e um assento em um produto não é assento no outro. Team Library, Pro para estudantes e professores e a newsletter são só do TablePro.
+
+Entrar no OSMates registra o Mac como descrito em [contas](#account), com um identificador derivado do UUID de hardware dele, nunca o próprio UUID. Depois o Mac recebe as licenças do OSMates como um direito assinado. Um Mac sem internet é ativado com um arquivo de ativação feito para seu identificador, que traz o ID da sua conta e as licenças dele; guardamos um registro de cada arquivo. O AWS KMS assina os direitos e arquivos de ativação do OSMates e por isso recebe o conteúdo deles.
+
+As contas do serviço de contas anterior do OSMates, em account.osmates.com, passam para a conta TablePro segundo estas regras. Uma conta cujo e-mail coincide com o de uma conta TablePro é unida a ela se os dois endereços estiverem verificados. Uma conta sem correspondência passa como conta própria. Se só coincidir um endereço não verificado ou um acesso vinculado, unimos manualmente a conta a essa conta ou a deixamos para trás; uma conta deixada para trás é excluída com o banco de dados anterior. Guardamos o ID de conta anterior ligado à conta para encontrá-la no suporte, inclusive a partir de arquivos de ativação emitidos antes da mudança. Passkeys criadas para osmates.com não passam; crie novas no portal. Mover e unir contas se baseia no nosso interesse legítimo em manter uma só conta por pessoa, com suas licenças e dispositivos; você pode se opor pelos seus [direitos](#rights).
 
 ### Compras {#purchases}
 
-{merchant} (Polar Software, Inc.) é merchant of record e revendedor. Coleta nome, e-mail, endereço de cobrança e dados de pagamento sob seus termos. Cuida de pagamento, impostos, recibos e disputas. Nunca recebemos os dados completos do cartão.
+{merchant} (Polar Software, Inc.) é merchant of record e revendedor. Coleta nome, e-mail, endereço de cobrança e dados de pagamento sob seus termos. Cuida de pagamento, impostos, recibos e disputas. Nunca recebemos os dados completos do cartão. {merchant} vende TablePro e OSMates. Mantém um registro de cliente por conta, e um por equipe, para os dois produtos, e seu portal do cliente mostra os pedidos de ambos.
 
-Enviamos compra, idioma, origem da visita e IP para checkout, impostos e moeda. Recebemos dados do comprador/cobrança, valores, IDs de pedido/assinatura, renovações, cancelamentos e reembolsos. Pedidos mantêm e-mail, país, valores e atribuição. Compra sem login cria conta não verificada para o e-mail se necessário. Motivos e comentários de cancelamento vão a {merchant} e ficam na assinatura. O tratamento cumpre contrato; registros fiscais/contábeis atendem obrigações legais. Sem dados obrigatórios o checkout não termina. Gerencie cobrança no [portal de {merchant}]({portal}); veja [termos](/pt-BR/terms) e [reembolsos](/pt-BR/refund-policy).
+Enviamos compra, idioma, origem da visita e IP para checkout, impostos e moeda. Recebemos dados do comprador/cobrança, valores, IDs de pedido/assinatura, renovações, cancelamentos e reembolsos. Pedidos mantêm e-mail, país, valores e atribuição. Compra sem login cria conta não verificada para o e-mail se necessário. Motivos e comentários de cancelamento vão a {merchant} e ficam na assinatura. O tratamento cumpre contrato; registros fiscais/contábeis atendem obrigações legais. Sem dados obrigatórios o checkout não termina. Gerencie cobrança no [portal de {merchant}]({portal}); veja [termos](/pt-BR/terms) e [reembolsos](/pt-BR/refund-policy). Compras do OSMates exigem uma conta conectada; valem para elas os [termos](https://osmates.com/terms) e a [política de reembolso](https://osmates.com/refund) do OSMates.
 
 ### Pro para estudantes e professores {#education}
 
@@ -68,11 +78,11 @@ A finalidade e a base são fornecer o serviço de sincronização que você esco
 
 ### Análise de uso e serviço {#analytics}
 
-Nosso interesse legítimo é entender uso, corrigir problemas e medir compras. Mac/Linux enviam dados de [Seus apps](#apps). O servidor envia eventos de acesso, compras, dispositivos e equipes ao PostHog com IDs de conta, sem nomes/e-mails. IDs ligam uso e serviço. O interruptor para eventos do app, não solicitações necessárias ou eventos do servidor. Exerça [direitos](#rights) para oposição ou exclusão.
+Nosso interesse legítimo é entender uso, corrigir problemas e medir compras. Mac/Linux enviam dados de [Seus apps](#apps). O servidor envia eventos de acesso, compras, dispositivos e equipes ao PostHog com IDs de conta, sem nomes/e-mails. IDs ligam uso e serviço. Os eventos do servidor cobrem TablePro e OSMates: cada evento sobre um produto o indica, e uma conta que usa ambos é uma só pessoa no PostHog. O interruptor para eventos do app, não solicitações necessárias ou eventos do servidor. Exerça [direitos](#rights) para oposição ou exclusão.
 
 ### Newsletter e e-mail {#newsletter}
 
-Amazon SES envia códigos, convites, avisos e newsletters. E-mails de serviço cumprem o solicitado. Novas inscrições precisam de confirmação e consentimento. Guardamos endereço, idioma, datas de inscrição/confirmação, IPs, user agents, página e versão do consentimento.
+Amazon SES envia códigos, convites, avisos e newsletters. E-mails de acesso, conta e licença cobrem TablePro e OSMates; newsletters são só do TablePro. E-mails de serviço cumprem o solicitado. Novas inscrições precisam de confirmação e consentimento. Guardamos endereço, idioma, datas de inscrição/confirmação, IPs, user agents, página e versão do consentimento.
 
 Cada newsletter mede aberturas e cliques de todos os destinatários por imagem e `links.news.tablepro.app`. Amazon SES recebe hora, link, IP e user agent e passa ao servidor para contagem. Bloquear imagens para aberturas, não cliques. Links de cancelamento e e-mail não são rastreados. Não há opção separada para medição. Cancele na newsletter ou pelo controle de um clique do app de e-mail; não enviamos confirmação depois. Nova inscrição precisa confirmar. Falhas permanentes e denúncias de spam param envios. Solicite exclusão em [contato](#controller).
 
@@ -80,7 +90,7 @@ A lista antiga transferiu todo endereço não cancelado, confirmado ou não, inc
 
 ### Suporte {#support}
 
-Mensagens, anexos e diagnósticos chegam a nós e ao serviço escolhido. Podem conter dados ou segredos que você incluir. Crisp recebe IP, navegador e páginas vistas quando o chat carrega no site/portal. Guarda IP se você iniciar conversa. Fornecemos idioma e, no portal autenticado, e-mail e ID da conta. Carregar chat em cada página atende ao interesse legítimo de suporte. Conversas iniciadas usam consentimento.
+Mensagens, anexos e diagnósticos chegam a nós e ao serviço escolhido. Podem conter dados ou segredos que você incluir. Crisp recebe IP, navegador e páginas vistas quando o chat carrega no site/portal. Guarda IP se você iniciar conversa. Fornecemos idioma e, no portal autenticado, e-mail e ID da conta. No portal, o chat também indica o produto da página, TablePro ou OSMates. Carregar chat em cada página atende ao interesse legítimo de suporte. Conversas iniciadas usam consentimento.
 
 ## Seus apps {#apps}
 
@@ -187,10 +197,10 @@ Mude o consentimento com Cookie settings no rodapé ou aqui:
 | --- | --- |
 | [OVH]({ovhPrivacy}) | Servidor, registros do serviço e dados do TablePro Sync |
 | [Cloudflare]({cloudflarePrivacy}) | DNS/proxy, R2/backups, documentos de instituições de ensino aguardando análise, Turnstile, Cloudflare Web Analytics |
-| [Amazon Web Services]({awsPrivacy}) | E-mail Amazon SES, entrega e interação; links CloudFront, eventos SNS/SQS |
-| [PostHog EU]({posthogPrivacy}) | Análise app/servidor; IDs sem nomes/e-mails; pedidos diretos com IP |
-| [{merchant}]({merchantPrivacy}) | Merchant of record independente; checkout, cobrança e compras |
-| [Crisp]({crispPrivacy}) | Chat, navegador/páginas e identidade da conta autenticada |
+| [Amazon Web Services]({awsPrivacy}) | E-mail Amazon SES, entrega e interação; links CloudFront, eventos SNS/SQS; KMS assina direitos e arquivos de ativação do OSMates |
+| [PostHog EU]({posthogPrivacy}) | Análise app/servidor; IDs sem nomes/e-mails; pedidos diretos com IP; eventos do servidor indicam TablePro ou OSMates |
+| [{merchant}]({merchantPrivacy}) | Merchant of record independente; checkout, cobrança e compras; vende TablePro e OSMates |
+| [Crisp]({crispPrivacy}) | Chat, navegador/páginas e identidade da conta autenticada; produto nos chats do portal |
 | [Google]({googlePrivacy}) | Análise site/docs e fontes; login escolhido |
 | [Mintlify]({mintlifyPrivacy}) | Hospedagem docs e medição consentida |
 | [GitHub]({githubPrivacy}) | Downloads, atualizações, plugins, estrelas, issues públicas e login opcional |
@@ -201,7 +211,7 @@ Membros recebem conteúdo e dados conforme a função. Integrações recebem o q
 
 ## Locais de tratamento {#transfers}
 
-OVH e Amazon SES ficam em Singapura (`ap-southeast-1` para SES). PostHog na UE; Crisp tem sede na França. {publisherName} opera do Vietnã. Provedores dos EUA, incluindo {merchant}, Google, GitHub, Cloudflare, Amazon Web Services e Mintlify, processam nos EUA. Armazenamento/backups podem envolver outros países. Garantias EEE/Reino Unido usam cláusulas contratuais padrão ou mecanismos aprovados dos provedores; Google também usa EU-US Data Privacy Framework. Peça informações em [contato](#controller).
+OVH e Amazon SES ficam em Singapura (`ap-southeast-1` para SES). As chaves do AWS KMS que assinam os direitos do OSMates também. PostHog na UE; Crisp tem sede na França. {publisherName} opera do Vietnã. Provedores dos EUA, incluindo {merchant}, Google, GitHub, Cloudflare, Amazon Web Services e Mintlify, processam nos EUA. Armazenamento/backups podem envolver outros países. Garantias EEE/Reino Unido usam cláusulas contratuais padrão ou mecanismos aprovados dos provedores; Google também usa EU-US Data Privacy Framework. Peça informações em [contato](#controller).
 
 ## Retenção {#retention}
 
@@ -212,7 +222,7 @@ Não fixamos limite onde indicado. Excluir conta não exclui PostHog ou Crisp. E
 | Análise PostHog | Sem limite definido. Desligar deixa eventos anteriores. Solicite exclusão. |
 | Jobs e logs servidor | Jobs mantêm relatórios durante envio/tentativas. Logs servem à segurança/diagnóstico. Sem limite geral; nenhuma promessa de zero cópias. |
 | Dispositivos | Inclusive removidos, até excluir conta |
-| Conta e auditoria | Conta, acessos, dispositivos, licenças e vínculos removidos. Auditoria fica sem limite; campos e-mail e IP/user agent do autor removidos, mas endereços em texto livre podem ficar. |
+| Conta e auditoria | Conta, acessos, dispositivos, registros de arquivos de ativação, licenças e vínculos removidos. Vale para os dois produtos e para o ID anterior de uma conta OSMates transferida. Auditoria fica sem limite; campos e-mail e IP/user agent do autor removidos, mas endereços em texto livre podem ficar. |
 | Pedidos e avisos provedores | Pedidos fiscais/contábeis sem limite. Vínculos conta/e-mail removidos. Eventos {merchant}, Amazon SES e Apple ficam; dados pessoais de compra e destinatário/interação de e-mail são limpos para a conta excluída. |
 | TablePro Sync | Registros sincronizados e histórico de consultas ficam até você excluí-los, redefinir suas chaves ou excluir a conta, inclusive após o fim do plano. Item excluído deixa um marcador sem o conteúdo, para que seus outros dispositivos também o excluam. Uma redefinição de chaves que começa sem dados exclui seus registros sincronizados e histórico. Excluir a conta os exclui imediatamente, com suas chaves e dispositivos; suas alterações na biblioteca de uma equipe ficam com a equipe sem seu nome. Backups mantêm cópias anteriores. |
 | Team Library | Item excluído mantém última versão para sync. Exclusão normal de equipe remove biblioteca após 30 dias, restaurável antes. Excluir conta do único proprietário remove ambos imediatamente. Fim da licença não exclui. |
@@ -223,7 +233,7 @@ Não fixamos limite onde indicado. Excluir conta não exclui PostHog ou Crisp. E
 | Cloudflare Web Analytics | Totais dos últimos seis meses disponíveis |
 | Suporte | Crisp e caixa postal até excluir, também a pedido. Sem limite. |
 | Pro para estudantes e professores | Um documento da instituição é excluído quando decidimos sobre ele, ou 14 dias após o envio se ninguém o analisou, e nunca entra em backups. O registro da decisão (nome, instituição, função, faixa etária, hash da matrícula, impressão digital do documento, país da solicitação, consentimento e decisão) fica até 12 meses após o fim da Licença concedida, ou 12 meses após uma recusa, e é excluído com a conta. A faixa etária fica até a exclusão da conta. |
-| Backups e arquivo migração | Sem limite. Excluir conta não remove cópias. Base antiga completa contém nomes/e-mails, licenças, pedidos, equipes, nomes de dispositivos, inscritos, beta, e-mails, relatórios de uso e logs de licença com IP. |
+| Backups e arquivo migração | Sem limite. Excluir conta não remove cópias. Base antiga completa contém nomes/e-mails, licenças, pedidos, equipes, nomes de dispositivos, inscritos, beta, e-mails, relatórios de uso e logs de licença com IP. O banco de contas anterior do OSMates é excluído 14 dias após a mudança das contas; uma cópia final fica com os backups. |
 
 ## Escolhas e direitos {#rights}
 

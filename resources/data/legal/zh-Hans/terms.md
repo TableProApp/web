@@ -1,10 +1,10 @@
 ---
 title: 服务条款
 description: TablePro 网站、账户门户、许可证服务器和 Team Library 的条款，以及购买 Pro 或 Team 许可证的条款。
-updatedAt: "2026-11-25"
+updatedAt: "2026-11-30"
 ---
 
-本条款适用于位于 tablepro.app 的网站、账户门户、我们的许可证服务器、Team Library，以及下述付费许可证和许可证密钥。使用这些服务，或购买、激活许可证，即表示您同意本条款。Mac 版 TablePro、Linux 版 TablePro 以及 iPhone 和 iPad 版 TablePro 仅依据 AGPLv3 授权：下载、安装或运行它们无需接受本条款。
+本条款适用于位于 tablepro.app 的网站、账户门户、我们的许可证服务器、Team Library，以及下述付费许可证和许可证密钥。使用这些服务，或购买、激活许可证，即表示您同意本条款。Mac 版 TablePro、Linux 版 TablePro 以及 iPhone 和 iPad 版 TablePro 仅依据 AGPLv3 授权：下载、安装或运行它们无需接受本条款。您在账户门户中的账户，即 TablePro 账户，也是您的 OSMates 账户。对于 OSMates，本条款仅涵盖该账户；OSMates 的应用、方案和购买适用 [OSMates 条款](https://osmates.com/terms)。
 
 ## 定义 {#definitions}
 
@@ -13,6 +13,7 @@ updatedAt: "2026-11-25"
 - “**网站**”指 tablepro.app、docs.tablepro.app 及我们运营的其他域名。
 - “**服务**”指网站、账户门户，以及 Mac 应用和 Linux 应用用于许可证验证和 Team Library 的服务器。
 - “**许可证**”指付费 Pro 或 Team 方案，“**许可证密钥**”指支持 TablePro 账户之前的 Mac 应用版本用于激活许可证的凭据。
+- “**TablePro 账户**”指您在账户门户中的账户，它也是您的 OSMates 账户；OSMates 是我们在 osmates.com 发布的另一款应用。
 - “**您**”指使用服务或持有许可证的个人或组织。
 
 ## 开源许可证 {#open-source}
@@ -29,20 +30,20 @@ TablePro™、TablePro 徽标和 TablePro 应用图标是 {publisherName} 的商
 
 ## 购买许可证 {#purchases}
 
-许可证由我们的 merchant of record 和经销商 {merchant}（Polar Software, Inc.）销售。您根据 {merchant} 的购买者条款向 {merchant} 购买许可证，TablePro 则根据本条款授予您使用权。{merchant} 负责收款、计算并缴纳销售税或增值税，以及发送收据和发票。价格以美元计，并列于[定价页面](/zh-Hans/pricing)。
+许可证由我们的 merchant of record 和经销商 {merchant}（Polar Software, Inc.）销售。您根据 {merchant} 的购买者条款向 {merchant} 购买许可证，TablePro 则根据本条款授予您使用权。{merchant} 负责收款、计算并缴纳销售税或增值税，以及发送收据和发票。价格以美元计，并列于[定价页面](/zh-Hans/pricing)。{merchant} 也按 OSMates 条款销售 OSMates 的方案，其客户门户显示您两款产品的订单。
 
 月付和年付方案会自动续订，直到您取消。您可在账户门户或 {merchant} 客户门户中取消；已取消的方案不会再次扣款，且可继续使用至已付费期间结束。一次性购买只扣款一次，不会续订。
 
-退款详情请参阅[退款政策](/zh-Hans/refund-policy)。
+退款详情请参阅[退款政策](/zh-Hans/refund-policy)。该政策适用于 TablePro 许可证；OSMates 的方案适用 [OSMates 退款政策](https://osmates.com/refund)。
 
 ## 使用许可证 {#license}
 
 许可证授予您非独占、不可转让的权利，允许在方案规定的台数和期限内，在登录您的 TablePro 账户的电脑上，或在支持 TablePro 账户之前的 Mac 应用版本中用其许可证密钥激活的 Mac 上，使用应用的付费功能。在 Linux 版 TablePro 中登录您账户的电脑同样计入该台数：
 
 - **Pro** 许可证供一人使用，最多可用于 {deviceLimit} 台 Mac 或 Linux 电脑。
-- **Team** 许可证按席位定价，最少 {teamMinSeats} 个席位。每个席位供一人使用，最多可用于 {deviceLimit} 台 Mac 或 Linux 电脑。团队所有者和管理员邀请团队成员，成员通过邮件中的邀请链接加入。
+- **Team** 许可证按席位定价，最少 {teamMinSeats} 个席位。每个席位供一人使用，最多可用于 {deviceLimit} 台 Mac 或 Linux 电脑。团队所有者和管理员邀请团队成员，成员通过邮件中的邀请链接加入。团队也可以持有 OSMates 方案，其席位单独计算。
 
-{deviceLimit} 台电脑的上限按账户计算，涵盖该账户使用的所有许可证。未经我们书面许可，您不得在方案所涵盖的人员和电脑范围之外共享您的账户或许可证密钥，也不得再许可、出售、出租或以其他方式转让许可证或许可证密钥。
+{deviceLimit} 台电脑的上限按账户计算，涵盖该账户使用的所有许可证。登录 OSMates 的 Mac 计入 OSMates 自己的上限，不计入此上限。未经我们书面许可，您不得在方案所涵盖的人员和电脑范围之外共享您的账户或许可证密钥，也不得再许可、出售、出租或以其他方式转让许可证或许可证密钥。
 
 月付或年付许可证在您已付费的期间内有效，一次性许可证没有结束日期。在许可证有效期间，它涵盖我们发布的应用的每个版本，以及我们为其方案添加的每项功能，不另收费。对一次性许可证而言，这包括此后的所有版本和功能（含新的大版本），并适用于我们日后发布 TablePro 的任何桌面平台。无论何时购买，这一点适用于所有一次性许可证。
 
@@ -50,7 +51,7 @@ TablePro™、TablePro 徽标和 TablePro 应用图标是 {publisherName} 的商
 
 ## 账户门户 {#account}
 
-您可在[账户门户]({account})中管理许可证，通过发送至您邮箱地址的链接或代码、通行密钥，或 Apple、GitHub、Google 登录。请确保这些方式安全：对于他人通过遭入侵的邮箱账户、设备或提供方账户访问您的账户，我们不承担责任。
+您可在[账户门户]({account})中管理许可证，通过发送至您邮箱地址的链接或代码、通行密钥，或 Apple、GitHub、Google 登录。请确保这些方式安全：对于他人通过遭入侵的邮箱账户、设备或提供方账户访问您的账户，我们不承担责任。同一账户、登录方式和团队也用于 OSMates。删除账户会在两款产品中删除它，并取消两款产品的所有有效订阅。
 
 您必须年满 13 周岁才能创建账户。如果您未满 18 周岁，或未达到您居住地的成年年龄，您的父母或监护人必须代表您同意本条款，并在您申请面向学生和教师的 Pro 时确认已同意。
 

@@ -4,7 +4,7 @@ description: TablePro 收集的資料、用途、接收方、儲存時間，以�
 updatedAt: "2026-11-30"
 ---
 
-本政策涵蓋 Mac、Linux、iPhone 和 iPad 上的 TablePro；tablepro.app；docs.tablepro.app；以及帳戶、購買、支援和郵件訂閱服務。[技術清單](https://docs.tablepro.app/security/privacy)列出欄位、端點和控制選項。App原始碼位於[公開倉庫]({github})。
+本政策涵蓋 Mac、Linux、iPhone 和 iPad 上的 TablePro；tablepro.app；docs.tablepro.app；以及帳戶、購買、支援和郵件訂閱服務。[技術清單](https://docs.tablepro.app/security/privacy)列出欄位、端點和控制選項。App原始碼位於[公開倉庫]({github})。TablePro 帳戶也是 OSMates 的帳戶，因此本政策也涵蓋 OSMates 傳送到帳戶的內容和 OSMates 的購買。OSMates 的 App 和網站適用 [OSMates 隱私政策](https://osmates.com/privacy)。
 
 ## 概要 {#summary}
 
@@ -14,11 +14,13 @@ Mac 和 Linux 預設開啟使用資料，可關閉。已發布的 iPhone 和 iPa
 
 網站統計訪問並在每頁載入 Crisp。Google Analytics Cookie 需要您的選擇。郵件訂閱測量開啟和點選。刪除帳戶仍會留下部分記錄，包括 PostHog 和 Crisp 中的資料。請閱讀[儲存期限](#retention)和[權利](#rights)。[控制者](#controller)也接受無帳戶的隱私請求。
 
+一個 TablePro 帳戶同時用於 TablePro 和 OSMates。兩款產品的帳戶資料位於同一個資料庫，伺服器事件註明所屬產品，匯出和刪除涵蓋兩款產品。參閱[兩款產品共用一個帳戶](#osmates)。
+
 <span id="contact"></span>
 
 ## 負責方 {#controller}
 
-{publisherName} 是位於{publisherCountry}的獨立開發者，也是本政策所述個人資料的控制者。聯絡 [{email}](mailto:{email})。我們沒有資料保護官。對於團隊，我們作為控制者管理帳戶、邀請和服務記錄。Team Library 釋出內容按團隊指示處理；團隊決定釋出什麼及誰能訪問。
+{publisherName} 是位於{publisherCountry}的獨立開發者，也是本政策所述個人資料的控制者。聯絡 [{email}](mailto:{email})。我們沒有資料保護官。對於團隊，我們作為控制者管理帳戶、邀請和服務記錄。Team Library 釋出內容按團隊指示處理；團隊決定釋出什麼及誰能訪問。{publisherName} 也開發 OSMates，是 TablePro 帳戶中 OSMates 資料的控制者。
 
 <span id="lawful-basis"></span>
 
@@ -34,13 +36,21 @@ Mac 和 Linux 預設開啟使用資料，可關閉。已發布的 iPhone 和 iPa
 
 登入使用郵件連結和驗證碼、通行金鑰或 Apple、GitHub、Google。通行金鑰記錄包括公鑰、名稱、同步狀態和使用日期。身份提供方給出 ID 和已驗證郵箱；Apple 還可能提供姓名。Apple 令牌加密儲存，在解綁或刪除帳戶時撤銷。帳戶變更記錄附帶 IP 和使用者代理。合法利益是保護帳戶及調查濫用。
 
-[帳戶門戶]({account})提供資料及登入方式修改、裝置管理、JSON 匯出和帳戶刪除。擁有含其他成員的團隊時不能刪除帳戶。刪除會終止訂閱，不退款。[儲存期限](#retention)說明保留內容。
+[帳戶門戶]({account})提供資料及登入方式修改、裝置管理、JSON 匯出和帳戶刪除。擁有含其他成員的團隊時不能刪除帳戶。匯出和刪除涵蓋 TablePro 和 OSMates：匯出為每個授權、裝置和席位標註所屬產品，刪除前門戶會列出帳戶擁有的每款產品。刪除會取消兩款產品的所有有效訂閱，不退款。[儲存期限](#retention)說明保留內容。
+
+### TablePro 和 OSMates 共用一個帳戶 {#osmates}
+
+TablePro 帳戶是 TablePro 和 OSMates 共用的一個帳戶，執行在同一台伺服器上。兩款產品的帳戶資料位於同一個資料庫。個人資料、登入方式和團隊成員關係由兩者共用；授權、訂單、裝置和席位各屬於一款產品，一款產品的席位不是另一款產品的席位。Team Library、面向學生與教師的 Pro 以及郵件訂閱僅屬於 TablePro。
+
+在 OSMates 中登入會按[帳戶和裝置](#account)所述註冊該 Mac，使用由其硬體 UUID 衍生的識別碼，從不傳送 UUID 本身。之後 Mac 以簽章的使用權憑證接收其 OSMates 授權。無網路的 Mac 使用為其識別碼產生的啟用檔案啟用，檔案包含您的帳戶 ID 和該 Mac 的授權；我們保存每個檔案的記錄。AWS KMS 為 OSMates 的使用權憑證和啟用檔案簽章，因此會收到其內容。
+
+OSMates 以前位於 account.osmates.com 的帳戶服務中的帳戶按以下規則遷入 TablePro 帳戶。郵箱與某個 TablePro 帳戶的郵箱相同且雙方均已驗證的帳戶會合併到該帳戶。沒有匹配的帳戶作為獨立帳戶遷入。若只有未驗證的地址或已連結的登入方式相同，我們會手動將其合併到該帳戶，或不遷移它；未遷移的帳戶隨舊資料庫一起刪除。我們將以前的帳戶 ID 與帳戶關聯保存，以便支援時查找，包括透過遷移前簽發的啟用檔案查找。為 osmates.com 建立的通行金鑰不會遷移；請在門戶中新建。遷移和合併帳戶基於我們讓每人保留一個帳戶及其授權和裝置的合法利益；您可透過[權利](#rights)提出反對。
 
 ### 購買 {#purchases}
 
-{merchant}（Polar Software, Inc.）是 merchant of record 和轉售商，按自己的條款收集姓名、郵箱、賬單地址及付款資訊，處理付款、稅務、收據和爭議。我們從不接收完整銀行卡資訊。
+{merchant}（Polar Software, Inc.）是 merchant of record 和轉售商，按自己的條款收集姓名、郵箱、賬單地址及付款資訊，處理付款、稅務、收據和爭議。我們從不接收完整銀行卡資訊。{merchant} 銷售 TablePro 和 OSMates。它為兩款產品按每個帳戶和每個團隊各保存一筆客戶記錄，其客戶門戶顯示兩款產品的訂單。
 
-我們為結賬、稅務和幣種傳送購買內容、語言、訪問來源及 IP。我們接收買方及賬單詳情、金額、訂單/訂閱 ID、續訂、取消和退款。訂單保留郵箱、賬單國家、金額及來源歸因。未登入購買會在必要時為該郵箱建立未驗證帳戶。取消原因和評論傳送至 {merchant} 並隨訂閱儲存。處理履行購買合同；稅務及會計記錄履行法定義務。缺少必要資訊無法結賬。在 [{merchant} 門戶]({portal})管理賬單；參閱[條款](/zh-Hant/terms)和[退款](/zh-Hant/refund-policy)。
+我們為結賬、稅務和幣種傳送購買內容、語言、訪問來源及 IP。我們接收買方及賬單詳情、金額、訂單/訂閱 ID、續訂、取消和退款。訂單保留郵箱、賬單國家、金額及來源歸因。未登入購買會在必要時為該郵箱建立未驗證帳戶。取消原因和評論傳送至 {merchant} 並隨訂閱儲存。處理履行購買合同；稅務及會計記錄履行法定義務。缺少必要資訊無法結賬。在 [{merchant} 門戶]({portal})管理賬單；參閱[條款](/zh-Hant/terms)和[退款](/zh-Hant/refund-policy)。購買 OSMates 需要已登入的帳戶；適用 OSMates 的[條款](https://osmates.com/terms)和[退款政策](https://osmates.com/refund)。
 
 ### 面向學生與教師的 Pro {#education}
 
@@ -68,11 +78,11 @@ TablePro Sync 在您於 Mac App 中選擇開啟前保持關閉，需要 Pro、Te
 
 ### 使用和服務分析 {#analytics}
 
-我們的合法利益是瞭解使用、修復問題及統計購買。Mac 和 Linux 傳送[App](#apps)中所述資料。伺服器也向 PostHog 傳送登入、購買、裝置和團隊事件，含帳戶 ID，不含姓名/郵箱。這些 ID 將App使用與服務活動關聯。開關停止App事件，不停止必要帳戶請求或伺服器事件。透過[權利](#rights)提出反對或刪除要求。
+我們的合法利益是瞭解使用、修復問題及統計購買。Mac 和 Linux 傳送[App](#apps)中所述資料。伺服器也向 PostHog 傳送登入、購買、裝置和團隊事件，含帳戶 ID，不含姓名/郵箱。這些 ID 將App使用與服務活動關聯。伺服器事件涵蓋 TablePro 和 OSMates：關於某款產品的事件會註明該產品，同時使用兩款產品的帳戶在 PostHog 中是同一個人。開關停止App事件，不停止必要帳戶請求或伺服器事件。透過[權利](#rights)提出反對或刪除要求。
 
 ### 訂閱郵件和電子郵件 {#newsletter}
 
-Amazon SES 傳送驗證碼、邀請、帳戶通知和訂閱郵件。服務郵件履行您請求的服務。新郵件訂閱需確認並基於同意。我們儲存地址、語言、註冊/確認時間、IP、使用者代理、註冊頁面及同意文字版本。
+Amazon SES 傳送驗證碼、邀請、帳戶通知和訂閱郵件。登入、帳戶和授權郵件涵蓋 TablePro 和 OSMates；訂閱郵件僅屬於 TablePro。服務郵件履行您請求的服務。新郵件訂閱需確認並基於同意。我們儲存地址、語言、註冊/確認時間、IP、使用者代理、註冊頁面及同意文字版本。
 
 每封訂閱郵件透過圖片和 `links.news.tablepro.app` 測量每位收件人的開啟及點選。Amazon SES 接收時間、連結、IP 和使用者代理，再傳給伺服器統計。遮蔽圖片停止開啟測量，不停止點選測量。退訂及郵件連結不被跟蹤。沒有單獨的測量開關。透過郵件或郵件App的一鍵退訂停止接收；之後不發確認郵件。重新訂閱需確認。永久退信及垃圾郵件投訴會停止傳送。透過[聯絡](#controller)要求刪除地址。
 
@@ -80,7 +90,7 @@ Amazon SES 傳送驗證碼、邀請、帳戶通知和訂閱郵件。服務郵件
 
 ### 支援 {#support}
 
-您傳送的訊息、附件及診斷會到達我們和所用支援服務，其中可能包含您附上的資料庫內容或秘密。網站/門戶載入聊天時，Crisp 接收 IP、瀏覽器及瀏覽頁面。開始對話後保留 IP。我們提供頁面語言；門戶已登入時還提供帳戶郵箱和 ID。每頁載入聊天基於提供支援的合法利益。您發起的對話基於同意。
+您傳送的訊息、附件及診斷會到達我們和所用支援服務，其中可能包含您附上的資料庫內容或秘密。網站/門戶載入聊天時，Crisp 接收 IP、瀏覽器及瀏覽頁面。開始對話後保留 IP。我們提供頁面語言；門戶已登入時還提供帳戶郵箱和 ID。在門戶中，聊天還會帶上頁面所屬產品：TablePro 或 OSMates。每頁載入聊天基於提供支援的合法利益。您發起的對話基於同意。
 
 ## 您的App {#apps}
 
@@ -187,10 +197,10 @@ Cloudflare Web Analytics 不在瀏覽器儲存內容。公開頁面不設第一�
 | --- | --- |
 | [OVH]({ovhPrivacy}) | 伺服器、服務記錄和 TablePro Sync 資料託管 |
 | [Cloudflare]({cloudflarePrivacy}) | DNS/代理、R2/備份、待審核的學校文件、Turnstile、Cloudflare Web Analytics |
-| [Amazon Web Services]({awsPrivacy}) | Amazon SES 郵件、投遞及互動；CloudFront 連結、SNS/SQS 事件 |
-| [PostHog EU]({posthogPrivacy}) | App/伺服器分析；帳戶 ID，無姓名/郵箱；直接請求含 IP |
-| [{merchant}]({merchantPrivacy}) | 獨立 merchant of record；結賬、賬單及購買 |
-| [Crisp]({crispPrivacy}) | 聊天、瀏覽器/頁面及已登入帳戶身份 |
+| [Amazon Web Services]({awsPrivacy}) | Amazon SES 郵件、投遞及互動；CloudFront 連結、SNS/SQS 事件；KMS 為 OSMates 使用權憑證和啟用檔案簽章 |
+| [PostHog EU]({posthogPrivacy}) | App/伺服器分析；帳戶 ID，無姓名/郵箱；直接請求含 IP；伺服器事件註明 TablePro 或 OSMates |
+| [{merchant}]({merchantPrivacy}) | 獨立 merchant of record；結賬、賬單及購買；銷售 TablePro 和 OSMates |
+| [Crisp]({crispPrivacy}) | 聊天、瀏覽器/頁面及已登入帳戶身份；門戶聊天所屬產品 |
 | [Google]({googlePrivacy}) | 網站/文件分析及字型；所選帳戶登入 |
 | [Mintlify]({mintlifyPrivacy}) | 文件託管和獲同意的測量 |
 | [GitHub]({githubPrivacy}) | 下載、更新、外掛、星標、公開 issue 和可選登入 |
@@ -201,7 +211,7 @@ Cloudflare Web Analytics 不在瀏覽器儲存內容。公開頁面不設第一�
 
 ## 處理地點 {#transfers}
 
-OVH 伺服器和 Amazon SES 在新加坡（SES 為 `ap-southeast-1`）。PostHog 在歐盟。Crisp 總部在法國。{publisherName} 從越南運營。美國提供方，包括 {merchant}、Google、GitHub、Cloudflare、Amazon Web Services 和 Mintlify，在美國處理資料。儲存和備份可能涉及其他國家。所需 EEA/英國保障依賴各提供方的標準合同條款或其他批准機制；Google 也使用 EU-US Data Privacy Framework。透過[聯絡](#controller)查詢保障詳情。
+OVH 伺服器和 Amazon SES 在新加坡（SES 為 `ap-southeast-1`）。為 OSMates 使用權憑證簽章的 AWS KMS 金鑰也在新加坡。PostHog 在歐盟。Crisp 總部在法國。{publisherName} 從越南運營。美國提供方，包括 {merchant}、Google、GitHub、Cloudflare、Amazon Web Services 和 Mintlify，在美國處理資料。儲存和備份可能涉及其他國家。所需 EEA/英國保障依賴各提供方的標準合同條款或其他批准機制；Google 也使用 EU-US Data Privacy Framework。透過[聯絡](#controller)查詢保障詳情。
 
 ## 儲存期限 {#retention}
 
@@ -212,7 +222,7 @@ OVH 伺服器和 Amazon SES 在新加坡（SES 為 `ap-southeast-1`）。PostHog
 | PostHog 分析 | 未設期限。關閉仍保留舊事件。可請求刪除。 |
 | 處理任務和伺服器日誌 | 任務在傳送/重試期間可能儲存報告。日誌用於安全及排錯。未設總體期限，不承諾無伺服器副本。 |
 | 裝置 | 包括已移除裝置，保留至刪除帳戶 |
-| 帳戶和審計 | 刪除帳戶、登入方式、裝置、授權及成員關係。審計無期限保留；移除郵箱欄位及操作者 IP/使用者代理，但自由文字內地址可能仍在。 |
+| 帳戶和審計 | 刪除帳戶、登入方式、裝置、啟用檔案記錄、授權及成員關係。涵蓋兩款產品及遷入的 OSMates 帳戶的舊 ID。審計無期限保留；移除郵箱欄位及操作者 IP/使用者代理，但自由文字內地址可能仍在。 |
 | 訂單和提供方通知 | 稅務/會計訂單未設期限。刪除移除帳戶/郵箱關聯。{merchant}、Amazon SES 和 Apple 事件保留；清理被刪帳戶的購買個人資訊、郵件收件人/互動詳情。 |
 | TablePro Sync | 已同步記錄和查詢歷史保留至您刪除它們、重置金鑰或刪除帳戶為止，套餐結束後也是如此。已刪除的項目留下不含內容的標記，以便您的其他裝置也將其刪除。從空資料開始的金鑰重置會刪除您的已同步記錄和歷史。刪除帳戶會立即刪除它們以及您的金鑰和裝置；您對團隊庫的變更保留在團隊中，不帶您的姓名。備份保留較早的副本。 |
 | Team Library | 已刪專案保留最後版本用於同步。普通刪除團隊後 30 天刪庫，期間可恢復。刪除唯一所有者帳戶立即刪團隊和庫。授權結束不刪庫。 |
@@ -223,7 +233,7 @@ OVH 伺服器和 Amazon SES 在新加坡（SES 為 `ap-southeast-1`）。PostHog
 | Cloudflare Web Analytics | 我們可檢視最近六個月瀏覽總數 |
 | 支援 | Crisp 對話和郵箱訊息保留至刪除，包括按請求刪除。未設期限。 |
 | 面向學生與教師的 Pro | 學校文件在作出決定時刪除，如無人審核則在提交 14 天後刪除，從不進入備份。決定記錄（姓名、學校、角色、年齡層、學號雜湊、文件指紋、請求國家、同意及決定）保留至所核發授權結束後 12 個月，或拒絕後 12 個月，並隨帳戶刪除。年齡層保留至刪除帳戶。 |
-| 備份和遷移檔案 | 未設期限。刪帳戶不刪副本。舊完整資料庫含姓名/郵箱、授權、訂單、團隊、裝置名、訂閱者、beta 註冊、郵件、使用報告及帶 IP 的授權日誌。 |
+| 備份和遷移檔案 | 未設期限。刪帳戶不刪副本。舊完整資料庫含姓名/郵箱、授權、訂單、團隊、裝置名、訂閱者、beta 註冊、郵件、使用報告及帶 IP 的授權日誌。OSMates 以前的帳戶資料庫在帳戶遷移 14 天後刪除；最終副本保留在備份中。 |
 
 ## 選擇和權利 {#rights}
 

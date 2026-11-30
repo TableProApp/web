@@ -1,10 +1,10 @@
 ---
 title: Ketentuan layanan
 description: Ketentuan untuk situs web, portal akun, server lisensi, dan Team Library TablePro, serta pembelian lisensi Pro atau Team.
-updatedAt: "2026-11-25"
+updatedAt: "2026-11-30"
 ---
 
-Ketentuan ini mengatur situs web tablepro.app, portal akun, server lisensi kami, Team Library, serta Lisensi dan Kunci Lisensi berbayar yang dijelaskan di bawah. Dengan memakainya, atau dengan membeli atau mengaktifkan Lisensi, Anda menyetujui ketentuan ini. TablePro untuk Mac, TablePro untuk Linux, serta TablePro untuk iPhone dan iPad dilisensikan hanya di bawah AGPLv3: Anda tidak perlu menyetujui ketentuan ini untuk mengunduh, menginstal, atau menjalankannya.
+Ketentuan ini mengatur situs web tablepro.app, portal akun, server lisensi kami, Team Library, serta Lisensi dan Kunci Lisensi berbayar yang dijelaskan di bawah. Dengan memakainya, atau dengan membeli atau mengaktifkan Lisensi, Anda menyetujui ketentuan ini. TablePro untuk Mac, TablePro untuk Linux, serta TablePro untuk iPhone dan iPad dilisensikan hanya di bawah AGPLv3: Anda tidak perlu menyetujui ketentuan ini untuk mengunduh, menginstal, atau menjalankannya. Akun Anda di portal akun, yaitu Akun TablePro, juga akun Anda untuk OSMates. Untuk OSMates, ketentuan ini mencakup akun tersebut; [ketentuan OSMates](https://osmates.com/terms) mengatur aplikasi, paket, dan pembeliannya.
 
 ## Definisi {#definitions}
 
@@ -12,7 +12,8 @@ Ketentuan ini mengatur situs web tablepro.app, portal akun, server lisensi kami,
 - **"Aplikasi"** berarti TablePro untuk Mac, TablePro untuk Linux, serta TablePro untuk iPhone dan iPad, termasuk pembaruan dan plugin.
 - **"Situs Web"** berarti tablepro.app, docs.tablepro.app, dan domain lain yang kami operasikan.
 - **"Layanan"** berarti Situs Web, portal akun, dan server yang dihubungi aplikasi Mac dan aplikasi Linux untuk pemeriksaan lisensi dan Team Library.
-- **"Lisensi"** berarti paket Pro atau Team berbayar, dan **"Kunci Lisensi"** adalah kredensial yang dipakai versi aplikasi Mac sebelum akun TablePro untuk mengaktifkan Lisensi.
+- **"Lisensi"** berarti paket Pro atau Team berbayar, dan **"Kunci Lisensi"** adalah kredensial yang dipakai versi aplikasi Mac sebelum Akun TablePro untuk mengaktifkan Lisensi.
+- **"Akun TablePro"** berarti akun Anda di portal akun. Akun ini juga akun Anda untuk OSMates, aplikasi di osmates.com yang juga kami terbitkan.
 - **"Anda"** berarti orang atau organisasi yang memakai Layanan atau memegang Lisensi.
 
 ## Lisensi sumber terbuka {#open-source}
@@ -29,28 +30,28 @@ TablePro™, logo TablePro, dan ikon aplikasi TablePro adalah merek dagang milik
 
 ## Pembelian lisensi {#purchases}
 
-Lisensi dijual oleh {merchant} (Polar Software, Inc.), merchant of record dan reseller kami. Anda membeli Lisensi dari {merchant} sesuai ketentuan pembeli {merchant}, dan TablePro memberikan hak penggunaan sesuai ketentuan ini. {merchant} menerima pembayaran, menghitung dan membayar pajak penjualan atau PPN, serta mengirim tanda terima dan faktur. Harga dalam dolar AS dan tercantum di [halaman harga](/id/pricing).
+Lisensi dijual oleh {merchant} (Polar Software, Inc.), merchant of record dan reseller kami. Anda membeli Lisensi dari {merchant} sesuai ketentuan pembeli {merchant}, dan TablePro memberikan hak penggunaan sesuai ketentuan ini. {merchant} menerima pembayaran, menghitung dan membayar pajak penjualan atau PPN, serta mengirim tanda terima dan faktur. Harga dalam dolar AS dan tercantum di [halaman harga](/id/pricing). {merchant} juga menjual paket OSMates, sesuai ketentuan OSMates, dan portal pelanggannya menampilkan pesanan Anda untuk kedua produk.
 
 Paket bulanan dan tahunan diperpanjang otomatis hingga Anda membatalkannya. Pembatalan dapat dilakukan dalam portal akun atau portal pelanggan {merchant}; paket yang dibatalkan tidak ditagih lagi dan tetap berfungsi hingga akhir periode yang dibayar. Pembelian sekali bayar ditagih satu kali dan tidak diperpanjang.
 
-Pengembalian dana dijelaskan dalam [kebijakan pengembalian dana](/id/refund-policy).
+Pengembalian dana dijelaskan dalam [kebijakan pengembalian dana](/id/refund-policy). Kebijakan itu mencakup Lisensi TablePro; paket OSMates mengikuti [kebijakan pengembalian dana OSMates](https://osmates.com/refund).
 
 ## Penggunaan lisensi {#license}
 
-Lisensi memberikan hak non-eksklusif dan tidak dapat dipindahtangankan untuk menggunakan fitur berbayar Aplikasi pada komputer yang masuk ke akun TablePro Anda atau, pada versi aplikasi Mac sebelum akun TablePro, yang diaktifkan dengan Kunci Lisensinya, hingga jumlah dan selama periode paket Anda. Komputer yang masuk ke akun Anda di TablePro untuk Linux juga dihitung dalam jumlah tersebut:
+Lisensi memberikan hak non-eksklusif dan tidak dapat dipindahtangankan untuk menggunakan fitur berbayar Aplikasi pada komputer yang masuk ke Akun TablePro Anda atau, pada versi aplikasi Mac sebelum Akun TablePro, yang diaktifkan dengan Kunci Lisensinya, hingga jumlah dan selama periode paket Anda. Komputer yang masuk ke akun Anda di TablePro untuk Linux juga dihitung dalam jumlah tersebut:
 
 - Lisensi **Pro** untuk satu orang, di maksimal {deviceLimit} komputer, Mac atau Linux.
-- Lisensi **Team** dihargai per seat, dengan setidaknya {teamMinSeats} seat. Setiap seat untuk satu orang, di maksimal {deviceLimit} komputer, Mac atau Linux. Pemilik dan admin tim mengundang anggota tim, yang bergabung melalui tautan undangan yang dikirim lewat email.
+- Lisensi **Team** dihargai per seat, dengan setidaknya {teamMinSeats} seat. Setiap seat untuk satu orang, di maksimal {deviceLimit} komputer, Mac atau Linux. Pemilik dan admin tim mengundang anggota tim, yang bergabung melalui tautan undangan yang dikirim lewat email. Tim juga dapat memiliki paket OSMates, yang seat-nya terpisah.
 
-Batas {deviceLimit} komputer berlaku per akun, untuk semua Lisensi yang dipakainya. Anda tidak boleh membagikan akun Anda atau Kunci Lisensi di luar orang dan komputer yang dicakup paket, atau mensublisensikan, menjual, menyewakan, maupun memindahtangankan Lisensi atau Kunci Lisensi tanpa izin tertulis kami.
+Batas {deviceLimit} komputer berlaku per akun, untuk semua Lisensi yang dipakainya. Mac yang masuk ke OSMates dihitung dalam batas OSMates sendiri, bukan batas ini. Anda tidak boleh membagikan akun Anda atau Kunci Lisensi di luar orang dan komputer yang dicakup paket, atau mensublisensikan, menjual, menyewakan, maupun memindahtangankan Lisensi atau Kunci Lisensi tanpa izin tertulis kami.
 
 Lisensi bulanan atau tahunan berlaku selama periode yang Anda bayar, dan Lisensi sekali bayar tidak memiliki tanggal akhir. Selama berlaku, Lisensi mencakup setiap versi Aplikasi yang kami rilis dan setiap fitur yang kami tambahkan ke paketnya, tanpa biaya tambahan. Untuk Lisensi sekali bayar, itu berarti setiap versi dan fitur berikutnya, termasuk versi mayor baru, di platform desktop mana pun tempat kami merilis TablePro di kemudian hari. Ketentuan ini berlaku untuk setiap Lisensi sekali bayar, kapan pun dibeli.
 
-Aplikasi TablePro memperbarui paket Anda ke server kami sekali sehari. Jika server tidak dapat diakses, fitur berbayar tetap berfungsi hingga {offlineDays} hari setelah pembaruan terakhir atau, di Mac yang memakai file offline dari portal akun, hingga file itu kedaluwarsa. Versi sebelum akun TablePro memeriksa Kunci Lisensi setiap {revalidateDays} hari dan mempertahankan fitur berbayar selama {graceDays} hari setelah pemeriksaan terakhir yang berhasil. Saat paket bulanan atau tahunan berakhir, fiturnya berhenti berfungsi dan aplikasi tetap berjalan tanpa fitur tersebut.
+Aplikasi TablePro memperbarui paket Anda ke server kami sekali sehari. Jika server tidak dapat diakses, fitur berbayar tetap berfungsi hingga {offlineDays} hari setelah pembaruan terakhir atau, di Mac yang memakai file offline dari portal akun, hingga file itu kedaluwarsa. Versi sebelum Akun TablePro memeriksa Kunci Lisensi setiap {revalidateDays} hari dan mempertahankan fitur berbayar selama {graceDays} hari setelah pemeriksaan terakhir yang berhasil. Saat paket bulanan atau tahunan berakhir, fiturnya berhenti berfungsi dan aplikasi tetap berjalan tanpa fitur tersebut.
 
 ## Portal akun {#account}
 
-Anda mengelola Lisensi dalam [portal akun]({account}), tempat Anda masuk dengan tautan atau kode yang dikirim ke email Anda, dengan passkey, atau dengan Apple, GitHub, atau Google. Amankan semuanya: kami tidak bertanggung jawab atas akses ke akun Anda melalui akun email, perangkat, atau akun penyedia yang disusupi.
+Anda mengelola Lisensi dalam [portal akun]({account}), tempat Anda masuk dengan tautan atau kode yang dikirim ke email Anda, dengan passkey, atau dengan Apple, GitHub, atau Google. Amankan semuanya: kami tidak bertanggung jawab atas akses ke akun Anda melalui akun email, perangkat, atau akun penyedia yang disusupi. Akun, cara masuk, dan tim yang sama berlaku untuk OSMates. Menghapus akun menghapusnya untuk kedua produk dan membatalkan setiap langganan aktif keduanya.
 
 Anda harus berusia minimal 13 tahun untuk membuat akun. Jika Anda berusia di bawah 18 tahun, atau di bawah usia dewasa di tempat tinggal Anda, orang tua atau wali Anda harus menyetujui ketentuan ini atas nama Anda, dan mengonfirmasi persetujuan tersebut saat Anda mengajukan Pro untuk pelajar dan pengajar.
 
