@@ -9,7 +9,7 @@
     },
     "header": {
         "title": "Sinkronisasi dan berbagi",
-        "lead": "Sinkronkan koneksi melalui iCloud, bagikan sebagai file, atau publikasikan koneksi dan kueri ke tim Anda.",
+        "lead": "Sinkronkan koneksi melalui iCloud atau TablePro Sync, bagikan sebagai file, atau publikasikan koneksi dan kueri ke tim Anda.",
         "docs": "/features/icloud-sync",
         "asset": "diagram-icloud-sync"
     },
@@ -27,6 +27,20 @@
                 "Gratis di iPhone dan iPad, untuk koneksi, grup, dan tag. Riwayat kueri, Data Rewind, sumber kata sandi, dan perintah tunnel tidak pernah disinkronkan."
             ],
             "docs": "/features/icloud-sync"
+        },
+        {
+            "id": "tablepro-sync",
+            "title": "TablePro Sync",
+            "text": [
+                "Sinkronkan antar-Mac melalui akun TablePro Anda, atau server milik perusahaan Anda: koneksi, grup dan tag, profil SSH dan profil kredensial, kueri tersimpan, favorit, folder tabel, pengaturan, dan riwayat kueri. Kata sandi dan riwayat kueri terenkripsi end-to-end dengan kunci yang dipegang perangkat yang Anda setujui. Server dapat membaca sisanya, seperti host, pengguna, dan SQL tersimpan."
+            ],
+            "paid": [
+                "tablepro-sync"
+            ],
+            "notes": [
+                "Di iPhone dan iPad, sinkronisasi tetap lewat iCloud."
+            ],
+            "docs": "/features/sync"
         },
         {
             "id": "share",
@@ -50,7 +64,7 @@
             ],
             "title": "Team Catalog dan Team Library",
             "text": [
-                "Team Catalog memublikasikan file koneksi tanpa kata sandi ke folder yang Anda bagikan, dan rekan tim menambahkannya sebagai Linked Folder. Team Library memublikasikan koneksi dan kueri tersimpan ke server TablePro, tidak pernah kata sandi: anggota yang memiliki seat mengambil perubahan saat aplikasi dimulai dan setiap 15 menit, serta melihat siapa yang terakhir mengubah setiap kueri."
+                "Team Catalog memublikasikan file koneksi tanpa kata sandi ke folder yang Anda bagikan, dan rekan tim menambahkannya sebagai Linked Folder. Team Library memublikasikan koneksi dan kueri tersimpan ke server TablePro, dengan kata sandi terenkripsi end-to-end untuk tim: anggota yang memiliki seat mengambil perubahan saat aplikasi dimulai dan setiap 15 menit, serta melihat siapa yang terakhir mengubah setiap kueri."
             ],
             "paid": [
                 "team-catalog",

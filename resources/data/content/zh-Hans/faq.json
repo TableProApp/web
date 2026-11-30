@@ -162,12 +162,12 @@
                 {
                     "id": "what-is-sent",
                     "question": "App 会向 TablePro 发送什么？",
-                    "answer": "使用数据（不含主机名、用户名、密码、查询或行数据，在 Mac 和 Linux 上默认开启，在 iPhone 和 iPad 上需主动开启），以及登录后对您方案的检查：<securityNetwork>查看离开您设备的所有内容</securityNetwork>。"
+                    "answer": "使用数据（不含主机名、用户名、密码、查询或行数据，在 Mac 和 Linux 上默认开启，在 iPhone 和 iPad 上需主动开启）、登录后对您方案的检查，以及您通过 TablePro Sync 同步或发布到 Team Library 的内容：<securityNetwork>查看离开您设备的所有内容</securityNetwork>。"
                 },
                 {
                     "id": "passwords",
                     "question": "密码存在哪里？",
-                    "answer": "在 Mac、iPhone 和 iPad 上存于钥匙串，在 Linux 上存于桌面密钥环，从不存放在 TablePro 服务器上：<securityCredentials>查看凭据如何保存</securityCredentials>。"
+                    "answer": "在 Mac、iPhone 和 iPad 上存于钥匙串，在 Linux 上存于桌面密钥环；使用 TablePro Sync 或 Team Library 时，服务器上也会保存端到端加密的副本：<securityCredentials>查看凭据如何保存</securityCredentials>。"
                 },
                 {
                     "id": "ai-data",

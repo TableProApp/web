@@ -32,10 +32,11 @@
             "title": "Mật khẩu nằm trong keychain của hệ thống",
             "text": [
                 "Ứng dụng cho Mac lưu mật khẩu, passphrase của key, API key của nhà cung cấp AI và phiên đăng nhập của bạn trong Keychain của macOS. iPhone và iPad cũng dùng Keychain, còn Linux dùng keyring của Secret Service như GNOME Keyring hoặc KWallet.",
-                "iCloud Sync tắt cho tới khi bạn bật, và mật khẩu chỉ đồng bộ qua iCloud Keychain nếu bạn bật thêm <ui>Mật khẩu</ui> (Passwords) trên Mac hoặc <ui>Đồng bộ mật khẩu</ui> (Sync Passwords) trên iPhone và iPad."
+                "iCloud Sync tắt cho tới khi bạn bật, và mật khẩu chỉ đồng bộ qua iCloud Keychain nếu bạn bật thêm <ui>Mật khẩu</ui> (Passwords) trên Mac hoặc <ui>Đồng bộ mật khẩu</ui> (Sync Passwords) trên iPhone và iPad.",
+                "Trên Mac, TablePro Sync và Team Library chỉ gửi mật khẩu ở dạng mã hóa đầu cuối, bằng key mà các thiết bị bạn đã duyệt và các thành viên đã được xác nhận đang giữ."
             ],
             "notes": [
-                "Trên Mac, đồng bộ mật khẩu còn mang theo API key của nhà cung cấp AI, nhưng không bao giờ mang phiên đăng nhập của bạn.",
+                "Trên Mac, đồng bộ mật khẩu qua iCloud còn mang theo API key của nhà cung cấp AI, nhưng không bao giờ mang phiên đăng nhập của bạn.",
                 "Nguồn mật khẩu như 1Password hay một shell command sẽ chạy một chương trình mỗi lần bạn kết nối."
             ],
             "links": [
@@ -57,7 +58,7 @@
                 "not-sent"
             ],
             "nav": "Những gì rời khỏi thiết bị",
-            "title": "Query của bạn không bao giờ đi qua TablePro",
+            "title": "Traffic tới database của bạn không bao giờ đi qua TablePro",
             "text": [
                 "Ngoài server cơ sở dữ liệu và SSH host của bạn, đây là mọi thứ ứng dụng gửi đi."
             ],
@@ -107,8 +108,14 @@
                         "Tắt iCloud Sync"
                     ],
                     [
+                        "TablePro Sync, trên server của TablePro",
+                        "Connection, cài đặt, query đã lưu và lịch sử query, trong đó mật khẩu và lịch sử được mã hóa đầu cuối",
+                        "Tắt cho tới khi bạn bật TablePro Sync",
+                        "Tắt TablePro Sync"
+                    ],
+                    [
                         "Team Library, trên server của TablePro",
-                        "Connection và query đã lưu mà bạn xuất bản, không bao giờ gồm mật khẩu",
+                        "Connection và query đã lưu mà bạn xuất bản, mật khẩu được mã hóa đầu cuối",
                         "Khi bạn xuất bản",
                         "Không xuất bản gì"
                     ]

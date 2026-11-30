@@ -162,12 +162,12 @@
                 {
                     "id": "what-is-sent",
                     "question": "앱은 TablePro에 무엇을 보내나요?",
-                    "answer": "호스트 이름, 사용자 이름, 비밀번호, 쿼리, 행이 없는 사용 데이터(Mac과 Linux에서는 기본으로 켜져 있고 iPhone 및 iPad에서는 선택)와, 로그인 후의 플랜 확인입니다. <securityNetwork>기기 밖으로 나가는 모든 것</securityNetwork>을 확인하세요."
+                    "answer": "호스트 이름, 사용자 이름, 비밀번호, 쿼리, 행이 없는 사용 데이터(Mac과 Linux에서는 기본으로 켜져 있고 iPhone 및 iPad에서는 선택), 로그인 후의 플랜 확인, 그리고 TablePro Sync로 동기화하거나 Team Library에 게시한 항목입니다. <securityNetwork>기기 밖으로 나가는 모든 것</securityNetwork>을 확인하세요."
                 },
                 {
                     "id": "passwords",
                     "question": "비밀번호는 어디에 저장되나요?",
-                    "answer": "Mac, iPhone, iPad에서는 키체인에, Linux에서는 데스크톱 키링에 저장되며 TablePro 서버에는 저장되지 않습니다. <securityCredentials>자격 증명 보관 방식</securityCredentials>을 확인하세요."
+                    "answer": "Mac, iPhone, iPad에서는 키체인에, Linux에서는 데스크톱 키링에 저장되며, TablePro Sync나 Team Library를 쓰면 종단 간 암호화된 상태로 서버에도 저장됩니다. <securityCredentials>자격 증명 보관 방식</securityCredentials>을 확인하세요."
                 },
                 {
                     "id": "ai-data",

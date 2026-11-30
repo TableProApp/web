@@ -1,5 +1,5 @@
 /**
- * resources/data/paid-features.json, typed: the ten features a Pro or
+ * resources/data/paid-features.json, typed: the features a Pro or
  * Team plan adds to the Mac app, in display order.
  *
  * The names are byte-identical to `ProFeature.displayName` in the app, and

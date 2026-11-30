@@ -162,12 +162,12 @@
                 {
                     "id": "what-is-sent",
                     "question": "What do the apps send to TablePro?",
-                    "answer": "Usage data without hostnames, usernames, passwords, queries or rows, on by default on Mac and Linux and opt-in on iPhone and iPad, and a check of your plan once you sign in: <securityNetwork>see everything that leaves your device</securityNetwork>."
+                    "answer": "Usage data without hostnames, usernames, passwords, queries or rows, on by default on Mac and Linux and opt-in on iPhone and iPad, a check of your plan once you sign in, and what you sync with TablePro Sync or publish to Team Library: <securityNetwork>see everything that leaves your device</securityNetwork>."
                 },
                 {
                     "id": "passwords",
                     "question": "Where are my passwords stored?",
-                    "answer": "In the Keychain on Mac, iPhone and iPad and in the desktop keyring on Linux, never on a TablePro server: <securityCredentials>see how credentials are kept</securityCredentials>."
+                    "answer": "In the Keychain on Mac, iPhone and iPad and in the desktop keyring on Linux, and with TablePro Sync or Team Library also on the server, end-to-end encrypted: <securityCredentials>see how credentials are kept</securityCredentials>."
                 },
                 {
                     "id": "ai-data",

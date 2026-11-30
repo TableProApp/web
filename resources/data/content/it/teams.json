@@ -1,7 +1,7 @@
 {
     "seo": {
         "title": "TablePro per i team",
-        "description": "Condividi connessioni e query salvate con il tuo team senza le relative password. Prezzo per posto, mensile o annuale, con fattura per la tua azienda."
+        "description": "Condividi connessioni e query salvate con il tuo team, con le password cifrate end-to-end. Prezzo per posto, mensile o annuale, con fattura per la tua azienda."
     },
     "og": {
         "kicker": "Team",
@@ -10,7 +10,7 @@
     "breadcrumb": "Per i team",
     "header": {
         "title": "TablePro per i team",
-        "lead": "Condividi connessioni e query salvate con il tuo team, senza le relative password. Ogni posto include Pro e la tua azienda riceve una fattura.",
+        "lead": "Condividi connessioni e query salvate con il tuo team, con le password cifrate end-to-end. Ogni posto include Pro e la tua azienda riceve una fattura.",
         "pricing": "Vedi i prezzi di Team",
         "docs": "Come funziona Team"
     },
@@ -27,7 +27,7 @@
         "team": {
             "title": "Team aggiunge",
             "items": [
-                { "name": "Team Library", "text": "Gli amministratori pubblicano connessioni e query salvate, e ogni membro le trova nella barra laterale." },
+                { "name": "Team Library", "text": "Gli amministratori e gli editor pubblicano connessioni e query salvate, e ogni membro le trova nella barra laterale." },
                 { "name": "Team Catalog", "text": "File di connessione senza password in una cartella che il tuo team condivide già, come un repository Git." }
             ],
             "link": "Come funziona la condivisione"
@@ -57,8 +57,8 @@
     "data": {
         "title": "I dati del tuo team",
         "rows": [
-            { "term": "Password", "text": "Mai inviate. L’app le rimuove prima della pubblicazione e il server rifiuta qualsiasi contenuto che ne includa una." },
-            { "term": "Dove si trova", "text": "La Team Library è conservata sul server di TablePro, e solo i computer attivati con la tua licenza possono leggerla." },
+            { "term": "Password", "text": "Cifrate end-to-end con la chiave del team, che arriva a ogni membro confermato da un proprietario o da un amministratore." },
+            { "term": "Dove si trova", "text": "Sul server di TablePro. La leggono i membri con un posto, e anche il server, tranne le password." },
             { "term": "Quando il piano termina", "text": "Ciò che è stato pubblicato resta finché il proprietario non elimina il team." }
         ],
         "security": "Come TablePro tratta i tuoi dati",
@@ -67,7 +67,7 @@
     "selfHosted": {
         "title": "Enterprise Self-Hosted",
         "note": "Un’anteprima, prima su macOS. La valutazione è gratuita per {evaluationDays} giorni.",
-        "lead": "Il server di sincronizzazione di TablePro sulla tua infrastruttura, come immagine OCI con PostgreSQL. Le persone accedono tramite il tuo identity provider (OIDC). Si sincronizza tutto, cronologia delle query compresa, con le password cifrate end-to-end. I team condividono con ruoli e un registro di audit. Ogni posto include Pro.",
+        "lead": "Il server di sincronizzazione di TablePro sulla tua infrastruttura, come immagine OCI con PostgreSQL. Le persone accedono tramite il tuo identity provider (OIDC). Si sincronizzano connessioni, impostazioni e cronologia delle query, con le password e la cronologia cifrate end-to-end. I team condividono con ruoli e un registro di audit. Ogni posto include Pro.",
         "rows": [
             { "term": "Annuale", "text": "{shYearly} per posto. Ogni opzione parte da {shMin} posti." },
             { "term": "Mensile", "text": "{shMonthly} per posto, per un server che può raggiungere tablepro.app per rinnovare la licenza." },

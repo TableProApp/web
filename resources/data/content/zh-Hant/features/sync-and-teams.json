@@ -9,7 +9,7 @@
     },
     "header": {
         "title": "同步與共用",
-        "lead": "透過 iCloud 同步連線、以檔案共用連線，或向團隊發佈連線和查詢。",
+        "lead": "透過 iCloud 或 TablePro Sync 同步連線、以檔案共用連線，或向團隊發佈連線和查詢。",
         "docs": "/features/icloud-sync",
         "asset": "diagram-icloud-sync"
     },
@@ -27,6 +27,20 @@
                 "在 iPhone 與 iPad 上免費，同步連線、群組和標籤。查詢歷史、Data Rewind、密碼來源和通道指令從不同步。"
             ],
             "docs": "/features/icloud-sync"
+        },
+        {
+            "id": "tablepro-sync",
+            "title": "TablePro Sync",
+            "text": [
+                "透過您的 TablePro 帳戶或公司自己的伺服器，在多台 Mac 之間同步：連線、群組和標籤、SSH 與認證資訊設定檔、已儲存查詢、喜好項目、資料表資料夾、設定和查詢歷史。密碼和查詢歷史以您已核准裝置持有的金鑰進行端對端加密。其餘內容伺服器可以讀取，例如主機、使用者和已儲存的 SQL。"
+            ],
+            "paid": [
+                "tablepro-sync"
+            ],
+            "notes": [
+                "在 iPhone 與 iPad 上，仍透過 iCloud 同步。"
+            ],
+            "docs": "/features/sync"
         },
         {
             "id": "share",
@@ -50,7 +64,7 @@
             ],
             "title": "Team Catalog 與 Team Library",
             "text": [
-                "Team Catalog 將不含密碼的連線檔案發佈到您共用的資料夾，隊友將其加入為 Linked Folder。Team Library 將連線和已儲存查詢發佈到 TablePro 伺服器，絕不包含密碼：擁有席位的成員會在啟動時和每 15 分鐘取得變更，並可看到每項查詢的最後修改者。"
+                "Team Catalog 將不含密碼的連線檔案發佈到您共用的資料夾，隊友將其加入為 Linked Folder。Team Library 將連線和已儲存查詢發佈到 TablePro 伺服器，密碼為團隊進行端對端加密：擁有席位的成員會在啟動時和每 15 分鐘取得變更，並可看到每項查詢的最後修改者。"
             ],
             "paid": [
                 "team-catalog",

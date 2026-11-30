@@ -9,7 +9,7 @@
     },
     "header": {
         "title": "Sincronizar e compartilhar",
-        "lead": "Sincronize conexões pelo iCloud, compartilhe-as como arquivos ou publique conexões e consultas para sua equipe.",
+        "lead": "Sincronize conexões pelo iCloud ou pelo TablePro Sync, compartilhe-as como arquivos ou publique conexões e consultas para sua equipe.",
         "docs": "/features/icloud-sync",
         "asset": "diagram-icloud-sync"
     },
@@ -27,6 +27,20 @@
                 "Gratuito no iPhone e iPad, para conexões, grupos e etiquetas. Histórico de consultas, Data Rewind, fontes de senha e comandos de túnel nunca são sincronizados."
             ],
             "docs": "/features/icloud-sync"
+        },
+        {
+            "id": "tablepro-sync",
+            "title": "TablePro Sync",
+            "text": [
+                "Sincronize entre Macs pela sua conta TablePro, ou pelo servidor próprio da sua empresa: conexões, grupos e etiquetas, perfis SSH e de credenciais, consultas salvas, favoritos, pastas de tabelas, configurações e histórico de consultas. As senhas e o histórico de consultas são criptografados de ponta a ponta com chaves que seus dispositivos aprovados guardam. O servidor pode ler o resto, como hosts, usuários e o SQL salvo."
+            ],
+            "paid": [
+                "tablepro-sync"
+            ],
+            "notes": [
+                "No iPhone e no iPad, a sincronização continua pelo iCloud."
+            ],
+            "docs": "/features/sync"
         },
         {
             "id": "share",
@@ -50,7 +64,7 @@
             ],
             "title": "Team Catalog e Team Library",
             "text": [
-                "O Team Catalog publica arquivos de conexão sem senhas em uma pasta que você compartilha, e os colegas a adicionam como Linked Folder. A Team Library publica conexões e consultas salvas no servidor do TablePro, nunca senhas: membros com vaga baixam as mudanças ao iniciar e a cada 15 minutos, e veem quem alterou cada consulta por último."
+                "O Team Catalog publica arquivos de conexão sem senhas em uma pasta que você compartilha, e os colegas a adicionam como Linked Folder. A Team Library publica conexões e consultas salvas no servidor do TablePro, com as senhas criptografadas de ponta a ponta para a equipe: membros com vaga baixam as mudanças ao iniciar e a cada 15 minutos, e veem quem alterou cada consulta por último."
             ],
             "paid": [
                 "team-catalog",

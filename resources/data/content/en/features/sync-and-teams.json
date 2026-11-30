@@ -9,7 +9,7 @@
     },
     "header": {
         "title": "Sync and sharing",
-        "lead": "Sync connections through iCloud, share them as files, or publish connections and queries to your team.",
+        "lead": "Sync connections through iCloud or TablePro Sync, share them as files, or publish connections and queries to your team.",
         "docs": "/features/icloud-sync",
         "asset": "diagram-icloud-sync"
     },
@@ -27,6 +27,20 @@
                 "Free on iPhone and iPad, for connections, groups and tags. Query history, Data Rewind, password sources and tunnel commands never sync."
             ],
             "docs": "/features/icloud-sync"
+        },
+        {
+            "id": "tablepro-sync",
+            "title": "TablePro Sync",
+            "text": [
+                "Sync between Macs through your TablePro account, or your company’s own server: connections, groups and tags, SSH and credential profiles, saved queries, favorites, table folders, settings and query history. Passwords and query history are end-to-end encrypted with keys your approved devices hold. The server can read the rest, such as hosts, users and saved SQL."
+            ],
+            "paid": [
+                "tablepro-sync"
+            ],
+            "notes": [
+                "On iPhone and iPad, sync stays with iCloud."
+            ],
+            "docs": "/features/sync"
         },
         {
             "id": "share",
@@ -50,7 +64,7 @@
             ],
             "title": "Team Catalog and Team Library",
             "text": [
-                "Team Catalog publishes password-free connection files to a folder you share, and teammates add it as a Linked Folder. Team Library publishes connections and saved queries to TablePro’s server, never passwords: members with a seat pull changes at launch and every 15 minutes, and see who last changed each query."
+                "Team Catalog publishes password-free connection files to a folder you share, and teammates add it as a Linked Folder. Team Library publishes connections and saved queries to TablePro’s server, with passwords end-to-end encrypted for the team: members with a seat pull changes at launch and every 15 minutes, and see who last changed each query."
             ],
             "paid": [
                 "team-catalog",

@@ -32,10 +32,11 @@
             "title": "As senhas ficam no chaveiro do seu sistema",
             "text": [
                 "O app para Mac guarda senhas, frases secretas de chaves, chaves de provedores de IA e o seu acesso nas Chaves do macOS. iPhone e iPad também usam as Chaves, e o Linux, um chaveiro Secret Service como GNOME Keyring ou KWallet.",
-                "O iCloud Sync fica desativado até você ativá-lo, e as senhas só são sincronizadas pelas Chaves do iCloud se você também ativar <ui>Passwords</ui> no Mac ou <ui>Sync Passwords</ui> no iPhone e iPad."
+                "O iCloud Sync fica desativado até você ativá-lo, e as senhas só são sincronizadas pelas Chaves do iCloud se você também ativar <ui>Passwords</ui> no Mac ou <ui>Sync Passwords</ui> no iPhone e iPad.",
+                "No Mac, o TablePro Sync e a Team Library só enviam senhas criptografadas de ponta a ponta, com chaves que seus dispositivos aprovados e colegas confirmados guardam."
             ],
             "notes": [
-                "No Mac, a sincronização de senhas também leva as chaves de provedores de IA, nunca o seu acesso.",
+                "No Mac, a sincronização de senhas do iCloud também leva as chaves de provedores de IA, nunca o seu acesso.",
                 "Uma fonte de senha como o 1Password ou um comando de shell executa um programa a cada conexão."
             ],
             "links": [
@@ -57,7 +58,7 @@
                 "not-sent"
             ],
             "nav": "O que sai do seu dispositivo",
-            "title": "Suas consultas nunca passam pelo TablePro",
+            "title": "O tráfego dos seus bancos de dados nunca passa pelo TablePro",
             "text": [
                 "Além dos seus servidores de banco de dados e hosts SSH, isto é tudo o que os apps enviam."
             ],
@@ -107,8 +108,14 @@
                         "Desativar o iCloud Sync"
                     ],
                     [
+                        "TablePro Sync, no servidor do TablePro",
+                        "Conexões, configurações, consultas salvas e histórico de consultas, com as senhas e o histórico criptografados de ponta a ponta",
+                        "Desativado até você ativar o TablePro Sync",
+                        "Desativar o TablePro Sync"
+                    ],
+                    [
                         "Team Library, no servidor do TablePro",
-                        "Conexões e consultas salvas que você publica, nunca senhas",
+                        "Conexões e consultas salvas que você publica, com as senhas criptografadas de ponta a ponta",
                         "Quando você publica",
                         "Não publicar nada"
                     ]

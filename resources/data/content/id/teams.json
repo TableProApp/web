@@ -1,7 +1,7 @@
 {
     "seo": {
         "title": "TablePro untuk tim",
-        "description": "Bagikan koneksi dan kueri tersimpan dengan tim Anda tanpa kata sandinya. Harga per seat, bulanan atau tahunan, dengan faktur untuk perusahaan Anda."
+        "description": "Bagikan koneksi dan kueri tersimpan dengan tim Anda, dengan kata sandi terenkripsi end-to-end. Harga per seat, bulanan atau tahunan, dengan faktur untuk perusahaan Anda."
     },
     "og": {
         "kicker": "Team",
@@ -10,7 +10,7 @@
     "breadcrumb": "Untuk tim",
     "header": {
         "title": "TablePro untuk tim",
-        "lead": "Bagikan koneksi dan kueri tersimpan dengan tim Anda, tanpa kata sandinya. Setiap seat mendapat Pro, dan perusahaan Anda mendapat faktur.",
+        "lead": "Bagikan koneksi dan kueri tersimpan dengan tim Anda, dengan kata sandi terenkripsi end-to-end. Setiap seat mendapat Pro, dan perusahaan Anda mendapat faktur.",
         "pricing": "Lihat harga Team",
         "docs": "Cara kerja Team"
     },
@@ -27,7 +27,7 @@
         "team": {
             "title": "Team menambahkan",
             "items": [
-                { "name": "Team Library", "text": "Admin memublikasikan koneksi dan kueri tersimpan, dan setiap anggota menemukannya di sidebar." },
+                { "name": "Team Library", "text": "Admin dan editor memublikasikan koneksi dan kueri tersimpan, dan setiap anggota menemukannya di sidebar." },
                 { "name": "Team Catalog", "text": "File koneksi tanpa kata sandi di folder yang sudah dibagikan tim Anda, seperti repositori Git." }
             ],
             "link": "Cara kerja berbagi"
@@ -57,8 +57,8 @@
     "data": {
         "title": "Data tim Anda",
         "rows": [
-            { "term": "Kata sandi", "text": "Tidak pernah dikirim. Aplikasi menghapusnya sebelum publikasi, dan server menolak apa pun yang memuat kata sandi." },
-            { "term": "Lokasi penyimpanan", "text": "Team Library disimpan di server TablePro, dan hanya komputer yang diaktifkan pada lisensi Anda yang dapat membacanya." },
+            { "term": "Kata sandi", "text": "Terenkripsi end-to-end dengan kunci tim, yang diterima setiap anggota setelah dikonfirmasi oleh pemilik atau admin." },
+            { "term": "Lokasi penyimpanan", "text": "Di server TablePro. Anggota yang memiliki seat dapat membacanya, begitu juga server, kecuali kata sandi." },
             { "term": "Saat paket berakhir", "text": "Yang sudah dipublikasikan tetap ada hingga pemilik menghapus tim." }
         ],
         "security": "Cara TablePro menangani data Anda",
@@ -67,7 +67,7 @@
     "selfHosted": {
         "title": "Enterprise Self-Hosted",
         "note": "Versi pratinjau, di macOS terlebih dahulu. Evaluasinya gratis selama {evaluationDays} hari.",
-        "lead": "Server sinkronisasi TablePro di infrastruktur Anda sendiri, sebagai image OCI dengan PostgreSQL. Pengguna login melalui identity provider Anda (OIDC). Semuanya tersinkron, termasuk riwayat kueri, dengan kata sandi terenkripsi end-to-end. Tim berbagi dengan peran dan log audit. Setiap seat mendapat Pro.",
+        "lead": "Server sinkronisasi TablePro di infrastruktur Anda sendiri, sebagai image OCI dengan PostgreSQL. Pengguna login melalui identity provider Anda (OIDC). Koneksi, pengaturan, dan riwayat kueri tersinkron, dengan kata sandi dan riwayat terenkripsi end-to-end. Tim berbagi dengan peran dan log audit. Setiap seat mendapat Pro.",
         "rows": [
             { "term": "Tahunan", "text": "{shYearly} per seat. Setiap opsi mulai {shMin} seat." },
             { "term": "Bulanan", "text": "{shMonthly} per seat, untuk server yang dapat menjangkau tablepro.app guna memperpanjang lisensinya." },

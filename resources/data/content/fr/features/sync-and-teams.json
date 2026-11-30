@@ -9,7 +9,7 @@
     },
     "header": {
         "title": "Synchronisation et partage",
-        "lead": "Synchronisez les connexions via iCloud, partagez-les sous forme de fichiers, ou publiez connexions et requêtes pour votre équipe.",
+        "lead": "Synchronisez les connexions via iCloud ou TablePro Sync, partagez-les sous forme de fichiers, ou publiez connexions et requêtes pour votre équipe.",
         "docs": "/features/icloud-sync",
         "asset": "diagram-icloud-sync"
     },
@@ -27,6 +27,20 @@
                 "Gratuit sur iPhone et iPad, pour les connexions, groupes et tags. L’historique des requêtes, Data Rewind, les sources de mot de passe et les commandes de tunnel ne se synchronisent jamais."
             ],
             "docs": "/features/icloud-sync"
+        },
+        {
+            "id": "tablepro-sync",
+            "title": "TablePro Sync",
+            "text": [
+                "Synchronisez entre Mac via votre compte TablePro, ou le serveur de votre entreprise : connexions, groupes et tags, profils SSH et d’identifiants, requêtes enregistrées, favoris, dossiers de tables, réglages et historique des requêtes. Les mots de passe et l’historique des requêtes sont chiffrés de bout en bout, avec des clés que détiennent vos appareils approuvés. Le serveur peut lire le reste, comme les hôtes, les utilisateurs et le SQL enregistré."
+            ],
+            "paid": [
+                "tablepro-sync"
+            ],
+            "notes": [
+                "Sur iPhone et iPad, la synchronisation reste sur iCloud."
+            ],
+            "docs": "/features/sync"
         },
         {
             "id": "share",
@@ -50,7 +64,7 @@
             ],
             "title": "Team Catalog et Team Library",
             "text": [
-                "Team Catalog publie des fichiers de connexion sans mots de passe dans un dossier que vous partagez, et vos collègues l’ajoutent comme Linked Folder. Team Library publie connexions et requêtes enregistrées sur le serveur de TablePro, jamais les mots de passe : les membres qui ont un poste récupèrent les modifications au démarrage et toutes les 15 minutes, et voient qui a modifié chaque requête en dernier."
+                "Team Catalog publie des fichiers de connexion sans mots de passe dans un dossier que vous partagez, et vos collègues l’ajoutent comme Linked Folder. Team Library publie connexions et requêtes enregistrées sur le serveur de TablePro, mots de passe chiffrés de bout en bout pour l’équipe : les membres qui ont un poste récupèrent les modifications au démarrage et toutes les 15 minutes, et voient qui a modifié chaque requête en dernier."
             ],
             "paid": [
                 "team-catalog",

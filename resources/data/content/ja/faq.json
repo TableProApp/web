@@ -162,12 +162,12 @@
                 {
                     "id": "what-is-sent",
                     "question": "アプリは TablePro に何を送りますか？",
-                    "answer": "ホスト名、ユーザー名、パスワード、クエリ、行データを含まない利用状況データ（Mac と Linux では初期設定で有効、iPhone と iPad では任意）と、ログイン後のプランの確認です。<securityNetwork>デバイスの外に出るものの一覧</securityNetwork>をご覧ください。"
+                    "answer": "ホスト名、ユーザー名、パスワード、クエリ、行データを含まない利用状況データ（Mac と Linux では初期設定で有効、iPhone と iPad では任意）、ログイン後のプランの確認、そして TablePro Sync で同期したものや Team Library に公開したものです。<securityNetwork>デバイスの外に出るものの一覧</securityNetwork>をご覧ください。"
                 },
                 {
                     "id": "passwords",
                     "question": "パスワードはどこに保存されますか？",
-                    "answer": "Mac、iPhone、iPad ではキーチェーン、Linux ではデスクトップのキーリングに保存し、TablePro のサーバーには保存しません。<securityCredentials>認証情報の保管方法</securityCredentials>をご覧ください。"
+                    "answer": "Mac、iPhone、iPad ではキーチェーン、Linux ではデスクトップのキーリングに保存し、TablePro Sync や Team Library を使う場合はエンドツーエンドで暗号化した状態でサーバーにも保存します。<securityCredentials>認証情報の保管方法</securityCredentials>をご覧ください。"
                 },
                 {
                     "id": "ai-data",

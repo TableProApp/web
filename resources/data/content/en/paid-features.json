@@ -19,6 +19,10 @@
         "detail": "Sync selected data between Macs and supported connection data with iPhone and iPad.",
         "lapse": "Sync pauses, and Settings says why."
     },
+    "tablepro-sync": {
+        "detail": "Sync connections, settings, saved queries and query history between Macs through your TablePro account. Passwords and history are end-to-end encrypted.",
+        "lapse": "Uploads pause, and Settings says why. The Mac keeps downloading changes."
+    },
     "linked-folders": {
         "detail": "Read connection files from a shared folder, Git repository or team drive.",
         "lapse": "Connections from linked folders leave your connection list."
@@ -36,7 +40,7 @@
         "lapse": "The publish commands are hidden."
     },
     "team-library": {
-        "detail": "Share connections and saved queries through TablePro’s server. Never uploads passwords.",
+        "detail": "Share connections and saved queries through TablePro’s server, with passwords end-to-end encrypted for the team.",
         "lapse": "Team connections and queries are hidden until a Team plan is active again."
     }
 }

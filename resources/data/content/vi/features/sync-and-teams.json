@@ -9,7 +9,7 @@
     },
     "header": {
         "title": "Sync và chia sẻ",
-        "lead": "Đồng bộ connection qua iCloud, chia sẻ chúng dưới dạng file, hoặc đưa connection và query lên cho nhóm của bạn.",
+        "lead": "Đồng bộ connection qua iCloud hoặc TablePro Sync, chia sẻ chúng dưới dạng file, hoặc đưa connection và query lên cho nhóm của bạn.",
         "docs": "/features/icloud-sync",
         "asset": "diagram-icloud-sync"
     },
@@ -27,6 +27,20 @@
                 "Miễn phí trên iPhone và iPad, cho connection, nhóm và tag. Lịch sử query, Data Rewind, nguồn mật khẩu và tunnel command không bao giờ được đồng bộ."
             ],
             "docs": "/features/icloud-sync"
+        },
+        {
+            "id": "tablepro-sync",
+            "title": "TablePro Sync",
+            "text": [
+                "Đồng bộ giữa các máy Mac qua tài khoản TablePro, hoặc qua server riêng của công ty bạn: connection, nhóm và tag, SSH profile và credential profile, query đã lưu, mục yêu thích, thư mục table, cài đặt và lịch sử query. Mật khẩu và lịch sử query được mã hóa đầu cuối bằng key mà các thiết bị bạn đã duyệt đang giữ. Phần còn lại server đọc được, ví dụ host, user và SQL đã lưu."
+            ],
+            "paid": [
+                "tablepro-sync"
+            ],
+            "notes": [
+                "Trên iPhone và iPad, việc đồng bộ vẫn đi qua iCloud."
+            ],
+            "docs": "/features/sync"
         },
         {
             "id": "share",
@@ -50,7 +64,7 @@
             ],
             "title": "Team Catalog và Team Library",
             "text": [
-                "Team Catalog ghi file connection không có mật khẩu vào một thư mục bạn chia sẻ, và thành viên thêm thư mục đó dưới dạng Linked Folder. Team Library đưa connection và query đã lưu lên server của TablePro, không bao giờ kèm mật khẩu: thành viên có seat tải thay đổi về khi mở ứng dụng và cứ 15 phút một lần, và thấy ai là người sửa gần nhất của từng query."
+                "Team Catalog ghi file connection không có mật khẩu vào một thư mục bạn chia sẻ, và thành viên thêm thư mục đó dưới dạng Linked Folder. Team Library đưa connection và query đã lưu lên server của TablePro, mật khẩu được mã hóa đầu cuối cho nhóm: thành viên có seat tải thay đổi về khi mở ứng dụng và cứ 15 phút một lần, và thấy ai là người sửa gần nhất của từng query."
             ],
             "paid": [
                 "team-catalog",

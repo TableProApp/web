@@ -1,7 +1,7 @@
 {
     "seo": {
         "title": "TablePro para equipes",
-        "description": "Compartilhe conexões e consultas salvas com sua equipe sem as senhas delas. Preço por vaga, mensal ou anual, com fatura para sua empresa."
+        "description": "Compartilhe conexões e consultas salvas com sua equipe, com as senhas criptografadas de ponta a ponta. Preço por vaga, mensal ou anual, com fatura para sua empresa."
     },
     "og": {
         "kicker": "Team",
@@ -10,7 +10,7 @@
     "breadcrumb": "Para equipes",
     "header": {
         "title": "TablePro para equipes",
-        "lead": "Compartilhe conexões e consultas salvas com sua equipe, sem as senhas delas. Cada vaga inclui o Pro, e sua empresa recebe uma fatura.",
+        "lead": "Compartilhe conexões e consultas salvas com sua equipe, com as senhas criptografadas de ponta a ponta. Cada vaga inclui o Pro, e sua empresa recebe uma fatura.",
         "pricing": "Ver preços do Team",
         "docs": "Como o Team funciona"
     },
@@ -27,7 +27,7 @@
         "team": {
             "title": "O Team adiciona",
             "items": [
-                { "name": "Team Library", "text": "Os administradores publicam conexões e consultas salvas, e cada membro as encontra na barra lateral." },
+                { "name": "Team Library", "text": "Os administradores e editores publicam conexões e consultas salvas, e cada membro as encontra na barra lateral." },
                 { "name": "Team Catalog", "text": "Arquivos de conexão sem senhas em uma pasta que sua equipe já compartilha, como um repositório Git." }
             ],
             "link": "Como o compartilhamento funciona"
@@ -57,8 +57,8 @@
     "data": {
         "title": "Os dados da sua equipe",
         "rows": [
-            { "term": "Senhas", "text": "Nunca são enviadas. O app as remove antes de publicar, e o servidor recusa qualquer conteúdo que contenha uma." },
-            { "term": "Onde fica", "text": "A Team Library fica no servidor do TablePro, e somente computadores ativados na sua licença podem lê-la." },
+            { "term": "Senhas", "text": "Criptografadas de ponta a ponta com a chave da equipe, que chega a cada membro confirmado por um proprietário ou administrador." },
+            { "term": "Onde fica", "text": "No servidor do TablePro. Membros com vaga podem lê-la, e o servidor também, exceto as senhas." },
             { "term": "Quando o plano termina", "text": "O que foi publicado fica até o proprietário excluir a equipe." }
         ],
         "security": "Como o TablePro trata seus dados",
@@ -67,7 +67,7 @@
     "selfHosted": {
         "title": "Enterprise Self-Hosted",
         "note": "Uma prévia, primeiro no macOS. A avaliação é gratuita por {evaluationDays} dias.",
-        "lead": "O servidor de sincronização do TablePro na sua própria infraestrutura, como imagem OCI com PostgreSQL. As pessoas fazem login pelo seu provedor de identidade (OIDC). Tudo é sincronizado, inclusive o histórico de consultas, com as senhas criptografadas de ponta a ponta. As equipes compartilham com papéis e um log de auditoria. Cada vaga inclui o Pro.",
+        "lead": "O servidor de sincronização do TablePro na sua própria infraestrutura, como imagem OCI com PostgreSQL. As pessoas fazem login pelo seu provedor de identidade (OIDC). Conexões, configurações e histórico de consultas são sincronizados, com as senhas e o histórico criptografados de ponta a ponta. As equipes compartilham com papéis e um log de auditoria. Cada vaga inclui o Pro.",
         "rows": [
             { "term": "Anual", "text": "{shYearly} por vaga. Toda opção começa em {shMin} vagas." },
             { "term": "Mensal", "text": "{shMonthly} por vaga, para um servidor que consiga acessar tablepro.app para renovar a licença." },

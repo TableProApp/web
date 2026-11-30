@@ -9,7 +9,7 @@
     },
     "header": {
         "title": "Synchronisieren und teilen",
-        "lead": "Synchronisiere Verbindungen über iCloud, teile sie als Dateien oder veröffentliche Verbindungen und Abfragen für dein Team.",
+        "lead": "Synchronisiere Verbindungen über iCloud oder TablePro Sync, teile sie als Dateien oder veröffentliche Verbindungen und Abfragen für dein Team.",
         "docs": "/features/icloud-sync",
         "asset": "diagram-icloud-sync"
     },
@@ -27,6 +27,20 @@
                 "Auf iPhone und iPad kostenlos, für Verbindungen, Gruppen und Tags. Abfrageverlauf, Data Rewind, Passwortquellen und Tunnelbefehle werden nie synchronisiert."
             ],
             "docs": "/features/icloud-sync"
+        },
+        {
+            "id": "tablepro-sync",
+            "title": "TablePro Sync",
+            "text": [
+                "Synchronisiere zwischen Macs über dein TablePro-Konto oder den eigenen Server deines Unternehmens: Verbindungen, Gruppen und Tags, SSH- und Zugangsdatenprofile, gespeicherte Abfragen, Favoriten, Tabellenordner, Einstellungen und Abfrageverlauf. Passwörter und Abfrageverlauf sind Ende-zu-Ende-verschlüsselt, mit Schlüsseln, die deine freigegebenen Geräte haben. Den Rest kann der Server lesen, etwa Hosts, Benutzer und gespeichertes SQL."
+            ],
+            "paid": [
+                "tablepro-sync"
+            ],
+            "notes": [
+                "Auf iPhone und iPad läuft die Synchronisierung weiter über iCloud."
+            ],
+            "docs": "/features/sync"
         },
         {
             "id": "share",
@@ -50,7 +64,7 @@
             ],
             "title": "Team Catalog und Team Library",
             "text": [
-                "Team Catalog veröffentlicht Verbindungsdateien ohne Passwörter in einem Ordner, den du teilst, und Teammitglieder fügen ihn als Linked Folder hinzu. Team Library veröffentlicht Verbindungen und gespeicherte Abfragen auf dem Server von TablePro, nie Passwörter: Mitglieder mit Arbeitsplatz laden Änderungen beim Start und alle 15 Minuten und sehen, wer jede Abfrage zuletzt geändert hat."
+                "Team Catalog veröffentlicht Verbindungsdateien ohne Passwörter in einem Ordner, den du teilst, und Teammitglieder fügen ihn als Linked Folder hinzu. Team Library veröffentlicht Verbindungen und gespeicherte Abfragen auf dem Server von TablePro, Passwörter Ende-zu-Ende-verschlüsselt für das Team: Mitglieder mit Arbeitsplatz laden Änderungen beim Start und alle 15 Minuten und sehen, wer jede Abfrage zuletzt geändert hat."
             ],
             "paid": [
                 "team-catalog",

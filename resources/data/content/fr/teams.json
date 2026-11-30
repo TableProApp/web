@@ -1,7 +1,7 @@
 {
     "seo": {
         "title": "TablePro pour les équipes",
-        "description": "Partagez connexions et requêtes enregistrées avec votre équipe, sans mots de passe. Prix par poste, au mois ou à l’année, avec facture."
+        "description": "Partagez connexions et requêtes enregistrées avec votre équipe, mots de passe chiffrés de bout en bout. Prix par poste, au mois ou à l’année, avec facture."
     },
     "og": {
         "kicker": "Team",
@@ -10,7 +10,7 @@
     "breadcrumb": "Pour les équipes",
     "header": {
         "title": "TablePro pour les équipes",
-        "lead": "Partagez connexions et requêtes enregistrées avec votre équipe, sans leurs mots de passe. Chaque poste inclut Pro, et votre entreprise reçoit une facture.",
+        "lead": "Partagez connexions et requêtes enregistrées avec votre équipe, mots de passe chiffrés de bout en bout. Chaque poste inclut Pro, et votre entreprise reçoit une facture.",
         "pricing": "Voir les tarifs Team",
         "docs": "Comment fonctionne Team"
     },
@@ -27,7 +27,7 @@
         "team": {
             "title": "Team ajoute",
             "items": [
-                { "name": "Team Library", "text": "Les administrateurs publient connexions et requêtes enregistrées, et chaque membre les retrouve dans la barre latérale." },
+                { "name": "Team Library", "text": "Les administrateurs et éditeurs publient connexions et requêtes enregistrées, et chaque membre les retrouve dans la barre latérale." },
                 { "name": "Team Catalog", "text": "Des fichiers de connexion sans mots de passe, dans un dossier que votre équipe partage déjà, comme un dépôt Git." }
             ],
             "link": "Comment fonctionne le partage"
@@ -57,8 +57,8 @@
     "data": {
         "title": "Les données de votre équipe",
         "rows": [
-            { "term": "Mots de passe", "text": "Jamais envoyés. L’app les retire avant la publication, et le serveur refuse tout ce qui en contient un." },
-            { "term": "Stockage", "text": "Team Library est conservée sur le serveur de TablePro, et seuls les ordinateurs activés sur votre licence peuvent la lire." },
+            { "term": "Mots de passe", "text": "Chiffrés de bout en bout avec la clé de l’équipe, que reçoit chaque membre confirmé par un propriétaire ou un administrateur." },
+            { "term": "Stockage", "text": "Sur le serveur de TablePro. Les membres qui ont un poste peuvent la lire, et le serveur aussi, sauf les mots de passe." },
             { "term": "Fin de l’offre", "text": "Ce qui a été publié reste jusqu’à ce que le propriétaire supprime l’équipe." }
         ],
         "security": "Comment TablePro traite vos données",
@@ -67,7 +67,7 @@
     "selfHosted": {
         "title": "Enterprise Self-Hosted",
         "note": "Une préversion, d’abord sur macOS. L’évaluation est gratuite pendant {evaluationDays} jours.",
-        "lead": "Le serveur de synchronisation de TablePro sur votre propre infrastructure, sous forme d’image OCI avec PostgreSQL. Chacun se connecte via votre fournisseur d’identité (OIDC). Tout se synchronise, historique des requêtes compris, avec des mots de passe chiffrés de bout en bout. Les équipes partagent avec des rôles et un journal d’audit. Chaque poste inclut Pro.",
+        "lead": "Le serveur de synchronisation de TablePro sur votre propre infrastructure, sous forme d’image OCI avec PostgreSQL. Chacun se connecte via votre fournisseur d’identité (OIDC). Connexions, réglages et historique des requêtes se synchronisent, mots de passe et historique chiffrés de bout en bout. Les équipes partagent avec des rôles et un journal d’audit. Chaque poste inclut Pro.",
         "rows": [
             { "term": "Annuelle", "text": "{shYearly} par poste. Chaque option commence à {shMin} postes." },
             { "term": "Mensuelle", "text": "{shMonthly} par poste, pour un serveur qui peut joindre tablepro.app afin de renouveler sa licence." },

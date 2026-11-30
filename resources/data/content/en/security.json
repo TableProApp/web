@@ -32,10 +32,11 @@
             "title": "Passwords stay in your system’s keychain",
             "text": [
                 "The Mac app keeps passwords, key passphrases, AI provider keys and your sign-in in the macOS Keychain. iPhone and iPad use the Keychain too, and Linux a Secret Service keyring such as GNOME Keyring or KWallet.",
-                "iCloud Sync is off until you turn it on, and passwords sync through iCloud Keychain only if you also turn on <ui>Passwords</ui> on the Mac or <ui>Sync Passwords</ui> on iPhone and iPad."
+                "iCloud Sync is off until you turn it on, and passwords sync through iCloud Keychain only if you also turn on <ui>Passwords</ui> on the Mac or <ui>Sync Passwords</ui> on iPhone and iPad.",
+                "On the Mac, TablePro Sync and Team Library send passwords only end-to-end encrypted, under keys your approved devices and confirmed teammates hold."
             ],
             "notes": [
-                "On the Mac, password sync also carries AI provider keys, never your sign-in.",
+                "On the Mac, iCloud password sync also carries AI provider keys, never your sign-in.",
                 "A password source such as 1Password or a shell command runs a program each time you connect."
             ],
             "links": [
@@ -57,7 +58,7 @@
                 "not-sent"
             ],
             "nav": "What leaves your device",
-            "title": "Your queries never pass through TablePro",
+            "title": "Your database traffic never passes through TablePro",
             "text": [
                 "Apart from your database servers and SSH hosts, this is everything the apps send."
             ],
@@ -107,8 +108,14 @@
                         "Turn off iCloud Sync"
                     ],
                     [
+                        "TablePro Sync, on TablePro’s server",
+                        "Connections, settings, saved queries and query history, with passwords and history end-to-end encrypted",
+                        "Off until you turn on TablePro Sync",
+                        "Turn off TablePro Sync"
+                    ],
+                    [
                         "Team Library, on TablePro’s server",
-                        "Connections and saved queries you publish, never passwords",
+                        "Connections and saved queries you publish, with passwords end-to-end encrypted",
                         "When you publish",
                         "Publish nothing"
                     ]

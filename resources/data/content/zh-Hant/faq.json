@@ -162,12 +162,12 @@
                 {
                     "id": "what-is-sent",
                     "question": "App 會向 TablePro 傳送什麼？",
-                    "answer": "使用資料（不含主機名稱、使用者名稱、密碼、查詢或資料列，在 Mac 和 Linux 上預設開啟，在 iPhone 與 iPad 上需主動開啟），以及登入後對您方案的檢查：<securityNetwork>查看離開您裝置的所有內容</securityNetwork>。"
+                    "answer": "使用資料（不含主機名稱、使用者名稱、密碼、查詢或資料列，在 Mac 和 Linux 上預設開啟，在 iPhone 與 iPad 上需主動開啟）、登入後對您方案的檢查，以及您透過 TablePro Sync 同步或發佈到 Team Library 的內容：<securityNetwork>查看離開您裝置的所有內容</securityNetwork>。"
                 },
                 {
                     "id": "passwords",
                     "question": "密碼存在哪裡？",
-                    "answer": "在 Mac、iPhone 與 iPad 上存於鑰匙圈，在 Linux 上存於桌面金鑰圈，從不存放在 TablePro 伺服器上：<securityCredentials>查看憑證如何保存</securityCredentials>。"
+                    "answer": "在 Mac、iPhone 與 iPad 上存於鑰匙圈，在 Linux 上存於桌面金鑰圈；使用 TablePro Sync 或 Team Library 時，伺服器上也會保存端對端加密的副本：<securityCredentials>查看憑證如何保存</securityCredentials>。"
                 },
                 {
                     "id": "ai-data",

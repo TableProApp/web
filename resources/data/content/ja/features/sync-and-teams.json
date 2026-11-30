@@ -9,7 +9,7 @@
     },
     "header": {
         "title": "同期と共有",
-        "lead": "iCloud で接続を同期し、ファイルとして共有するか、チームに接続とクエリを公開できます。",
+        "lead": "iCloud か TablePro Sync で接続を同期し、ファイルとして共有するか、チームに接続とクエリを公開できます。",
         "docs": "/features/icloud-sync",
         "asset": "diagram-icloud-sync"
     },
@@ -27,6 +27,20 @@
                 "iPhone と iPad では無料で、接続、グループ、タグを同期します。クエリ履歴、Data Rewind、パスワード取得元、トンネルコマンドは同期しません。"
             ],
             "docs": "/features/icloud-sync"
+        },
+        {
+            "id": "tablepro-sync",
+            "title": "TablePro Sync",
+            "text": [
+                "TablePro アカウント、または自社のサーバーを通じて Mac 間で同期します。対象は接続、グループとタグ、SSH プロファイルと認証情報プロファイル、保存済みクエリ、お気に入り、テーブルフォルダー、設定、クエリ履歴です。パスワードとクエリ履歴は、承認したデバイスが持つ鍵でエンドツーエンドで暗号化されます。それ以外はサーバーが読み取れます。たとえばホスト、ユーザー、保存した SQL です。"
+            ],
+            "paid": [
+                "tablepro-sync"
+            ],
+            "notes": [
+                "iPhone と iPad では、引き続き iCloud で同期します。"
+            ],
+            "docs": "/features/sync"
         },
         {
             "id": "share",
@@ -50,7 +64,7 @@
             ],
             "title": "Team Catalog と Team Library",
             "text": [
-                "Team Catalog は共有フォルダーにパスワードなしの接続ファイルを公開し、メンバーはそれを Linked Folder として追加します。Team Library は接続と保存済みクエリを TablePro のサーバーに公開し、パスワードは送りません。席のあるメンバーは起動時と 15 分ごとに変更を取得し、各クエリを最後に変更した人を確認できます。"
+                "Team Catalog は共有フォルダーにパスワードなしの接続ファイルを公開し、メンバーはそれを Linked Folder として追加します。Team Library は接続と保存済みクエリを TablePro のサーバーに公開し、パスワードはチーム向けにエンドツーエンドで暗号化します。席のあるメンバーは起動時と 15 分ごとに変更を取得し、各クエリを最後に変更した人を確認できます。"
             ],
             "paid": [
                 "team-catalog",

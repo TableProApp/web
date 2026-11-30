@@ -32,10 +32,11 @@
             "title": "Le password restano nel portachiavi del tuo sistema",
             "text": [
                 "L’app per Mac conserva password, passphrase delle chiavi, chiavi dei provider di IA e il tuo accesso nel Portachiavi di macOS. Anche iPhone e iPad usano il Portachiavi, e Linux un portachiavi Secret Service come GNOME Keyring o KWallet.",
-                "iCloud Sync resta disattivato finché non lo attivi, e le password si sincronizzano tramite il Portachiavi iCloud solo se attivi anche <ui>Passwords</ui> sul Mac o <ui>Sync Passwords</ui> su iPhone e iPad."
+                "iCloud Sync resta disattivato finché non lo attivi, e le password si sincronizzano tramite il Portachiavi iCloud solo se attivi anche <ui>Passwords</ui> sul Mac o <ui>Sync Passwords</ui> su iPhone e iPad.",
+                "Sul Mac, TablePro Sync e Team Library inviano le password solo cifrate end-to-end, con chiavi che hanno i tuoi dispositivi approvati e i compagni di team confermati."
             ],
             "notes": [
-                "Sul Mac, la sincronizzazione delle password porta con sé anche le chiavi dei provider di IA, mai il tuo accesso.",
+                "Sul Mac, la sincronizzazione delle password tramite iCloud porta con sé anche le chiavi dei provider di IA, mai il tuo accesso.",
                 "Una fonte di password come 1Password o un comando shell esegue un programma a ogni connessione."
             ],
             "links": [
@@ -57,7 +58,7 @@
                 "not-sent"
             ],
             "nav": "Cosa esce dal tuo dispositivo",
-            "title": "Le tue query non passano mai da TablePro",
+            "title": "Il traffico dei tuoi database non passa mai da TablePro",
             "text": [
                 "A parte i tuoi server di database e host SSH, questo è tutto ciò che inviano le app."
             ],
@@ -107,8 +108,14 @@
                         "Disattiva iCloud Sync"
                     ],
                     [
+                        "TablePro Sync, sul server di TablePro",
+                        "Connessioni, impostazioni, query salvate e cronologia delle query, con le password e la cronologia cifrate end-to-end",
+                        "Disattivato finché non attivi TablePro Sync",
+                        "Disattiva TablePro Sync"
+                    ],
+                    [
                         "Team Library, sul server di TablePro",
-                        "Connessioni e query salvate che pubblichi, mai le password",
+                        "Connessioni e query salvate che pubblichi, con le password cifrate end-to-end",
                         "Quando pubblichi",
                         "Non pubblicare nulla"
                     ]

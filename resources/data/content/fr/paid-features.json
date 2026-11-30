@@ -19,6 +19,10 @@
         "detail": "Synchronisez les données sélectionnées entre Mac et les données de connexion compatibles avec iPhone et iPad.",
         "lapse": "La synchronisation s’interrompt et les Réglages en indiquent la raison."
     },
+    "tablepro-sync": {
+        "detail": "Synchronisez connexions, réglages, requêtes enregistrées et historique des requêtes entre Mac via votre compte TablePro. Les mots de passe et l’historique sont chiffrés de bout en bout.",
+        "lapse": "Les envois s’interrompent et les Réglages en indiquent la raison. Le Mac continue de télécharger les modifications."
+    },
     "linked-folders": {
         "detail": "Lisez les fichiers de connexion d’un dossier partagé, dépôt Git ou disque d’équipe.",
         "lapse": "Les connexions de Linked Folders disparaissent de votre liste de connexions."
@@ -36,7 +40,7 @@
         "lapse": "Les commandes de publication sont masquées."
     },
     "team-library": {
-        "detail": "Partagez connexions et requêtes enregistrées via le serveur de TablePro. Les mots de passe ne sont jamais envoyés.",
+        "detail": "Partagez connexions et requêtes enregistrées via le serveur de TablePro, mots de passe chiffrés de bout en bout pour l’équipe.",
         "lapse": "Les connexions et requêtes de l’équipe sont masquées jusqu’à ce qu’une offre Team soit à nouveau active."
     }
 }
