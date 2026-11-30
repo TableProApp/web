@@ -1,7 +1,7 @@
 ---
 title: Kebijakan privasi
 description: Data yang dikumpulkan TablePro, tujuan, penerima, masa penyimpanan, pilihan dan hak Anda.
-updatedAt: "2026-11-25"
+updatedAt: "2026-12-01"
 ---
 
 Kebijakan ini mencakup TablePro untuk Mac, Linux, iPhone dan iPad; tablepro.app; docs.tablepro.app; serta layanan akun, pembelian, dukungan dan newsletter. [Inventaris teknis](https://docs.tablepro.app/security/privacy) memuat kolom, tujuan jaringan dan kontrol. Kode ada di [repositori publik]({github}).
@@ -70,7 +70,7 @@ Daftar lama memindahkan semua alamat yang belum berhenti, sudah dikonfirmasi ata
 
 ### Dukungan {#support}
 
-Pesan, lampiran dan diagnostik diterima kami dan layanan pilihan Anda. Isinya dapat mencakup data atau rahasia yang Anda sertakan. Crisp menerima IP, browser dan halaman saat chat dimuat di situs/portal. IP disimpan bila Anda memulai percakapan. Kami memberikan bahasa dan, di portal setelah masuk, email/ID akun. Chat pada setiap halaman melayani kepentingan sah untuk dukungan. Percakapan yang Anda mulai berdasarkan persetujuan.
+Pesan, lampiran dan diagnostik diterima kami dan layanan pilihan Anda. Isinya dapat mencakup data atau rahasia yang Anda sertakan. Crisp menerima IP, browser dan halaman saat chat dimuat di situs/portal. IP disimpan bila Anda memulai percakapan. Kami memberikan bahasa dan, di portal setelah masuk, email/ID akun. Chat di setiap halaman situs, dan di portal saat Anda menghubungi dukungan, melayani kepentingan sah untuk dukungan. Percakapan yang Anda mulai berdasarkan persetujuan.
 
 ## Aplikasi Anda {#apps}
 
@@ -144,7 +144,7 @@ Server dan Cloudflare menerima IP, user agent dan halaman. Cloudflare Web Analyt
 
 Google Analytics memuat dalam Consent Mode. Sebelum Allow, ia mengirim sinyal tanpa cookie/ID tersimpan. Persetujuan mengaktifkan cookie dan pengukuran kunjungan, unduhan serta checkout. Penyimpanan iklan, personalisasi dan data iklan selalu ditolak. Google menyatakan GA4 tidak menyimpan IP.
 
-Crisp memuat di semua situs/portal seperti [dukungan](#support). Menunjuk atau Tab ke Buy memuat skrip {merchant} dari jsDelivr yang menerima IP/browser; klik membuka checkout. Memulai formulir memuat Turnstile untuk mencegah penyalahgunaan, kepentingan sah. Negara/zona waktu membantu saran bahasa/diskon wilayah berdasarkan kepentingan sah; permintaan tanpa cookie dan jawaban tidak disimpan di halaman.
+Crisp memuat di setiap halaman situs, dan di portal akun hanya saat Anda menghubungi dukungan di sana, seperti [dukungan](#support). Menunjuk atau Tab ke Buy memuat skrip {merchant} dari jsDelivr yang menerima IP/browser; klik membuka checkout. Memulai formulir memuat Turnstile untuk mencegah penyalahgunaan, kepentingan sah. Negara/zona waktu membantu saran bahasa/diskon wilayah berdasarkan kepentingan sah; permintaan tanpa cookie dan jawaban tidak disimpan di halaman.
 
 Kunjungan pertama membuat `tablepro:attribution` selama 90 hari: tag/perujuk, halaman masuk dan tanggal. Saat checkout, server memberikan sumber ke {merchant} sebagai metadata, menyimpannya pada pesanan dan mengirim ke PostHog dengan checkout/pembayaran. Halaman/tanggal tidak disimpan. Dasarnya kepentingan sah mengukur sumber pembelian. Permintaan publik newsletter, checkout dan diskon tanpa kredensial serta tidak memasang cookie portal. Portal tanpa skrip analitik, tetapi server mengirim peristiwa.
 

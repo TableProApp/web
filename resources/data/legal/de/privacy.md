@@ -1,7 +1,7 @@
 ---
 title: Datenschutzerklärung
 description: Welche Daten TablePro erhebt, wofür, wer sie erhält, wie lange sie bleiben und welche Rechte du hast.
-updatedAt: "2026-11-25"
+updatedAt: "2026-12-01"
 ---
 
 Diese Erklärung gilt für TablePro auf Mac, Linux, iPhone und iPad; tablepro.app; docs.tablepro.app; sowie Konto, Käufe, Support und Newsletter. Das [technische Verzeichnis](https://docs.tablepro.app/security/privacy) nennt Felder, Ziele und Einstellungen. Der Code steht im [öffentlichen Repository]({github}).
@@ -70,7 +70,7 @@ Die alte Liste übernahm alle nicht abgemeldeten Adressen, bestätigt oder nicht
 
 ### Support {#support}
 
-Nachrichten, Anhänge und Diagnosen erreichen uns und den gewählten Supportdienst. Sie können von dir beigefügte Daten oder Geheimnisse enthalten. Crisp erhält beim Laden IP, Browser und besuchte Seiten auf Website und Portal. Bei Gesprächsbeginn behält es die IP. Wir geben Sprache und im angemeldeten Portal Konto-E-Mail und ID weiter. Das Laden auf jeder Seite dient unserem berechtigten Supportinteresse. Begonnene Gespräche beruhen auf Einwilligung.
+Nachrichten, Anhänge und Diagnosen erreichen uns und den gewählten Supportdienst. Sie können von dir beigefügte Daten oder Geheimnisse enthalten. Crisp erhält beim Laden IP, Browser und besuchte Seiten auf Website und Portal. Bei Gesprächsbeginn behält es die IP. Wir geben Sprache und im angemeldeten Portal Konto-E-Mail und ID weiter. Das Laden auf der Website und, wenn du den Support kontaktierst, im Portal dient unserem berechtigten Supportinteresse. Begonnene Gespräche beruhen auf Einwilligung.
 
 ## Deine Apps {#apps}
 
@@ -144,7 +144,7 @@ Server und Cloudflare erhalten IP, User-Agent und Seiten. Cloudflare Web Analyti
 
 Google Analytics lädt im Consent Mode. Vor Allow sendet es ein Signal ohne Cookie oder gespeicherte Geräte-ID. Einwilligung aktiviert Cookies und Besuchs-, Download- und Kaufmessung. Werbespeicher, Personalisierung und Werbenutzerdaten bleiben verweigert. Laut Google speichert GA4 keine IPs.
 
-Crisp lädt überall auf Website und Portal laut [Support](#support). Zeigen oder Tab auf Buy lädt das {merchant}-Skript von jsDelivr mit IP/Browser; Klicken öffnet Checkout. Formularbeginn lädt Turnstile gegen Missbrauch, berechtigtes Interesse. Länderabfragen/Zeitzone dienen Sprach- und Rabattvorschlägen unter berechtigtem Interesse; Anfragen ohne Cookies, Antworten nicht auf der Seite gespeichert.
+Crisp lädt laut [Support](#support) auf jeder Seite der Website, im Kontoportal nur, wenn du dort den Support kontaktierst. Zeigen oder Tab auf Buy lädt das {merchant}-Skript von jsDelivr mit IP/Browser; Klicken öffnet Checkout. Formularbeginn lädt Turnstile gegen Missbrauch, berechtigtes Interesse. Länderabfragen/Zeitzone dienen Sprach- und Rabattvorschlägen unter berechtigtem Interesse; Anfragen ohne Cookies, Antworten nicht auf der Seite gespeichert.
 
 Der erste Besuch erzeugt `tablepro:attribution` für 90 Tage: Tags/Quelle, Einstiegsseite und Datum. Beim Kauf übergibt der Server die Quelle als Metadaten an {merchant}, behält sie bei der Bestellung und sendet sie mit Checkout/Zahlung an PostHog. Einstiegsseite und Datum bleiben nicht. Grundlage ist berechtigtes Interesse an Kaufquellen. Öffentliche Newsletter-, Checkout- und Rabattanfragen lassen Zugangsdaten aus und setzen kein Portalcookie. Das Portal führt kein Analyseskript aus, der Server sendet Dienstereignisse.
 

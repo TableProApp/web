@@ -1,7 +1,7 @@
 ---
 title: Política de privacidad
 description: Qué recoge TablePro, para qué, quién lo recibe, cuánto se conserva y tus opciones y derechos.
-updatedAt: "2026-11-25"
+updatedAt: "2026-12-01"
 ---
 
 Esta política cubre TablePro para Mac, Linux, iPhone y iPad; tablepro.app; docs.tablepro.app; y los servicios de cuentas, compras, soporte y boletines. El [inventario técnico](https://docs.tablepro.app/security/privacy) enumera campos, destinos y controles. El código está en el [repositorio público]({github}).
@@ -70,7 +70,7 @@ La lista anterior migró todas las direcciones que no se habían dado de baja, c
 
 ### Soporte {#support}
 
-Tus mensajes, adjuntos y diagnósticos llegan a nosotros y al servicio de soporte elegido. Pueden incluir datos o secretos que tú aportes. Al cargarse el chat, Crisp recibe IP, navegador y páginas visitadas en web y portal. Conserva la IP si inicias conversación. Le damos idioma y, en el portal con sesión, correo e ID de cuenta. Cargar chat en cada página responde al interés legítimo de ofrecer soporte. Las conversaciones que inicias se basan en consentimiento.
+Tus mensajes, adjuntos y diagnósticos llegan a nosotros y al servicio de soporte elegido. Pueden incluir datos o secretos que tú aportes. Al cargarse el chat, Crisp recibe IP, navegador y páginas visitadas en web y portal. Conserva la IP si inicias conversación. Le damos idioma y, en el portal con sesión, correo e ID de cuenta. Cargar chat en la web, y en el portal cuando contactas con soporte, responde al interés legítimo de ofrecer soporte. Las conversaciones que inicias se basan en consentimiento.
 
 ## Tus aplicaciones {#apps}
 
@@ -144,7 +144,7 @@ El servidor y Cloudflare reciben IP, agente y páginas. Cloudflare Web Analytics
 
 Google Analytics carga en Consent Mode. Antes de Allow envía una señal sin cookie ni ID almacenado. El consentimiento activa cookies y medición de visitas, descargas y compras. Almacenamiento publicitario, personalización y datos publicitarios siempre se deniegan. Google afirma que GA4 no guarda IP.
 
-Crisp carga en toda web y portal según [soporte](#support). Apuntar o tabular a Buy carga el script de {merchant} desde jsDelivr, que recibe IP y navegador; el clic abre el pago. Iniciar el formulario carga Turnstile para prevenir abuso, interés legítimo. Consultas de país y zona horaria sugieren idioma y descuento regional bajo interés legítimo; omiten cookies y no guardan respuestas en la página.
+Crisp carga en cada página de la web, y en el portal solo cuando contactas con soporte, según [soporte](#support). Apuntar o tabular a Buy carga el script de {merchant} desde jsDelivr, que recibe IP y navegador; el clic abre el pago. Iniciar el formulario carga Turnstile para prevenir abuso, interés legítimo. Consultas de país y zona horaria sugieren idioma y descuento regional bajo interés legítimo; omiten cookies y no guardan respuestas en la página.
 
 La primera visita crea `tablepro:attribution` durante 90 días: etiquetas/referencia, página de entrada y fecha. Al pagar, nuestro servidor pasa el origen a {merchant} como metadatos, lo guarda en el pedido y lo manda a PostHog con compra/pago. No conserva página de entrada ni fecha. La base es interés legítimo en medir fuentes de compra. Solicitudes públicas de boletín, compra y descuento omiten credenciales y no fijan cookie del portal. El portal no ejecuta scripts analíticos, pero el servidor envía eventos.
 

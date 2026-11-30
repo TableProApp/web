@@ -1,7 +1,7 @@
 ---
 title: Informativa sulla privacy
 description: Dati raccolti da TablePro, finalità, destinatari, conservazione, scelte e diritti.
-updatedAt: "2026-11-25"
+updatedAt: "2026-12-01"
 ---
 
 Questa informativa copre TablePro per Mac, Linux, iPhone e iPad; tablepro.app; docs.tablepro.app; e servizi di account, acquisto, assistenza e newsletter. L'[inventario tecnico](https://docs.tablepro.app/security/privacy) elenca campi, destinazioni e controlli. Il codice è nel [repository pubblico]({github}).
@@ -70,7 +70,7 @@ La vecchia lista ha trasferito tutti gli indirizzi non disiscritti, confermati o
 
 ### Assistenza {#support}
 
-Messaggi, allegati e diagnostica raggiungono noi e il servizio scelto. Possono contenere dati o segreti che includi. Crisp riceve IP, browser e pagine viste quando la chat si carica su sito e portale. Conserva l'IP se inizi una conversazione. Forniamo lingua e, nel portale autenticato, e-mail e ID account. Caricare la chat ovunque serve al legittimo interesse di assistenza. Le conversazioni iniziate si basano sul consenso.
+Messaggi, allegati e diagnostica raggiungono noi e il servizio scelto. Possono contenere dati o segreti che includi. Crisp riceve IP, browser e pagine viste quando la chat si carica su sito e portale. Conserva l'IP se inizi una conversazione. Forniamo lingua e, nel portale autenticato, e-mail e ID account. Caricare la chat sul sito, e nel portale quando contatti l'assistenza, serve al legittimo interesse di assistenza. Le conversazioni iniziate si basano sul consenso.
 
 ## Le tue app {#apps}
 
@@ -144,7 +144,7 @@ Server e Cloudflare ricevono IP, user agent e pagine. Cloudflare Web Analytics c
 
 Google Analytics carica in Consent Mode. Prima di Allow manda un segnale senza cookie o ID salvato. Il consenso attiva cookie e misure di visite, download e acquisti. Memoria pubblicitaria, personalizzazione e dati pubblicitari sono sempre negati. Google dichiara che GA4 non memorizza IP.
 
-Crisp carica su ogni pagina come in [assistenza](#support). Puntare o usare Tab su Buy carica lo script {merchant} da jsDelivr, che riceve IP/browser; il clic apre checkout. Iniziare il modulo carica Turnstile contro abusi, legittimo interesse. Paese e fuso suggeriscono lingua/sconti regionali per legittimo interesse; richieste senza cookie e risposte non conservate sulla pagina.
+Crisp carica su ogni pagina del sito, e nel portale solo quando contatti l'assistenza, come in [assistenza](#support). Puntare o usare Tab su Buy carica lo script {merchant} da jsDelivr, che riceve IP/browser; il clic apre checkout. Iniziare il modulo carica Turnstile contro abusi, legittimo interesse. Paese e fuso suggeriscono lingua/sconti regionali per legittimo interesse; richieste senza cookie e risposte non conservate sulla pagina.
 
 La prima visita crea `tablepro:attribution` per 90 giorni: tag/provenienza, pagina iniziale e data. Al checkout il server passa la fonte a {merchant} come metadati, la conserva nell'ordine e invia a PostHog con checkout/pagamento. Pagina e data non restano. La base è legittimo interesse nel misurare fonti d'acquisto. Richieste pubbliche di newsletter, acquisto e sconto omettono credenziali e non impostano cookie portale. Il portale non esegue script analitici, ma il server invia eventi.
 

@@ -422,8 +422,9 @@ added after the page has loaded, and Cloudflare Web Analytics.
   script, so it does not run there. It sets no cookies, and the privacy policy
   discloses it (Website, retention and recipients sections).
 
-- **Crisp** is on every page here and in the account portal. Each layout calls
-  `loadChatWhenIdle()` (`resources/js/lib/crisp.ts`), which adds the loader
+- **Crisp** is on every page here; the account portal loads it only when
+  someone contacts support. Each layout here calls `loadChatWhenIdle()`
+  (`resources/js/lib/crisp.ts`), which adds the loader
   after the load event, once the browser is idle, so it is never in the server
   render and never delays the first paint. A "Live chat" button opens the same
   widget. While the consent bar covers the bottom-right corner (on a phone,
