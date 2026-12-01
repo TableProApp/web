@@ -1,7 +1,7 @@
 ---
 title: Datenschutzerklärung
 description: Welche Daten TablePro erhebt, wofür, wer sie erhält, wie lange sie bleiben und welche Rechte du hast.
-updatedAt: "2026-11-30"
+updatedAt: "2026-12-02"
 ---
 
 Diese Erklärung gilt für TablePro auf Mac, Linux, iPhone und iPad; tablepro.app; docs.tablepro.app; sowie Konto, Käufe, Support und Newsletter. Das [technische Verzeichnis](https://docs.tablepro.app/security/privacy) nennt Felder, Ziele und Einstellungen. Der Code steht im [öffentlichen Repository]({github}). Das TablePro-Konto ist auch das Konto für OSMates; daher umfasst diese Erklärung, was OSMates an das Konto sendet, und Käufe von OSMates. Für App und Website von OSMates gilt die [Datenschutzerklärung von OSMates](https://osmates.com/privacy).

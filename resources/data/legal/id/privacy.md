@@ -1,7 +1,7 @@
 ---
 title: Kebijakan privasi
 description: Data yang dikumpulkan TablePro, tujuan, penerima, masa penyimpanan, pilihan dan hak Anda.
-updatedAt: "2026-11-30"
+updatedAt: "2026-12-02"
 ---
 
 Kebijakan ini mencakup TablePro untuk Mac, Linux, iPhone dan iPad; tablepro.app; docs.tablepro.app; serta layanan akun, pembelian, dukungan dan newsletter. [Inventaris teknis](https://docs.tablepro.app/security/privacy) memuat kolom, tujuan jaringan dan kontrol. Kode ada di [repositori publik]({github}). Akun TablePro juga merupakan akun untuk OSMates, jadi kebijakan ini mencakup apa yang dikirim OSMates ke akun itu dan pembelian OSMates. [Kebijakan privasi OSMates](https://osmates.com/privacy) mencakup aplikasi dan situsnya.

@@ -1,7 +1,7 @@
 ---
 title: Terms of service
 description: The terms for TablePro's website, account portal, license server and Team Library, and for buying a Pro or Team license.
-updatedAt: "2026-11-30"
+updatedAt: "2026-12-02"
 ---
 
 These terms govern the website at tablepro.app, the account portal, our license server, the Team Library, and the paid Licenses and License Keys described below. By using them, or by buying or activating a License, you agree to these terms. TablePro for Mac, TablePro for Linux, and TablePro for iPhone and iPad are licensed under the AGPLv3 alone: you do not need to accept these terms to download, install or run them. Your account in the account portal, the TablePro Account, is also your account for OSMates. For OSMates, these terms cover that account; [OSMates' terms](https://osmates.com/terms) govern its app, plans and purchases.

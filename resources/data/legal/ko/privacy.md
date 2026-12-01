@@ -1,7 +1,7 @@
 ---
 title: 개인정보 처리방침
 description: TablePro가 수집하는 데이터, 목적, 수신자, 보관 기간과 선택 및 권리.
-updatedAt: "2026-11-30"
+updatedAt: "2026-12-02"
 ---
 
 이 방침은 Mac, Linux, iPhone, iPad용 TablePro, tablepro.app, docs.tablepro.app, 계정, 구매, 지원, 뉴스레터 서비스에 적용됩니다. [기술 목록](https://docs.tablepro.app/security/privacy)은 필드, 엔드포인트와 설정을 설명합니다. 소스는 [공개 저장소]({github})에 있습니다. TablePro 계정은 OSMates의 계정이기도 하므로, 이 방침은 OSMates가 계정에 보내는 정보와 OSMates 구매에도 적용됩니다. OSMates의 앱과 웹사이트에는 [OSMates 개인정보 처리방침](https://osmates.com/privacy)이 적용됩니다.
