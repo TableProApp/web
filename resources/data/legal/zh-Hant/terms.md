@@ -1,10 +1,10 @@
 ---
 title: 服務條款
 description: TablePro 網站、帳戶入口網站、授權伺服器與 Team Library 的條款，以及購買 Pro 或 Team 授權的條款。
-updatedAt: "2026-11-25"
+updatedAt: "2026-12-01"
 ---
 
-本條款適用於位於 tablepro.app 的網站、帳戶入口網站、我們的授權伺服器、Team Library，以及下述付費授權與授權金鑰。使用這些服務，或購買、啟用授權，即表示您同意本條款。Mac 版 TablePro、Linux 版 TablePro 以及 iPhone 與 iPad 版 TablePro 僅依據 AGPLv3 授權：下載、安裝或執行它們無需接受本條款。
+本條款適用於位於 tablepro.app 的網站、帳戶入口網站、我們的授權伺服器、Team Library，以及下述付費授權與授權金鑰。使用這些服務，或購買、啟用授權，即表示您同意本條款。Mac 版 TablePro、Linux 版 TablePro 以及 iPhone 與 iPad 版 TablePro 僅依據 AGPLv3 授權：下載、安裝或執行它們無需接受本條款。您在帳戶入口網站中的帳戶，即 TablePro 帳戶，也是您的 OSMates 帳戶。對於 OSMates，本條款僅涵蓋該帳戶；OSMates 的 App、方案和購買適用 [OSMates 條款](https://osmates.com/terms)。
 
 ## 定義 {#definitions}
 
@@ -13,6 +13,7 @@ updatedAt: "2026-11-25"
 - 「**網站**」指 tablepro.app、docs.tablepro.app 及我們營運的其他網域。
 - 「**服務**」指網站、帳戶入口網站，以及 Mac App 與 Linux App 用於授權驗證與 Team Library 的伺服器。
 - 「**授權**」指付費 Pro 或 Team 方案，「**授權金鑰**」指支援 TablePro 帳戶之前的 Mac App 版本用於啟用授權的認證資料。
+- 「**TablePro 帳戶**」指您在帳戶入口網站中的帳戶，它也是您的 OSMates 帳戶；OSMates 是我們在 osmates.com 發佈的另一款 App。
 - 「**您**」指使用服務或持有授權的個人或組織。
 
 ## 開放原始碼授權 {#open-source}
@@ -29,20 +30,20 @@ TablePro™、TablePro 標誌和 TablePro App 圖示是 {publisherName} 的商�
 
 ## 購買授權 {#purchases}
 
-授權由我們的 merchant of record 與經銷商 {merchant}（Polar Software, Inc.）銷售。您依據 {merchant} 的購買者條款向 {merchant} 購買授權，TablePro 則依據本條款授予您使用權。{merchant} 負責收款、計算並繳納銷售稅或加值稅，以及寄送收據和發票。價格以美元計，並列於[價格方案頁面](/zh-Hant/pricing)。
+授權由我們的 merchant of record 與經銷商 {merchant}（Polar Software, Inc.）銷售。您依據 {merchant} 的購買者條款向 {merchant} 購買授權，TablePro 則依據本條款授予您使用權。{merchant} 負責收款、計算並繳納銷售稅或加值稅，以及寄送收據和發票。價格以美元計，並列於[價格方案頁面](/zh-Hant/pricing)。{merchant} 也依據 OSMates 條款銷售 OSMates 的方案，其客戶入口網站顯示您兩款產品的訂單。
 
 月付與年付方案會自動續訂，直到您取消。您可在帳戶入口網站或 {merchant} 客戶入口網站中取消；已取消的方案不會再次扣款，且可繼續使用至已付費期間結束。一次性購買只扣款一次，不會續訂。
 
-退款詳情請參閱[退款政策](/zh-Hant/refund-policy)。
+退款詳情請參閱[退款政策](/zh-Hant/refund-policy)。該政策適用於 TablePro 授權；OSMates 的方案適用 [OSMates 退款政策](https://osmates.com/refund)。
 
 ## 使用授權 {#license}
 
 授權授予您非專屬、不可轉讓的權利，允許在方案規定的台數和期限內，在登入您的 TablePro 帳戶的電腦上，或在支援 TablePro 帳戶之前的 Mac App 版本中以其授權金鑰啟用的 Mac 上，使用應用程式的付費功能。在 Linux 版 TablePro 中登入您帳戶的電腦同樣計入該台數：
 
 - **Pro** 授權供一人使用，最多可用於 {deviceLimit} 台 Mac 或 Linux 電腦。
-- **Team** 授權按席位定價，最少 {teamMinSeats} 個席位。每個席位供一人使用，最多可用於 {deviceLimit} 台 Mac 或 Linux 電腦。團隊擁有者和管理員邀請團隊成員，成員透過郵件中的邀請連結加入。
+- **Team** 授權按席位定價，最少 {teamMinSeats} 個席位。每個席位供一人使用，最多可用於 {deviceLimit} 台 Mac 或 Linux 電腦。團隊擁有者和管理員邀請團隊成員，成員透過郵件中的邀請連結加入。團隊也可以持有 OSMates 方案，其席位單獨計算。
 
-{deviceLimit} 台電腦的上限按帳戶計算，涵蓋該帳戶使用的所有授權。未經我們書面許可，您不得在方案所涵蓋的人員與電腦範圍之外共用您的帳戶或授權金鑰，也不得再授權、出售、出租或以其他方式轉讓授權或授權金鑰。
+{deviceLimit} 台電腦的上限按帳戶計算，涵蓋該帳戶使用的所有授權。登入 OSMates 的 Mac 計入 OSMates 自己的上限，不計入此上限。未經我們書面許可，您不得在方案所涵蓋的人員與電腦範圍之外共用您的帳戶或授權金鑰，也不得再授權、出售、出租或以其他方式轉讓授權或授權金鑰。
 
 月付或年付授權在您已付費的期間內有效，一次性授權沒有結束日期。在授權有效期間，它涵蓋我們發佈的應用程式的每個版本，以及我們為其方案新增的每項功能，不另收費。對一次性授權而言，這包括此後的所有版本和功能（含新的大版本），並適用於我們日後發佈 TablePro 的任何桌面平台。無論何時購買，這一點適用於所有一次性授權。
 
@@ -50,7 +51,7 @@ TablePro™、TablePro 標誌和 TablePro App 圖示是 {publisherName} 的商�
 
 ## 帳戶入口網站 {#account}
 
-您可在[帳戶入口網站]({account})中管理授權，透過寄送至您電子郵件地址的連結或代碼、通行密鑰，或 Apple、GitHub、Google 登入。請確保這些方式安全：對於他人透過遭入侵的電子郵件帳戶、裝置或提供者帳戶存取您的帳戶，我們不承擔責任。
+您可在[帳戶入口網站]({account})中管理授權，透過寄送至您電子郵件地址的連結或代碼、通行密鑰，或 Apple、GitHub、Google 登入。請確保這些方式安全：對於他人透過遭入侵的電子郵件帳戶、裝置或提供者帳戶存取您的帳戶，我們不承擔責任。同一帳戶、登入方式和團隊也用於 OSMates。刪除帳戶會在兩款產品中刪除它，並取消兩款產品的所有有效訂閱。
 
 您必須年滿 13 歲才能建立帳戶。如果您未滿 18 歲，或未達您居住地的成年年齡，您的父母或監護人必須代表您同意本條款，並在您申請面向學生與教師的 Pro 時確認已同意。
 

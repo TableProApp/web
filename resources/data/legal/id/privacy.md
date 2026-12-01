@@ -1,10 +1,10 @@
 ---
 title: Kebijakan privasi
 description: Data yang dikumpulkan TablePro, tujuan, penerima, masa penyimpanan, pilihan dan hak Anda.
-updatedAt: "2026-11-30"
+updatedAt: "2026-12-01"
 ---
 
-Kebijakan ini mencakup TablePro untuk Mac, Linux, iPhone dan iPad; tablepro.app; docs.tablepro.app; serta layanan akun, pembelian, dukungan dan newsletter. [Inventaris teknis](https://docs.tablepro.app/security/privacy) memuat kolom, tujuan jaringan dan kontrol. Kode ada di [repositori publik]({github}).
+Kebijakan ini mencakup TablePro untuk Mac, Linux, iPhone dan iPad; tablepro.app; docs.tablepro.app; serta layanan akun, pembelian, dukungan dan newsletter. [Inventaris teknis](https://docs.tablepro.app/security/privacy) memuat kolom, tujuan jaringan dan kontrol. Kode ada di [repositori publik]({github}). Akun TablePro juga merupakan akun untuk OSMates, jadi kebijakan ini mencakup apa yang dikirim OSMates ke akun itu dan pembelian OSMates. [Kebijakan privasi OSMates](https://osmates.com/privacy) mencakup aplikasi dan situsnya.
 
 ## Ringkasan {#summary}
 
@@ -14,11 +14,13 @@ Data penggunaan Mac dan Linux aktif secara bawaan, dengan sakelar untuk mematika
 
 Situs mengukur kunjungan dan memuat Crisp di setiap halaman. Cookie Google Analytics memerlukan pilihan Anda. Newsletter mengukur pembukaan dan klik. Menghapus akun menyisakan beberapa catatan, termasuk di PostHog dan Crisp. Baca [penyimpanan](#retention) dan [hak](#rights). [Pengendali](#controller) menangani permintaan meski tanpa akun.
 
+Satu akun TablePro melayani TablePro dan OSMates. Data akun kedua produk ada dalam satu database, peristiwa server menyebut produknya, dan ekspor serta penghapusan mencakup keduanya. Lihat [satu akun untuk kedua produk](#osmates).
+
 <span id="contact"></span>
 
 ## Penanggung jawab {#controller}
 
-{publisherName}, pengembang perorangan di {publisherCountry}, adalah pengendali data pribadi yang dijelaskan di sini. Hubungi [{email}](mailto:{email}). Kami tidak memiliki petugas perlindungan data. Untuk tim, kami mengendalikan catatan akun, undangan dan layanan. Konten Team Library diproses menurut instruksi tim; tim menentukan isi dan akses.
+{publisherName}, pengembang perorangan di {publisherCountry}, adalah pengendali data pribadi yang dijelaskan di sini. Hubungi [{email}](mailto:{email}). Kami tidak memiliki petugas perlindungan data. Untuk tim, kami mengendalikan catatan akun, undangan dan layanan. Konten Team Library diproses menurut instruksi tim; tim menentukan isi dan akses. {publisherName} juga membuat OSMates dan menjadi pengendali data OSMates di akun TablePro.
 
 <span id="lawful-basis"></span>
 
@@ -34,13 +36,21 @@ Penggunaan lokal gratis tidak memerlukan akun. Layanan akun memerlukan email. Ka
 
 Masuk menggunakan tautan/kode email, passkey, Apple, GitHub atau Google. Catatan passkey memuat kunci publik, nama, status sinkronisasi dan tanggal penggunaan. Penyedia identitas memberikan ID dan email terverifikasi; Apple juga dapat memberikan nama. Token Apple dienkripsi dan dicabut saat dilepas atau akun dihapus. Perubahan akun dicatat dengan IP dan user agent. Kepentingan sahnya ialah mengamankan akun dan menyelidiki penyalahgunaan.
 
-[Portal akun]({account}) menyediakan perubahan profil/metode masuk, pengelolaan perangkat, ekspor JSON dan penghapusan akun. Anda tidak bisa menghapus akun saat memiliki tim dengan anggota lain. Penghapusan mengakhiri langganan tanpa pengembalian dana. [Penyimpanan](#retention) menjelaskan sisanya.
+[Portal akun]({account}) menyediakan perubahan profil/metode masuk, pengelolaan perangkat, ekspor JSON dan penghapusan akun. Anda tidak bisa menghapus akun saat memiliki tim dengan anggota lain. Ekspor dan penghapusan mencakup TablePro dan OSMates: ekspor menandai setiap lisensi, perangkat dan seat dengan produknya, dan sebelum penghapusan portal menyebut setiap produk yang dimiliki akun. Penghapusan membatalkan setiap langganan aktif kedua produk, tanpa pengembalian dana. [Penyimpanan](#retention) menjelaskan sisanya.
+
+### Satu akun untuk TablePro dan OSMates {#osmates}
+
+Akun TablePro adalah satu akun untuk TablePro dan OSMates, di server yang sama. Data akun kedua produk ada dalam satu database. Profil, metode masuk dan keanggotaan tim berlaku untuk keduanya; lisensi, pesanan, perangkat dan seat masing-masing milik satu produk, dan seat di satu produk bukan seat di produk lain. Team Library, Pro untuk pelajar dan pengajar serta newsletter hanya milik TablePro.
+
+Masuk di OSMates mendaftarkan Mac seperti dijelaskan di [akun](#account), dengan pengenal yang diturunkan dari UUID perangkat kerasnya, tidak pernah UUID itu sendiri. Mac lalu menerima lisensi OSMates-nya sebagai hak yang ditandatangani. Mac tanpa internet diaktifkan dengan file aktivasi yang dibuat untuk pengenalnya, berisi ID akun Anda dan lisensinya; kami menyimpan catatan setiap file. AWS KMS menandatangani hak dan file aktivasi OSMates, sehingga menerima isinya.
+
+Akun dari layanan akun OSMates sebelumnya di account.osmates.com pindah ke akun TablePro menurut aturan berikut. Akun yang emailnya sama dengan email akun TablePro digabungkan ke akun itu jika kedua alamat terverifikasi. Akun tanpa kecocokan pindah sebagai akun tersendiri. Jika yang cocok hanya alamat yang belum terverifikasi atau cara masuk yang tertaut, kami menggabungkan akun itu ke akun tersebut secara manual atau meninggalkannya; akun yang ditinggalkan dihapus bersama basis data lama. Kami menyimpan ID akun lama yang terhubung ke akun untuk menemukannya saat dukungan, termasuk dari file aktivasi yang terbit sebelum perpindahan. Passkey untuk osmates.com tidak ikut pindah; buat yang baru di portal. Pemindahan dan penggabungan akun didasarkan pada kepentingan sah kami untuk menjaga satu akun per orang, beserta lisensi dan perangkatnya; Anda dapat menolaknya melalui [hak](#rights) Anda.
 
 ### Pembelian {#purchases}
 
-{merchant} (Polar Software, Inc.) adalah merchant of record dan penjual kembali. Mereka mengumpulkan nama, email, alamat tagihan dan pembayaran menurut ketentuannya. Mereka menangani pembayaran, pajak, kuitansi dan sengketa. Kami tidak pernah menerima detail kartu lengkap.
+{merchant} (Polar Software, Inc.) adalah merchant of record dan penjual kembali. Mereka mengumpulkan nama, email, alamat tagihan dan pembayaran menurut ketentuannya. Mereka menangani pembayaran, pajak, kuitansi dan sengketa. Kami tidak pernah menerima detail kartu lengkap. {merchant} menjual TablePro dan OSMates. Mereka menyimpan satu catatan pelanggan per akun, dan satu per tim, untuk kedua produk, dan portal pelanggannya menampilkan pesanan keduanya.
 
-Kami mengirim pembelian, bahasa, sumber kunjungan dan IP untuk checkout, pajak dan mata uang. Kami menerima detail pembeli/tagihan, jumlah, ID pesanan/langganan, perpanjangan, pembatalan dan pengembalian dana. Pesanan menyimpan email, negara, jumlah dan atribusi. Pembelian tamu membuat akun belum terverifikasi untuk email itu bila belum ada. Alasan/komentar pembatalan diteruskan ke {merchant} dan disimpan pada langganan. Pemrosesan memenuhi kontrak; catatan pajak/akuntansi memenuhi kewajiban hukum. Tanpa data wajib, checkout tidak selesai. Kelola tagihan di [portal {merchant}]({portal}); baca [ketentuan](/id/terms) dan [pengembalian dana](/id/refund-policy).
+Kami mengirim pembelian, bahasa, sumber kunjungan dan IP untuk checkout, pajak dan mata uang. Kami menerima detail pembeli/tagihan, jumlah, ID pesanan/langganan, perpanjangan, pembatalan dan pengembalian dana. Pesanan menyimpan email, negara, jumlah dan atribusi. Pembelian tamu membuat akun belum terverifikasi untuk email itu bila belum ada. Alasan/komentar pembatalan diteruskan ke {merchant} dan disimpan pada langganan. Pemrosesan memenuhi kontrak; catatan pajak/akuntansi memenuhi kewajiban hukum. Tanpa data wajib, checkout tidak selesai. Kelola tagihan di [portal {merchant}]({portal}); baca [ketentuan](/id/terms) dan [pengembalian dana](/id/refund-policy). Pembelian OSMates memerlukan akun yang sudah masuk; [ketentuan](https://osmates.com/terms) dan [kebijakan pengembalian dana](https://osmates.com/refund) OSMates berlaku untuknya.
 
 ### Pro untuk pelajar dan pengajar {#education}
 
@@ -68,11 +78,11 @@ Tujuan dan dasarnya ialah menyediakan layanan sinkronisasi yang Anda pilih berda
 
 ### Analitik penggunaan dan layanan {#analytics}
 
-Kepentingan sah kami ialah memahami penggunaan, memperbaiki masalah dan mengukur pembelian. Mac/Linux mengirim data di [Aplikasi](#apps). Server mengirim peristiwa masuk, pembelian, perangkat dan tim ke PostHog dengan ID akun, tanpa nama/email. ID menghubungkan aplikasi dan layanan. Sakelar menghentikan peristiwa aplikasi, bukan permintaan wajib atau peristiwa server. Gunakan [hak](#rights) untuk menolak atau meminta penghapusan.
+Kepentingan sah kami ialah memahami penggunaan, memperbaiki masalah dan mengukur pembelian. Mac/Linux mengirim data di [Aplikasi](#apps). Server mengirim peristiwa masuk, pembelian, perangkat dan tim ke PostHog dengan ID akun, tanpa nama/email. ID menghubungkan aplikasi dan layanan. Peristiwa server mencakup TablePro dan OSMates: setiap peristiwa tentang satu produk menyebutnya, dan akun yang memakai keduanya adalah satu orang di PostHog. Sakelar menghentikan peristiwa aplikasi, bukan permintaan wajib atau peristiwa server. Gunakan [hak](#rights) untuk menolak atau meminta penghapusan.
 
 ### Newsletter dan email {#newsletter}
 
-Amazon SES mengirim kode, undangan, pemberitahuan dan newsletter. Email layanan memenuhi layanan yang diminta. Pendaftaran newsletter baru memerlukan konfirmasi dan persetujuan. Kami menyimpan alamat, bahasa, tanggal pendaftaran/konfirmasi, IP, user agent, halaman dan versi persetujuan.
+Amazon SES mengirim kode, undangan, pemberitahuan dan newsletter. Email masuk, akun dan lisensi mencakup TablePro dan OSMates; newsletter hanya milik TablePro. Email layanan memenuhi layanan yang diminta. Pendaftaran newsletter baru memerlukan konfirmasi dan persetujuan. Kami menyimpan alamat, bahasa, tanggal pendaftaran/konfirmasi, IP, user agent, halaman dan versi persetujuan.
 
 Setiap newsletter mengukur pembukaan/klik setiap penerima melalui gambar dan `links.news.tablepro.app`. Amazon SES menerima waktu, tautan, IP dan user agent lalu meneruskannya ke server untuk menghitung. Memblokir gambar menghentikan pengukuran pembukaan, bukan klik. Tautan berhenti berlangganan dan email tidak dilacak. Tidak ada sakelar pengukuran tersendiri. Berhenti lewat newsletter atau kontrol satu klik aplikasi email; tidak ada email konfirmasi setelahnya. Mendaftar lagi perlu konfirmasi. Pantulan permanen dan laporan spam menghentikan pengiriman. Minta penghapusan alamat lewat [kontak](#controller).
 
@@ -80,7 +90,7 @@ Daftar lama memindahkan semua alamat yang belum berhenti, sudah dikonfirmasi ata
 
 ### Dukungan {#support}
 
-Pesan, lampiran dan diagnostik diterima kami dan layanan pilihan Anda. Isinya dapat mencakup data atau rahasia yang Anda sertakan. Crisp menerima IP, browser dan halaman saat chat dimuat di situs/portal. IP disimpan bila Anda memulai percakapan. Kami memberikan bahasa dan, di portal setelah masuk, email/ID akun. Chat pada setiap halaman melayani kepentingan sah untuk dukungan. Percakapan yang Anda mulai berdasarkan persetujuan.
+Pesan, lampiran dan diagnostik diterima kami dan layanan pilihan Anda. Isinya dapat mencakup data atau rahasia yang Anda sertakan. Crisp menerima IP, browser dan halaman saat chat dimuat di situs/portal. IP disimpan bila Anda memulai percakapan. Kami memberikan bahasa dan, di portal setelah masuk, email/ID akun. Di portal, chat juga membawa produk halaman itu, TablePro atau OSMates. Chat pada setiap halaman melayani kepentingan sah untuk dukungan. Percakapan yang Anda mulai berdasarkan persetujuan.
 
 ## Aplikasi Anda {#apps}
 
@@ -187,10 +197,10 @@ Ubah persetujuan dengan Cookie settings di footer atau di sini:
 | --- | --- |
 | [OVH]({ovhPrivacy}) | Server, catatan layanan dan data TablePro Sync |
 | [Cloudflare]({cloudflarePrivacy}) | DNS/proxy, R2/backup, dokumen sekolah yang menunggu tinjauan, Turnstile, Cloudflare Web Analytics |
-| [Amazon Web Services]({awsPrivacy}) | Email Amazon SES, pengiriman dan interaksi; tautan CloudFront, peristiwa SNS/SQS |
-| [PostHog EU]({posthogPrivacy}) | Analitik aplikasi/server; ID tanpa nama/email; permintaan langsung memuat IP |
-| [{merchant}]({merchantPrivacy}) | Merchant of record independen; checkout, tagihan dan pembelian |
-| [Crisp]({crispPrivacy}) | Chat, browser/halaman, identitas akun masuk |
+| [Amazon Web Services]({awsPrivacy}) | Email Amazon SES, pengiriman dan interaksi; tautan CloudFront, peristiwa SNS/SQS; KMS menandatangani hak dan file aktivasi OSMates |
+| [PostHog EU]({posthogPrivacy}) | Analitik aplikasi/server; ID tanpa nama/email; permintaan langsung memuat IP; peristiwa server menyebut TablePro atau OSMates |
+| [{merchant}]({merchantPrivacy}) | Merchant of record independen; checkout, tagihan dan pembelian; menjual TablePro dan OSMates |
+| [Crisp]({crispPrivacy}) | Chat, browser/halaman, identitas akun masuk; produk pada chat portal |
 | [Google]({googlePrivacy}) | Analitik situs/docs dan font; masuk opsional |
 | [Mintlify]({mintlifyPrivacy}) | Hosting docs dan pengukuran disetujui |
 | [GitHub]({githubPrivacy}) | Unduhan, pembaruan, plugin, bintang, issue publik dan masuk opsional |
@@ -201,7 +211,7 @@ Anggota menerima konten/detail sesuai peran. Integrasi menerima data yang Anda a
 
 ## Lokasi pemrosesan {#transfers}
 
-OVH dan Amazon SES di Singapura (`ap-southeast-1` untuk SES). PostHog di UE; Crisp berbasis di Prancis. {publisherName} beroperasi dari Vietnam. Penyedia AS termasuk {merchant}, Google, GitHub, Cloudflare, Amazon Web Services dan Mintlify memproses di AS. Penyimpanan/backup dapat melibatkan negara lain. Perlindungan EEA/Inggris memakai klausul kontrak standar atau mekanisme disetujui milik penyedia; Google juga memakai EU-US Data Privacy Framework. Minta informasi melalui [kontak](#controller).
+OVH dan Amazon SES di Singapura (`ap-southeast-1` untuk SES). Kunci AWS KMS yang menandatangani hak OSMates juga di sana. PostHog di UE; Crisp berbasis di Prancis. {publisherName} beroperasi dari Vietnam. Penyedia AS termasuk {merchant}, Google, GitHub, Cloudflare, Amazon Web Services dan Mintlify memproses di AS. Penyimpanan/backup dapat melibatkan negara lain. Perlindungan EEA/Inggris memakai klausul kontrak standar atau mekanisme disetujui milik penyedia; Google juga memakai EU-US Data Privacy Framework. Minta informasi melalui [kontak](#controller).
 
 ## Masa penyimpanan {#retention}
 
@@ -212,7 +222,7 @@ Kami belum menetapkan batas bila tabel menyatakan demikian. Menghapus akun tidak
 | Analitik PostHog | Belum ada batas. Mematikan menyisakan peristiwa lama. Minta penghapusan. |
 | Job dan log server | Job menyimpan laporan saat kirim/ulang. Log untuk keamanan/diagnosis. Belum ada batas keseluruhan; tidak menjanjikan nol salinan. |
 | Perangkat | Termasuk yang dilepas, sampai akun dihapus |
-| Akun dan audit | Akun, cara masuk, perangkat, lisensi dan keanggotaan dihapus. Audit tetap tanpa batas; kolom email dan IP/user agent pelaku dihapus, alamat dalam teks bebas bisa tetap. |
+| Akun dan audit | Akun, cara masuk, perangkat, catatan file aktivasi, lisensi dan keanggotaan dihapus. Ini mencakup kedua produk dan ID lama akun OSMates yang dipindahkan. Audit tetap tanpa batas; kolom email dan IP/user agent pelaku dihapus, alamat dalam teks bebas bisa tetap. |
 | Pesanan dan notifikasi penyedia | Pesanan pajak/akuntansi tanpa batas. Tautan akun/email dihapus. Peristiwa {merchant}, Amazon SES dan Apple tetap; data pribadi pembelian dan penerima/interaksi email dibersihkan untuk akun yang dihapus. |
 | TablePro Sync | Catatan tersinkron dan riwayat kueri disimpan sampai Anda menghapusnya, mengatur ulang kunci atau menghapus akun, termasuk setelah paket berakhir. Item yang dihapus meninggalkan penanda tanpa isinya, sehingga perangkat Anda yang lain juga menghapusnya. Pengaturan ulang kunci yang dimulai kosong menghapus catatan tersinkron dan riwayat Anda. Menghapus akun menghapus semuanya segera, beserta kunci dan perangkat Anda; perubahan Anda pada pustaka tim tetap di tim tanpa nama Anda. Backup menyimpan salinan sebelumnya. |
 | Team Library | Item dihapus mempertahankan versi terakhir untuk sync. Penghapusan tim biasa menghapus pustaka setelah 30 hari, dapat dipulihkan sebelumnya. Menghapus akun pemilik tunggal menghapus keduanya segera. Lisensi berakhir tidak menghapus. |
@@ -223,7 +233,7 @@ Kami belum menetapkan batas bila tabel menyatakan demikian. Menghapus akun tidak
 | Cloudflare Web Analytics | Total enam bulan terakhir tersedia |
 | Dukungan | Crisp dan kotak surat sampai dihapus, termasuk atas permintaan. Tanpa batas. |
 | Pro untuk pelajar dan pengajar | Dokumen sekolah dihapus saat kami memutuskannya, atau 14 hari setelah dikirim bila belum ditinjau, dan tidak pernah masuk backup. Catatan keputusan (nama, sekolah, peran, kelompok usia, hash nomor induk pelajar, sidik jari dokumen, negara permintaan, persetujuan dan keputusan) disimpan sampai 12 bulan setelah Lisensi yang diberikan berakhir, atau 12 bulan setelah penolakan, dan dihapus bersama akun. Kelompok usia disimpan sampai akun dihapus. |
-| Backup dan arsip migrasi | Tanpa batas. Penghapusan akun tidak menghapus salinan. Arsip database lama lengkap memuat nama/email, lisensi, pesanan, tim, nama perangkat, pelanggan, beta, email, laporan penggunaan dan log lisensi dengan IP. |
+| Backup dan arsip migrasi | Tanpa batas. Penghapusan akun tidak menghapus salinan. Arsip database lama lengkap memuat nama/email, lisensi, pesanan, tim, nama perangkat, pelanggan, beta, email, laporan penggunaan dan log lisensi dengan IP. Database akun OSMates sebelumnya dihapus 14 hari setelah akunnya pindah; satu salinan akhir tetap bersama backup. |
 
 ## Pilihan dan hak {#rights}
 

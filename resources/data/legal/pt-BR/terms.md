@@ -1,10 +1,10 @@
 ---
 title: Termos de serviço
 description: Os termos do site, do portal da conta, do servidor de licenças e da Team Library do TablePro e da compra de uma licença Pro ou Team.
-updatedAt: "2026-11-25"
+updatedAt: "2026-12-01"
 ---
 
-Estes termos regem o site tablepro.app, o portal da conta, nosso servidor de licenças, a Team Library e as Licenças e Chaves de Licença pagas descritas abaixo. Ao usá-los, ou ao comprar ou ativar uma Licença, você concorda com estes termos. O TablePro para Mac, o TablePro para Linux e o TablePro para iPhone e iPad são licenciados somente sob a AGPLv3: você não precisa aceitar estes termos para baixá-los, instalá-los ou executá-los.
+Estes termos regem o site tablepro.app, o portal da conta, nosso servidor de licenças, a Team Library e as Licenças e Chaves de Licença pagas descritas abaixo. Ao usá-los, ou ao comprar ou ativar uma Licença, você concorda com estes termos. O TablePro para Mac, o TablePro para Linux e o TablePro para iPhone e iPad são licenciados somente sob a AGPLv3: você não precisa aceitar estes termos para baixá-los, instalá-los ou executá-los. Sua conta no portal da conta, a Conta TablePro, também é sua conta do OSMates. Para o OSMates, estes termos cobrem essa conta; os [termos do OSMates](https://osmates.com/terms) regem o app, os planos e as compras dele.
 
 ## Definições {#definitions}
 
@@ -12,7 +12,8 @@ Estes termos regem o site tablepro.app, o portal da conta, nosso servidor de lic
 - **"Aplicativo"** significa TablePro para Mac, TablePro para Linux e TablePro para iPhone e iPad, incluindo atualizações e plugins.
 - **"Site"** significa tablepro.app, docs.tablepro.app e os demais domínios que operamos.
 - **"Serviços"** significa o Site, o portal da conta e o servidor que os apps para Mac e para Linux contatam para verificações de licença e para a Team Library.
-- **"Licença"** significa um plano pago Pro ou Team, e **"Chave de Licença"**, a credencial que as versões do app para Mac anteriores às contas TablePro usam para ativar uma Licença.
+- **"Licença"** significa um plano pago Pro ou Team, e **"Chave de Licença"**, a credencial que as versões do app para Mac anteriores à Conta TablePro usam para ativar uma Licença.
+- **"Conta TablePro"** significa sua conta no portal da conta. Ela também é sua conta do OSMates, o app em osmates.com que também publicamos.
 - **"Você"** significa a pessoa ou organização que usa os Serviços ou detém uma Licença.
 
 ## Licença de código aberto {#open-source}
@@ -29,28 +30,28 @@ TablePro™, o logo do TablePro e o ícone do app TablePro são marcas comerciai
 
 ## Compra de uma licença {#purchases}
 
-As Licenças são vendidas por {merchant} (Polar Software, Inc.), nosso merchant of record e revendedor. Você compra uma Licença de {merchant}, sob os termos de {merchant} para compradores, e TablePro concede o direito de usá-la conforme estes termos. {merchant} recebe o pagamento, calcula e recolhe os tributos sobre vendas ou IVA e envia recibos e faturas. Os preços são em dólares americanos e estão na [página de preços](/pt-BR/pricing).
+As Licenças são vendidas por {merchant} (Polar Software, Inc.), nosso merchant of record e revendedor. Você compra uma Licença de {merchant}, sob os termos de {merchant} para compradores, e TablePro concede o direito de usá-la conforme estes termos. {merchant} recebe o pagamento, calcula e recolhe os tributos sobre vendas ou IVA e envia recibos e faturas. Os preços são em dólares americanos e estão na [página de preços](/pt-BR/pricing). {merchant} também vende os planos do OSMates, sob os termos do OSMates, e seu portal do cliente mostra seus pedidos dos dois produtos.
 
 Os planos mensais e anuais são renovados automaticamente até você cancelá-los. Você pode cancelar no portal da conta ou no portal do cliente de {merchant}; um plano cancelado não é cobrado novamente e continua funcionando até o fim do período pago. Uma compra com pagamento único é cobrada uma vez e não é renovada.
 
-Os reembolsos são descritos na [política de reembolso](/pt-BR/refund-policy).
+Os reembolsos são descritos na [política de reembolso](/pt-BR/refund-policy). Ela cobre as Licenças TablePro; os planos do OSMates seguem a [política de reembolso do OSMates](https://osmates.com/refund).
 
 ## Uso de uma licença {#license}
 
-Uma Licença concede um direito não exclusivo e intransferível de usar os recursos pagos do Aplicativo nos computadores conectados à sua conta TablePro ou, nas versões do app para Mac anteriores às contas TablePro, ativados com a Chave de Licença dela, até o número e pelo período previstos no plano. Um computador conectado à sua conta no TablePro para Linux também conta nesse número:
+Uma Licença concede um direito não exclusivo e intransferível de usar os recursos pagos do Aplicativo nos computadores conectados à sua Conta TablePro ou, nas versões do app para Mac anteriores à Conta TablePro, ativados com a Chave de Licença dela, até o número e pelo período previstos no plano. Um computador conectado à sua conta no TablePro para Linux também conta nesse número:
 
 - Uma Licença **Pro** é para uma pessoa, em até {deviceLimit} computadores, Mac ou Linux.
-- Uma Licença **Team** é cobrada por vaga, com no mínimo {teamMinSeats} vagas. Cada vaga é para uma pessoa, em até {deviceLimit} computadores, Mac ou Linux. O proprietário e os administradores da equipe convidam os membros, que participam por um link de convite enviado por email.
+- Uma Licença **Team** é cobrada por vaga, com no mínimo {teamMinSeats} vagas. Cada vaga é para uma pessoa, em até {deviceLimit} computadores, Mac ou Linux. O proprietário e os administradores da equipe convidam os membros, que participam por um link de convite enviado por email. Uma equipe também pode ter planos do OSMates, cujas vagas são separadas.
 
-O limite de {deviceLimit} computadores vale por conta, somando todas as Licenças que ela usa. Você não pode compartilhar sua conta ou uma Chave de Licença além das pessoas e computadores cobertos pelo plano, nem sublicenciar, vender, alugar ou transferir de outra forma uma Licença ou Chave de Licença sem nossa autorização por escrito.
+O limite de {deviceLimit} computadores vale por conta, somando todas as Licenças que ela usa. Macs conectados ao OSMates contam para o limite próprio do OSMates, não para este. Você não pode compartilhar sua conta ou uma Chave de Licença além das pessoas e computadores cobertos pelo plano, nem sublicenciar, vender, alugar ou transferir de outra forma uma Licença ou Chave de Licença sem nossa autorização por escrito.
 
 Uma Licença mensal ou anual vale pelo período que você pagou, e uma Licença de pagamento único não tem data de término. Enquanto estiver em vigor, uma Licença cobre todas as versões do Aplicativo que publicarmos e todos os recursos que adicionarmos ao plano dela, sem custo adicional. Para uma Licença de pagamento único, isso significa todas as versões e recursos posteriores, incluindo novas versões principais, em qualquer plataforma de desktop para a qual publicarmos o TablePro no futuro. Isso se aplica a todas as Licenças de pagamento único, independentemente de quando foram compradas.
 
-Os apps renovam seu plano com nosso servidor uma vez por dia. Se o servidor não puder ser acessado, os recursos pagos continuam funcionando por até {offlineDays} dias após a última renovação ou, em um Mac que usa um arquivo offline do portal da conta, até o arquivo expirar. As versões anteriores às contas TablePro verificam uma Chave de Licença a cada {revalidateDays} dias e mantêm os recursos pagos por {graceDays} dias após a última verificação bem-sucedida. Quando um plano mensal ou anual termina, seus recursos param de funcionar, e os apps continuam funcionando sem eles.
+Os apps renovam seu plano com nosso servidor uma vez por dia. Se o servidor não puder ser acessado, os recursos pagos continuam funcionando por até {offlineDays} dias após a última renovação ou, em um Mac que usa um arquivo offline do portal da conta, até o arquivo expirar. As versões anteriores à Conta TablePro verificam uma Chave de Licença a cada {revalidateDays} dias e mantêm os recursos pagos por {graceDays} dias após a última verificação bem-sucedida. Quando um plano mensal ou anual termina, seus recursos param de funcionar, e os apps continuam funcionando sem eles.
 
 ## Portal da conta {#account}
 
-Você gerencia suas Licenças no [portal da conta]({account}), acessado por um link ou código enviado ao seu email, por uma chave de acesso ou com Apple, GitHub ou Google. Mantenha-os seguros: não somos responsáveis por acesso à sua conta por meio de uma conta de email, dispositivo ou conta de provedor comprometidos.
+Você gerencia suas Licenças no [portal da conta]({account}), acessado por um link ou código enviado ao seu email, por uma chave de acesso ou com Apple, GitHub ou Google. Mantenha-os seguros: não somos responsáveis por acesso à sua conta por meio de uma conta de email, dispositivo ou conta de provedor comprometidos. A mesma conta, o mesmo acesso e as mesmas equipes valem para o OSMates. Excluir a conta a exclui nos dois produtos e cancela toda assinatura ativa de ambos.
 
 Você precisa ter pelo menos 13 anos para criar uma conta. Se tiver menos de 18 anos, ou ainda não tiver atingido a maioridade onde mora, seu pai, sua mãe ou seu responsável legal precisa aceitar estes termos por você, e confirma isso quando você solicita o Pro para estudantes e professores.
 

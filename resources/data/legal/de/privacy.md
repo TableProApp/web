@@ -1,10 +1,10 @@
 ---
 title: Datenschutzerklärung
 description: Welche Daten TablePro erhebt, wofür, wer sie erhält, wie lange sie bleiben und welche Rechte du hast.
-updatedAt: "2026-11-30"
+updatedAt: "2026-12-01"
 ---
 
-Diese Erklärung gilt für TablePro auf Mac, Linux, iPhone und iPad; tablepro.app; docs.tablepro.app; sowie Konto, Käufe, Support und Newsletter. Das [technische Verzeichnis](https://docs.tablepro.app/security/privacy) nennt Felder, Ziele und Einstellungen. Der Code steht im [öffentlichen Repository]({github}).
+Diese Erklärung gilt für TablePro auf Mac, Linux, iPhone und iPad; tablepro.app; docs.tablepro.app; sowie Konto, Käufe, Support und Newsletter. Das [technische Verzeichnis](https://docs.tablepro.app/security/privacy) nennt Felder, Ziele und Einstellungen. Der Code steht im [öffentlichen Repository]({github}). Das TablePro-Konto ist auch das Konto für OSMates; daher umfasst diese Erklärung, was OSMates an das Konto sendet, und Käufe von OSMates. Für App und Website von OSMates gilt die [Datenschutzerklärung von OSMates](https://osmates.com/privacy).
 
 ## Kurz erklärt {#summary}
 
@@ -14,11 +14,13 @@ Nutzungsdaten sind auf Mac und Linux standardmäßig eingeschaltet und abschaltb
 
 Die Website misst Besuche und lädt Crisp auf jeder Seite. Google-Analytics-Cookies erfordern deine Wahl. Newsletter messen Öffnungen und Klicks. Beim Löschen des Kontos bleiben Daten zurück, auch bei PostHog und Crisp. Lies [Aufbewahrung](#retention) und [Rechte](#rights). Der [Verantwortliche](#controller) bearbeitet Anfragen auch ohne Konto.
 
+Ein TablePro-Konto dient TablePro und OSMates. Die Kontodaten beider Produkte liegen in einer Datenbank, Serverereignisse nennen ihr Produkt, und Export und Löschung umfassen beide. Siehe [ein Konto für beide Produkte](#osmates).
+
 <span id="contact"></span>
 
 ## Verantwortlicher {#controller}
 
-{publisherName}, selbstständiger Entwickler in {publisherCountry}, ist für die beschriebenen personenbezogenen Daten verantwortlich. Kontakt: [{email}](mailto:{email}). Wir haben keinen Datenschutzbeauftragten. Für Teams verwalten wir Konto-, Einladungs- und Dienstdaten als Verantwortlicher. Veröffentlichte Team Library-Inhalte verarbeiten wir nach Weisung des Teams. Es bestimmt Inhalt und Zugriff.
+{publisherName}, selbstständiger Entwickler in {publisherCountry}, ist für die beschriebenen personenbezogenen Daten verantwortlich. Kontakt: [{email}](mailto:{email}). Wir haben keinen Datenschutzbeauftragten. Für Teams verwalten wir Konto-, Einladungs- und Dienstdaten als Verantwortlicher. Veröffentlichte Team Library-Inhalte verarbeiten wir nach Weisung des Teams. Es bestimmt Inhalt und Zugriff. {publisherName} entwickelt auch OSMates und ist für die Daten von OSMates im TablePro-Konto verantwortlich.
 
 <span id="lawful-basis"></span>
 
@@ -34,13 +36,21 @@ Kostenlose lokale Nutzung braucht kein Konto. Kontodienste benötigen deine E-Ma
 
 Die Anmeldung nutzt E-Mail-Links und Codes, Passkeys, Apple, GitHub oder Google. Passkey-Daten umfassen öffentlichen Schlüssel, Name, Synchronisierungsstatus und Nutzungsdaten. Identitätsanbieter liefern ID und bestätigte E-Mail, Apple gegebenenfalls den Namen. Apples Token wird verschlüsselt und beim Trennen oder Kontolöschen widerrufen. Kontoänderungen werden mit IP und User-Agent protokolliert. Unser berechtigtes Interesse ist Kontoschutz und Aufklärung von Missbrauch.
 
-Im [Kontoportal]({account}) bearbeitest du Profil und Anmeldung, verwaltest Geräte, exportierst JSON und löschst das Konto. Löschen geht nicht, solange dir ein Team mit weiteren Mitgliedern gehört. Es beendet Abos ohne Erstattung. [Aufbewahrung](#retention) erklärt die verbleibenden Daten.
+Im [Kontoportal]({account}) bearbeitest du Profil und Anmeldung, verwaltest Geräte, exportierst JSON und löschst das Konto. Löschen geht nicht, solange dir ein Team mit weiteren Mitgliedern gehört. Export und Löschung umfassen TablePro und OSMates: Der Export ordnet jede Lizenz, jedes Gerät und jeden Arbeitsplatz seinem Produkt zu, und vor dem Löschen nennt das Portal jedes Produkt des Kontos. Löschen kündigt jedes aktive Abo beider Produkte ohne Erstattung. [Aufbewahrung](#retention) erklärt die verbleibenden Daten.
+
+### Ein Konto für TablePro und OSMates {#osmates}
+
+Das TablePro-Konto ist ein Konto für TablePro und OSMates, auf demselben Server. Die Kontodaten beider Produkte liegen in einer Datenbank. Profil, Anmeldearten und Teammitgliedschaften gelten für beide; Lizenzen, Bestellungen, Geräte und Arbeitsplätze gehören je zu einem Produkt, und ein Arbeitsplatz in einem Produkt ist keiner im anderen. Team Library, Pro für Schüler, Studierende und Lehrkräfte sowie der Newsletter gehören nur zu TablePro.
+
+Die Anmeldung in OSMates registriert den Mac wie unter [Konten](#account) beschrieben, mit einer aus seiner Hardware-UUID abgeleiteten Kennung, nie der UUID selbst. Danach erhält der Mac seine OSMates-Lizenzen als signierte Berechtigung. Ein Mac ohne Internet wird mit einer Aktivierungsdatei für seine Kennung aktiviert, die deine Konto-ID und seine Lizenzen enthält; wir speichern zu jeder Datei einen Eintrag. AWS KMS signiert die Berechtigungen und Aktivierungsdateien von OSMates und erhält dabei ihren Inhalt.
+
+Konten aus dem früheren Kontodienst von OSMates unter account.osmates.com ziehen nach diesen Regeln in das TablePro-Konto um. Ein Konto, dessen E-Mail-Adresse der eines TablePro-Kontos entspricht, wird mit diesem zusammengeführt, wenn beide Adressen bestätigt sind. Ein Konto ohne Treffer zieht als eigenes Konto um. Stimmt nur eine unbestätigte Adresse oder eine verknüpfte Anmeldung überein, führen wir das Konto von Hand mit diesem Konto zusammen oder lassen es zurück; ein zurückgelassenes Konto wird mit der früheren Datenbank gelöscht. Die frühere Konto-ID bleibt mit dem Konto verknüpft, damit der Support es findet, auch über Aktivierungsdateien von vor dem Umzug. Passkeys für osmates.com ziehen nicht mit um; lege im Portal neue an. Umzug und Zusammenführung stützen sich auf unser berechtigtes Interesse, für jede Person ein Konto mit ihren Lizenzen und Geräten zu führen; widersprechen kannst du über [deine Rechte](#rights).
 
 ### Käufe {#purchases}
 
-{merchant} (Polar Software, Inc.) ist Merchant of Record und Wiederverkäufer. Er erhebt Name, E-Mail, Rechnungsadresse und Zahlungsdaten nach eigenen Bedingungen. Er bearbeitet Zahlungen, Steuern, Belege und Streitfälle. Vollständige Kartendaten erreichen uns nie.
+{merchant} (Polar Software, Inc.) ist Merchant of Record und Wiederverkäufer. Er erhebt Name, E-Mail, Rechnungsadresse und Zahlungsdaten nach eigenen Bedingungen. Er bearbeitet Zahlungen, Steuern, Belege und Streitfälle. Vollständige Kartendaten erreichen uns nie. {merchant} verkauft TablePro und OSMates. Er führt für beide Produkte einen Kundendatensatz pro Konto und einen pro Team, und sein Kundenportal zeigt die Bestellungen beider.
 
-Wir senden Kauf, Sprache, Besuchsquelle und IP für Zahlung, Steuer und Währung. Wir erhalten Käufer-/Rechnungsdaten, Beträge, Bestell-/Abo-IDs, Verlängerungen, Kündigungen und Erstattungen. Bestellungen behalten E-Mail, Land, Beträge und Herkunft. Gastkäufe erzeugen bei Bedarf ein unbestätigtes Konto für die Adresse. Kündigungsgründe und Kommentare gehen an {merchant} und bleiben beim Abo. Die Verarbeitung erfüllt den Kaufvertrag; Steuer-/Buchhaltungsdaten dienen gesetzlichen Pflichten. Ohne erforderliche Angaben kann der Kauf nicht abgeschlossen werden. Rechnungen verwaltest du im [{merchant}-Portal]({portal}); siehe [Bedingungen](/de/terms) und [Erstattungen](/de/refund-policy).
+Wir senden Kauf, Sprache, Besuchsquelle und IP für Zahlung, Steuer und Währung. Wir erhalten Käufer-/Rechnungsdaten, Beträge, Bestell-/Abo-IDs, Verlängerungen, Kündigungen und Erstattungen. Bestellungen behalten E-Mail, Land, Beträge und Herkunft. Gastkäufe erzeugen bei Bedarf ein unbestätigtes Konto für die Adresse. Kündigungsgründe und Kommentare gehen an {merchant} und bleiben beim Abo. Die Verarbeitung erfüllt den Kaufvertrag; Steuer-/Buchhaltungsdaten dienen gesetzlichen Pflichten. Ohne erforderliche Angaben kann der Kauf nicht abgeschlossen werden. Rechnungen verwaltest du im [{merchant}-Portal]({portal}); siehe [Bedingungen](/de/terms) und [Erstattungen](/de/refund-policy). Käufe von OSMates erfordern ein angemeldetes Konto; für sie gelten die [Bedingungen](https://osmates.com/terms) und die [Erstattungsrichtlinie](https://osmates.com/refund) von OSMates.
 
 ### Pro für Schüler, Studierende und Lehrkräfte {#education}
 
@@ -68,11 +78,11 @@ Zweck und Grundlage sind die Bereitstellung des von dir gewählten Sync-Dienstes
 
 ### Nutzungs- und Dienstanalysen {#analytics}
 
-Unser berechtigtes Interesse ist, Nutzung zu verstehen, Fehler zu beheben und Käufe zu messen. Mac und Linux senden die unter [Apps](#apps) genannten Daten. Der Server sendet PostHog Ereignisse zu Anmeldungen, Käufen, Geräten und Teams mit Konto-IDs, ohne Namen/E-Mails. IDs verbinden App- und Dienstnutzung. Der Schalter stoppt App-Ereignisse, nicht erforderliche Kontoanfragen oder Serverereignisse. Nutze [deine Rechte](#rights) für Widerspruch oder Löschung.
+Unser berechtigtes Interesse ist, Nutzung zu verstehen, Fehler zu beheben und Käufe zu messen. Mac und Linux senden die unter [Apps](#apps) genannten Daten. Der Server sendet PostHog Ereignisse zu Anmeldungen, Käufen, Geräten und Teams mit Konto-IDs, ohne Namen/E-Mails. IDs verbinden App- und Dienstnutzung. Die Serverereignisse betreffen TablePro und OSMates: Jedes Ereignis zu einem Produkt nennt es, und ein Konto, das beide nutzt, ist in PostHog eine Person. Der Schalter stoppt App-Ereignisse, nicht erforderliche Kontoanfragen oder Serverereignisse. Nutze [deine Rechte](#rights) für Widerspruch oder Löschung.
 
 ### Newsletter und E-Mail {#newsletter}
 
-Amazon SES versendet Codes, Einladungen, Kontohinweise und Newsletter. Dienstmails erfüllen den angeforderten Dienst. Neue Newsletter-Abos brauchen Bestätigung und Einwilligung. Wir speichern Adresse, Sprache, Anmelde-/Bestätigungszeiten, IPs, User-Agents, Anmeldeseite und Einwilligungsversion.
+Amazon SES versendet Codes, Einladungen, Kontohinweise und Newsletter. Anmelde-, Konto- und Lizenzmails gelten für TablePro und OSMates; Newsletter nur für TablePro. Dienstmails erfüllen den angeforderten Dienst. Neue Newsletter-Abos brauchen Bestätigung und Einwilligung. Wir speichern Adresse, Sprache, Anmelde-/Bestätigungszeiten, IPs, User-Agents, Anmeldeseite und Einwilligungsversion.
 
 Jeder Newsletter misst Öffnungen und Klicks aller Empfänger per Bild und `links.news.tablepro.app`. Amazon SES erhält Zeit, Link, IP und User-Agent und gibt sie zur Zählung an den Server. Bilderblockierung verhindert Öffnungs-, nicht Klickmessung. Abmelde- und E-Mail-Links werden nicht verfolgt. Es gibt keinen eigenen Messschalter. Melde dich im Newsletter oder per Ein-Klick-Funktion des Mailprogramms ab; danach kommt keine Bestätigungsmail. Erneute Anmeldung braucht Bestätigung. Dauerhafte Rückläufer und Spammeldungen stoppen den Versand. Löschung der Adresse über [Kontakt](#controller).
 
@@ -80,7 +90,7 @@ Die alte Liste übernahm alle nicht abgemeldeten Adressen, bestätigt oder nicht
 
 ### Support {#support}
 
-Nachrichten, Anhänge und Diagnosen erreichen uns und den gewählten Supportdienst. Sie können von dir beigefügte Daten oder Geheimnisse enthalten. Crisp erhält beim Laden IP, Browser und besuchte Seiten auf Website und Portal. Bei Gesprächsbeginn behält es die IP. Wir geben Sprache und im angemeldeten Portal Konto-E-Mail und ID weiter. Das Laden auf jeder Seite dient unserem berechtigten Supportinteresse. Begonnene Gespräche beruhen auf Einwilligung.
+Nachrichten, Anhänge und Diagnosen erreichen uns und den gewählten Supportdienst. Sie können von dir beigefügte Daten oder Geheimnisse enthalten. Crisp erhält beim Laden IP, Browser und besuchte Seiten auf Website und Portal. Bei Gesprächsbeginn behält es die IP. Wir geben Sprache und im angemeldeten Portal Konto-E-Mail und ID weiter. Im Portal nennt der Chat auch das Produkt der Seite, TablePro oder OSMates. Das Laden auf jeder Seite dient unserem berechtigten Supportinteresse. Begonnene Gespräche beruhen auf Einwilligung.
 
 ## Deine Apps {#apps}
 
@@ -187,10 +197,10 @@ Cloudflare Web Analytics speichert nichts im Browser. Öffentliche Seiten setzen
 | --- | --- |
 | [OVH]({ovhPrivacy}) | Server, Dienstdaten und Daten von TablePro Sync |
 | [Cloudflare]({cloudflarePrivacy}) | DNS/Proxy, R2 und Backups, Schul- und Hochschuldokumente in Prüfung, Turnstile, Cloudflare Web Analytics |
-| [Amazon Web Services]({awsPrivacy}) | Amazon SES Mail, Zustellung und Newsletterinteraktion; CloudFront-Links, SNS/SQS-Ereignisse |
-| [PostHog EU]({posthogPrivacy}) | App-/Serveranalyse; IDs ohne Namen/E-Mail; direkte Anfragen mit IP |
-| [{merchant}]({merchantPrivacy}) | Unabhängiger Merchant of Record; Checkout, Abrechnung, Käufe |
-| [Crisp]({crispPrivacy}) | Chat, Browser/Seiten und angemeldete Kontoidentität |
+| [Amazon Web Services]({awsPrivacy}) | Amazon SES Mail, Zustellung und Newsletterinteraktion; CloudFront-Links, SNS/SQS-Ereignisse; KMS signiert Berechtigungen und Aktivierungsdateien von OSMates |
+| [PostHog EU]({posthogPrivacy}) | App-/Serveranalyse; IDs ohne Namen/E-Mail; direkte Anfragen mit IP; Serverereignisse nennen TablePro oder OSMates |
+| [{merchant}]({merchantPrivacy}) | Unabhängiger Merchant of Record; Checkout, Abrechnung, Käufe; verkauft TablePro und OSMates |
+| [Crisp]({crispPrivacy}) | Chat, Browser/Seiten und angemeldete Kontoidentität; Produkt bei Portalchats |
 | [Google]({googlePrivacy}) | Website-/Docsanalyse und Schriften; gewählte Anmeldung |
 | [Mintlify]({mintlifyPrivacy}) | Docshosting und erlaubte Besuchsmessung |
 | [GitHub]({githubPrivacy}) | Downloads, Updates, Plugins, Sterne, öffentliche Issues, optionale Anmeldung |
@@ -201,7 +211,7 @@ Teammitglieder erhalten Inhalte und Kontodetails nach Rolle. Integrationen erhal
 
 ## Verarbeitungsorte {#transfers}
 
-OVH und Amazon SES liegen in Singapur (`ap-southeast-1` für SES). PostHog liegt in der EU, Crisp sitzt in Frankreich. {publisherName} arbeitet aus Vietnam. US-Anbieter, darunter {merchant}, Google, GitHub, Cloudflare, Amazon Web Services und Mintlify, verarbeiten in den USA. Speicher und Backups können andere Länder betreffen. Erforderliche EWR/UK-Garantien nutzen Standardvertragsklauseln oder andere genehmigte Mechanismen der Anbieter; Google auch EU-US Data Privacy Framework. Informationen über [Kontakt](#controller).
+OVH und Amazon SES liegen in Singapur (`ap-southeast-1` für SES). Dort liegen auch die AWS-KMS-Schlüssel, die Berechtigungen von OSMates signieren. PostHog liegt in der EU, Crisp sitzt in Frankreich. {publisherName} arbeitet aus Vietnam. US-Anbieter, darunter {merchant}, Google, GitHub, Cloudflare, Amazon Web Services und Mintlify, verarbeiten in den USA. Speicher und Backups können andere Länder betreffen. Erforderliche EWR/UK-Garantien nutzen Standardvertragsklauseln oder andere genehmigte Mechanismen der Anbieter; Google auch EU-US Data Privacy Framework. Informationen über [Kontakt](#controller).
 
 ## Aufbewahrung {#retention}
 
@@ -212,7 +222,7 @@ Wo angegeben, haben wir keine Zeitgrenze festgelegt. Kontolöschung löscht nich
 | PostHog-Analyse | Keine festgelegte Grenze. Abschalten lässt alte Ereignisse bestehen. Löschung anfragen. |
 | Jobs und Serverlogs | Jobs halten Berichte während Sendung/Wiederholung. Logs dienen Sicherheit/Fehlersuche. Keine Gesamtfrist; keine Zusage ohne Serverkopien. |
 | Geräte | Auch entfernte, bis Kontolöschung |
-| Konto und Audit | Konto, Anmeldung, Geräte, Lizenzen und Mitgliedschaften werden gelöscht. Audits bleiben ohne Grenze; E-Mail-Felder und Akteur-IP/User-Agent verschwinden, Adressen im Freitext können bleiben. |
+| Konto und Audit | Konto, Anmeldung, Geräte, Einträge zu Aktivierungsdateien, Lizenzen und Mitgliedschaften werden gelöscht. Das gilt für beide Produkte und die frühere ID eines übernommenen OSMates-Kontos. Audits bleiben ohne Grenze; E-Mail-Felder und Akteur-IP/User-Agent verschwinden, Adressen im Freitext können bleiben. |
 | Bestellungen und Anbieterhinweise | Steuer-/Buchhaltungsbestellungen ohne feste Grenze. Konto-/E-Mail-Verknüpfung wird entfernt. {merchant}-, Amazon-SES- und Apple-Ereignisse bleiben; persönliche Kauf- und Mail-Empfänger/Interaktionsdaten werden für das gelöschte Konto bereinigt. |
 | TablePro Sync | Synchronisierte Datensätze und Abfrageverlauf bleiben, bis du sie löschst, deine Schlüssel zurücksetzt oder dein Konto löschst, auch nach Ende deines Tarifs. Ein gelöschtes Element hinterlässt eine Markierung ohne Inhalt, damit deine anderen Geräte es ebenfalls löschen. Setzt du die Schlüssel zurück und beginnst leer, werden deine synchronisierten Datensätze und dein Verlauf gelöscht. Kontolöschung löscht sie sofort, zusammen mit deinen Schlüsseln und Geräten; deine Änderungen an der Bibliothek eines Teams bleiben ohne deinen Namen beim Team. Backups behalten frühere Kopien. |
 | Team Library | Gelöschtes Element behält letzte Version für Sync. Normale Teamlöschung entfernt Bibliothek nach 30 Tagen, davor wiederherstellbar. Konto des einzigen Eigentümers löschen entfernt beides sofort. Lizenzende löscht nicht. |
@@ -223,7 +233,7 @@ Wo angegeben, haben wir keine Zeitgrenze festgelegt. Kontolöschung löscht nich
 | Cloudflare Web Analytics | Aufrufzahlen der letzten sechs Monate verfügbar |
 | Support | Crisp und Mail bis Löschung, auch auf Anfrage. Keine feste Grenze. |
 | Pro für Schüler, Studierende und Lehrkräfte | Ein Dokument der Bildungseinrichtung wird bei unserer Entscheidung gelöscht oder 14 Tage nach dem Senden, wenn niemand es geprüft hat, und gelangt nie in Backups. Der Entscheidungsdatensatz (Name, Bildungseinrichtung, Rolle, Altersgruppe, Hash der Schüler- oder Matrikelnummer, Fingerabdruck des Dokuments, Land der Anfrage, Einwilligung und Entscheidung) bleibt bis 12 Monate nach Ende der damit erteilten Lizenz oder 12 Monate nach einer Ablehnung und wird mit dem Konto gelöscht. Die Altersgruppe bleibt bis zur Kontolöschung. |
-| Backups und Migrationsarchiv | Keine Grenze. Kontolöschung entfernt diese Kopien nicht. Altes Gesamtarchiv enthält Namen/E-Mails, Lizenzen, Bestellungen, Teams, Gerätenamen, Abonnenten, Beta-Anmeldungen, Mails, Nutzungsberichte und Lizenzlogs mit IP. |
+| Backups und Migrationsarchiv | Keine Grenze. Kontolöschung entfernt diese Kopien nicht. Altes Gesamtarchiv enthält Namen/E-Mails, Lizenzen, Bestellungen, Teams, Gerätenamen, Abonnenten, Beta-Anmeldungen, Mails, Nutzungsberichte und Lizenzlogs mit IP. Die frühere Kontodatenbank von OSMates wird 14 Tage nach dem Umzug ihrer Konten gelöscht; eine letzte Kopie bleibt bei den Backups. |
 
 ## Wahl und Rechte {#rights}
 

@@ -1,10 +1,10 @@
 ---
 title: Terms of service
 description: The terms for TablePro's website, account portal, license server and Team Library, and for buying a Pro or Team license.
-updatedAt: "2026-11-25"
+updatedAt: "2026-12-01"
 ---
 
-These terms govern the website at tablepro.app, the account portal, our license server, the Team Library, and the paid Licenses and License Keys described below. By using them, or by buying or activating a License, you agree to these terms. TablePro for Mac, TablePro for Linux, and TablePro for iPhone and iPad are licensed under the AGPLv3 alone: you do not need to accept these terms to download, install or run them.
+These terms govern the website at tablepro.app, the account portal, our license server, the Team Library, and the paid Licenses and License Keys described below. By using them, or by buying or activating a License, you agree to these terms. TablePro for Mac, TablePro for Linux, and TablePro for iPhone and iPad are licensed under the AGPLv3 alone: you do not need to accept these terms to download, install or run them. Your account in the account portal, the TablePro Account, is also your account for OSMates. For OSMates, these terms cover that account; [OSMates' terms](https://osmates.com/terms) govern its app, plans and purchases.
 
 ## Definitions {#definitions}
 
@@ -12,7 +12,8 @@ These terms govern the website at tablepro.app, the account portal, our license 
 - **"Application"** means TablePro for Mac, TablePro for Linux, and TablePro for iPhone and iPad, including their updates and plugins.
 - **"Website"** means tablepro.app, docs.tablepro.app and the other domains we operate.
 - **"Services"** means the Website, the account portal, and the server the Mac and Linux apps contact for license checks and the Team Library.
-- **"License"** means a paid Pro or Team plan, and **"License Key"** the credential that versions of the Mac app before TablePro accounts use to activate a License.
+- **"License"** means a paid Pro or Team plan, and **"License Key"** the credential that versions of the Mac app from before the TablePro Account use to activate a License.
+- **"TablePro Account"** means your account in the account portal. It is also your account for OSMates, the app at osmates.com that we also publish.
 - **"You"** means the person or organization using the Services or holding a License.
 
 ## Open-source license {#open-source}
@@ -29,28 +30,28 @@ TablePro™, the TablePro logo and the TablePro app icon are trademarks of {publ
 
 ## Buying a license {#purchases}
 
-Licenses are sold by {merchant} (Polar Software, Inc.), our merchant of record and reseller. You buy a License from {merchant}, under {merchant}'s buyer terms, and TablePro grants you the right to use it under these terms. {merchant} takes the payment, calculates and pays any sales tax or VAT, and sends receipts and invoices. Prices are in US dollars and are listed on the [pricing page](/pricing).
+Licenses are sold by {merchant} (Polar Software, Inc.), our merchant of record and reseller. You buy a License from {merchant}, under {merchant}'s buyer terms, and TablePro grants you the right to use it under these terms. {merchant} takes the payment, calculates and pays any sales tax or VAT, and sends receipts and invoices. Prices are in US dollars and are listed on the [pricing page](/pricing). {merchant} also sells OSMates' plans, under OSMates' terms, and its customer portal shows your orders of both products.
 
 Monthly and yearly plans renew automatically until you cancel them. You can cancel in the account portal or in {merchant}'s customer portal; a cancelled plan is not charged again and keeps working until the end of the period you paid for. A one-time purchase is charged once and does not renew.
 
-Refunds are described in the [refund policy](/refund-policy).
+Refunds are described in the [refund policy](/refund-policy). It covers TablePro Licenses; OSMates' plans follow [OSMates' refund policy](https://osmates.com/refund).
 
 ## Using a license {#license}
 
-A License gives you a non-exclusive, non-transferable right to use the paid features of the Application on the computers signed in to your TablePro account or, in versions of the Mac app before TablePro accounts, activated with its License Key, up to the number, and for the period, of your plan. A computer signed in to your account in TablePro for Linux counts toward that number too:
+A License gives you a non-exclusive, non-transferable right to use the paid features of the Application on the computers signed in to your TablePro Account or, in versions of the Mac app from before the TablePro Account, activated with its License Key, up to the number, and for the period, of your plan. A computer signed in to your account in TablePro for Linux counts toward that number too:
 
 - A **Pro** License is for one person, on up to {deviceLimit} computers, Mac or Linux.
-- A **Team** License is priced per seat, with at least {teamMinSeats} seats. Each seat is for one person, on up to {deviceLimit} computers, Mac or Linux. The team's owner and admins invite its members, who join from an emailed invitation link.
+- A **Team** License is priced per seat, with at least {teamMinSeats} seats. Each seat is for one person, on up to {deviceLimit} computers, Mac or Linux. The team's owner and admins invite its members, who join from an emailed invitation link. A team can also hold OSMates plans, whose seats are separate.
 
-The limit of {deviceLimit} computers applies per account, across all the Licenses it uses. You may not share your account or a License Key beyond the people and computers your plan covers, or sublicense, sell, rent or otherwise transfer a License or License Key, without our written permission.
+The limit of {deviceLimit} computers applies per account, across all the Licenses it uses. Macs signed in to OSMates count toward OSMates' own limit, not this one. You may not share your account or a License Key beyond the people and computers your plan covers, or sublicense, sell, rent or otherwise transfer a License or License Key, without our written permission.
 
 A monthly or yearly License runs for the period you have paid for, and a one-time License has no end date. While a License runs, it covers every version of the Application we release and every feature we add to its plan, at no further charge. For a one-time License that means every later version and feature, new major versions included, on any desktop platform we later release TablePro for. This applies to every one-time License, whenever it was bought.
 
-The apps renew your plan with our server once a day. If our server cannot be reached, the paid features keep working for up to {offlineDays} days after the last renewal, or, on a Mac that uses an offline file from the account portal, until the file expires. Versions before TablePro accounts check a License Key every {revalidateDays} days instead, and keep the paid features for {graceDays} days after the last successful check. When a monthly or yearly plan ends, its features stop working and the apps keep working without them.
+The apps renew your plan with our server once a day. If our server cannot be reached, the paid features keep working for up to {offlineDays} days after the last renewal, or, on a Mac that uses an offline file from the account portal, until the file expires. Versions from before the TablePro Account check a License Key every {revalidateDays} days instead, and keep the paid features for {graceDays} days after the last successful check. When a monthly or yearly plan ends, its features stop working and the apps keep working without them.
 
 ## Account portal {#account}
 
-You manage your Licenses in the [account portal]({account}), which you sign in to with a link or code sent to your email address, with a passkey, or with Apple, GitHub or Google. Keep these secure: we are not responsible for access to your account through a compromised email account, device or sign-in provider account.
+You manage your Licenses in the [account portal]({account}), which you sign in to with a link or code sent to your email address, with a passkey, or with Apple, GitHub or Google. Keep these secure: we are not responsible for access to your account through a compromised email account, device or sign-in provider account. The same account, sign-in and teams serve OSMates. Deleting the account deletes it for both products and cancels every active subscription of either.
 
 You must be at least 13 years old to create an account. If you are under 18, or under the age of majority where you live, your parent or guardian must agree to these terms for you, and confirms that they do when you claim Pro for students and teachers.
 

@@ -1,10 +1,10 @@
 ---
 title: Điều khoản sử dụng
 description: Các điều khoản cho website, trang tài khoản, máy chủ license và Team Library của TablePro, và khi mua license Pro hoặc Team.
-updatedAt: "2026-11-25"
+updatedAt: "2026-12-01"
 ---
 
-Các điều khoản này điều chỉnh website tablepro.app, trang tài khoản, máy chủ license của chúng tôi, Team Library, cùng các License và License Key trả phí được mô tả dưới đây. Khi sử dụng chúng, hoặc khi mua hay kích hoạt một License, bạn đồng ý với các điều khoản này. TablePro cho Mac, TablePro cho Linux và TablePro cho iPhone và iPad chỉ được cấp phép theo giấy phép AGPLv3: bạn không cần chấp nhận các điều khoản này để tải về, cài đặt hay chạy các ứng dụng đó.
+Các điều khoản này điều chỉnh website tablepro.app, trang tài khoản, máy chủ license của chúng tôi, Team Library, cùng các License và License Key trả phí được mô tả dưới đây. Khi sử dụng chúng, hoặc khi mua hay kích hoạt một License, bạn đồng ý với các điều khoản này. TablePro cho Mac, TablePro cho Linux và TablePro cho iPhone và iPad chỉ được cấp phép theo giấy phép AGPLv3: bạn không cần chấp nhận các điều khoản này để tải về, cài đặt hay chạy các ứng dụng đó. Tài khoản của bạn trên trang tài khoản, tức Tài khoản TablePro, cũng là tài khoản OSMates của bạn. Với OSMates, các điều khoản này chỉ áp dụng cho tài khoản đó; [điều khoản của OSMates](https://osmates.com/terms) điều chỉnh ứng dụng, các gói và việc mua OSMates.
 
 ## Định nghĩa {#definitions}
 
@@ -12,7 +12,8 @@ Các điều khoản này điều chỉnh website tablepro.app, trang tài kho�
 - **"Ứng dụng"** là TablePro cho Mac, TablePro cho Linux và TablePro cho iPhone và iPad, bao gồm các bản cập nhật và plugin của chúng.
 - **"Website"** là tablepro.app, docs.tablepro.app và các tên miền khác do chúng tôi vận hành.
 - **"Dịch vụ"** là Website, trang tài khoản, và máy chủ mà ứng dụng cho Mac và ứng dụng cho Linux liên lạc để kiểm tra license và dùng Team Library.
-- **"License"** là một gói trả phí Pro hoặc Team, và **"License Key"** là thông tin mà các phiên bản ứng dụng cho Mac trước khi có tài khoản TablePro dùng để kích hoạt một License.
+- **"License"** là một gói trả phí Pro hoặc Team, và **"License Key"** là thông tin mà các phiên bản ứng dụng cho Mac trước khi có Tài khoản TablePro dùng để kích hoạt một License.
+- **"Tài khoản TablePro"** là tài khoản của bạn trên trang tài khoản. Đây cũng là tài khoản của bạn cho OSMates, ứng dụng tại osmates.com mà chúng tôi cũng phát hành.
 - **"Bạn"** là cá nhân hoặc tổ chức sử dụng Dịch vụ hoặc sở hữu một License.
 
 ## Giấy phép mã nguồn mở {#open-source}
@@ -29,28 +30,28 @@ TablePro™, logo TablePro và icon ứng dụng TablePro là nhãn hiệu của
 
 ## Mua license {#purchases}
 
-License được bán bởi {merchant} (Polar Software, Inc.), merchant of record kiêm đơn vị bán lại của chúng tôi. Bạn mua License từ {merchant} theo điều khoản dành cho người mua của {merchant}, và TablePro trao cho bạn quyền sử dụng License đó theo các điều khoản này. {merchant} nhận thanh toán, tính và nộp thuế bán hàng hoặc VAT nếu có, và gửi biên nhận cùng hóa đơn. Giá tính bằng USD và được niêm yết trên [trang bảng giá](/vi/pricing).
+License được bán bởi {merchant} (Polar Software, Inc.), merchant of record kiêm đơn vị bán lại của chúng tôi. Bạn mua License từ {merchant} theo điều khoản dành cho người mua của {merchant}, và TablePro trao cho bạn quyền sử dụng License đó theo các điều khoản này. {merchant} nhận thanh toán, tính và nộp thuế bán hàng hoặc VAT nếu có, và gửi biên nhận cùng hóa đơn. Giá tính bằng USD và được niêm yết trên [trang bảng giá](/vi/pricing). {merchant} cũng bán các gói của OSMates, theo điều khoản của OSMates, và cổng khách hàng của {merchant} hiển thị đơn hàng của bạn cho cả hai sản phẩm.
 
 Gói theo tháng và theo năm tự động gia hạn cho tới khi bạn hủy. Bạn có thể hủy trong trang tài khoản hoặc trong cổng khách hàng của {merchant}; gói đã hủy không bị tính phí lần nào nữa và vẫn hoạt động tới hết kỳ bạn đã trả tiền. Gói mua một lần chỉ bị tính phí một lần và không gia hạn.
 
-Việc hoàn tiền được mô tả trong [chính sách hoàn tiền](/vi/refund-policy).
+Việc hoàn tiền được mô tả trong [chính sách hoàn tiền](/vi/refund-policy). Chính sách đó áp dụng cho License TablePro; các gói của OSMates theo [chính sách hoàn tiền của OSMates](https://osmates.com/refund).
 
 ## Sử dụng license {#license}
 
-Một License cho bạn quyền không độc quyền, không chuyển nhượng, để dùng các tính năng trả phí của Ứng dụng trên những máy tính đã đăng nhập tài khoản TablePro của bạn hoặc, ở các phiên bản ứng dụng cho Mac trước khi có tài khoản TablePro, đã kích hoạt bằng License Key của License đó, trong giới hạn số máy và thời hạn của gói bạn mua. Một máy tính đăng nhập tài khoản của bạn trong TablePro cho Linux cũng được tính vào số máy đó:
+Một License cho bạn quyền không độc quyền, không chuyển nhượng, để dùng các tính năng trả phí của Ứng dụng trên những máy tính đã đăng nhập Tài khoản TablePro của bạn hoặc, ở các phiên bản ứng dụng cho Mac trước khi có Tài khoản TablePro, đã kích hoạt bằng License Key của License đó, trong giới hạn số máy và thời hạn của gói bạn mua. Một máy tính đăng nhập tài khoản của bạn trong TablePro cho Linux cũng được tính vào số máy đó:
 
 - License **Pro** dành cho một người, trên tối đa {deviceLimit} máy tính, Mac hoặc Linux.
-- License **Team** tính giá theo seat, tối thiểu {teamMinSeats} seat. Mỗi seat dành cho một người, trên tối đa {deviceLimit} máy tính, Mac hoặc Linux. Chủ sở hữu và quản trị viên của nhóm mời các thành viên, và họ tham gia bằng liên kết mời gửi qua email.
+- License **Team** tính giá theo seat, tối thiểu {teamMinSeats} seat. Mỗi seat dành cho một người, trên tối đa {deviceLimit} máy tính, Mac hoặc Linux. Chủ sở hữu và quản trị viên của nhóm mời các thành viên, và họ tham gia bằng liên kết mời gửi qua email. Một nhóm cũng có thể có gói OSMates, với seat riêng.
 
-Giới hạn {deviceLimit} máy tính được tính theo tài khoản, chung cho mọi License mà tài khoản đó dùng. Bạn không được chia sẻ tài khoản hoặc License Key ra ngoài phạm vi những người và máy tính mà gói của bạn bao gồm, cũng không được cấp phép lại, bán, cho thuê hoặc chuyển nhượng License hay License Key dưới bất kỳ hình thức nào khác, nếu không có sự cho phép bằng văn bản của chúng tôi.
+Giới hạn {deviceLimit} máy tính được tính theo tài khoản, chung cho mọi License mà tài khoản đó dùng. Máy Mac đăng nhập OSMates tính vào giới hạn riêng của OSMates, không tính vào giới hạn này. Bạn không được chia sẻ tài khoản hoặc License Key ra ngoài phạm vi những người và máy tính mà gói của bạn bao gồm, cũng không được cấp phép lại, bán, cho thuê hoặc chuyển nhượng License hay License Key dưới bất kỳ hình thức nào khác, nếu không có sự cho phép bằng văn bản của chúng tôi.
 
 License theo tháng hoặc theo năm có hiệu lực trong kỳ bạn đã trả tiền, còn License mua một lần không có ngày kết thúc. Trong thời gian có hiệu lực, License bao gồm mọi phiên bản của Ứng dụng mà chúng tôi phát hành và mọi tính năng chúng tôi thêm vào gói của License đó, không thu thêm phí. Với License mua một lần, điều đó có nghĩa là mọi phiên bản và tính năng về sau, kể cả các phiên bản lớn mới, trên mọi nền tảng desktop mà sau này chúng tôi phát hành TablePro. Điều này áp dụng cho mọi License mua một lần, bất kể mua khi nào.
 
-Các ứng dụng làm mới gói của bạn với máy chủ của chúng tôi mỗi ngày một lần. Nếu không liên lạc được với máy chủ, các tính năng trả phí vẫn hoạt động tối đa {offlineDays} ngày kể từ lần làm mới gần nhất, hoặc, trên máy Mac dùng tệp offline từ trang tài khoản, tới khi tệp đó hết hạn. Các phiên bản trước khi có tài khoản TablePro thì kiểm tra License Key mỗi {revalidateDays} ngày, và giữ các tính năng trả phí trong {graceDays} ngày kể từ lần kiểm tra thành công gần nhất. Khi một gói theo tháng hoặc theo năm kết thúc, các tính năng của gói đó ngừng hoạt động, các ứng dụng vẫn hoạt động bình thường mà không có các tính năng đó.
+Các ứng dụng làm mới gói của bạn với máy chủ của chúng tôi mỗi ngày một lần. Nếu không liên lạc được với máy chủ, các tính năng trả phí vẫn hoạt động tối đa {offlineDays} ngày kể từ lần làm mới gần nhất, hoặc, trên máy Mac dùng tệp offline từ trang tài khoản, tới khi tệp đó hết hạn. Các phiên bản trước khi có Tài khoản TablePro thì kiểm tra License Key mỗi {revalidateDays} ngày, và giữ các tính năng trả phí trong {graceDays} ngày kể từ lần kiểm tra thành công gần nhất. Khi một gói theo tháng hoặc theo năm kết thúc, các tính năng của gói đó ngừng hoạt động, các ứng dụng vẫn hoạt động bình thường mà không có các tính năng đó.
 
 ## Trang tài khoản {#account}
 
-Bạn quản lý các License của mình trong [trang tài khoản]({account}), nơi bạn đăng nhập bằng liên kết hoặc mã được gửi tới địa chỉ email của bạn, bằng passkey, hoặc bằng Apple, GitHub hay Google. Hãy giữ an toàn cho các cách đăng nhập đó: chúng tôi không chịu trách nhiệm về việc tài khoản của bạn bị truy cập thông qua một tài khoản email, thiết bị hoặc tài khoản nhà cung cấp bị xâm phạm.
+Bạn quản lý các License của mình trong [trang tài khoản]({account}), nơi bạn đăng nhập bằng liên kết hoặc mã được gửi tới địa chỉ email của bạn, bằng passkey, hoặc bằng Apple, GitHub hay Google. Hãy giữ an toàn cho các cách đăng nhập đó: chúng tôi không chịu trách nhiệm về việc tài khoản của bạn bị truy cập thông qua một tài khoản email, thiết bị hoặc tài khoản nhà cung cấp bị xâm phạm. Cùng tài khoản, cách đăng nhập và nhóm đó dùng cho OSMates. Xóa tài khoản sẽ xóa nó cho cả hai sản phẩm và hủy mọi gói định kỳ đang hoạt động của cả hai.
 
 Bạn phải từ 13 tuổi trở lên mới được tạo tài khoản. Nếu bạn dưới 18 tuổi, hoặc chưa đến tuổi thành niên nơi bạn sống, cha mẹ hoặc người giám hộ phải thay bạn đồng ý với các điều khoản này, và xác nhận điều đó khi bạn đăng ký nhận Pro cho học sinh, sinh viên và giáo viên.
 

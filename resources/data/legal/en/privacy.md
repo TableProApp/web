@@ -1,10 +1,10 @@
 ---
 title: Privacy policy
 description: What TablePro collects, why it is used, who receives it, how long it stays, and your choices and rights.
-updatedAt: "2026-11-30"
+updatedAt: "2026-12-01"
 ---
 
-This policy covers TablePro for Mac, Linux, iPhone and iPad; tablepro.app; docs.tablepro.app; and our account, purchase, support and newsletter services. The [technical inventory](https://docs.tablepro.app/security/privacy) lists app fields, endpoints and controls. The apps' source is in the [public repository]({github}).
+This policy covers TablePro for Mac, Linux, iPhone and iPad; tablepro.app; docs.tablepro.app; and our account, purchase, support and newsletter services. The [technical inventory](https://docs.tablepro.app/security/privacy) lists app fields, endpoints and controls. The apps' source is in the [public repository]({github}). The TablePro Account is also the account for OSMates, so this policy covers what OSMates sends to it and OSMates purchases. [OSMates' privacy policy](https://osmates.com/privacy) covers its app and website.
 
 ## In brief {#summary}
 
@@ -14,11 +14,13 @@ Mac and Linux usage data is on by default, with an off switch. The shipped iPhon
 
 The website uses page analytics and loads Crisp chat on every page. Google Analytics cookies need your choice. Newsletters measure opens and clicks. Account deletion leaves some records, including data at PostHog and Crisp. Read [retention](#retention) and [your rights](#rights) before choosing. The [controller](#controller) handles privacy requests, including requests without an account.
 
+One TablePro Account serves TablePro and OSMates. Both products' account data sits in one database, server analytics events name their product, and export and deletion cover both. See [one account for both products](#osmates).
+
 <span id="contact"></span>
 
 ## Who is responsible {#controller}
 
-{publisherName}, an individual developer in {publisherCountry}, is the controller for the personal data described here. Contact [{email}](mailto:{email}). We have no data protection officer. For teams, we manage account, invitation and service records as controller. We process published Team Library content on the team's instructions; the team decides what to publish and who has access.
+{publisherName}, an individual developer in {publisherCountry}, is the controller for the personal data described here. Contact [{email}](mailto:{email}). We have no data protection officer. For teams, we manage account, invitation and service records as controller. We process published Team Library content on the team's instructions; the team decides what to publish and who has access. {publisherName} also makes OSMates and is the controller for its data in the TablePro Account.
 
 <span id="lawful-basis"></span>
 
@@ -34,13 +36,21 @@ Free local use works without an account. Account services need your email addres
 
 Sign-in uses emailed links and codes, passkeys, or Apple, GitHub or Google. Passkey records include a public key, name, sync status and use dates. Identity providers supply an ID and verified email; Apple can also supply your name. An Apple token is encrypted and revoked when you unlink it or delete the account. We record account changes with the request's IP address and user agent. Our legitimate interest is securing accounts and investigating abuse.
 
-The [account portal]({account}) lets you edit your profile and sign-in methods, manage devices, export account data as JSON, and delete your account. Deletion is unavailable while you own a team with other members. It ends subscriptions without a refund. [Retention](#retention) explains what remains.
+The [account portal]({account}) lets you edit your profile and sign-in methods, manage devices, export account data as JSON, and delete your account. Deletion is unavailable while you own a team with other members. Export and deletion cover TablePro and OSMates: the export tags each license, device and seat with its product, and before deletion the portal names each product the account holds. Deletion cancels every active subscription of either product, without a refund. [Retention](#retention) explains what remains.
+
+### One account for TablePro and OSMates {#osmates}
+
+The TablePro Account is one account for TablePro and OSMates, on the same server. Both products' account data sits in one database. Your profile, sign-in methods and team memberships serve both; licenses, orders, devices and seats each belong to one product, and a seat in one product is not a seat in the other. Team Library, Pro for students and teachers and the newsletter are TablePro's alone.
+
+Signing in to OSMates registers the Mac as described under [accounts](#account), with an identifier derived from its hardware UUID, never the UUID itself. The Mac then receives its OSMates licenses as a signed entitlement. A Mac without internet activates with an activation file made for its identifier, which carries your account ID and its licenses; we keep a record of each file. AWS KMS signs OSMates' entitlements and activation files, so it receives their contents.
+
+Accounts from OSMates' earlier account service at account.osmates.com move into the TablePro Account by these rules. An account whose email address matches a TablePro Account's merges into it when both addresses are verified. An account with no match moves in as its own account. Where only an unverified address or a linked sign-in matches, we merge the account into that account by hand or leave it behind; an account left behind is deleted with the earlier database. We keep the earlier account ID linked to the account to find it for support, including from activation files issued before the move. Passkeys made for osmates.com do not move; add new ones in the portal. Moving and merging accounts rests on our legitimate interest in keeping one account per person, with its licenses and devices; you can object through [your rights](#rights).
 
 ### Purchases {#purchases}
 
-{merchant} (Polar Software, Inc.) is the merchant of record and reseller. It collects your name, email, billing address and payment details under its own terms. It handles payment, tax, receipts and disputes. We never receive full card details.
+{merchant} (Polar Software, Inc.) is the merchant of record and reseller. It collects your name, email, billing address and payment details under its own terms. It handles payment, tax, receipts and disputes. We never receive full card details. {merchant} sells TablePro and OSMates. It keeps one customer record per account, and one per team, for both products, and its customer portal shows the orders of both.
 
-We send the purchase, language, visit source and IP address for checkout, tax and currency. We receive buyer and billing details, amounts, order/subscription IDs, renewals, cancellations and refunds. Orders keep email, billing country, amounts and visit attribution. A guest purchase creates an unverified account for its email if none exists. Cancellation reasons and comments go to {merchant} and stay with the subscription. Processing fulfils the purchase contract; tax and accounting records meet legal obligations. Without the required details, checkout cannot complete. Manage billing in [{merchant}'s portal]({portal}); see [terms](/terms) and [refunds](/refund-policy).
+We send the purchase, language, visit source and IP address for checkout, tax and currency. We receive buyer and billing details, amounts, order/subscription IDs, renewals, cancellations and refunds. Orders keep email, billing country, amounts and visit attribution. A guest purchase creates an unverified account for its email if none exists. Cancellation reasons and comments go to {merchant} and stay with the subscription. Processing fulfils the purchase contract; tax and accounting records meet legal obligations. Without the required details, checkout cannot complete. Manage billing in [{merchant}'s portal]({portal}); see [terms](/terms) and [refunds](/refund-policy). OSMates purchases need a signed-in account; [OSMates' terms](https://osmates.com/terms) and [refund policy](https://osmates.com/refund) apply to them.
 
 ### Pro for students and teachers {#education}
 
@@ -68,11 +78,11 @@ The purpose and basis are providing the sync service you choose, under contract.
 
 ### Usage and service analytics {#analytics}
 
-Our legitimate interest is understanding use, fixing problems and measuring purchases. Mac and Linux send the usage data described under [Your apps](#apps). Our server also sends PostHog events about sign-ins, purchases, devices and teams, with account IDs but no names or email addresses. These IDs link app use to service activity. The app switch stops app usage events; it does not stop required account requests or these server events. Use [your rights](#rights) to object or request erasure.
+Our legitimate interest is understanding use, fixing problems and measuring purchases. Mac and Linux send the usage data described under [Your apps](#apps). Our server also sends PostHog events about sign-ins, purchases, devices and teams, with account IDs but no names or email addresses. These IDs link app use to service activity. Server events cover TablePro and OSMates: each event about one product names it, and an account that uses both is one person in PostHog. The app switch stops app usage events; it does not stop required account requests or these server events. Use [your rights](#rights) to object or request erasure.
 
 ### Newsletter and email {#newsletter}
 
-Amazon SES sends sign-in codes, invitations, account notices and newsletters. Service emails fulfil your requested service. New newsletter subscriptions need confirmation and rely on consent. We keep the address, language, signup and confirmation dates, IP addresses, user agents, signup page and consent wording version.
+Amazon SES sends sign-in codes, invitations, account notices and newsletters. Sign-in, account and license mail covers TablePro and OSMates; newsletters are TablePro's alone. Service emails fulfil your requested service. New newsletter subscriptions need confirmation and rely on consent. We keep the address, language, signup and confirmation dates, IP addresses, user agents, signup page and consent wording version.
 
 Every newsletter measures every recipient's opens and clicks through an image and `links.news.tablepro.app`. Amazon SES receives the time, link clicked, IP address and user agent, then sends them to our server for counts. Blocking images stops open measurement, not click measurement. Unsubscribe and email links are not tracked. There is no separate switch for measurement. Unsubscribe in the newsletter or through your mail app's one-click control to stop newsletters; no confirmation email follows. Subscribing again needs confirmation. Permanent bounces and spam reports stop further mail. Request address deletion through [contact](#controller).
 
@@ -80,7 +90,7 @@ The previous server's list carried over every address that had not unsubscribed,
 
 ### Support {#support}
 
-Messages, attachments and diagnostics you send reach us and the support service you use. They can contain database content or secrets you include. Crisp receives IP addresses, browser details and pages viewed when chat loads on the website and portal. It keeps the IP if you start a conversation. We supply the page language and, in the signed-in portal, your account email and ID. Loading chat on every page serves our legitimate interest in providing support. Conversations you start rely on consent.
+Messages, attachments and diagnostics you send reach us and the support service you use. They can contain database content or secrets you include. Crisp receives IP addresses, browser details and pages viewed when chat loads on the website and portal. It keeps the IP if you start a conversation. We supply the page language and, in the signed-in portal, your account email and ID. In the portal, chat also carries the product the page is about, TablePro or OSMates. Loading chat on every page serves our legitimate interest in providing support. Conversations you start rely on consent.
 
 ## Your apps {#apps}
 
@@ -187,10 +197,10 @@ Change analytics consent with Cookie settings in the footer or here:
 | --- | --- |
 | [OVH]({ovhPrivacy}) | Hosts our server, service records and TablePro Sync data |
 | [Cloudflare]({cloudflarePrivacy}) | DNS/proxy traffic, R2 storage and backups, school documents awaiting review, Turnstile, Web Analytics |
-| [Amazon Web Services]({awsPrivacy}) | Amazon SES emails, delivery and newsletter engagement; CloudFront tracking links, SNS/SQS delivery events |
-| [PostHog EU]({posthogPrivacy}) | App and server analytics; account IDs, no names/emails; direct requests include IP addresses |
-| [{merchant}]({merchantPrivacy}) | Independent merchant of record; checkout, billing and purchase records |
-| [Crisp]({crispPrivacy}) | Chat, browser/page data and signed-in account identity |
+| [Amazon Web Services]({awsPrivacy}) | Amazon SES emails, delivery and newsletter engagement; CloudFront tracking links, SNS/SQS delivery events; KMS signing of OSMates entitlements and activation files |
+| [PostHog EU]({posthogPrivacy}) | App and server analytics; account IDs, no names/emails; direct requests include IP addresses; server events name TablePro or OSMates |
+| [{merchant}]({merchantPrivacy}) | Independent merchant of record; checkout, billing and purchase records; sells TablePro and OSMates |
+| [Crisp]({crispPrivacy}) | Chat, browser/page data and signed-in account identity; the product in portal chats |
 | [Google]({googlePrivacy}) | Website/docs analytics and docs fonts; account sign-in when selected |
 | [Mintlify]({mintlifyPrivacy}) | Docs hosting and consented visitor measurement |
 | [GitHub]({githubPrivacy}) | Downloads, updates, plugins, docs star count, public issues and optional account sign-in |
@@ -201,7 +211,7 @@ Members of a team receive shared content and the account details their role perm
 
 ## Where data is processed {#transfers}
 
-Our OVH server and Amazon SES are in Singapore (`ap-southeast-1` for SES). PostHog is in the EU. Crisp is based in France. {publisherName} operates from Vietnam. US providers, including {merchant}, Google, GitHub, Cloudflare, Amazon Web Services and Mintlify, process data in the US. Provider storage and backups can involve countries outside yours. Required EEA/UK safeguards rely on each provider's Standard Contractual Clauses or other approved mechanisms; Google also uses the EU-US Data Privacy Framework. Ask through [contact](#controller) for information about the applicable safeguards.
+Our OVH server and Amazon SES are in Singapore (`ap-southeast-1` for SES). So are the AWS KMS keys that sign OSMates' entitlements. PostHog is in the EU. Crisp is based in France. {publisherName} operates from Vietnam. US providers, including {merchant}, Google, GitHub, Cloudflare, Amazon Web Services and Mintlify, process data in the US. Provider storage and backups can involve countries outside yours. Required EEA/UK safeguards rely on each provider's Standard Contractual Clauses or other approved mechanisms; Google also uses the EU-US Data Privacy Framework. Ask through [contact](#controller) for information about the applicable safeguards.
 
 ## How long data is kept {#retention}
 
@@ -212,7 +222,7 @@ We have not set a time limit where the table says so. Deleting an account does n
 | PostHog analytics | No time limit set. Turning usage data off leaves earlier events. Request deletion. |
 | Processing jobs and server logs | Jobs can hold relayed reports while sending/retrying. Logs support security and troubleshooting. No overall time limit set; no promise of zero server copies. |
 | Devices | Including removed devices, until account deletion |
-| Account and audit records | Account, sign-in methods, devices, licenses and memberships are removed on deletion. Audit events remain without a time limit; email fields and the actor's IP/user agent are removed, but addresses embedded in free text can remain. |
+| Account and audit records | Account, sign-in methods, devices, activation file records, licenses and memberships are removed on deletion. This covers both products and an imported OSMates account's earlier ID. Audit events remain without a time limit; email fields and the actor's IP/user agent are removed, but addresses embedded in free text can remain. |
 | Orders and provider notifications | Orders stay for tax/accounting, without a set time limit. Deletion removes account/email links. {merchant}, Amazon SES and Apple event records remain; personal purchase details and email recipient/engagement details are scrubbed for the deleted account. |
 | TablePro Sync | Synced records and query history stay until you delete them, reset your keys or delete your account, including after your plan ends. A deleted item leaves a marker without its content, so your other devices delete it too. A key reset that starts empty deletes your synced records and history. Deleting your account deletes them, with your keys and devices, at once; your changes to a team's library stay with the team without your name. Backups keep earlier copies. |
 | Team Library | A deleted item keeps its last version for sync. Ordinary team deletion removes its library after 30 days, during which it is restorable. Deleting its sole owner's account removes the team and library at once. A license ending does not delete the library. |
@@ -223,7 +233,7 @@ We have not set a time limit where the table says so. Deleting an account does n
 | Cloudflare Web Analytics | Last six months of page-view totals available to us |
 | Support | Crisp conversations and mailbox messages stay until deleted, including on request. No time limit set. |
 | Pro for students and teachers | A school document is deleted when we decide it, or 14 days after it was sent if nobody reviewed it, and never enters backups. The decision record (name, school, role, age group, student number hash, document fingerprint, request country, consent and decision) stays until 12 months after the License it gave ends, or 12 months after a rejection, and is deleted with the account. The age group stays until the account is deleted. |
-| Backups and migration archive | No time limit set. Account deletion does not remove these copies. The previous server's whole-database archive includes names/emails, licenses, orders, teams, device names, subscribers, beta signups, email records, usage reports and license logs with IP addresses. |
+| Backups and migration archive | No time limit set. Account deletion does not remove these copies. The previous server's whole-database archive includes names/emails, licenses, orders, teams, device names, subscribers, beta signups, email records, usage reports and license logs with IP addresses. OSMates' earlier account database is deleted 14 days after its accounts move; a final copy stays with the backups. |
 
 ## Your choices and rights {#rights}
 

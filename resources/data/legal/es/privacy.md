@@ -1,10 +1,10 @@
 ---
 title: Política de privacidad
 description: Qué recoge TablePro, para qué, quién lo recibe, cuánto se conserva y tus opciones y derechos.
-updatedAt: "2026-11-30"
+updatedAt: "2026-12-01"
 ---
 
-Esta política cubre TablePro para Mac, Linux, iPhone y iPad; tablepro.app; docs.tablepro.app; y los servicios de cuentas, compras, soporte y boletines. El [inventario técnico](https://docs.tablepro.app/security/privacy) enumera campos, destinos y controles. El código está en el [repositorio público]({github}).
+Esta política cubre TablePro para Mac, Linux, iPhone y iPad; tablepro.app; docs.tablepro.app; y los servicios de cuentas, compras, soporte y boletines. El [inventario técnico](https://docs.tablepro.app/security/privacy) enumera campos, destinos y controles. El código está en el [repositorio público]({github}). La cuenta de TablePro es también la cuenta de OSMates, así que esta política cubre lo que OSMates le envía y las compras de OSMates. La [política de privacidad de OSMates](https://osmates.com/privacy) cubre su aplicación y su web.
 
 ## Resumen {#summary}
 
@@ -14,11 +14,13 @@ Los datos de uso de Mac y Linux están activados por defecto y tienen un interru
 
 La web mide visitas y carga Crisp en cada página. Las cookies de Google Analytics requieren tu elección. Los boletines miden aperturas y clics. Borrar la cuenta deja algunos registros, incluidos los de PostHog y Crisp. Consulta la [conservación](#retention) y [tus derechos](#rights). El [responsable](#controller) atiende solicitudes también sin cuenta.
 
+Una cuenta de TablePro sirve para TablePro y OSMates. Los datos de cuenta de ambos productos están en una base de datos, los eventos del servidor indican su producto, y la exportación y el borrado cubren ambos. Consulta [una cuenta para ambos productos](#osmates).
+
 <span id="contact"></span>
 
 ## Responsable {#controller}
 
-{publisherName}, desarrollador independiente en {publisherCountry}, es el responsable de estos datos personales. Contacta en [{email}](mailto:{email}). No tenemos delegado de protección de datos. Para equipos, somos responsables de los registros de cuenta, invitaciones y servicio. Tratamos el contenido publicado en Team Library según las instrucciones del equipo, que decide qué publicar y quién accede.
+{publisherName}, desarrollador independiente en {publisherCountry}, es el responsable de estos datos personales. Contacta en [{email}](mailto:{email}). No tenemos delegado de protección de datos. Para equipos, somos responsables de los registros de cuenta, invitaciones y servicio. Tratamos el contenido publicado en Team Library según las instrucciones del equipo, que decide qué publicar y quién accede. {publisherName} también desarrolla OSMates y es responsable de los datos de OSMates en la cuenta de TablePro.
 
 <span id="lawful-basis"></span>
 
@@ -34,13 +36,21 @@ El uso local gratuito no requiere cuenta. Los servicios de cuenta necesitan tu c
 
 El acceso usa enlaces y códigos por correo, passkeys, Apple, GitHub o Google. Las passkeys incluyen clave pública, nombre, estado de sincronización y fechas de uso. Los proveedores de identidad envían un ID y correo verificado; Apple también puede enviar el nombre. Su token se cifra y revoca al desvincular Apple o borrar la cuenta. Registramos cambios con IP y agente de usuario. El interés legítimo es proteger cuentas e investigar abusos.
 
-El [portal]({account}) permite editar perfil y acceso, gestionar dispositivos, exportar datos en JSON y borrar la cuenta. No puedes borrarla si eres propietario de un equipo con otros miembros. Borrarla termina las suscripciones sin reembolso. La [conservación](#retention) explica qué queda.
+El [portal]({account}) permite editar perfil y acceso, gestionar dispositivos, exportar datos en JSON y borrar la cuenta. No puedes borrarla si eres propietario de un equipo con otros miembros. La exportación y el borrado cubren TablePro y OSMates: la exportación marca cada licencia, dispositivo y plaza con su producto, y antes de borrar el portal indica cada producto de la cuenta. El borrado cancela todas las suscripciones activas de ambos productos, sin reembolso. La [conservación](#retention) explica qué queda.
+
+### Una cuenta para TablePro y OSMates {#osmates}
+
+La cuenta de TablePro es una sola cuenta para TablePro y OSMates, en el mismo servidor. Los datos de cuenta de ambos productos están en una base de datos. Perfil, métodos de acceso y pertenencia a equipos sirven para ambos; licencias, pedidos, dispositivos y plazas pertenecen cada uno a un producto, y una plaza en un producto no lo es en el otro. Team Library, Pro para estudiantes y docentes y el boletín son solo de TablePro.
+
+Acceder en OSMates registra el Mac como se describe en [cuentas](#account), con un identificador derivado de su UUID de hardware, nunca el UUID en sí. Después el Mac recibe sus licencias de OSMates como un derecho firmado. Un Mac sin internet se activa con un archivo de activación hecho para su identificador, que contiene tu ID de cuenta y sus licencias; guardamos un registro de cada archivo. AWS KMS firma los derechos y archivos de activación de OSMates, por lo que recibe su contenido.
+
+Las cuentas del servicio de cuentas anterior de OSMates, en account.osmates.com, pasan a la cuenta de TablePro según estas reglas. Una cuenta cuyo correo coincide con el de una cuenta de TablePro se fusiona con ella si ambos correos están verificados. Una cuenta sin coincidencia pasa como cuenta propia. Si solo coincide un correo sin verificar o un acceso vinculado, fusionamos la cuenta con esa cuenta a mano o la dejamos atrás; una cuenta que se deja atrás se borra con la base de datos anterior. Guardamos el ID de cuenta anterior vinculado a la cuenta para encontrarla en soporte, también desde archivos de activación emitidos antes del traslado. Las passkeys creadas para osmates.com no se trasladan; crea otras nuevas en el portal. Trasladar y fusionar cuentas se basa en nuestro interés legítimo en mantener una sola cuenta por persona, con sus licencias y dispositivos; puedes oponerte ejerciendo [tus derechos](#rights).
 
 ### Compras {#purchases}
 
-{merchant} (Polar Software, Inc.) es el merchant of record y revendedor. Recoge nombre, correo, dirección de facturación y datos de pago según sus condiciones. Gestiona pagos, impuestos, recibos y disputas. Nunca recibimos los datos completos de la tarjeta.
+{merchant} (Polar Software, Inc.) es el merchant of record y revendedor. Recoge nombre, correo, dirección de facturación y datos de pago según sus condiciones. Gestiona pagos, impuestos, recibos y disputas. Nunca recibimos los datos completos de la tarjeta. {merchant} vende TablePro y OSMates. Mantiene un registro de cliente por cuenta, y otro por equipo, para ambos productos, y su portal de cliente muestra los pedidos de ambos.
 
-Enviamos compra, idioma, origen de visita e IP para el pago, impuestos y moneda. Recibimos datos del comprador y facturación, importes, IDs de pedido/suscripción, renovaciones, cancelaciones y reembolsos. El pedido conserva correo, país, importes y atribución. Comprar sin acceder crea una cuenta no verificada para ese correo si no existe. Motivos y comentarios de cancelación llegan a {merchant} y quedan con la suscripción. El tratamiento cumple el contrato; los registros fiscales y contables cumplen obligaciones legales. Sin los datos necesarios no se completa el pago. Gestiona la facturación en [el portal de {merchant}]({portal}); consulta [condiciones](/es/terms) y [reembolsos](/es/refund-policy).
+Enviamos compra, idioma, origen de visita e IP para el pago, impuestos y moneda. Recibimos datos del comprador y facturación, importes, IDs de pedido/suscripción, renovaciones, cancelaciones y reembolsos. El pedido conserva correo, país, importes y atribución. Comprar sin acceder crea una cuenta no verificada para ese correo si no existe. Motivos y comentarios de cancelación llegan a {merchant} y quedan con la suscripción. El tratamiento cumple el contrato; los registros fiscales y contables cumplen obligaciones legales. Sin los datos necesarios no se completa el pago. Gestiona la facturación en [el portal de {merchant}]({portal}); consulta [condiciones](/es/terms) y [reembolsos](/es/refund-policy). Las compras de OSMates requieren una cuenta con sesión iniciada; se rigen por las [condiciones](https://osmates.com/terms) y la [política de reembolso](https://osmates.com/refund) de OSMates.
 
 ### Pro para estudiantes y docentes {#education}
 
@@ -68,11 +78,11 @@ El fin y la base son prestar el servicio de sincronización que eliges, mediante
 
 ### Analítica de uso y servicio {#analytics}
 
-Nuestro interés legítimo es conocer el uso, corregir problemas y medir compras. Mac y Linux envían los datos de [Tus aplicaciones](#apps). El servidor envía a PostHog eventos de acceso, compras, dispositivos y equipos con IDs de cuenta, sin nombres ni correos. Estos IDs vinculan uso y servicio. El interruptor detiene eventos de la aplicación, no solicitudes necesarias ni eventos del servidor. Ejerce [tus derechos](#rights) para oponerte o pedir borrado.
+Nuestro interés legítimo es conocer el uso, corregir problemas y medir compras. Mac y Linux envían los datos de [Tus aplicaciones](#apps). El servidor envía a PostHog eventos de acceso, compras, dispositivos y equipos con IDs de cuenta, sin nombres ni correos. Estos IDs vinculan uso y servicio. Los eventos del servidor cubren TablePro y OSMates: cada evento de un producto lo indica, y una cuenta que usa ambos es una sola persona en PostHog. El interruptor detiene eventos de la aplicación, no solicitudes necesarias ni eventos del servidor. Ejerce [tus derechos](#rights) para oponerte o pedir borrado.
 
 ### Boletines y correo {#newsletter}
 
-Amazon SES envía códigos, invitaciones, avisos de cuenta y boletines. Los correos de servicio cumplen lo solicitado. Las nuevas suscripciones al boletín requieren confirmación y consentimiento. Guardamos dirección, idioma, fechas de alta/confirmación, IP, agentes de usuario, página y versión del consentimiento.
+Amazon SES envía códigos, invitaciones, avisos de cuenta y boletines. Los correos de acceso, cuenta y licencias cubren TablePro y OSMates; los boletines son solo de TablePro. Los correos de servicio cumplen lo solicitado. Las nuevas suscripciones al boletín requieren confirmación y consentimiento. Guardamos dirección, idioma, fechas de alta/confirmación, IP, agentes de usuario, página y versión del consentimiento.
 
 Cada boletín mide aperturas y clics de todos los destinatarios mediante una imagen y `links.news.tablepro.app`. Amazon SES recibe hora, enlace, IP y agente de usuario y los pasa al servidor para contar. Bloquear imágenes impide medir aperturas, no clics. No se siguen enlaces de baja ni de correo. No hay control separado para la medición. Date de baja en el boletín o con el control de un clic de tu aplicación de correo; no enviamos confirmación posterior. Volver a suscribirse requiere confirmar. Rebotes permanentes y avisos de spam detienen el envío. Pide borrar la dirección mediante [contacto](#controller).
 
@@ -80,7 +90,7 @@ La lista anterior migró todas las direcciones que no se habían dado de baja, c
 
 ### Soporte {#support}
 
-Tus mensajes, adjuntos y diagnósticos llegan a nosotros y al servicio de soporte elegido. Pueden incluir datos o secretos que tú aportes. Al cargarse el chat, Crisp recibe IP, navegador y páginas visitadas en web y portal. Conserva la IP si inicias conversación. Le damos idioma y, en el portal con sesión, correo e ID de cuenta. Cargar chat en cada página responde al interés legítimo de ofrecer soporte. Las conversaciones que inicias se basan en consentimiento.
+Tus mensajes, adjuntos y diagnósticos llegan a nosotros y al servicio de soporte elegido. Pueden incluir datos o secretos que tú aportes. Al cargarse el chat, Crisp recibe IP, navegador y páginas visitadas en web y portal. Conserva la IP si inicias conversación. Le damos idioma y, en el portal con sesión, correo e ID de cuenta. En el portal, el chat también indica el producto de la página, TablePro u OSMates. Cargar chat en cada página responde al interés legítimo de ofrecer soporte. Las conversaciones que inicias se basan en consentimiento.
 
 ## Tus aplicaciones {#apps}
 
@@ -187,10 +197,10 @@ Cambia el consentimiento con Cookie settings en el pie o aquí:
 | --- | --- |
 | [OVH]({ovhPrivacy}) | Servidor, registros del servicio y datos de TablePro Sync |
 | [Cloudflare]({cloudflarePrivacy}) | DNS/proxy, almacenamiento R2/copias, documentos de instituciones educativas pendientes de revisión, Turnstile, Cloudflare Web Analytics |
-| [Amazon Web Services]({awsPrivacy}) | Amazon SES: correo, entrega e interacción; enlaces CloudFront, eventos SNS/SQS |
-| [PostHog EU]({posthogPrivacy}) | Analítica de aplicación/servidor; IDs sin nombres/correos; solicitudes directas con IP |
-| [{merchant}]({merchantPrivacy}) | Merchant of record independiente; pago, facturación y compras |
-| [Crisp]({crispPrivacy}) | Chat, navegador/páginas e identidad de cuenta conectada |
+| [Amazon Web Services]({awsPrivacy}) | Amazon SES: correo, entrega e interacción; enlaces CloudFront, eventos SNS/SQS; KMS firma derechos y archivos de activación de OSMates |
+| [PostHog EU]({posthogPrivacy}) | Analítica de aplicación/servidor; IDs sin nombres/correos; solicitudes directas con IP; eventos del servidor indican TablePro u OSMates |
+| [{merchant}]({merchantPrivacy}) | Merchant of record independiente; pago, facturación y compras; vende TablePro y OSMates |
+| [Crisp]({crispPrivacy}) | Chat, navegador/páginas e identidad de cuenta conectada; producto en chats del portal |
 | [Google]({googlePrivacy}) | Analítica web/docs y fuentes; acceso opcional |
 | [Mintlify]({mintlifyPrivacy}) | Alojamiento docs y medición consentida |
 | [GitHub]({githubPrivacy}) | Descargas, actualizaciones, plugins, estrellas, incidencias públicas y acceso opcional |
@@ -201,7 +211,7 @@ Los miembros reciben contenido y datos según su rol. Las integraciones reciben 
 
 ## Lugar del tratamiento {#transfers}
 
-OVH y Amazon SES están en Singapur (`ap-southeast-1` para SES). PostHog está en la UE; Crisp tiene sede en Francia. {publisherName} opera desde Vietnam. Proveedores estadounidenses, incluidos {merchant}, Google, GitHub, Cloudflare, Amazon Web Services y Mintlify, tratan datos en EE. UU. Almacenamiento y copias pueden implicar otros países. Las garantías exigidas en EEE/Reino Unido usan cláusulas contractuales tipo u otros mecanismos aprobados de cada proveedor; Google también usa EU-US Data Privacy Framework. Pide información mediante [contacto](#controller).
+OVH y Amazon SES están en Singapur (`ap-southeast-1` para SES). También lo están las claves de AWS KMS que firman los derechos de OSMates. PostHog está en la UE; Crisp tiene sede en Francia. {publisherName} opera desde Vietnam. Proveedores estadounidenses, incluidos {merchant}, Google, GitHub, Cloudflare, Amazon Web Services y Mintlify, tratan datos en EE. UU. Almacenamiento y copias pueden implicar otros países. Las garantías exigidas en EEE/Reino Unido usan cláusulas contractuales tipo u otros mecanismos aprobados de cada proveedor; Google también usa EU-US Data Privacy Framework. Pide información mediante [contacto](#controller).
 
 ## Conservación {#retention}
 
@@ -212,7 +222,7 @@ No hemos fijado límite donde así se indica. Borrar la cuenta no borra PostHog 
 | Analítica PostHog | Sin límite fijado. Desactivar deja eventos anteriores. Solicita borrado. |
 | Tareas y registros del servidor | Las tareas retienen informes al enviar/reintentar. Los registros sirven para seguridad y diagnóstico. Sin límite global; no prometemos ausencia de copias. |
 | Dispositivos | Incluidos los retirados, hasta borrar la cuenta |
-| Cuenta y auditoría | Se borran cuenta, acceso, dispositivos, licencias y pertenencias. La auditoría queda sin límite; se quitan campos de correo e IP/agente del actor, pero pueden quedar direcciones en texto libre. |
+| Cuenta y auditoría | Se borran cuenta, acceso, dispositivos, registros de archivos de activación, licencias y pertenencias. Incluye ambos productos y el ID anterior de una cuenta de OSMates trasladada. La auditoría queda sin límite; se quitan campos de correo e IP/agente del actor, pero pueden quedar direcciones en texto libre. |
 | Pedidos y avisos de proveedores | Pedidos por impuestos/contabilidad sin límite fijado. Se quitan enlaces de cuenta/correo. Quedan eventos de {merchant}, Amazon SES y Apple; se limpian datos personales de compra y destinatario/interacción de correo de la cuenta borrada. |
 | TablePro Sync | Los registros sincronizados y el historial de consultas se conservan hasta que los borres, restablezcas tus claves o borres la cuenta, también tras terminar el plan. Un elemento borrado deja una marca sin su contenido, para que tus otros dispositivos también lo borren. Un restablecimiento de claves que empieza sin datos borra tus registros sincronizados y tu historial. Borrar la cuenta los borra al momento, junto con tus claves y dispositivos; tus cambios en la biblioteca de un equipo quedan en el equipo sin tu nombre. Las copias de seguridad conservan copias anteriores. |
 | Team Library | Elementos borrados conservan última versión para sincronizar. Borrado normal de equipo elimina biblioteca a los 30 días, restaurable antes. Borrar cuenta del único propietario elimina ambos al momento. Fin de licencia no la borra. |
@@ -223,7 +233,7 @@ No hemos fijado límite donde así se indica. Borrar la cuenta no borra PostHog 
 | Cloudflare Web Analytics | Totales de visitas de los últimos seis meses disponibles |
 | Soporte | Crisp y correo hasta borrado, también a petición. Sin límite fijado. |
 | Pro para estudiantes y docentes | Un documento de la institución se borra cuando decidimos sobre él, o 14 días después del envío si nadie lo revisó, y nunca entra en copias. El registro de la decisión (nombre, institución, rol, franja de edad, hash del número de estudiante, huella digital del documento, país de la solicitud, consentimiento y decisión) se conserva hasta 12 meses después del fin de la Licencia concedida, o 12 meses después de un rechazo, y se borra con la cuenta. La franja de edad se conserva hasta borrar la cuenta. |
-| Copias y archivo de migración | Sin límite. Borrar cuenta no borra copias. El archivo completo anterior incluye nombres/correos, licencias, pedidos, equipos, nombres de dispositivos, suscriptores, registros beta, correos, informes de uso y logs de licencia con IP. |
+| Copias y archivo de migración | Sin límite. Borrar cuenta no borra copias. El archivo completo anterior incluye nombres/correos, licencias, pedidos, equipos, nombres de dispositivos, suscriptores, registros beta, correos, informes de uso y logs de licencia con IP. La base de datos de cuentas anterior de OSMates se borra 14 días después del traslado de sus cuentas; una copia final queda entre las copias de seguridad. |
 
 ## Opciones y derechos {#rights}
 

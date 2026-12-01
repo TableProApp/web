@@ -1,10 +1,10 @@
 ---
 title: 隐私政策
 description: TablePro 收集的数据、用途、接收方、保存时间，以及您的选择和权利。
-updatedAt: "2026-11-30"
+updatedAt: "2026-12-01"
 ---
 
-本政策涵盖 Mac、Linux、iPhone 和 iPad 上的 TablePro；tablepro.app；docs.tablepro.app；以及账户、购买、支持和邮件订阅服务。[技术清单](https://docs.tablepro.app/security/privacy)列出字段、端点和控制选项。应用源码位于[公开仓库]({github})。
+本政策涵盖 Mac、Linux、iPhone 和 iPad 上的 TablePro；tablepro.app；docs.tablepro.app；以及账户、购买、支持和邮件订阅服务。[技术清单](https://docs.tablepro.app/security/privacy)列出字段、端点和控制选项。应用源码位于[公开仓库]({github})。TablePro 账户也是 OSMates 的账户，因此本政策也涵盖 OSMates 发送到账户的内容和 OSMates 的购买。OSMates 的应用和网站适用 [OSMates 隐私政策](https://osmates.com/privacy)。
 
 ## 概要 {#summary}
 
@@ -14,11 +14,13 @@ Mac 和 Linux 默认开启使用数据，可关闭。已发布的 iPhone 和 iPa
 
 网站统计访问并在每页加载 Crisp。Google Analytics Cookie 需要您的选择。邮件订阅测量打开和点击。删除账户仍会留下部分记录，包括 PostHog 和 Crisp 中的数据。请阅读[保存期限](#retention)和[权利](#rights)。[控制者](#controller)也接受无账户的隐私请求。
 
+一个 TablePro 账户同时用于 TablePro 和 OSMates。两款产品的账户数据位于同一个数据库，服务器事件注明所属产品，导出和删除涵盖两款产品。参阅[两款产品共用一个账户](#osmates)。
+
 <span id="contact"></span>
 
 ## 负责方 {#controller}
 
-{publisherName} 是位于{publisherCountry}的独立开发者，也是本政策所述个人数据的控制者。联系 [{email}](mailto:{email})。我们没有数据保护官。对于团队，我们作为控制者管理账户、邀请和服务记录。Team Library 发布内容按团队指示处理；团队决定发布什么及谁能访问。
+{publisherName} 是位于{publisherCountry}的独立开发者，也是本政策所述个人数据的控制者。联系 [{email}](mailto:{email})。我们没有数据保护官。对于团队，我们作为控制者管理账户、邀请和服务记录。Team Library 发布内容按团队指示处理；团队决定发布什么及谁能访问。{publisherName} 也开发 OSMates，是 TablePro 账户中 OSMates 数据的控制者。
 
 <span id="lawful-basis"></span>
 
@@ -34,13 +36,21 @@ Mac 和 Linux 默认开启使用数据，可关闭。已发布的 iPhone 和 iPa
 
 登录使用邮件链接和验证码、通行密钥或 Apple、GitHub、Google。通行密钥记录包括公钥、名称、同步状态和使用日期。身份提供方给出 ID 和已验证邮箱；Apple 还可能提供姓名。Apple 令牌加密保存，在解绑或删除账户时撤销。账户变更记录附带 IP 和用户代理。合法利益是保护账户及调查滥用。
 
-[账户门户]({account})提供资料及登录方式修改、设备管理、JSON 导出和账户删除。拥有含其他成员的团队时不能删除账户。删除会终止订阅，不退款。[保存期限](#retention)说明保留内容。
+[账户门户]({account})提供资料及登录方式修改、设备管理、JSON 导出和账户删除。拥有含其他成员的团队时不能删除账户。导出和删除涵盖 TablePro 和 OSMates：导出为每个许可证、设备和席位标注所属产品，删除前门户会列出账户拥有的每款产品。删除会取消两款产品的所有有效订阅，不退款。[保存期限](#retention)说明保留内容。
+
+### TablePro 和 OSMates 共用一个账户 {#osmates}
+
+TablePro 账户是 TablePro 和 OSMates 共用的一个账户，运行在同一台服务器上。两款产品的账户数据位于同一个数据库。个人资料、登录方式和团队成员关系由两者共用；许可证、订单、设备和席位各属于一款产品，一款产品的席位不是另一款产品的席位。Team Library、面向学生和教师的 Pro 以及邮件订阅仅属于 TablePro。
+
+在 OSMates 中登录会按[账户和设备](#account)所述注册该 Mac，使用由其硬件 UUID 派生的标识，从不发送 UUID 本身。之后 Mac 以签名的使用权凭证接收其 OSMates 许可证。无网络的 Mac 使用为其标识生成的激活文件激活，文件包含您的账户 ID 和该 Mac 的许可证；我们保存每个文件的记录。AWS KMS 为 OSMates 的使用权凭证和激活文件签名，因此会收到其内容。
+
+OSMates 以前位于 account.osmates.com 的账户服务中的账户按以下规则迁入 TablePro 账户。邮箱与某个 TablePro 账户的邮箱相同且双方均已验证的账户会合并到该账户。没有匹配的账户作为独立账户迁入。若只有未验证的地址或已关联的登录方式相同，我们会手动将其合并到该账户，或不迁移它；未迁移的账户随旧数据库一起删除。我们将以前的账户 ID 与账户关联保存，以便支持时查找，包括通过迁移前签发的激活文件查找。为 osmates.com 创建的通行密钥不会迁移；请在门户中新建。迁移和合并账户基于我们让每人保留一个账户及其许可证和设备的合法利益；您可通过[权利](#rights)提出反对。
 
 ### 购买 {#purchases}
 
-{merchant}（Polar Software, Inc.）是 merchant of record 和转售商，按自己的条款收集姓名、邮箱、账单地址及付款信息，处理付款、税务、收据和争议。我们从不接收完整银行卡信息。
+{merchant}（Polar Software, Inc.）是 merchant of record 和转售商，按自己的条款收集姓名、邮箱、账单地址及付款信息，处理付款、税务、收据和争议。我们从不接收完整银行卡信息。{merchant} 销售 TablePro 和 OSMates。它为两款产品按每个账户和每个团队各保存一条客户记录，其客户门户显示两款产品的订单。
 
-我们为结账、税务和币种发送购买内容、语言、访问来源及 IP。我们接收买方及账单详情、金额、订单/订阅 ID、续订、取消和退款。订单保留邮箱、账单国家、金额及来源归因。未登录购买会在必要时为该邮箱创建未验证账户。取消原因和评论发送至 {merchant} 并随订阅保存。处理履行购买合同；税务及会计记录履行法定义务。缺少必要信息无法结账。在 [{merchant} 门户]({portal})管理账单；参阅[条款](/zh-Hans/terms)和[退款](/zh-Hans/refund-policy)。
+我们为结账、税务和币种发送购买内容、语言、访问来源及 IP。我们接收买方及账单详情、金额、订单/订阅 ID、续订、取消和退款。订单保留邮箱、账单国家、金额及来源归因。未登录购买会在必要时为该邮箱创建未验证账户。取消原因和评论发送至 {merchant} 并随订阅保存。处理履行购买合同；税务及会计记录履行法定义务。缺少必要信息无法结账。在 [{merchant} 门户]({portal})管理账单；参阅[条款](/zh-Hans/terms)和[退款](/zh-Hans/refund-policy)。购买 OSMates 需要已登录的账户；适用 OSMates 的[条款](https://osmates.com/terms)和[退款政策](https://osmates.com/refund)。
 
 ### 面向学生和教师的 Pro {#education}
 
@@ -68,11 +78,11 @@ TablePro Sync 在您于 Mac 应用中选择开启前保持关闭，需要 Pro、
 
 ### 使用和服务分析 {#analytics}
 
-我们的合法利益是了解使用、修复问题及统计购买。Mac 和 Linux 发送[应用](#apps)中所述数据。服务器也向 PostHog 发送登录、购买、设备和团队事件，含账户 ID，不含姓名/邮箱。这些 ID 将应用使用与服务活动关联。开关停止应用事件，不停止必要账户请求或服务器事件。通过[权利](#rights)提出反对或删除要求。
+我们的合法利益是了解使用、修复问题及统计购买。Mac 和 Linux 发送[应用](#apps)中所述数据。服务器也向 PostHog 发送登录、购买、设备和团队事件，含账户 ID，不含姓名/邮箱。这些 ID 将应用使用与服务活动关联。服务器事件涵盖 TablePro 和 OSMates：关于某款产品的事件会注明该产品，同时使用两款产品的账户在 PostHog 中是同一个人。开关停止应用事件，不停止必要账户请求或服务器事件。通过[权利](#rights)提出反对或删除要求。
 
 ### 订阅邮件和电子邮件 {#newsletter}
 
-Amazon SES 发送验证码、邀请、账户通知和订阅邮件。服务邮件履行您请求的服务。新邮件订阅需确认并基于同意。我们保存地址、语言、注册/确认时间、IP、用户代理、注册页面及同意文本版本。
+Amazon SES 发送验证码、邀请、账户通知和订阅邮件。登录、账户和许可证邮件涵盖 TablePro 和 OSMates；订阅邮件仅属于 TablePro。服务邮件履行您请求的服务。新邮件订阅需确认并基于同意。我们保存地址、语言、注册/确认时间、IP、用户代理、注册页面及同意文本版本。
 
 每封订阅邮件通过图片和 `links.news.tablepro.app` 测量每位收件人的打开及点击。Amazon SES 接收时间、链接、IP 和用户代理，再传给服务器统计。屏蔽图片停止打开测量，不停止点击测量。退订及邮件链接不被跟踪。没有单独的测量开关。通过邮件或邮件应用的一键退订停止接收；之后不发确认邮件。重新订阅需确认。永久退信及垃圾邮件投诉会停止发送。通过[联系](#controller)要求删除地址。
 
@@ -80,7 +90,7 @@ Amazon SES 发送验证码、邀请、账户通知和订阅邮件。服务邮件
 
 ### 支持 {#support}
 
-您发送的消息、附件及诊断会到达我们和所用支持服务，其中可能包含您附上的数据库内容或秘密。网站/门户加载聊天时，Crisp 接收 IP、浏览器及浏览页面。开始对话后保留 IP。我们提供页面语言；门户已登录时还提供账户邮箱和 ID。每页加载聊天基于提供支持的合法利益。您发起的对话基于同意。
+您发送的消息、附件及诊断会到达我们和所用支持服务，其中可能包含您附上的数据库内容或秘密。网站/门户加载聊天时，Crisp 接收 IP、浏览器及浏览页面。开始对话后保留 IP。我们提供页面语言；门户已登录时还提供账户邮箱和 ID。在门户中，聊天还会带上页面所属产品：TablePro 或 OSMates。每页加载聊天基于提供支持的合法利益。您发起的对话基于同意。
 
 ## 您的应用 {#apps}
 
@@ -187,10 +197,10 @@ Cloudflare Web Analytics 不在浏览器保存内容。公开页面不设第一�
 | --- | --- |
 | [OVH]({ovhPrivacy}) | 服务器、服务记录和 TablePro Sync 数据托管 |
 | [Cloudflare]({cloudflarePrivacy}) | DNS/代理、R2/备份、待审核的学校文件、Turnstile、Cloudflare Web Analytics |
-| [Amazon Web Services]({awsPrivacy}) | Amazon SES 邮件、投递及互动；CloudFront 链接、SNS/SQS 事件 |
-| [PostHog EU]({posthogPrivacy}) | 应用/服务器分析；账户 ID，无姓名/邮箱；直接请求含 IP |
-| [{merchant}]({merchantPrivacy}) | 独立 merchant of record；结账、账单及购买 |
-| [Crisp]({crispPrivacy}) | 聊天、浏览器/页面及已登录账户身份 |
+| [Amazon Web Services]({awsPrivacy}) | Amazon SES 邮件、投递及互动；CloudFront 链接、SNS/SQS 事件；KMS 为 OSMates 使用权凭证和激活文件签名 |
+| [PostHog EU]({posthogPrivacy}) | 应用/服务器分析；账户 ID，无姓名/邮箱；直接请求含 IP；服务器事件注明 TablePro 或 OSMates |
+| [{merchant}]({merchantPrivacy}) | 独立 merchant of record；结账、账单及购买；销售 TablePro 和 OSMates |
+| [Crisp]({crispPrivacy}) | 聊天、浏览器/页面及已登录账户身份；门户聊天所属产品 |
 | [Google]({googlePrivacy}) | 网站/文档分析及字体；所选账户登录 |
 | [Mintlify]({mintlifyPrivacy}) | 文档托管和获同意的测量 |
 | [GitHub]({githubPrivacy}) | 下载、更新、插件、星标、公开 issue 和可选登录 |
@@ -201,7 +211,7 @@ Cloudflare Web Analytics 不在浏览器保存内容。公开页面不设第一�
 
 ## 处理地点 {#transfers}
 
-OVH 服务器和 Amazon SES 在新加坡（SES 为 `ap-southeast-1`）。PostHog 在欧盟。Crisp 总部在法国。{publisherName} 从越南运营。美国提供方，包括 {merchant}、Google、GitHub、Cloudflare、Amazon Web Services 和 Mintlify，在美国处理数据。存储和备份可能涉及其他国家。所需 EEA/英国保障依赖各提供方的标准合同条款或其他批准机制；Google 也使用 EU-US Data Privacy Framework。通过[联系](#controller)查询保障详情。
+OVH 服务器和 Amazon SES 在新加坡（SES 为 `ap-southeast-1`）。为 OSMates 使用权凭证签名的 AWS KMS 密钥也在新加坡。PostHog 在欧盟。Crisp 总部在法国。{publisherName} 从越南运营。美国提供方，包括 {merchant}、Google、GitHub、Cloudflare、Amazon Web Services 和 Mintlify，在美国处理数据。存储和备份可能涉及其他国家。所需 EEA/英国保障依赖各提供方的标准合同条款或其他批准机制；Google 也使用 EU-US Data Privacy Framework。通过[联系](#controller)查询保障详情。
 
 ## 保存期限 {#retention}
 
@@ -212,7 +222,7 @@ OVH 服务器和 Amazon SES 在新加坡（SES 为 `ap-southeast-1`）。PostHog
 | PostHog 分析 | 未设期限。关闭仍保留旧事件。可请求删除。 |
 | 处理任务和服务器日志 | 任务在发送/重试期间可能保存报告。日志用于安全及排错。未设总体期限，不承诺无服务器副本。 |
 | 设备 | 包括已移除设备，保留至删除账户 |
-| 账户和审计 | 删除账户、登录方式、设备、许可证及成员关系。审计无期限保留；移除邮箱字段及操作者 IP/用户代理，但自由文本内地址可能仍在。 |
+| 账户和审计 | 删除账户、登录方式、设备、激活文件记录、许可证及成员关系。涵盖两款产品及迁入的 OSMates 账户的旧 ID。审计无期限保留；移除邮箱字段及操作者 IP/用户代理，但自由文本内地址可能仍在。 |
 | 订单和提供方通知 | 税务/会计订单未设期限。删除移除账户/邮箱关联。{merchant}、Amazon SES 和 Apple 事件保留；清理被删账户的购买个人信息、邮件收件人/互动详情。 |
 | TablePro Sync | 已同步记录和查询历史保留至您删除它们、重置密钥或删除账户为止，套餐结束后也是如此。已删项目留下不含内容的标记，以便您的其他设备也将其删除。从空数据开始的密钥重置会删除您的已同步记录和历史。删除账户会立即删除它们以及您的密钥和设备；您对团队库的更改保留在团队中，不带您的姓名。备份保留较早的副本。 |
 | Team Library | 已删项目保留最后版本用于同步。普通删除团队后 30 天删库，期间可恢复。删除唯一所有者账户立即删团队和库。许可证结束不删库。 |
@@ -223,7 +233,7 @@ OVH 服务器和 Amazon SES 在新加坡（SES 为 `ap-southeast-1`）。PostHog
 | Cloudflare Web Analytics | 我们可查看最近六个月浏览总数 |
 | 支持 | Crisp 对话和邮箱消息保留至删除，包括按请求删除。未设期限。 |
 | 面向学生和教师的 Pro | 学校文件在作出决定时删除，如无人审核则在提交 14 天后删除，从不进入备份。决定记录（姓名、学校、角色、年龄段、学号哈希、文件指纹、请求国家、同意及决定）保留至所授予许可证结束后 12 个月，或拒绝后 12 个月，并随账户删除。年龄段保留至删除账户。 |
-| 备份和迁移档案 | 未设期限。删账户不删副本。旧完整数据库含姓名/邮箱、许可证、订单、团队、设备名、订阅者、beta 注册、邮件、使用报告及带 IP 的许可证日志。 |
+| 备份和迁移档案 | 未设期限。删账户不删副本。旧完整数据库含姓名/邮箱、许可证、订单、团队、设备名、订阅者、beta 注册、邮件、使用报告及带 IP 的许可证日志。OSMates 以前的账户数据库在账户迁移 14 天后删除；最终副本保留在备份中。 |
 
 ## 选择和权利 {#rights}
 
