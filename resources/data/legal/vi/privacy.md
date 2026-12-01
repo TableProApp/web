@@ -1,7 +1,7 @@
 ---
 title: Chính sách quyền riêng tư
 description: Dữ liệu TablePro thu thập, mục đích, bên nhận, thời gian lưu giữ và quyền lựa chọn của bạn.
-updatedAt: "2026-12-02"
+updatedAt: "2026-12-01"
 ---
 
 Chính sách này áp dụng cho TablePro trên Mac, Linux, iPhone và iPad; tablepro.app; docs.tablepro.app; cùng dịch vụ tài khoản, mua hàng, hỗ trợ và newsletter. [Danh mục kỹ thuật](https://docs.tablepro.app/security/privacy) liệt kê trường dữ liệu, endpoint và cách kiểm soát. Mã nguồn ứng dụng nằm trong [repository công khai]({github}). Tài khoản TablePro cũng là tài khoản cho OSMates, nên chính sách này bao gồm những gì OSMates gửi tới tài khoản và việc mua OSMates. [Chính sách quyền riêng tư của OSMates](https://osmates.com/privacy) áp dụng cho ứng dụng và website của OSMates.

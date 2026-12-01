@@ -1,7 +1,7 @@
 ---
 title: Termini di servizio
 description: I termini per sito, portale dell’account, server delle licenze e Team Library di TablePro e per l’acquisto di una licenza Pro o Team.
-updatedAt: "2026-12-02"
+updatedAt: "2026-12-01"
 ---
 
 Questi termini regolano il sito tablepro.app, il portale dell’account, il nostro server delle licenze, la Team Library e le Licenze e Chiavi di licenza a pagamento descritte sotto. Usandoli, oppure acquistando o attivando una Licenza, accetti questi termini. TablePro per Mac, TablePro per Linux e TablePro per iPhone e iPad sono concessi in licenza solo con la AGPLv3: non devi accettare questi termini per scaricarli, installarli o eseguirli. Il tuo account nel portale dell’account, l’Account TablePro, è anche il tuo account per OSMates. Per OSMates, questi termini coprono quell’account; i [termini di OSMates](https://osmates.com/terms) regolano la sua app, i suoi piani e i suoi acquisti.

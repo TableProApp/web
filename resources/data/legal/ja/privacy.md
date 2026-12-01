@@ -1,7 +1,7 @@
 ---
 title: プライバシーポリシー
 description: TablePro が収集するデータ、目的、受領者、保存期間、および選択肢と権利。
-updatedAt: "2026-12-02"
+updatedAt: "2026-12-01"
 ---
 
 本方針は Mac、Linux、iPhone、iPad の TablePro、tablepro.app、docs.tablepro.app、アカウント、購入、サポート、ニュースレターに適用されます。[技術一覧](https://docs.tablepro.app/security/privacy)にフィールド、接続先、設定を記載しています。ソースは[公開リポジトリ]({github})にあります。TablePro アカウントは OSMates のアカウントでもあるため、本方針は OSMates がアカウントに送る情報と OSMates の購入にも適用されます。OSMates のアプリとサイトには [OSMates のプライバシーポリシー](https://osmates.com/privacy)が適用されます。

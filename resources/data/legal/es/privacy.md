@@ -1,7 +1,7 @@
 ---
 title: Política de privacidad
 description: Qué recoge TablePro, para qué, quién lo recibe, cuánto se conserva y tus opciones y derechos.
-updatedAt: "2026-12-02"
+updatedAt: "2026-12-01"
 ---
 
 Esta política cubre TablePro para Mac, Linux, iPhone y iPad; tablepro.app; docs.tablepro.app; y los servicios de cuentas, compras, soporte y boletines. El [inventario técnico](https://docs.tablepro.app/security/privacy) enumera campos, destinos y controles. El código está en el [repositorio público]({github}). La cuenta de TablePro es también la cuenta de OSMates, así que esta política cubre lo que OSMates le envía y las compras de OSMates. La [política de privacidad de OSMates](https://osmates.com/privacy) cubre su aplicación y su web.

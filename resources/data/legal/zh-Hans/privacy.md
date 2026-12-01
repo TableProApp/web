@@ -1,7 +1,7 @@
 ---
 title: 隐私政策
 description: TablePro 收集的数据、用途、接收方、保存时间，以及您的选择和权利。
-updatedAt: "2026-12-02"
+updatedAt: "2026-12-01"
 ---
 
 本政策涵盖 Mac、Linux、iPhone 和 iPad 上的 TablePro；tablepro.app；docs.tablepro.app；以及账户、购买、支持和邮件订阅服务。[技术清单](https://docs.tablepro.app/security/privacy)列出字段、端点和控制选项。应用源码位于[公开仓库]({github})。TablePro 账户也是 OSMates 的账户，因此本政策也涵盖 OSMates 发送到账户的内容和 OSMates 的购买。OSMates 的应用和网站适用 [OSMates 隐私政策](https://osmates.com/privacy)。
