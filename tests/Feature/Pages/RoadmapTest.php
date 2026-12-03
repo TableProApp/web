@@ -25,7 +25,7 @@ use function Pest\Laravel\withoutVite;
 const ROADMAP_ITEMS = [
     'now' => ['mac-speed', 'sync', 'linux-stable', 'windows'],
     'next' => ['team-everywhere', 'ios-app', 'data-insights', 'notebooks-and-jobs'],
-    'later' => ['sql-navigation', 'object-dependencies', 'schema-version-control', 'server-logs', 'query-monitor', 'edit-without-primary-key', 'linux-windows-parity', 'new-engines'],
+    'later' => ['sql-navigation', 'object-dependencies', 'schema-version-control', 'server-logs', 'query-monitor', 'edit-without-primary-key', 'linux-windows-parity', 'android-app', 'new-engines'],
 ];
 
 function roadmapContent(): array
@@ -76,13 +76,14 @@ it('gives each item in Now a status, limits platforms to the ones that differ, a
             'windows' => ['windows'],
             'ios-app' => ['ios'],
             'linux-windows-parity' => ['linux', 'windows'],
+            'android-app' => ['android'],
         ])
         ->and($items->map(fn(array $item): array => $item['issues'])->filter()->all())->toBe([
             'mac-speed' => [4559],
             'notebooks-and-jobs' => [3618, 3621],
         ]);
 
-    foreach (['status' => 'shipped', 'platforms' => ['android'], 'issues' => ['#4559']] as $key => $bad) {
+    foreach (['status' => 'shipped', 'platforms' => ['web'], 'issues' => ['#4559']] as $key => $bad) {
         expect(Roadmap::wellFormed([...$items['mac-speed'], $key => $bad]))->toBeFalse("{$key} accepted a bad value");
     }
 
@@ -211,7 +212,7 @@ it('gives every item its anchor, a vote control only in Next and Later, and the 
 
     $more = $document->querySelector('#later details.roadmap-more');
 
-    expect(trim($more?->querySelector('summary')?->textContent ?? ''))->toBe('Show all 8')
+    expect(trim($more?->querySelector('summary')?->textContent ?? ''))->toBe('Show all 9')
         ->and(array_map(fn(Dom\Element $row): string => $row->id, iterator_to_array($more->querySelectorAll('li'))))->toBe(array_slice(ROADMAP_ITEMS['later'], 4))
         ->and($document->getElementById('mac-speed')->querySelector('a[href="https://github.com/TableProApp/TablePro/issues/4559"]'))->not->toBeNull()
         ->and($document->querySelector('main')->textContent)->not->toMatch('/\{[A-Za-z]+\}/')

@@ -1,5 +1,5 @@
 {
-    "updatedAt": "2026-11-30",
+    "updatedAt": "2026-12-03",
     "seo": {
         "title": "Roadmap",
         "description": "What TablePro is building now and next, what it will not do, and the promises behind every license. Vote on what comes first."
@@ -25,7 +25,8 @@
         "mac": "Mac",
         "linux": "Linux",
         "windows": "Windows",
-        "ios": "iPhone & iPad"
+        "ios": "iPhone & iPad",
+        "android": "Android"
     },
     "promises": {
         "title": "Promises",
@@ -216,6 +217,16 @@
             "body": "Server admin, schema compare, charts and more."
         },
         {
+            "id": "android-app",
+            "column": "later",
+            "status": null,
+            "vote": true,
+            "platforms": ["android"],
+            "issues": [],
+            "title": "An Android app",
+            "body": "A native TablePro for Android phones and tablets."
+        },
+        {
             "id": "new-engines",
             "column": "later",
             "status": null,
@@ -231,7 +242,6 @@
         "items": [
             { "id": "forced-ai-or-sign-in", "name": "No forced AI or sign-in", "text": "Your data and queries stay yours. AI is optional and uses your own AI account, API key or local model, and only Sync, Team and a paid plan need an account." },
             { "id": "electron", "name": "No Electron or web app", "text": "Native apps start fast, use less memory and behave like the rest of your system." },
-            { "id": "android", "name": "No Android app for now", "text": "The mobile work goes into finishing the iPhone and iPad app first." },
             { "id": "subscription-only", "name": "Never subscription-only", "text": "Many people want to pay once, so a one-time license stays on offer." }
         ]
     }

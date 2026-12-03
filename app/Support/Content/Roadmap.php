@@ -36,7 +36,7 @@ final class Roadmap
     /**
      * An item lists the platforms it is limited to; an empty list means every one.
      */
-    public const PLATFORMS = ['mac', 'linux', 'windows', 'ios'];
+    public const PLATFORMS = ['mac', 'linux', 'windows', 'ios', 'android'];
 
     public function __construct(
         private readonly ContentRepository $content,
