@@ -25,7 +25,7 @@ use function Pest\Laravel\withoutVite;
 const ROADMAP_ITEMS = [
     'now' => ['mac-speed', 'sync', 'linux-stable', 'windows'],
     'next' => ['team-everywhere', 'ios-app', 'data-insights', 'notebooks-and-jobs'],
-    'later' => ['sql-navigation', 'object-dependencies', 'schema-version-control', 'server-logs', 'query-monitor', 'edit-without-primary-key', 'linux-windows-parity', 'new-engines'],
+    'later' => ['sql-navigation', 'object-dependencies', 'schema-version-control', 'server-logs', 'query-monitor', 'edit-without-primary-key', 'linux-windows-parity', 'android-app', 'new-engines'],
 ];
 
 function roadmapContent(): array
@@ -76,13 +76,14 @@ it('gives each item in Now a status, limits platforms to the ones that differ, a
             'windows' => ['windows'],
             'ios-app' => ['ios'],
             'linux-windows-parity' => ['linux', 'windows'],
+            'android-app' => ['android'],
         ])
         ->and($items->map(fn(array $item): array => $item['issues'])->filter()->all())->toBe([
             'mac-speed' => [4559],
             'notebooks-and-jobs' => [3618, 3621],
         ]);
 
-    foreach (['status' => 'shipped', 'platforms' => ['android'], 'issues' => ['#4559']] as $key => $bad) {
+    foreach (['status' => 'shipped', 'platforms' => ['web'], 'issues' => ['#4559']] as $key => $bad) {
         expect(Roadmap::wellFormed([...$items['mac-speed'], $key => $bad]))->toBeFalse("{$key} accepted a bad value");
     }
 
