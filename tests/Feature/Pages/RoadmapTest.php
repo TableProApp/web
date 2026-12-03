@@ -212,7 +212,7 @@ it('gives every item its anchor, a vote control only in Next and Later, and the 
 
     $more = $document->querySelector('#later details.roadmap-more');
 
-    expect(trim($more?->querySelector('summary')?->textContent ?? ''))->toBe('Show all 8')
+    expect(trim($more?->querySelector('summary')?->textContent ?? ''))->toBe('Show all 9')
         ->and(array_map(fn(Dom\Element $row): string => $row->id, iterator_to_array($more->querySelectorAll('li'))))->toBe(array_slice(ROADMAP_ITEMS['later'], 4))
         ->and($document->getElementById('mac-speed')->querySelector('a[href="https://github.com/TableProApp/TablePro/issues/4559"]'))->not->toBeNull()
         ->and($document->querySelector('main')->textContent)->not->toMatch('/\{[A-Za-z]+\}/')
