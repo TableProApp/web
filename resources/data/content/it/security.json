@@ -9,7 +9,7 @@
     },
     "header": {
         "title": "Sicurezza",
-        "lead": "Le tue query vanno dall’app ai tuoi server di database, mai attraverso TablePro. Ecco cosa conservano e inviano le app."
+        "lead": "Il traffico dei tuoi database va dall’app ai tuoi server, mai attraverso TablePro. Ecco cosa conservano e inviano le app."
     },
     "breadcrumb": "Sicurezza",
     "nav": "In questa pagina",
@@ -109,13 +109,13 @@
                     ],
                     [
                         "TablePro Sync, sul server di TablePro",
-                        "Connessioni, impostazioni, query salvate e cronologia delle query, con le password e la cronologia cifrate end-to-end",
+                        "Connessioni, query salvate, impostazioni, password e cronologia delle query, tutto cifrato end-to-end",
                         "Disattivato finché non attivi TablePro Sync",
                         "Disattiva TablePro Sync"
                     ],
                     [
                         "Team Library, sul server di TablePro",
-                        "Connessioni e query salvate che pubblichi, con le password cifrate end-to-end",
+                        "Connessioni e query salvate che pubblichi, leggibili dal server, con le password cifrate end-to-end",
                         "Quando pubblichi",
                         "Non pubblicare nulla"
                     ]

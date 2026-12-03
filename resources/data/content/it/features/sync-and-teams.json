@@ -24,7 +24,7 @@
                 "icloud-sync"
             ],
             "notes": [
-                "Gratuito su iPhone e iPad, per connessioni, gruppi e tag. Cronologia delle query, Data Rewind, sorgenti delle password e comandi di tunneling non si sincronizzano mai."
+                "Gratuito su iPhone e iPad, per connessioni, gruppi e tag. Cronologia delle query, Data Rewind, sorgenti delle password e comandi di tunneling non si sincronizzano mai tramite iCloud."
             ],
             "docs": "/features/icloud-sync"
         },
@@ -32,12 +32,14 @@
             "id": "tablepro-sync",
             "title": "TablePro Sync",
             "text": [
-                "Sincronizza tra Mac tramite il tuo account TablePro, o il server della tua azienda: connessioni, gruppi e tag, profili SSH e di credenziali, query salvate, preferiti, cartelle delle tabelle, impostazioni e cronologia delle query. Password e cronologia delle query sono cifrate end-to-end con chiavi che hanno i tuoi dispositivi approvati. Il server può leggere il resto, come host, utenti e SQL salvato."
+                "Sincronizza tra Mac tramite il tuo account TablePro, o il server della tua azienda: connessioni, gruppi e tag, profili SSH e di credenziali, query salvate, preferiti, cartelle delle tabelle, impostazioni, password e cronologia delle query. Tutto è cifrato end-to-end: ogni Mac lo sigilla prima che parta, e solo i tuoi dispositivi approvati lo aprono. Il server non vede host, utenti, SQL né password.",
+                "Un nuovo Mac riceve i tuoi dati quando un altro tuo dispositivo lo approva e confermi le stesse cinque parole su entrambi, oppure quando inserisci la tua chiave di recupero."
             ],
             "paid": [
                 "tablepro-sync"
             ],
             "notes": [
+                "Il server vede comunque quanti elementi hai di ogni tipo, quanto sono grandi all’incirca e quando cambiano.",
                 "Su iPhone e iPad la sincronizzazione resta con iCloud."
             ],
             "docs": "/features/sync"
@@ -64,11 +66,14 @@
             ],
             "title": "Team Catalog e Team Library",
             "text": [
-                "Team Catalog pubblica file di connessione senza password in una cartella che condividi, e i compagni di team la aggiungono come Linked Folder. Team Library pubblica connessioni e query salvate sul server di TablePro, con le password cifrate end-to-end per il team: i membri con un posto scaricano le modifiche all’avvio e ogni 15 minuti, e vedono chi ha modificato per ultimo ogni query."
+                "Team Catalog pubblica file di connessione senza password in una cartella che condividi, e i compagni di team la aggiungono come Linked Folder. Team Library pubblica connessioni e query salvate sul server di TablePro: i membri con un posto scaricano le modifiche all’avvio e ogni 15 minuti, e vedono chi ha modificato per ultimo ogni query. Il server può leggere la libreria, host e SQL compresi. Solo le sue password sono cifrate end-to-end, con la chiave del team."
             ],
             "paid": [
                 "team-catalog",
                 "team-library"
+            ],
+            "notes": [
+                "Il Mac di un compagno di team apre le password quando un proprietario o un amministratore conferma le sue chiavi."
             ],
             "links": [
                 {

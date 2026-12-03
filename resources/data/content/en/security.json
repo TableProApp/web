@@ -9,7 +9,7 @@
     },
     "header": {
         "title": "Security",
-        "lead": "Your queries go from the app to your own database servers, never through TablePro. Here is what the apps keep and send."
+        "lead": "Your database traffic goes from the app to your own database servers, never through TablePro. Here is what the apps keep and send."
     },
     "breadcrumb": "Security",
     "nav": "On this page",
@@ -109,13 +109,13 @@
                     ],
                     [
                         "TablePro Sync, on TablePro’s server",
-                        "Connections, settings, saved queries and query history, with passwords and history end-to-end encrypted",
+                        "Connections, saved queries, settings, passwords and query history, all end-to-end encrypted",
                         "Off until you turn on TablePro Sync",
                         "Turn off TablePro Sync"
                     ],
                     [
                         "Team Library, on TablePro’s server",
-                        "Connections and saved queries you publish, with passwords end-to-end encrypted",
+                        "Connections and saved queries you publish, which the server can read, with passwords end-to-end encrypted",
                         "When you publish",
                         "Publish nothing"
                     ]

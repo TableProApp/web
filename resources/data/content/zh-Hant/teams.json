@@ -67,7 +67,7 @@
     "selfHosted": {
         "title": "Enterprise Self-Hosted",
         "note": "預覽版，先支援 macOS。評估期 {evaluationDays} 天免費。",
-        "lead": "TablePro 同步伺服器以 OCI 映像檔加 PostgreSQL 的形式執行在您自己的基礎設施上。使用者透過您的身分識別提供者（OIDC）登入。連線、設定和查詢歷史記錄都會同步，密碼和查詢歷史記錄採端對端加密。團隊共用支援角色與稽核記錄。每個席位都包含 Pro。",
+        "lead": "TablePro 同步伺服器以 OCI 映像檔加 PostgreSQL 的形式執行在您自己的基礎設施上。使用者透過您的身分識別提供者（OIDC 或 SAML 2.0）登入。每個人的連線、設定、密碼和查詢歷史記錄都以端對端加密的方式同步。團隊共用支援角色與稽核記錄。每個席位都包含 Pro。",
         "rows": [
             { "term": "按年", "text": "每席位 {shYearly}。所有付款方式皆 {shMin} 個席位起。" },
             { "term": "按月", "text": "每席位 {shMonthly}，適用於能連線到 tablepro.app 以續訂授權的伺服器。" },

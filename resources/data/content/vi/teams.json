@@ -67,7 +67,7 @@
     "selfHosted": {
         "title": "Enterprise Self-Hosted",
         "note": "Bản preview, có trên macOS trước. Dùng thử miễn phí {evaluationDays} ngày.",
-        "lead": "Server sync của TablePro chạy trên hạ tầng của chính bạn, dưới dạng OCI image cùng PostgreSQL. Mọi người đăng nhập qua identity provider của công ty (OIDC). Connection, cài đặt và lịch sử query được đồng bộ, trong đó mật khẩu và lịch sử query được mã hóa đầu cuối. Các nhóm chia sẻ với vai trò và audit log. Mỗi seat có Pro.",
+        "lead": "Server sync của TablePro chạy trên hạ tầng của chính bạn, dưới dạng OCI image cùng PostgreSQL. Mọi người đăng nhập qua identity provider của công ty (OIDC hoặc SAML 2.0). Connection, cài đặt, mật khẩu và lịch sử query của từng người được đồng bộ ở dạng mã hóa đầu cuối. Các nhóm chia sẻ với vai trò và audit log. Mỗi seat có Pro.",
         "rows": [
             { "term": "Theo năm", "text": "{shYearly} mỗi seat. Mọi cách trả đều tối thiểu {shMin} seat." },
             { "term": "Theo tháng", "text": "{shMonthly} mỗi seat, cho server kết nối được tới tablepro.app để gia hạn license." },

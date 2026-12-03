@@ -67,7 +67,7 @@
     "selfHosted": {
         "title": "Enterprise Self-Hosted",
         "note": "Versi pratinjau, di macOS terlebih dahulu. Evaluasinya gratis selama {evaluationDays} hari.",
-        "lead": "Server sinkronisasi TablePro di infrastruktur Anda sendiri, sebagai image OCI dengan PostgreSQL. Pengguna login melalui identity provider Anda (OIDC). Koneksi, pengaturan, dan riwayat kueri tersinkron, dengan kata sandi dan riwayat terenkripsi end-to-end. Tim berbagi dengan peran dan log audit. Setiap seat mendapat Pro.",
+        "lead": "Server sinkronisasi TablePro di infrastruktur Anda sendiri, sebagai image OCI dengan PostgreSQL. Pengguna login melalui identity provider Anda (OIDC atau SAML 2.0). Koneksi, pengaturan, kata sandi, dan riwayat kueri setiap orang tersinkron dengan enkripsi end-to-end. Tim berbagi dengan peran dan log audit. Setiap seat mendapat Pro.",
         "rows": [
             { "term": "Tahunan", "text": "{shYearly} per seat. Setiap opsi mulai {shMin} seat." },
             { "term": "Bulanan", "text": "{shMonthly} per seat, untuk server yang dapat menjangkau tablepro.app guna memperpanjang lisensinya." },

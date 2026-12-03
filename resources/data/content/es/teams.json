@@ -67,7 +67,7 @@
     "selfHosted": {
         "title": "Enterprise Self-Hosted",
         "note": "Una versión preliminar, primero en macOS. La evaluación es gratuita durante {evaluationDays} días.",
-        "lead": "El servidor de sincronización de TablePro en tu propia infraestructura, como imagen OCI con PostgreSQL. Las personas inician sesión a través de tu proveedor de identidad (OIDC). Se sincronizan conexiones, ajustes e historial de consultas, con las contraseñas y el historial cifrados de extremo a extremo. Los equipos comparten con roles y un registro de auditoría. Cada puesto incluye Pro.",
+        "lead": "El servidor de sincronización de TablePro en tu propia infraestructura, como imagen OCI con PostgreSQL. Las personas inician sesión a través de tu proveedor de identidad (OIDC o SAML 2.0). Las conexiones, ajustes, contraseñas e historial de consultas de cada persona se sincronizan cifrados de extremo a extremo. Los equipos comparten con roles y un registro de auditoría. Cada puesto incluye Pro.",
         "rows": [
             { "term": "Anual", "text": "{shYearly} por puesto. Todas las opciones empiezan en {shMin} puestos." },
             { "term": "Mensual", "text": "{shMonthly} por puesto, para un servidor que pueda conectarse a tablepro.app para renovar su licencia." },

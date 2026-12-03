@@ -67,7 +67,7 @@
     "selfHosted": {
         "title": "Enterprise Self-Hosted",
         "note": "A preview, on macOS first. The evaluation is free for {evaluationDays} days.",
-        "lead": "TablePro's sync server on your own infrastructure, as an OCI image with PostgreSQL. People sign in through your identity provider (OIDC). Connections, settings and query history sync, with passwords and history end-to-end encrypted. Teams share with roles and an audit log. Every seat gets Pro.",
+        "lead": "TablePro's sync server on your own infrastructure, as an OCI image with PostgreSQL. People sign in through your identity provider (OIDC or SAML 2.0). Everyone's connections, settings, passwords and query history sync end-to-end encrypted. Teams share with roles and an audit log. Every seat gets Pro.",
         "rows": [
             { "term": "Yearly", "text": "{shYearly} per seat. Every option starts at {shMin} seats." },
             { "term": "Monthly", "text": "{shMonthly} per seat, for a server that can reach tablepro.app to renew its license." },

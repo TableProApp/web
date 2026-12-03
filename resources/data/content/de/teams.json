@@ -67,7 +67,7 @@
     "selfHosted": {
         "title": "Enterprise Self-Hosted",
         "note": "Eine Vorschauversion, zuerst für macOS. Die Evaluierung ist {evaluationDays} Tage kostenlos.",
-        "lead": "TablePros Sync-Server auf deiner eigenen Infrastruktur, als OCI-Image mit PostgreSQL. Die Anmeldung läuft über deinen Identity Provider (OIDC). Verbindungen, Einstellungen und Abfrageverlauf werden synchronisiert, Passwörter und Verlauf Ende-zu-Ende-verschlüsselt. Teams teilen mit Rollen und einem Audit-Log. Jeder Arbeitsplatz bekommt Pro.",
+        "lead": "TablePros Sync-Server auf deiner eigenen Infrastruktur, als OCI-Image mit PostgreSQL. Die Anmeldung läuft über deinen Identity Provider (OIDC oder SAML 2.0). Verbindungen, Einstellungen, Passwörter und Abfrageverlauf jeder Person werden Ende-zu-Ende-verschlüsselt synchronisiert. Teams teilen mit Rollen und einem Audit-Log. Jeder Arbeitsplatz bekommt Pro.",
         "rows": [
             { "term": "Jährlich", "text": "{shYearly} pro Arbeitsplatz. Jede Option beginnt bei {shMin} Arbeitsplätzen." },
             { "term": "Monatlich", "text": "{shMonthly} pro Arbeitsplatz, für einen Server, der tablepro.app erreicht, um seine Lizenz zu verlängern." },
