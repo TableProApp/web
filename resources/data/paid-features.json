@@ -55,6 +55,17 @@
         "page": { "path": "/features/sync-and-teams", "anchor": "icloud-sync" }
     },
     {
+        "id": "tablepro-sync",
+        "proFeature": "serviceSync",
+        "name": "TablePro Sync",
+        "tier": "starter",
+        "platforms": ["mac"],
+        "sinceAppVersion": "0.89.0",
+        "lapse": ["disabled"],
+        "highlight": false,
+        "page": { "path": "/features/sync-and-teams", "anchor": "tablepro-sync" }
+    },
+    {
         "id": "linked-folders",
         "proFeature": "linkedFolders",
         "name": "Linked Folders",

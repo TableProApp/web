@@ -9,7 +9,7 @@
     },
     "header": {
         "title": "Sécurité",
-        "lead": "Vos requêtes vont de l’app à vos propres serveurs de bases de données, jamais par TablePro. Voici ce que les apps conservent et envoient."
+        "lead": "Le trafic de vos bases de données va de l’app à vos propres serveurs, jamais par TablePro. Voici ce que les apps conservent et envoient."
     },
     "breadcrumb": "Sécurité",
     "nav": "Sur cette page",
@@ -32,10 +32,11 @@
             "title": "Les mots de passe restent dans le trousseau de votre système",
             "text": [
                 "L’app Mac conserve les mots de passe, les phrases secrètes des clés, les clés des fournisseurs d’IA et votre connexion dans le Trousseau macOS. iPhone et iPad utilisent aussi le Trousseau, et Linux un trousseau Secret Service comme GNOME Keyring ou KWallet.",
-                "iCloud Sync est désactivé jusqu’à ce que vous l’activiez, et les mots de passe ne se synchronisent par le Trousseau iCloud que si vous activez aussi <ui>Mots de passe</ui> (Passwords) sur Mac ou <ui>Sync Passwords</ui> sur iPhone et iPad."
+                "iCloud Sync est désactivé jusqu’à ce que vous l’activiez, et les mots de passe ne se synchronisent par le Trousseau iCloud que si vous activez aussi <ui>Mots de passe</ui> (Passwords) sur Mac ou <ui>Sync Passwords</ui> sur iPhone et iPad.",
+                "Sur Mac, TablePro Sync et Team Library n’envoient les mots de passe que chiffrés de bout en bout, avec des clés que détiennent vos appareils approuvés et vos collègues confirmés."
             ],
             "notes": [
-                "Sur Mac, la synchronisation des mots de passe transmet aussi les clés des fournisseurs d’IA, jamais votre connexion.",
+                "Sur Mac, la synchronisation des mots de passe par iCloud transmet aussi les clés des fournisseurs d’IA, jamais votre connexion.",
                 "Une source de mot de passe comme 1Password ou une commande shell exécute un programme à chaque connexion."
             ],
             "links": [
@@ -57,7 +58,7 @@
                 "not-sent"
             ],
             "nav": "Ce qui quitte votre appareil",
-            "title": "Vos requêtes ne passent jamais par TablePro",
+            "title": "Le trafic de vos bases de données ne passe jamais par TablePro",
             "text": [
                 "En dehors de vos serveurs de bases de données et de vos hôtes SSH, voici tout ce que les apps envoient."
             ],
@@ -107,8 +108,14 @@
                         "Désactiver iCloud Sync"
                     ],
                     [
+                        "TablePro Sync, sur le serveur de TablePro",
+                        "Connexions, requêtes enregistrées, réglages, mots de passe et historique des requêtes, le tout chiffré de bout en bout",
+                        "Désactivé jusqu’à ce que vous activiez TablePro Sync",
+                        "Désactiver TablePro Sync"
+                    ],
+                    [
                         "Team Library, sur le serveur de TablePro",
-                        "Les connexions et requêtes enregistrées que vous publiez, jamais les mots de passe",
+                        "Les connexions et requêtes enregistrées que vous publiez, lisibles par le serveur, mots de passe chiffrés de bout en bout",
                         "Quand vous publiez",
                         "Ne rien publier"
                     ]

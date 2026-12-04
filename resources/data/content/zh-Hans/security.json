@@ -9,7 +9,7 @@
     },
     "header": {
         "title": "安全",
-        "lead": "您的查询从 App 直接发往您自己的数据库服务器，从不经过 TablePro。以下是各款 App 保存和发送的内容。"
+        "lead": "您的数据库流量从 App 直接发往您自己的数据库服务器，从不经过 TablePro。以下是各款 App 保存和发送的内容。"
     },
     "breadcrumb": "安全",
     "nav": "本页内容",
@@ -32,10 +32,11 @@
             "title": "密码保存在系统钥匙串中",
             "text": [
                 "Mac App 将密码、密钥口令、AI 提供商密钥和您的登录状态保存在 macOS 钥匙串中。iPhone 和 iPad 同样使用钥匙串，Linux 则使用 GNOME Keyring 或 KWallet 等 Secret Service 密钥环。",
-                "iCloud Sync 在您开启前保持关闭；只有同时开启 Mac 上的<ui>密码</ui>（Passwords）或 iPhone 和 iPad 上的<ui>同步密码</ui>（Sync Passwords），密码才会通过 iCloud 钥匙串同步。"
+                "iCloud Sync 在您开启前保持关闭；只有同时开启 Mac 上的<ui>密码</ui>（Passwords）或 iPhone 和 iPad 上的<ui>同步密码</ui>（Sync Passwords），密码才会通过 iCloud 钥匙串同步。",
+                "在 Mac 上，TablePro Sync 和 Team Library 只发送端到端加密后的密码，密钥由您批准的设备和已确认的队友持有。"
             ],
             "notes": [
-                "在 Mac 上，密码同步还会同步 AI 提供商密钥，但从不同步您的登录状态。",
+                "在 Mac 上，iCloud 密码同步还会同步 AI 提供商密钥，但从不同步您的登录状态。",
                 "1Password 或 shell 命令等密码来源会在每次连接时运行一个程序。"
             ],
             "links": [
@@ -57,7 +58,7 @@
                 "not-sent"
             ],
             "nav": "离开设备的内容",
-            "title": "您的查询从不经过 TablePro",
+            "title": "您的数据库流量从不经过 TablePro",
             "text": [
                 "除了发往您的数据库服务器和 SSH 主机的内容，各款 App 发送的全部内容如下。"
             ],
@@ -107,8 +108,14 @@
                         "关闭 iCloud Sync"
                     ],
                     [
+                        "TablePro Sync，位于 TablePro 的服务器",
+                        "连接、已保存查询、设置、密码和查询历史，全部端到端加密",
+                        "开启 TablePro Sync 前保持关闭",
+                        "关闭 TablePro Sync"
+                    ],
+                    [
                         "Team Library，位于 TablePro 的服务器",
-                        "您发布的连接和已保存查询，从不包含密码",
+                        "您发布的连接和已保存查询，服务器可以读取，密码端到端加密",
                         "您发布时",
                         "不发布任何内容"
                     ]

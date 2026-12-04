@@ -162,12 +162,12 @@
                 {
                     "id": "what-is-sent",
                     "question": "Ứng dụng gửi gì cho TablePro?",
-                    "answer": "Dữ liệu sử dụng, không kèm hostname, username, mật khẩu, query hay dòng dữ liệu, bật mặc định trên Mac và Linux và chỉ gửi khi bạn bật trên iPhone và iPad, cùng việc kiểm tra gói của bạn sau khi bạn đăng nhập: <securityNetwork>xem mọi thứ rời khỏi thiết bị của bạn</securityNetwork>."
+                    "answer": "Dữ liệu sử dụng, không kèm hostname, username, mật khẩu, query hay dòng dữ liệu, bật mặc định trên Mac và Linux và chỉ gửi khi bạn bật trên iPhone và iPad, việc kiểm tra gói của bạn sau khi bạn đăng nhập, những gì bạn đồng bộ qua TablePro Sync, ở dạng mã hóa đầu cuối, và những gì bạn xuất bản lên Team Library: <securityNetwork>xem mọi thứ rời khỏi thiết bị của bạn</securityNetwork>."
                 },
                 {
                     "id": "passwords",
                     "question": "Mật khẩu của tôi được lưu ở đâu?",
-                    "answer": "Trong Keychain trên Mac, iPhone và iPad, và trong keyring của desktop trên Linux, không bao giờ trên server của TablePro: <securityCredentials>xem cách lưu thông tin đăng nhập</securityCredentials>."
+                    "answer": "Trong Keychain trên Mac, iPhone và iPad, trong keyring của desktop trên Linux, và khi dùng TablePro Sync hoặc Team Library thì cả trên server, ở dạng mã hóa đầu cuối: <securityCredentials>xem cách lưu thông tin đăng nhập</securityCredentials>."
                 },
                 {
                     "id": "ai-data",

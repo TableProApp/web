@@ -19,6 +19,10 @@
         "detail": "Sincroniza datos seleccionados entre Mac y datos de conexión compatibles con iPhone y iPad.",
         "lapse": "La sincronización se pausa y Ajustes explica por qué."
     },
+    "tablepro-sync": {
+        "detail": "Sincroniza conexiones, consultas guardadas, ajustes, contraseñas e historial de consultas entre Macs con tu cuenta de TablePro, todo cifrado de extremo a extremo.",
+        "lapse": "Las subidas se pausan y Ajustes explica por qué. El Mac sigue descargando cambios."
+    },
     "linked-folders": {
         "detail": "Lee archivos de conexión desde una carpeta compartida, un repositorio Git o una unidad del equipo.",
         "lapse": "Las conexiones de Linked Folders desaparecen de tu lista de conexiones."
@@ -36,7 +40,7 @@
         "lapse": "Los comandos de publicación se ocultan."
     },
     "team-library": {
-        "detail": "Comparte conexiones y consultas guardadas mediante el servidor de TablePro. Nunca se suben contraseñas.",
+        "detail": "Comparte conexiones y consultas guardadas mediante el servidor de TablePro, con las contraseñas cifradas de extremo a extremo para el equipo.",
         "lapse": "Las conexiones y consultas del equipo se ocultan hasta que vuelva a haber un plan Team activo."
     }
 }

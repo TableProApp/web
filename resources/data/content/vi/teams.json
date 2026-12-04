@@ -1,7 +1,7 @@
 {
     "seo": {
         "title": "TablePro cho nhóm",
-        "description": "Chia sẻ connection và query đã lưu với nhóm mà không chia sẻ mật khẩu. Tính phí theo seat, trả theo tháng hoặc theo năm, có hóa đơn cho công ty."
+        "description": "Chia sẻ connection và query đã lưu với nhóm, mật khẩu được mã hóa đầu cuối. Tính phí theo seat, trả theo tháng hoặc theo năm, có hóa đơn cho công ty."
     },
     "og": {
         "kicker": "Team",
@@ -10,7 +10,7 @@
     "breadcrumb": "Cho nhóm",
     "header": {
         "title": "TablePro cho nhóm",
-        "lead": "Chia sẻ connection và query đã lưu với nhóm, không kèm mật khẩu. Mỗi seat có Pro, và công ty của bạn nhận hóa đơn.",
+        "lead": "Chia sẻ connection và query đã lưu với nhóm, mật khẩu được mã hóa đầu cuối. Mỗi seat có Pro, và công ty của bạn nhận hóa đơn.",
         "pricing": "Xem giá Team",
         "docs": "Cách Team hoạt động"
     },
@@ -27,7 +27,7 @@
         "team": {
             "title": "Team có thêm",
             "items": [
-                { "name": "Team Library", "text": "Quản trị viên chia sẻ connection và query đã lưu, và mọi thành viên thấy chúng trong sidebar." },
+                { "name": "Team Library", "text": "Quản trị viên và biên tập viên chia sẻ connection và query đã lưu, và mọi thành viên thấy chúng trong sidebar." },
                 { "name": "Team Catalog", "text": "File connection không kèm mật khẩu, đặt trong thư mục nhóm bạn vốn đã dùng chung, như một Git repository." }
             ],
             "link": "Cách chia sẻ hoạt động"
@@ -57,8 +57,8 @@
     "data": {
         "title": "Dữ liệu của nhóm",
         "rows": [
-            { "term": "Mật khẩu", "text": "Không bao giờ được gửi đi. App bỏ chúng ra trước khi chia sẻ, và server từ chối mọi dữ liệu có chứa mật khẩu." },
-            { "term": "Nơi lưu trữ", "text": "Team Library được lưu trên server TablePro, và chỉ những máy tính đã kích hoạt trên license của bạn mới đọc được." },
+            { "term": "Mật khẩu", "text": "Được mã hóa đầu cuối bằng key của nhóm. Key này đến với từng thành viên sau khi chủ sở hữu hoặc quản trị viên xác nhận họ." },
+            { "term": "Nơi lưu trữ", "text": "Trên server của TablePro. Thành viên có seat đọc được, và server cũng đọc được, trừ mật khẩu." },
             { "term": "Khi gói kết thúc", "text": "Những gì đã chia sẻ vẫn còn cho tới khi chủ sở hữu xóa nhóm." }
         ],
         "security": "TablePro xử lý dữ liệu của bạn thế nào",
@@ -67,7 +67,7 @@
     "selfHosted": {
         "title": "Enterprise Self-Hosted",
         "note": "Bản preview, có trên macOS trước. Dùng thử miễn phí {evaluationDays} ngày.",
-        "lead": "Server sync của TablePro chạy trên hạ tầng của chính bạn, dưới dạng OCI image cùng PostgreSQL. Mọi người đăng nhập qua identity provider của công ty (OIDC). Mọi thứ đều được sync, kể cả lịch sử query, và mật khẩu được mã hóa đầu cuối. Các nhóm chia sẻ với vai trò và audit log. Mỗi seat có Pro.",
+        "lead": "Server sync của TablePro chạy trên hạ tầng của chính bạn, dưới dạng OCI image cùng PostgreSQL. Mọi người đăng nhập qua identity provider của công ty (OIDC hoặc SAML 2.0). Connection, cài đặt, mật khẩu và lịch sử query của từng người được đồng bộ ở dạng mã hóa đầu cuối. Các nhóm chia sẻ với vai trò và audit log. Mỗi seat có Pro.",
         "rows": [
             { "term": "Theo năm", "text": "{shYearly} mỗi seat. Mọi cách trả đều tối thiểu {shMin} seat." },
             { "term": "Theo tháng", "text": "{shMonthly} mỗi seat, cho server kết nối được tới tablepro.app để gia hạn license." },

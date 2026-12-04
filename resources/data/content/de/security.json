@@ -9,7 +9,7 @@
     },
     "header": {
         "title": "Sicherheit",
-        "lead": "Deine Abfragen gehen von der App zu deinen eigenen Datenbankservern, nie über TablePro. Hier steht, was die Apps speichern und senden."
+        "lead": "Dein Datenbankverkehr geht von der App zu deinen eigenen Datenbankservern, nie über TablePro. Hier steht, was die Apps speichern und senden."
     },
     "breadcrumb": "Sicherheit",
     "nav": "Auf dieser Seite",
@@ -32,10 +32,11 @@
             "title": "Passwörter bleiben im Schlüsselbund deines Systems",
             "text": [
                 "Die Mac-App speichert Passwörter, Passphrasen von Schlüsseln, API-Schlüssel von KI-Anbietern und deine Anmeldung im macOS-Schlüsselbund. iPhone und iPad nutzen ebenfalls den Schlüsselbund, Linux einen Secret-Service-Schlüsselbund wie GNOME Keyring oder KWallet.",
-                "iCloud Sync ist aus, bis du es einschaltest, und Passwörter werden nur dann über den iCloud-Schlüsselbund synchronisiert, wenn du zusätzlich <ui>Passwords</ui> auf dem Mac oder <ui>Sync Passwords</ui> auf iPhone und iPad einschaltest."
+                "iCloud Sync ist aus, bis du es einschaltest, und Passwörter werden nur dann über den iCloud-Schlüsselbund synchronisiert, wenn du zusätzlich <ui>Passwords</ui> auf dem Mac oder <ui>Sync Passwords</ui> auf iPhone und iPad einschaltest.",
+                "Auf dem Mac senden TablePro Sync und Team Library Passwörter nur Ende-zu-Ende-verschlüsselt, mit Schlüsseln, die deine freigegebenen Geräte und bestätigten Teammitglieder haben."
             ],
             "notes": [
-                "Auf dem Mac überträgt die Passwortsynchronisierung auch die API-Schlüssel von KI-Anbietern, nie deine Anmeldung.",
+                "Auf dem Mac überträgt die Passwortsynchronisierung über iCloud auch die API-Schlüssel von KI-Anbietern, nie deine Anmeldung.",
                 "Eine Passwortquelle wie 1Password oder ein Shell-Befehl führt bei jedem Verbinden ein Programm aus."
             ],
             "links": [
@@ -57,7 +58,7 @@
                 "not-sent"
             ],
             "nav": "Was dein Gerät verlässt",
-            "title": "Deine Abfragen laufen nie über TablePro",
+            "title": "Dein Datenbankverkehr läuft nie über TablePro",
             "text": [
                 "Abgesehen von deinen Datenbankservern und SSH-Hosts ist das alles, was die Apps senden."
             ],
@@ -107,8 +108,14 @@
                         "iCloud Sync ausschalten"
                     ],
                     [
+                        "TablePro Sync, auf dem Server von TablePro",
+                        "Verbindungen, gespeicherte Abfragen, Einstellungen, Passwörter und Abfrageverlauf, alles Ende-zu-Ende-verschlüsselt",
+                        "Aus, bis du TablePro Sync einschaltest",
+                        "TablePro Sync ausschalten"
+                    ],
+                    [
                         "Team Library, auf dem Server von TablePro",
-                        "Verbindungen und gespeicherte Abfragen, die du veröffentlichst, nie Passwörter",
+                        "Verbindungen und gespeicherte Abfragen, die du veröffentlichst, für den Server lesbar, Passwörter Ende-zu-Ende-verschlüsselt",
                         "Wenn du veröffentlichst",
                         "Nichts veröffentlichen"
                     ]

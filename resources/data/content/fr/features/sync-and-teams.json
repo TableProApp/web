@@ -9,7 +9,7 @@
     },
     "header": {
         "title": "Synchronisation et partage",
-        "lead": "Synchronisez les connexions via iCloud, partagez-les sous forme de fichiers, ou publiez connexions et requêtes pour votre équipe.",
+        "lead": "Synchronisez les connexions via iCloud ou TablePro Sync, partagez-les sous forme de fichiers, ou publiez connexions et requêtes pour votre équipe.",
         "docs": "/features/icloud-sync",
         "asset": "diagram-icloud-sync"
     },
@@ -24,9 +24,25 @@
                 "icloud-sync"
             ],
             "notes": [
-                "Gratuit sur iPhone et iPad, pour les connexions, groupes et tags. L’historique des requêtes, Data Rewind, les sources de mot de passe et les commandes de tunnel ne se synchronisent jamais."
+                "Gratuit sur iPhone et iPad, pour les connexions, groupes et tags. L’historique des requêtes, Data Rewind, les sources de mot de passe et les commandes de tunnel ne se synchronisent jamais via iCloud."
             ],
             "docs": "/features/icloud-sync"
+        },
+        {
+            "id": "tablepro-sync",
+            "title": "TablePro Sync",
+            "text": [
+                "Synchronisez entre Mac via votre compte TablePro, ou le serveur de votre entreprise : connexions, groupes et tags, profils SSH et d’identifiants, requêtes enregistrées, favoris, dossiers de tables, réglages, mots de passe et historique des requêtes. Tout est chiffré de bout en bout : chaque Mac le scelle avant qu’il parte, et seuls vos appareils approuvés l’ouvrent. Le serveur ne voit aucun hôte, utilisateur, SQL ni mot de passe.",
+                "Un nouveau Mac reçoit vos données une fois qu’un autre de vos appareils l’approuve et que vous confirmez les mêmes cinq mots sur les deux, ou une fois que vous saisissez votre clé de récupération."
+            ],
+            "paid": [
+                "tablepro-sync"
+            ],
+            "notes": [
+                "Le serveur voit toujours combien d’éléments de chaque type vous avez, leur taille approximative et quand ils changent.",
+                "Sur iPhone et iPad, la synchronisation reste sur iCloud."
+            ],
+            "docs": "/features/sync"
         },
         {
             "id": "share",
@@ -50,11 +66,14 @@
             ],
             "title": "Team Catalog et Team Library",
             "text": [
-                "Team Catalog publie des fichiers de connexion sans mots de passe dans un dossier que vous partagez, et vos collègues l’ajoutent comme Linked Folder. Team Library publie connexions et requêtes enregistrées sur le serveur de TablePro, jamais les mots de passe : les membres qui ont un poste récupèrent les modifications au démarrage et toutes les 15 minutes, et voient qui a modifié chaque requête en dernier."
+                "Team Catalog publie des fichiers de connexion sans mots de passe dans un dossier que vous partagez, et vos collègues l’ajoutent comme Linked Folder. Team Library publie connexions et requêtes enregistrées sur le serveur de TablePro : les membres qui ont un poste récupèrent les modifications au démarrage et toutes les 15 minutes, et voient qui a modifié chaque requête en dernier. Le serveur peut lire la bibliothèque, hôtes et SQL compris. Seuls ses mots de passe sont chiffrés de bout en bout, avec la clé de l’équipe."
             ],
             "paid": [
                 "team-catalog",
                 "team-library"
+            ],
+            "notes": [
+                "Le Mac d’un collègue ouvre les mots de passe une fois qu’un propriétaire ou un administrateur a confirmé ses clés."
             ],
             "links": [
                 {

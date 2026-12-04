@@ -19,6 +19,10 @@
         "detail": "Sinkronkan data yang dipilih antara Mac dan data koneksi yang didukung dengan iPhone dan iPad.",
         "lapse": "Sinkronisasi dijeda, dan Pengaturan menjelaskan alasannya."
     },
+    "tablepro-sync": {
+        "detail": "Menyinkronkan koneksi, kueri tersimpan, pengaturan, kata sandi, dan riwayat kueri antar-Mac melalui akun TablePro Anda, semuanya terenkripsi end-to-end.",
+        "lapse": "Unggahan dijeda, dan Pengaturan menjelaskan alasannya. Mac tetap mengunduh perubahan."
+    },
     "linked-folders": {
         "detail": "Membaca file koneksi dari folder bersama, repositori Git, atau drive tim.",
         "lapse": "Koneksi dari Linked Folders hilang dari daftar koneksi Anda."
@@ -36,7 +40,7 @@
         "lapse": "Perintah publikasi disembunyikan."
     },
     "team-library": {
-        "detail": "Berbagi koneksi dan menyimpan kueri melalui server TablePro. Jangan pernah mengunggah kata sandi.",
+        "detail": "Berbagi koneksi dan kueri tersimpan melalui server TablePro, dengan kata sandi terenkripsi end-to-end untuk tim.",
         "lapse": "Koneksi dan kueri tim disembunyikan hingga paket Team aktif kembali."
     }
 }

@@ -9,7 +9,7 @@
     },
     "header": {
         "title": "Sync and sharing",
-        "lead": "Sync connections through iCloud, share them as files, or publish connections and queries to your team.",
+        "lead": "Sync connections through iCloud or TablePro Sync, share them as files, or publish connections and queries to your team.",
         "docs": "/features/icloud-sync",
         "asset": "diagram-icloud-sync"
     },
@@ -24,9 +24,25 @@
                 "icloud-sync"
             ],
             "notes": [
-                "Free on iPhone and iPad, for connections, groups and tags. Query history, Data Rewind, password sources and tunnel commands never sync."
+                "Free on iPhone and iPad, for connections, groups and tags. Query history, Data Rewind, password sources and tunnel commands never sync through iCloud."
             ],
             "docs": "/features/icloud-sync"
+        },
+        {
+            "id": "tablepro-sync",
+            "title": "TablePro Sync",
+            "text": [
+                "Sync between Macs through your TablePro account, or your company’s own server: connections, groups and tags, SSH and credential profiles, saved queries, favorites, table folders, settings, passwords and query history. All of it is end-to-end encrypted: each Mac seals it before it leaves, and only your approved devices open it. The server sees no host, user, SQL or password.",
+                "A new Mac gets your data once another of your devices approves it and you confirm the same five words on both, or once you enter your recovery key."
+            ],
+            "paid": [
+                "tablepro-sync"
+            ],
+            "notes": [
+                "The server still sees how many items of each kind you have, roughly how large they are and when they change.",
+                "On iPhone and iPad, sync stays with iCloud."
+            ],
+            "docs": "/features/sync"
         },
         {
             "id": "share",
@@ -50,11 +66,14 @@
             ],
             "title": "Team Catalog and Team Library",
             "text": [
-                "Team Catalog publishes password-free connection files to a folder you share, and teammates add it as a Linked Folder. Team Library publishes connections and saved queries to TablePro’s server, never passwords: members with a seat pull changes at launch and every 15 minutes, and see who last changed each query."
+                "Team Catalog publishes password-free connection files to a folder you share, and teammates add it as a Linked Folder. Team Library publishes connections and saved queries to TablePro’s server: members with a seat pull changes at launch and every 15 minutes, and see who last changed each query. The server can read the library, hosts and SQL included. Only its passwords are end-to-end encrypted, with the team’s key."
             ],
             "paid": [
                 "team-catalog",
                 "team-library"
+            ],
+            "notes": [
+                "A teammate’s Mac opens the passwords once an owner or admin confirms that teammate’s keys."
             ],
             "links": [
                 {

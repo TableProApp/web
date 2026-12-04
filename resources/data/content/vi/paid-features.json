@@ -19,6 +19,10 @@
         "detail": "Sync dữ liệu đã chọn giữa các máy Mac, cùng dữ liệu connection được hỗ trợ với iPhone và iPad.",
         "lapse": "Việc đồng bộ tạm dừng, và phần Cài đặt cho biết lý do."
     },
+    "tablepro-sync": {
+        "detail": "Đồng bộ connection, query đã lưu, cài đặt, mật khẩu và lịch sử query giữa các máy Mac qua tài khoản TablePro, tất cả đều được mã hóa đầu cuối.",
+        "lapse": "Việc tải lên tạm dừng, và phần Cài đặt cho biết lý do. Mac vẫn tải các thay đổi về."
+    },
     "linked-folders": {
         "detail": "Đọc file connection từ thư mục chung, repository Git hoặc ổ đĩa nhóm.",
         "lapse": "Các connection từ Linked Folders biến mất khỏi danh sách connection."
@@ -36,7 +40,7 @@
         "lapse": "Các lệnh xuất bản bị ẩn."
     },
     "team-library": {
-        "detail": "Chia sẻ connection và query đã lưu qua server TablePro. Không upload mật khẩu.",
+        "detail": "Chia sẻ connection và query đã lưu qua server TablePro, mật khẩu được mã hóa đầu cuối cho nhóm.",
         "lapse": "Connection và query của nhóm bị ẩn cho tới khi gói Team hoạt động trở lại."
     }
 }

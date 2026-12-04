@@ -9,7 +9,7 @@
     },
     "header": {
         "title": "Keamanan",
-        "lead": "Kueri Anda berjalan dari aplikasi ke server database Anda sendiri, tidak pernah melalui TablePro. Berikut yang disimpan dan dikirim aplikasi."
+        "lead": "Lalu lintas database Anda berjalan dari aplikasi ke server database Anda sendiri, tidak pernah melalui TablePro. Berikut yang disimpan dan dikirim aplikasi."
     },
     "breadcrumb": "Keamanan",
     "nav": "Di halaman ini",
@@ -32,10 +32,11 @@
             "title": "Kata sandi tetap di rantai kunci sistem Anda",
             "text": [
                 "Aplikasi Mac menyimpan kata sandi, frasa sandi key, key penyedia AI, dan sesi masuk Anda di Rantai Kunci macOS. iPhone dan iPad juga memakai Rantai Kunci, dan Linux memakai keyring Secret Service seperti GNOME Keyring atau KWallet.",
-                "iCloud Sync nonaktif hingga Anda mengaktifkannya, dan kata sandi hanya disinkronkan melalui Rantai Kunci iCloud jika Anda juga mengaktifkan <ui>Passwords</ui> di Mac atau <ui>Sync Passwords</ui> di iPhone dan iPad."
+                "iCloud Sync nonaktif hingga Anda mengaktifkannya, dan kata sandi hanya disinkronkan melalui Rantai Kunci iCloud jika Anda juga mengaktifkan <ui>Passwords</ui> di Mac atau <ui>Sync Passwords</ui> di iPhone dan iPad.",
+                "Di Mac, TablePro Sync dan Team Library hanya mengirim kata sandi dalam keadaan terenkripsi end-to-end, dengan kunci yang dipegang perangkat yang Anda setujui dan rekan tim yang sudah dikonfirmasi."
             ],
             "notes": [
-                "Di Mac, sinkronisasi kata sandi juga membawa key penyedia AI, tidak pernah sesi masuk Anda.",
+                "Di Mac, sinkronisasi kata sandi lewat iCloud juga membawa key penyedia AI, tidak pernah sesi masuk Anda.",
                 "Sumber kata sandi seperti 1Password atau perintah shell menjalankan program setiap kali Anda terhubung."
             ],
             "links": [
@@ -57,7 +58,7 @@
                 "not-sent"
             ],
             "nav": "Yang keluar dari perangkat Anda",
-            "title": "Kueri Anda tidak pernah melewati TablePro",
+            "title": "Lalu lintas database Anda tidak pernah melewati TablePro",
             "text": [
                 "Selain server database dan host SSH Anda, inilah semua yang dikirim aplikasi."
             ],
@@ -107,8 +108,14 @@
                         "Matikan iCloud Sync"
                     ],
                     [
+                        "TablePro Sync, di server TablePro",
+                        "Koneksi, kueri tersimpan, pengaturan, kata sandi, dan riwayat kueri, semuanya terenkripsi end-to-end",
+                        "Nonaktif hingga Anda mengaktifkan TablePro Sync",
+                        "Matikan TablePro Sync"
+                    ],
+                    [
                         "Team Library, di server TablePro",
-                        "Koneksi dan kueri tersimpan yang Anda publikasikan, tidak pernah kata sandi",
+                        "Koneksi dan kueri tersimpan yang Anda publikasikan, dapat dibaca server, dengan kata sandi terenkripsi end-to-end",
                         "Saat Anda memublikasikan",
                         "Jangan publikasikan apa pun"
                     ]

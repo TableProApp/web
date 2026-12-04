@@ -19,6 +19,10 @@
         "detail": "在 Mac 之间同步选定数据，并与 iPhone 和 iPad 同步支持的连接数据。",
         "lapse": "同步暂停，Settings 会说明原因。"
     },
+    "tablepro-sync": {
+        "detail": "通过您的 TablePro 账户在多台 Mac 之间同步连接、已保存查询、设置、密码和查询历史，全部端到端加密。",
+        "lapse": "上传暂停，Settings 会说明原因。Mac 仍会继续下载更改。"
+    },
     "linked-folders": {
         "detail": "从共享文件夹、Git 仓库或团队网盘读取连接文件。",
         "lapse": "Linked Folders 中的连接会从连接列表中移除。"
@@ -36,7 +40,7 @@
         "lapse": "发布命令会被隐藏。"
     },
     "team-library": {
-        "detail": "通过 TablePro 服务器共享连接和已保存的查询，绝不上传密码。",
+        "detail": "通过 TablePro 服务器共享连接和已保存的查询，密码为团队进行端到端加密。",
         "lapse": "团队连接和查询会被隐藏，直到 Team 方案重新生效。"
     }
 }

@@ -9,7 +9,7 @@
     },
     "header": {
         "title": "安全性",
-        "lead": "您的查詢從 App 直接傳到您自己的資料庫伺服器，從不經過 TablePro。以下是各款 App 保存和傳送的內容。"
+        "lead": "您的資料庫流量從 App 直接傳到您自己的資料庫伺服器，從不經過 TablePro。以下是各款 App 保存和傳送的內容。"
     },
     "breadcrumb": "安全性",
     "nav": "本頁內容",
@@ -32,10 +32,11 @@
             "title": "密碼保存在系統鑰匙圈中",
             "text": [
                 "Mac App 將密碼、金鑰的通關密語、AI 供應商金鑰和您的登入狀態儲存在 macOS 鑰匙圈中。iPhone 與 iPad 同樣使用鑰匙圈，Linux 則使用 GNOME Keyring 或 KWallet 等 Secret Service 金鑰圈。",
-                "iCloud Sync 在您開啟前保持關閉；只有同時開啟 Mac 上的<ui>密碼</ui>（Passwords）或 iPhone 與 iPad 上的<ui>同步密碼</ui>（Sync Passwords），密碼才會透過 iCloud 鑰匙圈同步。"
+                "iCloud Sync 在您開啟前保持關閉；只有同時開啟 Mac 上的<ui>密碼</ui>（Passwords）或 iPhone 與 iPad 上的<ui>同步密碼</ui>（Sync Passwords），密碼才會透過 iCloud 鑰匙圈同步。",
+                "在 Mac 上，TablePro Sync 和 Team Library 只傳送端對端加密後的密碼，金鑰由您核准的裝置和已確認的隊友持有。"
             ],
             "notes": [
-                "在 Mac 上，密碼同步也會同步 AI 供應商金鑰，但從不同步您的登入狀態。",
+                "在 Mac 上，iCloud 密碼同步也會同步 AI 供應商金鑰，但從不同步您的登入狀態。",
                 "1Password 或 shell 指令等密碼來源會在每次連線時執行一個程式。"
             ],
             "links": [
@@ -57,7 +58,7 @@
                 "not-sent"
             ],
             "nav": "離開裝置的內容",
-            "title": "您的查詢從不經過 TablePro",
+            "title": "您的資料庫流量從不經過 TablePro",
             "text": [
                 "除了傳到您的資料庫伺服器和 SSH 主機的內容，各款 App 傳送的全部內容如下。"
             ],
@@ -107,8 +108,14 @@
                         "關閉 iCloud Sync"
                     ],
                     [
+                        "TablePro Sync，位於 TablePro 的伺服器",
+                        "連線、已儲存查詢、設定、密碼和查詢歷史記錄，全部採端對端加密",
+                        "開啟 TablePro Sync 前保持關閉",
+                        "關閉 TablePro Sync"
+                    ],
+                    [
                         "Team Library，位於 TablePro 的伺服器",
-                        "您發佈的連線和已儲存查詢，從不包含密碼",
+                        "您發佈的連線和已儲存查詢，伺服器可以讀取，密碼採端對端加密",
                         "您發佈時",
                         "不發佈任何內容"
                     ]

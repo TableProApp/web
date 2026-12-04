@@ -1,7 +1,7 @@
 {
     "seo": {
         "title": "適合團隊的 TablePro",
-        "description": "與團隊共用連線和已儲存查詢，不必分享密碼。按席位計價，可月繳或年繳，並可為公司開立發票。"
+        "description": "與團隊共用連線和已儲存查詢，密碼採端對端加密。按席位計價，可月繳或年繳，並可為公司開立發票。"
     },
     "og": {
         "kicker": "Team",
@@ -10,7 +10,7 @@
     "breadcrumb": "適合團隊",
     "header": {
         "title": "適合團隊的 TablePro",
-        "lead": "與團隊共用連線和已儲存查詢，不含密碼。每個席位都包含 Pro，公司可取得發票。",
+        "lead": "與團隊共用連線和已儲存查詢，密碼採端對端加密。每個席位都包含 Pro，公司可取得發票。",
         "pricing": "查看 Team 價格",
         "docs": "Team 的運作方式"
     },
@@ -27,7 +27,7 @@
         "team": {
             "title": "Team 另外提供",
             "items": [
-                { "name": "Team Library", "text": "管理員發佈連線和已儲存查詢，每位成員都能在側邊欄中找到。" },
+                { "name": "Team Library", "text": "管理員和編輯者發佈連線和已儲存查詢，每位成員都能在側邊欄中找到。" },
                 { "name": "Team Catalog", "text": "將不含密碼的連線檔案放在團隊已在共用的資料夾中，例如 Git 儲存庫。" }
             ],
             "link": "共用的運作方式"
@@ -57,8 +57,8 @@
     "data": {
         "title": "團隊的資料",
         "rows": [
-            { "term": "密碼", "text": "絕不傳送。App 在發佈前移除密碼，伺服器會拒絕任何包含密碼的內容。" },
-            { "term": "存放位置", "text": "Team Library 存放在 TablePro 伺服器上，只有在您的授權上啟用的電腦才能讀取。" },
+            { "term": "密碼", "text": "以團隊金鑰進行端對端加密，擁有者或管理員確認的每位成員都會取得這把金鑰。" },
+            { "term": "存放位置", "text": "存放在 TablePro 伺服器上。擁有席位的成員可以讀取，伺服器也可以讀取，密碼除外。" },
             { "term": "方案結束後", "text": "已發佈的內容會保留，直到擁有者刪除團隊。" }
         ],
         "security": "TablePro 如何處理您的資料",
@@ -67,7 +67,7 @@
     "selfHosted": {
         "title": "Enterprise Self-Hosted",
         "note": "預覽版，先支援 macOS。評估期 {evaluationDays} 天免費。",
-        "lead": "TablePro 同步伺服器以 OCI 映像檔加 PostgreSQL 的形式執行在您自己的基礎設施上。使用者透過您的身分識別提供者（OIDC）登入。所有內容都會同步，包括查詢歷史記錄，密碼採端對端加密。團隊共用支援角色與稽核記錄。每個席位都包含 Pro。",
+        "lead": "TablePro 同步伺服器以 OCI 映像檔加 PostgreSQL 的形式執行在您自己的基礎設施上。使用者透過您的身分識別提供者（OIDC 或 SAML 2.0）登入。每個人的連線、設定、密碼和查詢歷史記錄都以端對端加密的方式同步。團隊共用支援角色與稽核記錄。每個席位都包含 Pro。",
         "rows": [
             { "term": "按年", "text": "每席位 {shYearly}。所有付款方式皆 {shMin} 個席位起。" },
             { "term": "按月", "text": "每席位 {shMonthly}，適用於能連線到 tablepro.app 以續訂授權的伺服器。" },

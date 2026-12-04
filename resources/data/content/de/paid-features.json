@@ -19,6 +19,10 @@
         "detail": "Synchronisiere ausgewählte Daten zwischen Macs und unterstützte Verbindungsdaten mit iPhone und iPad.",
         "lapse": "Die Synchronisierung pausiert; in den Einstellungen steht der Grund."
     },
+    "tablepro-sync": {
+        "detail": "Synchronisiere Verbindungen, gespeicherte Abfragen, Einstellungen, Passwörter und Abfrageverlauf zwischen Macs über dein TablePro-Konto, alles Ende-zu-Ende-verschlüsselt.",
+        "lapse": "Uploads pausieren; in den Einstellungen steht der Grund. Der Mac lädt Änderungen weiter herunter."
+    },
     "linked-folders": {
         "detail": "Lies Verbindungsdateien aus einem gemeinsamen Ordner, Git-Repository oder Team-Laufwerk.",
         "lapse": "Verbindungen aus Linked Folders werden aus deiner Verbindungsliste entfernt."
@@ -36,7 +40,7 @@
         "lapse": "Die Befehle zum Veröffentlichen werden ausgeblendet."
     },
     "team-library": {
-        "detail": "Teile Verbindungen und gespeicherte Abfragen über TablePros Server. Passwörter werden nie hochgeladen.",
+        "detail": "Teile Verbindungen und gespeicherte Abfragen über TablePros Server, Passwörter Ende-zu-Ende-verschlüsselt für das Team.",
         "lapse": "Team-Verbindungen und -Abfragen werden ausgeblendet, bis wieder ein aktiver Team-Tarif besteht."
     }
 }

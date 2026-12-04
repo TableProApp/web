@@ -9,7 +9,7 @@
     },
     "header": {
         "title": "同步与共享",
-        "lead": "通过 iCloud 同步连接，以文件形式共享，或向团队发布连接和查询。",
+        "lead": "通过 iCloud 或 TablePro Sync 同步连接，以文件形式共享，或向团队发布连接和查询。",
         "docs": "/features/icloud-sync",
         "asset": "diagram-icloud-sync"
     },
@@ -24,9 +24,25 @@
                 "icloud-sync"
             ],
             "notes": [
-                "在 iPhone 和 iPad 上免费，同步连接、分组和标签。查询历史、Data Rewind、密码来源和隧道命令从不同步。"
+                "在 iPhone 和 iPad 上免费，同步连接、分组和标签。查询历史、Data Rewind、密码来源和隧道命令从不通过 iCloud 同步。"
             ],
             "docs": "/features/icloud-sync"
+        },
+        {
+            "id": "tablepro-sync",
+            "title": "TablePro Sync",
+            "text": [
+                "通过您的 TablePro 账户或公司自己的服务器，在多台 Mac 之间同步：连接、分组和标签、SSH 和凭据配置、已保存查询、收藏、表文件夹、设置、密码和查询历史。所有内容都端到端加密：每台 Mac 在发送前将其密封，只有您已批准的设备能打开。服务器看不到任何主机、用户、SQL 或密码。",
+                "新 Mac 要在您的另一台设备批准它、且您在两台设备上确认相同的五个词之后，或在您输入恢复密钥之后，才会收到您的数据。"
+            ],
+            "paid": [
+                "tablepro-sync"
+            ],
+            "notes": [
+                "服务器仍能看到每种项目的数量、大致大小以及更改时间。",
+                "在 iPhone 和 iPad 上，仍通过 iCloud 同步。"
+            ],
+            "docs": "/features/sync"
         },
         {
             "id": "share",
@@ -50,11 +66,14 @@
             ],
             "title": "Team Catalog 和 Team Library",
             "text": [
-                "Team Catalog 将不含密码的连接文件发布到您共享的文件夹，队友将其添加为 Linked Folder。Team Library 将连接和已保存查询发布到 TablePro 服务器，绝不包含密码：拥有席位的成员在启动时和每 15 分钟获取更改，并可看到每条查询的最后修改者。"
+                "Team Catalog 将不含密码的连接文件发布到您共享的文件夹，队友将其添加为 Linked Folder。Team Library 将连接和已保存查询发布到 TablePro 服务器：拥有席位的成员在启动时和每 15 分钟获取更改，并可看到每条查询的最后修改者。服务器可以读取 Team Library 的内容，包括主机和 SQL。只有密码使用团队密钥进行端到端加密。"
             ],
             "paid": [
                 "team-catalog",
                 "team-library"
+            ],
+            "notes": [
+                "所有者或管理员确认队友的密钥后，该队友的 Mac 才能打开这些密码。"
             ],
             "links": [
                 {
