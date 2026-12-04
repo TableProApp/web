@@ -8992,6 +8992,218 @@
         "/images/blog/create-table-native-tabs.png"
       ]
     },
+    "blog-tablepro-0-89-1": {
+      "kind": "figure",
+      "type": "screenshot",
+      "family": "blog",
+      "ownerRepo": "web",
+      "slot": true,
+      "handoffPriority": "P3",
+      "usedOn": [
+        {
+          "path": "/blog/tablepro-0-89",
+          "section": "figure-1"
+        }
+      ],
+      "aspect": "1040:400",
+      "priority": false,
+      "theme": "single",
+      "locale": "shared",
+      "mobile": null,
+      "description": {
+        "en": "The Settings Sync pane with TablePro Sync chosen, Status Up to Date, and the last sync time.",
+        "vi": null
+      },
+      "alt": {
+        "en": "The Settings Sync pane: Sync this Mac with set to TablePro Sync, a line saying passwords, other secrets and query history are end-to-end encrypted, Status reading Up to Date, and Last synced Today at 19:12 beside a Sync Now button.",
+        "vi": null
+      },
+      "caption": {
+        "en": "Settings > Sync shows TablePro Sync chosen and up to date, with passwords and history carried end-to-end encrypted.",
+        "vi": null
+      },
+      "replacement": {
+        "dir": "public/images/blog",
+        "base": "blog-tablepro-0-89-1"
+      },
+      "status": "supplied",
+      "src": {
+        "light": {
+          "widths": [
+            704,
+            1040
+          ],
+          "formats": [
+            "avif",
+            "webp"
+          ],
+          "width": 1040,
+          "height": 400
+        }
+      },
+      "legacySource": [
+        "/images/blog/tablepro-sync-pane.png"
+      ]
+    },
+    "blog-tablepro-0-89-2": {
+      "kind": "figure",
+      "type": "screenshot",
+      "family": "blog",
+      "ownerRepo": "web",
+      "slot": true,
+      "handoffPriority": "P3",
+      "usedOn": [
+        {
+          "path": "/blog/tablepro-0-89",
+          "section": "figure-2"
+        }
+      ],
+      "aspect": "1560:1520",
+      "priority": false,
+      "theme": "single",
+      "locale": "shared",
+      "mobile": null,
+      "description": {
+        "en": "The rebuilt connection editor window with a section sidebar, on General for a new PostgreSQL connection.",
+        "vi": null
+      },
+      "alt": {
+        "en": "The new connection editor window: a left sidebar listing General, SSH and Proxies, SSL/TLS, Appearance, Safe Mode, AI and MCP, Startup and Advanced, and the General section with Name, Type PostgreSQL and a Change button, Environment None, the host and port fields, and Authentication with Save Password set to In Keychain, above a bottom bar of Test Connection, Cancel, Save and Save and Connect.",
+        "vi": null
+      },
+      "caption": {
+        "en": "The connection editor is now a window with a sidebar of sections instead of one long scrolling form.",
+        "vi": null
+      },
+      "replacement": {
+        "dir": "public/images/blog",
+        "base": "blog-tablepro-0-89-2"
+      },
+      "status": "supplied",
+      "src": {
+        "light": {
+          "widths": [
+            704,
+            1408
+          ],
+          "formats": [
+            "avif",
+            "webp"
+          ],
+          "width": 1408,
+          "height": 1372
+        }
+      },
+      "legacySource": [
+        "/images/blog/connection-editor-window.png"
+      ]
+    },
+    "blog-tablepro-0-89-3": {
+      "kind": "figure",
+      "type": "screenshot",
+      "family": "blog",
+      "ownerRepo": "web",
+      "slot": true,
+      "handoffPriority": "P3",
+      "usedOn": [
+        {
+          "path": "/blog/tablepro-0-89",
+          "section": "figure-3"
+        }
+      ],
+      "aspect": "1120:370",
+      "priority": false,
+      "theme": "single",
+      "locale": "shared",
+      "mobile": null,
+      "description": {
+        "en": "The Settings Account Teams list showing three teams, each with the member's role and seat.",
+        "vi": null
+      },
+      "alt": {
+        "en": "A Teams list of three rows: Acme marked Editor and Seat assigned, Northwind marked Admin and Seat assigned, and Globex marked Member and No seat, each with a Manage button.",
+        "vi": null
+      },
+      "caption": {
+        "en": "Owners, admins and editors publish to a team's library, and a member reads it.",
+        "vi": null
+      },
+      "replacement": {
+        "dir": "public/images/blog",
+        "base": "blog-tablepro-0-89-3"
+      },
+      "status": "supplied",
+      "src": {
+        "light": {
+          "widths": [
+            704,
+            1120
+          ],
+          "formats": [
+            "avif",
+            "webp"
+          ],
+          "width": 1120,
+          "height": 370
+        }
+      },
+      "legacySource": [
+        "/images/blog/team-roles.png"
+      ]
+    },
+    "blog-tablepro-0-89-4": {
+      "kind": "figure",
+      "type": "screenshot",
+      "family": "blog",
+      "ownerRepo": "web",
+      "slot": true,
+      "handoffPriority": "P3",
+      "usedOn": [
+        {
+          "path": "/blog/tablepro-0-89",
+          "section": "figure-4"
+        }
+      ],
+      "aspect": "880:734",
+      "priority": false,
+      "theme": "single",
+      "locale": "shared",
+      "mobile": null,
+      "description": {
+        "en": "The Use a Company Server sign-in step with an address field.",
+        "vi": null
+      },
+      "alt": {
+        "en": "The Use a Company Server window: the TablePro icon, the heading Use a Company Server, a line reading Enter the address of your organization's TablePro server, an address field holding tablepro.example.com, and Continue and Back buttons.",
+        "vi": null
+      },
+      "caption": {
+        "en": "Sign in to your organization's own TablePro server by entering its address.",
+        "vi": null
+      },
+      "replacement": {
+        "dir": "public/images/blog",
+        "base": "blog-tablepro-0-89-4"
+      },
+      "status": "supplied",
+      "src": {
+        "light": {
+          "widths": [
+            704,
+            880
+          ],
+          "formats": [
+            "avif",
+            "webp"
+          ],
+          "width": 880,
+          "height": 734
+        }
+      },
+      "legacySource": [
+        "/images/blog/company-server-sign-in.png"
+      ]
+    },
     "blog-tablepro-0-88-1": {
       "kind": "figure",
       "type": "detail",
