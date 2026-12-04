@@ -816,10 +816,10 @@
     },
     "blog-tablepro-0-89-1": {
         "alt": {
-            "en": "The Settings Sync pane: Sync this Mac with set to TablePro Sync, a line saying passwords, other secrets and query history are end-to-end encrypted, Status reading Up to Date, and Last synced Today at 19:12 beside a Sync Now button."
+            "en": "The End-to-End Encryption settings page: a Recovery Key row with the note Keep it on paper or in a password manager and a Replace button, a Devices With Your Keys list of MacBook Air (This Mac, added Nov 15 2023) and Mac mini (macOS, added Nov 15 2023) with a Remove button and a note that removing a device changes your keys, and a Reset row to reset your keys if the recovery key is lost."
         },
         "caption": {
-            "en": "Settings > Sync shows TablePro Sync chosen and up to date, with passwords and history carried end-to-end encrypted."
+            "en": "Every device that can open your synced data is listed here and approved against your keys, with a recovery key to fall back on."
         }
     },
     "blog-tablepro-0-89-2": {
@@ -832,10 +832,10 @@
     },
     "blog-tablepro-0-89-3": {
         "alt": {
-            "en": "A Teams list of three rows: Acme marked Editor and Seat assigned, Northwind marked Admin and Seat assigned, and Globex marked Member and No seat, each with a Manage button."
+            "en": "A sheet titled Changes Waiting for Your Approval explaining the changes came from your team: an Analytics connection whose Host, Safe Mode and AI Policy each change from one value to another, and a new Orders Production PostgreSQL connection with its host, port, database, username and SSL Mode, each with Don't Apply and Approve buttons, above the line 2 changes need your approval with Approve All and Done."
         },
         "caption": {
-            "en": "Owners, admins and editors publish to a team's library, and a member reads it."
+            "en": "Team Library changes wait for your approval before they touch this Mac, each field shown old and new."
         }
     },
     "blog-tablepro-0-89-4": {
