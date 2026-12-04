@@ -1,5 +1,5 @@
 {
-    "verifiedAt": "2026-11-30",
+    "verifiedAt": "2026-12-04",
     "platforms": [
         {
             "id": "mac",
@@ -20,7 +20,7 @@
                 "arm64",
                 "x86_64"
             ],
-            "universalBinary": true,
+            "universalBinary": false,
             "assetTemplate": "TablePro-{version}-{arch}.dmg",
             "destinations": [
                 {
@@ -38,9 +38,9 @@
                 }
             ],
             "release": {
-                "version": "0.88.0",
-                "build": "880099",
-                "publishedAt": "2026-11-24"
+                "version": "0.89.0",
+                "build": "890099",
+                "publishedAt": "2026-12-04"
             },
             "floorVersion": "0.88.0",
             "appLanguages": [
