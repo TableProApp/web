@@ -1,0 +1,95 @@
+/*
+ * Page-scoped styles for /2026 (the year-in-review). Imported by
+ * resources/js/pages/Year2026.tsx, so Anton and Archivo load only here, not on
+ * every page. Latin only: the page is English.
+ *
+ * Not shared with tablepro-cloud. The display face (Anton) and the grotesk
+ * (Archivo) carry the Swiss layout; colour, theme and focus come from the
+ * design tokens, so the page follows light/dark like the rest of the site.
+ */
+
+/* Anton: the giant display numerals and platform names. */
+@font-face {
+  font-family: "Anton";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url("../../node_modules/@fontsource/anton/files/anton-latin-400-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+2000-206F, U+2212;
+}
+
+/* Archivo Variable: the bold grotesk headlines and the cell numbers. */
+@font-face {
+  font-family: "Archivo Variable";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url("../../node_modules/@fontsource-variable/archivo/files/archivo-latin-wght-normal.woff2") format("woff2-variations");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+2000-206F, U+2212;
+}
+
+.wr {
+  --wr-rule: 3px;
+}
+
+.wr-display {
+  font-family: "Anton", Impact, sans-serif;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  font-synthesis: none;
+}
+
+.wr-grotesk {
+  font-family: "Archivo Variable", "Inter Variable", sans-serif;
+  font-synthesis: none;
+}
+
+.wr-tnum {
+  font-variant-numeric: tabular-nums;
+}
+
+/* The accent band paints the whole run; selection stays on-brand. */
+.wr ::selection {
+  background: var(--accent);
+  color: var(--accent-foreground);
+}
+
+/* Estimate cells: a hatched ground so they read as "not measured" at a glance. */
+.wr-hatch {
+  background-image: repeating-linear-gradient(
+    45deg,
+    transparent,
+    transparent 11px,
+    color-mix(in oklab, var(--foreground) 5%, transparent) 11px,
+    color-mix(in oklab, var(--foreground) 5%, transparent) 12px
+  );
+}
+
+/*
+ * Scroll reveal. Gated behind .wr-js (added on mount) so the server-rendered
+ * markup is visible without JavaScript; below-the-fold elements are hidden
+ * before the reader reaches them, so there is no flash.
+ */
+.wr-js .wr-reveal {
+  opacity: 0;
+  transform: translateY(16px);
+  transition:
+    opacity 0.6s var(--ease-panel),
+    transform 0.6s var(--ease-panel);
+}
+
+.wr-js .wr-reveal.is-in {
+  opacity: 1;
+  transform: none;
+}
+
+/* Histogram bars grow from the baseline when the chart scrolls in. */
+.wr-js .wr-bars .wr-bar {
+  transform: scaleY(0);
+  transform-origin: bottom;
+  transition: transform 0.6s var(--ease-panel);
+}
+
+.wr-js .wr-bars.is-in .wr-bar {
+  transform: scaleY(1);
+}

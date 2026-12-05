@@ -1,0 +1,58 @@
+{
+  "generatedAt": "2026-12-04",
+  "year": 2026,
+  "sources": {
+    "repo": "git + GitHub API on TableProApp/TablePro, frozen at generatedAt",
+    "estimates": "owner estimates, not measured; agent % and agent-hours derived from merged-PR volume and the all-agent workflow, installs/queries are rough",
+    "platforms": "statuses read live from platforms.json; milestone dates frozen here",
+    "engines": "derived from engines.json (published engines)"
+  },
+  "repo": {
+    "firstCommit": "2025-12-16",
+    "stars": 6592,
+    "forks": 454
+  },
+  "releases": {
+    "stable": 89,
+    "beta": 27,
+    "cadenceDays": 3.4,
+    "first": { "version": "v0.1.0", "date": "2026-02-08" },
+    "latest": { "version": "v0.89.0", "date": "2026-12-04" }
+  },
+  "activity": {
+    "commits": 5922,
+    "prsMerged": 3566,
+    "issuesClosed": 1070,
+    "issuesOpened": 1123,
+    "contributors": 68,
+    "commitsByMonth": [123, 586, 943, 961, 501, 213, 165, 442, 643, 609, 661, 75]
+  },
+  "code": {
+    "totalLines": 2757513,
+    "byLanguage": [
+      { "language": "Swift", "lines": 1741632 },
+      { "language": "Rust", "lines": 799610 },
+      { "language": "C#", "lines": 216271 }
+    ]
+  },
+  "languages": 7,
+  "platformMilestones": {
+    "mac": "2026-02-08",
+    "ios": "2026-03-31",
+    "windows": "2026-11-02",
+    "linux": "2026-11-07",
+    "android": "2026-12-03"
+  },
+  "androidStatus": "roadmap",
+  "estimates": {
+    "grounded": {
+      "agentPrPercent": 95,
+      "agentHours": 12000,
+      "aiCostUsd": 50000
+    },
+    "rough": {
+      "activeInstalls": 20000,
+      "fleetQueries": 6000000
+    }
+  }
+}

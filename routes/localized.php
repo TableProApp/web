@@ -17,6 +17,7 @@ use App\Http\Controllers\RoadmapController;
 use App\Http\Controllers\SecurityController;
 use App\Http\Controllers\SponsorsController;
 use App\Http\Controllers\TeamsController;
+use App\Http\Controllers\Year2026Controller;
 use App\Support\Content\Slugs\CompareSlugs;
 use App\Support\Content\Slugs\DatabaseSlugs;
 use App\Support\Content\Slugs\FeatureSlugs;
@@ -66,6 +67,7 @@ Route::get('/sponsors', SponsorsController::class)->name('landing.sponsors');
 Route::get('/teams', TeamsController::class)->name('landing.teams');
 Route::get('/roadmap', RoadmapController::class)->name('landing.roadmap');
 Route::get('/black-friday', CampaignController::class)->name('landing.black-friday');
+Route::get('/2026', Year2026Controller::class)->name('landing.year-2026');
 
 Route::get('/privacy', [LegalController::class, 'privacy'])->name('landing.privacy');
 Route::get('/terms', [LegalController::class, 'terms'])->name('landing.terms');

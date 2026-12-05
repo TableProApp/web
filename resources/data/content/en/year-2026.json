@@ -1,0 +1,109 @@
+{
+    "seo": {
+        "title": "2026 in Review",
+        "description": "A year in review for TablePro: born in December 2025, shipped across four platforms, and built by one person and a team of AI agents.",
+        "indexable": false
+    },
+    "og": {
+        "title": "TablePro 2026",
+        "subtitle": "A year in review"
+    },
+    "hero": {
+        "kicker": "TablePro · Year in Review",
+        "metricLabel": "Releases",
+        "metricYear": "in 2026.",
+        "lead": "A year ago TablePro did not exist. The first commit landed on 16 Dec 2025, v0.1.0 went out on 8 Feb 2026, and it has run without a break since. This is its whole first year.",
+        "arc": {
+            "first": "First",
+            "latest": "Latest",
+            "journey": "Journey"
+        }
+    },
+    "cadence": {
+        "eyebrow": "01 · Cadence",
+        "unit": "days / build",
+        "note": "A new stable build every few days, all year, with a steady run of betas alongside. Honestly, I didn't think I'd hold that pace this long."
+    },
+    "scale": {
+        "eyebrow": "02 · Scale",
+        "meta": "GitHub · 2026",
+        "title": "A whole year, in a handful of numbers.",
+        "commits": "Commits",
+        "prs": "PRs merged",
+        "issues": "Issues closed",
+        "issuesNote": "of {opened} opened",
+        "contributors": "Contributors",
+        "contributorsNote": "people + agents",
+        "locLabel": "lines of code",
+        "locScale": "Swift · Rust · C#"
+    },
+    "platforms": {
+        "eyebrow": "03 · Multi-platform",
+        "title": "Started on macOS, now across four platforms, with Android on the way.",
+        "status": {
+            "released": "Shipping",
+            "none": "Coming",
+            "beta": "Beta",
+            "roadmap": "Roadmap"
+        },
+        "rows": {
+            "mac": { "desc": "First release", "sub": "v0.1.0, where it all started" },
+            "ios": { "desc": "On iPhone and iPad", "sub": "TablePro for iOS" },
+            "windows": { "desc": "WinUI 3 app on the shared Rust core", "sub": "First release in the works" },
+            "linux": { "desc": "GTK 4 build", "sub": "linux-v0.1.0 line" },
+            "android": { "desc": "Kotlin + Compose on the shared core", "sub": "Just added to the roadmap" }
+        }
+    },
+    "engines": {
+        "eyebrow": "04 · Connect to anything",
+        "title": "{count} database engines, reaching nearly everything you run."
+    },
+    "features": {
+        "eyebrow": "05 · Not just more, deeper",
+        "meta": "Big features / 2026",
+        "items": [
+            { "index": "F.01", "title": "TablePro Sync", "body": "Connections, history and queries synced across your machines. End-to-end encrypted, with team and self-hosted options." },
+            { "index": "F.02", "title": "Built-in AI", "body": "A choice of model providers, a catalog that updates itself, and MCP that always asks before it runs anything." },
+            { "index": "F.03", "title": "Share links", "body": "Send a query result as a link, with sensitive columns masked. Works from the app and the web." },
+            { "index": "F.04", "title": "Shared Rust core", "body": "One core for Linux, Windows and, in time, macOS. Write a driver once, run it everywhere." }
+        ]
+    },
+    "languages": {
+        "eyebrow": "06 · Languages",
+        "title": "A native UI in seven languages, and counting.",
+        "more": "more on the way"
+    },
+    "reach": {
+        "stars": "GitHub stars",
+        "forks": "Forks",
+        "ageValue": "<1",
+        "ageLabel": "year old"
+    },
+    "build": {
+        "eyebrow": "07 · How it was built",
+        "flex": "Honest flex",
+        "title": "One person steering, a team of AI agents doing the rest.",
+        "note": "A pace no ordinary team keeps. This is the part of the year I most want to tell straight: the numbers below are estimates from the real cadence, not measured, so take them as that.",
+        "estimateTag": "estimate",
+        "cards": [
+            { "label": "PRs written by agents", "source": "source: internal" },
+            { "label": "Total agent-hours", "source": "source: internal" },
+            { "label": "AI spend for the year", "source": "source: billing" }
+        ]
+    },
+    "users": {
+        "eyebrow": "08 · People",
+        "title": "And in the end: on how many people's machines.",
+        "roughTag": "rough estimate",
+        "cards": [
+            { "label": "Active installs", "source": "source: Sparkle / update server" },
+            { "label": "Fleet queries run", "source": "source: PostHog (opt-in, a lower bound)" }
+        ],
+        "note": "For the record: GitHub asset downloads are driver-plugin zips, not app users. The real numbers live in Sparkle, the Homebrew cask and PostHog."
+    },
+    "footer": {
+        "end": "See you in",
+        "endYear": "2027.",
+        "signoff": "built by Dat + AI agents"
+    }
+}
