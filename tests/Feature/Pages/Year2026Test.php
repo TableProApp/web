@@ -55,8 +55,10 @@ it('renders in English only', function (): void {
         ->where('suggestion.hreflang', 'en'));
 });
 
-it('labels the user-facing figures as estimates, never as measured numbers', function (): void {
+it('labels the build figures and fleet queries as estimates, active installs as measured', function (): void {
     get('/2026')->assertOk()->assertInertia(fn(AssertableInertia $page) => $page
         ->where('content.build.estimateTag', 'estimate')
-        ->where('content.users.roughTag', 'rough estimate'));
+        ->where('content.users.roughTag', 'rough estimate')
+        ->where('content.users.realTag', 'measured')
+        ->where('stats.metrics.activeInstalls', 40000));
 });

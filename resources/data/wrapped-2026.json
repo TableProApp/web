@@ -3,7 +3,8 @@
   "year": 2026,
   "sources": {
     "repo": "git + GitHub API on TableProApp/TablePro, frozen at generatedAt",
-    "estimates": "owner estimates, not measured; agent % and agent-hours derived from merged-PR volume and the all-agent workflow, installs/queries are rough",
+    "metrics": "active installs measured by Sparkle",
+    "estimates": "owner estimates, not measured; agent % and agent-hours derived from merged-PR volume and the all-agent workflow, queries are rough",
     "platforms": "statuses read live from platforms.json; milestone dates frozen here",
     "engines": "derived from engines.json (published engines)"
   },
@@ -44,6 +45,9 @@
     "android": "2026-12-03"
   },
   "androidStatus": "roadmap",
+  "metrics": {
+    "activeInstalls": 40000
+  },
   "estimates": {
     "grounded": {
       "agentPrPercent": 95,
@@ -51,7 +55,6 @@
       "aiCostUsd": 50000
     },
     "rough": {
-      "activeInstalls": 20000,
       "fleetQueries": 6000000
     }
   }

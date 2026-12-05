@@ -25,9 +25,10 @@ interface Stats {
     };
     code: { totalLines: number; byLanguage: Array<{ language: string; lines: number }> };
     languages: number;
+    metrics: { activeInstalls: number };
     estimates: {
         grounded: { agentPrPercent: number; agentHours: number; aiCostUsd: number };
-        rough: { activeInstalls: number; fleetQueries: number };
+        rough: { fleetQueries: number };
     };
 }
 
@@ -211,10 +212,6 @@ export default function Year2026({ content, stats, engines, platforms }: Props) 
         { value: `~${est.grounded.agentPrPercent}%`, ...build.cards[0] },
         { value: `~${compact(est.grounded.agentHours)} h`, ...build.cards[1] },
         { value: `~$${compact(est.grounded.aiCostUsd)}`, ...build.cards[2] },
-    ];
-    const roughCards = [
-        { value: `~${compact(est.rough.activeInstalls)}`, ...users.cards[0] },
-        { value: `~${compact(est.rough.fleetQueries)}`, ...users.cards[1] },
     ];
 
     return (
@@ -424,7 +421,7 @@ export default function Year2026({ content, stats, engines, platforms }: Props) 
                         <p className="mt-5 max-w-[72ch] font-mono text-xs leading-relaxed text-muted-foreground">{build.note}</p>
                         <div className={`mt-6 grid grid-cols-1 border-t-[3px] border-l-[3px] md:grid-cols-3 ${RULE}`}>
                             {estimateCards.map((card) => (
-                                <EstimateCard key={card.label} tag={build.estimateTag} value={card.value} label={card.label} source={card.source} />
+                                <MetricCard key={card.label} tag={build.estimateTag} hatch value={card.value} label={card.label} source={card.source} />
                             ))}
                         </div>
                     </Section>
@@ -434,9 +431,8 @@ export default function Year2026({ content, stats, engines, platforms }: Props) 
                         <Eyebrow label={users.eyebrow} />
                         <SectionTitle>{users.title}</SectionTitle>
                         <div className={`mt-6 grid grid-cols-1 border-t-[3px] border-l-[3px] md:grid-cols-2 ${RULE}`}>
-                            {roughCards.map((card) => (
-                                <EstimateCard key={card.label} tag={users.roughTag} value={card.value} label={card.label} source={card.source} />
-                            ))}
+                            <MetricCard tag={users.realTag} tagSolid value={`${compact(stats.metrics.activeInstalls)}+`} label={users.cards[0].label} source={users.cards[0].source} />
+                            <MetricCard tag={users.roughTag} hatch value={`~${compact(est.rough.fleetQueries)}`} label={users.cards[1].label} source={users.cards[1].source} />
                         </div>
                         <p className="mt-4 max-w-[72ch] font-mono text-xs leading-relaxed text-muted-foreground">{users.note}</p>
                     </Section>
@@ -500,10 +496,26 @@ function BandCell({ value, label, first = false }: { value: ReactNode; label: st
     );
 }
 
-function EstimateCard({ tag, value, label, source }: { tag: string; value: string; label: string; source: string }) {
+function MetricCard({
+    tag,
+    value,
+    label,
+    source,
+    tagSolid = false,
+    hatch = false,
+}: {
+    tag: string;
+    value: string;
+    label: string;
+    source: string;
+    tagSolid?: boolean;
+    hatch?: boolean;
+}) {
     return (
-        <div className={`wr-hatch border-r-[3px] border-b-[3px] p-6 ${RULE}`}>
-            <span className="inline-block border border-accent px-1.5 py-1 font-mono text-[10px] tracking-widest text-accent-text uppercase">
+        <div className={`${hatch ? 'wr-hatch ' : ''}border-r-[3px] border-b-[3px] p-6 ${RULE}`}>
+            <span
+                className={`inline-block px-1.5 py-1 font-mono text-[10px] tracking-widest uppercase ${tagSolid ? 'bg-accent text-accent-foreground' : 'border border-accent text-accent-text'}`}
+            >
                 {tag}
             </span>
             <div className="wr-display wr-tnum mt-4 text-[clamp(2.5rem,6vw,4.75rem)] leading-[0.85]">{value}</div>
