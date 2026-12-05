@@ -43,9 +43,9 @@ it('reads platform statuses from platforms.json, so Windows is not shipping', fu
     expect($expected)->not->toBe('released');
 });
 
-it('is not indexed before launch', function (): void {
+it('is indexed', function (): void {
     get('/2026')->assertOk()->assertInertia(fn(AssertableInertia $page) => $page
-        ->where('seo.robots', fn(string $robots): bool => str_contains($robots, 'noindex')));
+        ->where('seo.robots', 'index, follow'));
 });
 
 it('renders in English only', function (): void {

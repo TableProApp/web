@@ -13,9 +13,9 @@ use Inertia\Response;
  *
  * The frozen figures are read from `resources/data/wrapped-2026.json`, the
  * engine list from `engines.json` and the platform statuses from
- * `platforms.json`. The user-facing estimates in that file are labelled as
- * estimates in the copy; they are not measured. The page is not indexed until
- * launch (`seo.indexable` is false in its content file).
+ * `platforms.json`. Active installs is a measured Sparkle figure; the other
+ * user-facing numbers (fleet queries, agent %, agent-hours, AI spend) are
+ * owner estimates, labelled as such in the copy.
  */
 class Year2026Controller extends Controller
 {
