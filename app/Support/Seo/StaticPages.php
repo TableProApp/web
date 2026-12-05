@@ -37,6 +37,7 @@ final class StaticPages implements PageFamily
         'landing.sponsors' => 'sponsors',
         'landing.roadmap' => 'roadmap',
         'landing.black-friday' => 'black-friday',
+        'landing.year-2026' => 'year-2026',
         'landing.blog.index' => 'blog',
     ];
 
@@ -63,6 +64,7 @@ final class StaticPages implements PageFamily
      */
     public const DEFAULT_LOCALE_ONLY = [
         'landing.roadmap',
+        'landing.year-2026',
     ];
 
     public function __construct(
