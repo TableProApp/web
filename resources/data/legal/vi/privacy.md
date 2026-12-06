@@ -1,7 +1,7 @@
 ---
 title: Chính sách quyền riêng tư
 description: Dữ liệu TablePro thu thập, mục đích, bên nhận, thời gian lưu giữ và quyền lựa chọn của bạn.
-updatedAt: "2026-12-04"
+updatedAt: "2026-12-07"
 ---
 
 Chính sách này áp dụng cho TablePro trên Mac, Linux, iPhone và iPad; tablepro.app; docs.tablepro.app; cùng dịch vụ tài khoản, mua hàng, hỗ trợ và newsletter. [Danh mục kỹ thuật](https://docs.tablepro.app/security/privacy) liệt kê trường dữ liệu, endpoint và cách kiểm soát. Mã nguồn ứng dụng nằm trong [repository công khai]({github}). Tài khoản TablePro cũng là tài khoản cho OSMates, nên chính sách này bao gồm những gì OSMates gửi tới tài khoản và việc mua OSMates. [Chính sách quyền riêng tư của OSMates](https://osmates.com/privacy) áp dụng cho ứng dụng và website của OSMates.
@@ -20,7 +20,7 @@ Một tài khoản TablePro dùng cho cả TablePro và OSMates. Dữ liệu tà
 
 ## Bên chịu trách nhiệm {#controller}
 
-{publisherName}, lập trình viên cá nhân tại {publisherCountry}, là bên kiểm soát dữ liệu cá nhân mô tả ở đây. Liên hệ [{email}](mailto:{email}). Chúng tôi không có cán bộ bảo vệ dữ liệu. Với nhóm, chúng tôi kiểm soát bản ghi tài khoản, lời mời và dịch vụ. Nội dung Team Library được xử lý theo chỉ dẫn của nhóm; nhóm quyết định nội dung đăng và người được truy cập. {publisherName} cũng làm OSMates và là bên kiểm soát dữ liệu của OSMates trong tài khoản TablePro.
+{publisherName}, lập trình viên cá nhân tại {publisherCountry}, là bên kiểm soát dữ liệu cá nhân mô tả ở đây. Liên hệ [{email}](mailto:{email}). Chúng tôi không có cán bộ bảo vệ dữ liệu. Với nhóm, chúng tôi kiểm soát bản ghi tài khoản, lời mời và dịch vụ. Nội dung Team Library được xử lý theo chỉ dẫn của nhóm; nhóm quyết định nội dung đăng và người được truy cập. {publisherName} cũng làm OSMates và là bên kiểm soát dữ liệu của OSMates trong tài khoản TablePro. Với báo cáo từ các máy Mac của một nhóm OSMates, nhóm là bên kiểm soát và chúng tôi là bên xử lý cho nhóm, như mục [Báo cáo từ Mac gửi nhóm OSMates](#osmates-team-macs) mô tả.
 
 <span id="lawful-basis"></span>
 
@@ -45,6 +45,14 @@ Tài khoản TablePro là một tài khoản duy nhất cho TablePro và OSMates
 Đăng nhập trong OSMates sẽ đăng ký máy Mac như mô tả ở [tài khoản](#account), với mã định danh suy ra từ UUID phần cứng của máy, không bao giờ là chính UUID đó. Sau đó máy Mac nhận các license OSMates của nó dưới dạng quyền sử dụng có chữ ký. Máy Mac không có internet kích hoạt bằng tệp kích hoạt tạo cho mã định danh của máy, chứa ID tài khoản của bạn và các license của máy; chúng tôi lưu bản ghi cho từng tệp. AWS KMS ký quyền sử dụng và tệp kích hoạt của OSMates, nên nhận nội dung của chúng.
 
 Các tài khoản từ dịch vụ tài khoản trước đây của OSMates tại account.osmates.com chuyển vào tài khoản TablePro theo các quy tắc sau. Tài khoản có email trùng với email của một tài khoản TablePro sẽ được gộp vào tài khoản đó khi cả hai địa chỉ đều đã xác minh. Tài khoản không trùng với tài khoản nào được chuyển thành một tài khoản riêng. Nếu chỉ trùng một địa chỉ chưa xác minh hoặc một cách đăng nhập đã liên kết, chúng tôi gộp thủ công tài khoản vào tài khoản đó hoặc không chuyển nó; tài khoản không được chuyển sẽ bị xóa cùng cơ sở dữ liệu cũ. Chúng tôi giữ ID tài khoản cũ liên kết với tài khoản để tìm khi hỗ trợ, kể cả từ tệp kích hoạt cấp trước khi chuyển. Passkey tạo cho osmates.com không được chuyển; hãy tạo passkey mới trong cổng tài khoản. Việc chuyển và gộp tài khoản dựa trên lợi ích chính đáng của chúng tôi là giữ mỗi người một tài khoản, cùng license và thiết bị của họ; bạn có thể phản đối qua [quyền của bạn](#rights).
+
+### Báo cáo từ Mac gửi nhóm OSMates {#osmates-team-macs}
+
+Chủ sở hữu và admin của một nhóm OSMates có thể bật báo cáo hằng ngày từ các máy Mac của nhóm. Một máy Mac chỉ gửi báo cáo khi chạy ứng dụng OSMates chính thức, đăng nhập bằng tài khoản có seat trong nhóm đó, hồ sơ cấu hình của tổ chức chỉ định nhóm trên máy Mac đó, và chủ sở hữu hoặc admin đã duyệt máy Mac đó trên trang Macs của nhóm trong cổng tài khoản. Trước đó máy Mac chỉ gửi yêu cầu, và nhóm thấy tên thiết bị cùng tên hoặc email của thành viên.
+
+Một báo cáo gồm phiên bản, kênh và edition của ứng dụng; model, phiên bản macOS, bộ nhớ, dung lượng trống của máy Mac và việc khóa đăng nhập có nằm trong Secure Enclave hay không; từng thiết lập được quản lý đang áp dụng, theo tên kèm hash SHA-256 của giá trị; ngày và kết quả của lần export audit hằng ngày gần nhất; số máy ảo tạm thời; và, với tối đa 256 máy ảo khác, một ID không thể đọc ngược, hệ điều hành và phiên bản, nguồn tạo, thiết lập mạng, chia sẻ thư mục, clipboard và sandbox, cùng số CPU, bộ nhớ và dung lượng đĩa. Báo cáo không có tên máy ảo, tên thiết bị, đường dẫn file, nội dung bên trong máy ảo hay thông tin sử dụng. [Danh sách của OSMates](https://osmates.com/privacy/macs) nêu từng trường.
+
+Với các báo cáo này, nhóm quyết định thu thập gì và để làm gì, nên nhóm là bên kiểm soát và chúng tôi là bên xử lý. Chúng tôi lưu báo cáo trên máy chủ OVH, hiển thị cho chủ sở hữu và admin của nhóm theo chỉ dẫn của nhóm và không dùng vào việc gì khác. Báo cáo không bao giờ đến PostHog hay Crisp, không bao giờ được gửi qua email và không nằm trong bản export tài khoản, vì đó là bản ghi của nhóm. Sự kiện audit của nhóm ghi lại lúc một máy Mac gửi yêu cầu, được duyệt hoặc rời nhóm, không kèm báo cáo. [Thời gian lưu giữ](#retention) cho biết khi nào báo cáo bị xóa.
 
 ### Mua hàng {#purchases}
 
@@ -195,7 +203,7 @@ Cloudflare Web Analytics không lưu gì trong trình duyệt. Trang công khai 
 
 | Bên nhận | Dữ liệu và mục đích |
 | --- | --- |
-| [OVH]({ovhPrivacy}) | Máy chủ, bản ghi dịch vụ và dữ liệu TablePro Sync |
+| [OVH]({ovhPrivacy}) | Máy chủ, bản ghi dịch vụ, dữ liệu TablePro Sync và báo cáo Mac của các nhóm OSMates |
 | [Cloudflare]({cloudflarePrivacy}) | DNS/proxy, R2 và backup, giấy tờ do trường cấp đang chờ xem xét, Turnstile, Cloudflare Web Analytics |
 | [Amazon Web Services]({awsPrivacy}) | Email Amazon SES, giao thư và tương tác newsletter; link CloudFront, sự kiện SNS/SQS; KMS ký quyền sử dụng và tệp kích hoạt của OSMates |
 | [PostHog EU]({posthogPrivacy}) | Analytics ứng dụng/máy chủ; ID tài khoản, không tên/email; yêu cầu trực tiếp kèm IP; sự kiện máy chủ ghi rõ TablePro hoặc OSMates |
@@ -226,6 +234,7 @@ Chúng tôi chưa đặt giới hạn thời gian tại những mục ghi như v
 | Đơn hàng và thông báo nhà cung cấp | Đơn hàng giữ cho thuế/kế toán, chưa có giới hạn. Xóa bỏ liên kết tài khoản/email. Sự kiện {merchant}, Amazon SES và Apple còn; thông tin cá nhân mua hàng và người nhận/tương tác email được xóa cho tài khoản đã xóa. |
 | TablePro Sync | Bản ghi đã sync và lịch sử query được giữ đến khi bạn xóa, đặt lại key hoặc xóa tài khoản, kể cả sau khi gói kết thúc. Mục đã xóa để lại một dấu xóa không kèm nội dung, để các thiết bị khác của bạn cũng xóa mục đó. Đặt lại key theo kiểu bắt đầu trống sẽ xóa bản ghi đã sync và lịch sử của bạn. Xóa tài khoản xóa chúng ngay, cùng key và thiết bị của bạn; thay đổi bạn đã làm trong thư viện của một nhóm vẫn ở lại với nhóm, không kèm tên bạn. Backup giữ các bản sao trước đó. |
 | Team Library | Mục đã xóa giữ phiên bản cuối để sync. Xóa nhóm thường xóa thư viện sau 30 ngày, trong thời gian đó có thể khôi phục. Xóa tài khoản chủ sở hữu duy nhất xóa nhóm/thư viện ngay. License hết không xóa thư viện. |
+| Báo cáo Mac của OSMates | Mỗi máy Mac một báo cáo, được thay bằng báo cáo mới, kèm giờ nhận. Bị xóa khi chủ sở hữu hoặc admin của nhóm gỡ máy Mac hoặc tắt báo cáo, khi thành viên đăng xuất hoặc mất seat, khi gói của nhóm không còn gồm báo cáo hoặc hồ sơ cấu hình chỉ định nhóm khác, và khi tài khoản hoặc nhóm bị xóa. Bản ghi của mỗi lần xóa (ID thiết bị và nhóm, lý do và thời điểm) được giữ không giới hạn thời gian, để sau khi khôi phục báo cáo bị xóa lại. Bản sao lưu giữ các bản cũ hơn. |
 | Xác thực | Link/mã hết hạn sau 15 phút, xóa 7 ngày sau. Session cổng 30 ngày. Token ứng dụng hết hạn 90 ngày sau lần dùng cuối, xóa 30 ngày sau. Job email giữ link/mã rõ đến cleanup: một ngày sau gửi hoặc 7 ngày sau bỏ gửi. |
 | Newsletter | Địa chỉ mới chưa xác nhận bị xóa sau 30 ngày. Địa chỉ đã xác nhận/chuyển sang giữ đến khi yêu cầu xóa hoặc xóa tài khoản dùng địa chỉ đó. Hủy vẫn giữ địa chỉ với trạng thái đã hủy. |
 | Danh sách chặn gửi | Địa chỉ bounce/spam và ngày đầu/cuối còn sau xóa tài khoản/đăng ký để ngăn gửi tiếp. Chưa có giới hạn. |

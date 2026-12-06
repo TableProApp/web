@@ -1,7 +1,7 @@
 ---
 title: Política de privacidade
 description: Dados coletados pelo TablePro, finalidades, destinatários, retenção, escolhas e direitos.
-updatedAt: "2026-12-04"
+updatedAt: "2026-12-07"
 ---
 
 Esta política cobre TablePro para Mac, Linux, iPhone e iPad; tablepro.app; docs.tablepro.app; e serviços de conta, compras, suporte e newsletter. O [inventário técnico](https://docs.tablepro.app/security/privacy) lista campos, destinos e controles. O código está no [repositório público]({github}). A conta TablePro também é a conta do OSMates, então esta política cobre o que o OSMates envia a ela e as compras do OSMates. A [política de privacidade do OSMates](https://osmates.com/privacy) cobre o app e o site dele.
@@ -20,7 +20,7 @@ Uma conta TablePro serve TablePro e OSMates. Os dados de conta dos dois produtos
 
 ## Responsável {#controller}
 
-{publisherName}, desenvolvedor individual no {publisherCountry}, é o controlador dos dados pessoais descritos. Contato: [{email}](mailto:{email}). Não temos encarregado de proteção de dados. Para equipes, controlamos registros de conta, convites e serviço. Processamos conteúdo da Team Library conforme instruções da equipe, que decide o que publicar e quem acessa. {publisherName} também desenvolve o OSMates e é o controlador dos dados do OSMates na conta TablePro.
+{publisherName}, desenvolvedor individual no {publisherCountry}, é o controlador dos dados pessoais descritos. Contato: [{email}](mailto:{email}). Não temos encarregado de proteção de dados. Para equipes, controlamos registros de conta, convites e serviço. Processamos conteúdo da Team Library conforme instruções da equipe, que decide o que publicar e quem acessa. {publisherName} também desenvolve o OSMates e é o controlador dos dados do OSMates na conta TablePro. Para relatórios dos Macs de uma equipe do OSMates, a equipe é a controladora e nós somos seu operador, como descreve [Relatórios de Macs para uma equipe do OSMates](#osmates-team-macs).
 
 <span id="lawful-basis"></span>
 
@@ -45,6 +45,14 @@ A conta TablePro é uma única conta para TablePro e OSMates, no mesmo servidor.
 Entrar no OSMates registra o Mac como descrito em [contas](#account), com um identificador derivado do UUID de hardware dele, nunca o próprio UUID. Depois o Mac recebe as licenças do OSMates como um direito assinado. Um Mac sem internet é ativado com um arquivo de ativação feito para seu identificador, que traz o ID da sua conta e as licenças dele; guardamos um registro de cada arquivo. O AWS KMS assina os direitos e arquivos de ativação do OSMates e por isso recebe o conteúdo deles.
 
 As contas do serviço de contas anterior do OSMates, em account.osmates.com, passam para a conta TablePro segundo estas regras. Uma conta cujo e-mail coincide com o de uma conta TablePro é unida a ela se os dois endereços estiverem verificados. Uma conta sem correspondência passa como conta própria. Se só coincidir um endereço não verificado ou um acesso vinculado, unimos manualmente a conta a essa conta ou a deixamos para trás; uma conta deixada para trás é excluída com o banco de dados anterior. Guardamos o ID de conta anterior ligado à conta para encontrá-la no suporte, inclusive a partir de arquivos de ativação emitidos antes da mudança. Passkeys criadas para osmates.com não passam; crie novas no portal. Mover e unir contas se baseia no nosso interesse legítimo em manter uma só conta por pessoa, com suas licenças e dispositivos; você pode se opor pelos seus [direitos](#rights).
+
+### Relatórios de Macs para uma equipe do OSMates {#osmates-team-macs}
+
+Proprietários e administradores de uma equipe do OSMates podem ativar relatórios diários dos Macs da equipe. Um Mac só envia relatórios se executa o app oficial do OSMates conectado a uma conta com assento nessa equipe, o perfil de configuração da organização nomeia a equipe nesse Mac e um proprietário ou administrador aprovou esse Mac na página Macs da equipe no portal. Até lá, o Mac apenas pede, e a equipe vê o nome do dispositivo e o nome ou e-mail do membro.
+
+Um relatório contém a versão, o canal e a edição do app; o modelo, a versão do macOS, a memória e o espaço livre do Mac, e se sua chave de login está no Secure Enclave; cada configuração gerenciada em vigor, por nome com um hash SHA-256 do valor; o dia e o resultado da última exportação diária de auditoria; o número de máquinas temporárias; e, para até 256 outras máquinas, um ID opaco, o sistema e a versão, a origem, as configurações de rede, compartilhamento de pastas, área de transferência e sandbox, e processadores, memória e tamanho do disco. Não contém nomes de máquinas, nome do dispositivo, caminhos de arquivos, conteúdo de dentro de uma máquina nem uso. [A lista do OSMates](https://osmates.com/privacy/macs) nomeia cada campo.
+
+Nesses relatórios, a equipe decide o que é coletado e para quê, então ela é a controladora e nós somos seu operador. Nós os guardamos em nosso servidor da OVH, mostramos aos proprietários e administradores da equipe conforme as instruções dela e não os usamos para mais nada. Eles nunca chegam ao PostHog ou ao Crisp, nunca são enviados por e-mail e ficam fora da exportação da conta, por serem registros da equipe. Os eventos de auditoria da equipe registram quando um Mac pediu, foi aprovado ou saiu, sem nenhum relatório. [Retenção](#retention) diz quando os relatórios são excluídos.
 
 ### Compras {#purchases}
 
@@ -195,7 +203,7 @@ Mude o consentimento com Cookie settings no rodapé ou aqui:
 
 | Destinatário | Dados e finalidade |
 | --- | --- |
-| [OVH]({ovhPrivacy}) | Servidor, registros do serviço e dados do TablePro Sync |
+| [OVH]({ovhPrivacy}) | Servidor, registros do serviço, dados do TablePro Sync e relatórios de Macs de equipes do OSMates |
 | [Cloudflare]({cloudflarePrivacy}) | DNS/proxy, R2/backups, documentos de instituições de ensino aguardando análise, Turnstile, Cloudflare Web Analytics |
 | [Amazon Web Services]({awsPrivacy}) | E-mail Amazon SES, entrega e interação; links CloudFront, eventos SNS/SQS; KMS assina direitos e arquivos de ativação do OSMates |
 | [PostHog EU]({posthogPrivacy}) | Análise app/servidor; IDs sem nomes/e-mails; pedidos diretos com IP; eventos do servidor indicam TablePro ou OSMates |
@@ -226,6 +234,7 @@ Não fixamos limite onde indicado. Excluir conta não exclui PostHog ou Crisp. E
 | Pedidos e avisos provedores | Pedidos fiscais/contábeis sem limite. Vínculos conta/e-mail removidos. Eventos {merchant}, Amazon SES e Apple ficam; dados pessoais de compra e destinatário/interação de e-mail são limpos para a conta excluída. |
 | TablePro Sync | Registros sincronizados e histórico de consultas ficam até você excluí-los, redefinir suas chaves ou excluir a conta, inclusive após o fim do plano. Item excluído deixa um marcador sem o conteúdo, para que seus outros dispositivos também o excluam. Uma redefinição de chaves que começa sem dados exclui seus registros sincronizados e histórico. Excluir a conta os exclui imediatamente, com suas chaves e dispositivos; suas alterações na biblioteca de uma equipe ficam com a equipe sem seu nome. Backups mantêm cópias anteriores. |
 | Team Library | Item excluído mantém última versão para sync. Exclusão normal de equipe remove biblioteca após 30 dias, restaurável antes. Excluir conta do único proprietário remove ambos imediatamente. Fim da licença não exclui. |
+| Relatórios de Macs do OSMates | Um relatório por Mac, substituído a cada novo, com a hora em que chegou. Excluído quando um proprietário ou administrador da equipe remove o Mac ou desativa os relatórios, quando o membro sai da conta ou perde o assento, quando o plano da equipe não inclui mais relatórios ou o perfil nomeia outra equipe, e quando a conta ou a equipe é excluída. Um registro de cada exclusão (IDs do dispositivo e da equipe, motivo e hora) fica sem prazo, para que uma restauração exclua o relatório de novo. Backups guardam cópias anteriores. |
 | Autenticação | Links/códigos expiram em 15 minutos, excluídos 7 dias depois. Sessões 30 dias. Tokens expiram 90 dias após uso, excluídos 30 depois. Jobs e-mail guardam texto claro até limpeza: um dia após enviar ou 7 após desistir. |
 | Newsletter | Novos endereços não confirmados após 30 dias. Confirmados/migrados até solicitação ou exclusão da conta com o endereço. Cancelar mantém endereço marcado cancelado. |
 | Supressão | Endereços com falhas/denúncias e primeiras/últimas datas ficam após excluir conta/inscrição para impedir envios. Sem limite. |
