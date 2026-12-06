@@ -1,7 +1,7 @@
 ---
 title: Privacy policy
 description: What TablePro collects, why it is used, who receives it, how long it stays, and your choices and rights.
-updatedAt: "2026-12-04"
+updatedAt: "2026-12-06"
 ---
 
 This policy covers TablePro for Mac, Linux, iPhone and iPad; tablepro.app; docs.tablepro.app; and our account, purchase, support and newsletter services. The [technical inventory](https://docs.tablepro.app/security/privacy) lists app fields, endpoints and controls. The apps' source is in the [public repository]({github}). The TablePro Account is also the account for OSMates, so this policy covers what OSMates sends to it and OSMates purchases. [OSMates' privacy policy](https://osmates.com/privacy) covers its app and website.
@@ -20,7 +20,7 @@ One TablePro Account serves TablePro and OSMates. Both products' account data si
 
 ## Who is responsible {#controller}
 
-{publisherName}, an individual developer in {publisherCountry}, is the controller for the personal data described here. Contact [{email}](mailto:{email}). We have no data protection officer. For teams, we manage account, invitation and service records as controller. We process published Team Library content on the team's instructions; the team decides what to publish and who has access. {publisherName} also makes OSMates and is the controller for its data in the TablePro Account.
+{publisherName}, an individual developer in {publisherCountry}, is the controller for the personal data described here. Contact [{email}](mailto:{email}). We have no data protection officer. For teams, we manage account, invitation and service records as controller. We process published Team Library content on the team's instructions; the team decides what to publish and who has access. {publisherName} also makes OSMates and is the controller for its data in the TablePro Account. For reports from an OSMates team's Macs, the team is the controller and we are its processor, as [Mac reports to an OSMates team](#osmates-team-macs) describes.
 
 <span id="lawful-basis"></span>
 
@@ -45,6 +45,14 @@ The TablePro Account is one account for TablePro and OSMates, on the same server
 Signing in to OSMates registers the Mac as described under [accounts](#account), with an identifier derived from its hardware UUID, never the UUID itself. The Mac then receives its OSMates licenses as a signed entitlement. A Mac without internet activates with an activation file made for its identifier, which carries your account ID and its licenses; we keep a record of each file. AWS KMS signs OSMates' entitlements and activation files, so it receives their contents.
 
 Accounts from OSMates' earlier account service at account.osmates.com move into the TablePro Account by these rules. An account whose email address matches a TablePro Account's merges into it when both addresses are verified. An account with no match moves in as its own account. Where only an unverified address or a linked sign-in matches, we merge the account into that account by hand or leave it behind; an account left behind is deleted with the earlier database. We keep the earlier account ID linked to the account to find it for support, including from activation files issued before the move. Passkeys made for osmates.com do not move; add new ones in the portal. Moving and merging accounts rests on our legitimate interest in keeping one account per person, with its licenses and devices; you can object through [your rights](#rights).
+
+### Mac reports to an OSMates team {#osmates-team-macs}
+
+An OSMates team's owners and admins can turn on daily reports from the team's Macs. A Mac reports only when it runs the official OSMates app signed in to an account with a seat in that team, the organization's configuration profile names the team on that Mac, and an owner or admin approved that Mac on the team's Macs page in the portal. Until then the Mac only asks, and the team sees its device name and its member's name or email.
+
+A report holds the app's version, channel and edition; the Mac's model, macOS version, memory, free space and whether its sign-in key is in its Secure Enclave; each managed setting in force, by name with a SHA-256 hash of its value; the day and result of the last daily audit export; a count of temporary machines; and, for up to 256 other machines, an opaque ID, the system and version, what it was made from, its network, folder sharing, clipboard and sandbox settings, and its processors, memory and disk size. It holds no machine names, device name, file paths, content from inside a machine or usage. [OSMates' list](https://osmates.com/privacy/macs) names every field.
+
+For these reports, the team decides what is collected and why, so it is the controller and we are its processor. We store them on our OVH server, show them to the team's owners and admins on the team's instructions and use them for nothing else. They never reach PostHog or Crisp, are never emailed and are left out of the account export, as the team's records. The team's audit events record when a Mac asked, was approved or left, without any report. [How long data is kept](#retention) says when reports are deleted.
 
 ### Purchases {#purchases}
 
@@ -195,7 +203,7 @@ Change analytics consent with Cookie settings in the footer or here:
 
 | Recipient | Data and purpose |
 | --- | --- |
-| [OVH]({ovhPrivacy}) | Hosts our server, service records and TablePro Sync data |
+| [OVH]({ovhPrivacy}) | Hosts our server, service records, TablePro Sync data and OSMates teams' Mac reports |
 | [Cloudflare]({cloudflarePrivacy}) | DNS/proxy traffic, R2 storage and backups, school documents awaiting review, Turnstile, Web Analytics |
 | [Amazon Web Services]({awsPrivacy}) | Amazon SES emails, delivery and newsletter engagement; CloudFront tracking links, SNS/SQS delivery events; KMS signing of OSMates entitlements and activation files |
 | [PostHog EU]({posthogPrivacy}) | App and server analytics; account IDs, no names/emails; direct requests include IP addresses; server events name TablePro or OSMates |
@@ -226,6 +234,7 @@ We have not set a time limit where the table says so. Deleting an account does n
 | Orders and provider notifications | Orders stay for tax/accounting, without a set time limit. Deletion removes account/email links. {merchant}, Amazon SES and Apple event records remain; personal purchase details and email recipient/engagement details are scrubbed for the deleted account. |
 | TablePro Sync | Synced records and query history stay until you delete them, reset your keys or delete your account, including after your plan ends. A deleted item leaves a marker without its content, so your other devices delete it too. A key reset that starts empty deletes your synced records and history. Deleting your account deletes them, with your keys and devices, at once; your changes to a team's library stay with the team without your name. Backups keep earlier copies. |
 | Team Library | A deleted item keeps its last version for sync. Ordinary team deletion removes its library after 30 days, during which it is restorable. Deleting its sole owner's account removes the team and library at once. A license ending does not delete the library. |
+| OSMates Mac reports | One report per Mac, replaced by each new one, with the hour it arrived. Deleted when a team admin removes the Mac or turns reports off, when its member signs out or loses the seat, when the team's plan no longer includes reports or the profile names another team, and when the device, account or team is deleted. A record of each deletion (device and team IDs, reason and time) stays without a time limit, so a restore deletes the report again. Backups keep earlier copies. |
 | Authentication | Sign-in links/codes expire after 15 minutes and are deleted 7 days later. Portal sessions last 30 days. App tokens expire 90 days after last use and are deleted 30 days later. Email jobs retain plain-text codes/links until cleanup: a day after sending, or 7 days after giving up. |
 | Newsletter | Unconfirmed new addresses are deleted after 30 days. Confirmed and migrated addresses stay until deletion on request or deletion of the account using that address. Unsubscribe keeps the address marked unsubscribed. |
 | Suppression list | Bounced/complained addresses and first/last occurrence dates stay after account or subscription deletion to prevent further mail. No time limit set. |

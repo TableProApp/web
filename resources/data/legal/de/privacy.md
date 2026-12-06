@@ -1,7 +1,7 @@
 ---
 title: Datenschutzerklärung
 description: Welche Daten TablePro erhebt, wofür, wer sie erhält, wie lange sie bleiben und welche Rechte du hast.
-updatedAt: "2026-12-04"
+updatedAt: "2026-12-06"
 ---
 
 Diese Erklärung gilt für TablePro auf Mac, Linux, iPhone und iPad; tablepro.app; docs.tablepro.app; sowie Konto, Käufe, Support und Newsletter. Das [technische Verzeichnis](https://docs.tablepro.app/security/privacy) nennt Felder, Ziele und Einstellungen. Der Code steht im [öffentlichen Repository]({github}). Das TablePro-Konto ist auch das Konto für OSMates; daher umfasst diese Erklärung, was OSMates an das Konto sendet, und Käufe von OSMates. Für App und Website von OSMates gilt die [Datenschutzerklärung von OSMates](https://osmates.com/privacy).
@@ -20,7 +20,7 @@ Ein TablePro-Konto dient TablePro und OSMates. Die Kontodaten beider Produkte li
 
 ## Verantwortlicher {#controller}
 
-{publisherName}, selbstständiger Entwickler in {publisherCountry}, ist für die beschriebenen personenbezogenen Daten verantwortlich. Kontakt: [{email}](mailto:{email}). Wir haben keinen Datenschutzbeauftragten. Für Teams verwalten wir Konto-, Einladungs- und Dienstdaten als Verantwortlicher. Veröffentlichte Team Library-Inhalte verarbeiten wir nach Weisung des Teams. Es bestimmt Inhalt und Zugriff. {publisherName} entwickelt auch OSMates und ist für die Daten von OSMates im TablePro-Konto verantwortlich.
+{publisherName}, selbstständiger Entwickler in {publisherCountry}, ist für die beschriebenen personenbezogenen Daten verantwortlich. Kontakt: [{email}](mailto:{email}). Wir haben keinen Datenschutzbeauftragten. Für Teams verwalten wir Konto-, Einladungs- und Dienstdaten als Verantwortlicher. Veröffentlichte Team Library-Inhalte verarbeiten wir nach Weisung des Teams. Es bestimmt Inhalt und Zugriff. {publisherName} entwickelt auch OSMates und ist für die Daten von OSMates im TablePro-Konto verantwortlich. Für Berichte der Macs eines OSMates-Teams ist das Team Verantwortlicher und wir sind sein Auftragsverarbeiter, wie [Berichte von Macs an ein OSMates-Team](#osmates-team-macs) beschreibt.
 
 <span id="lawful-basis"></span>
 
@@ -45,6 +45,14 @@ Das TablePro-Konto ist ein Konto für TablePro und OSMates, auf demselben Server
 Die Anmeldung in OSMates registriert den Mac wie unter [Konten](#account) beschrieben, mit einer aus seiner Hardware-UUID abgeleiteten Kennung, nie der UUID selbst. Danach erhält der Mac seine OSMates-Lizenzen als signierte Berechtigung. Ein Mac ohne Internet wird mit einer Aktivierungsdatei für seine Kennung aktiviert, die deine Konto-ID und seine Lizenzen enthält; wir speichern zu jeder Datei einen Eintrag. AWS KMS signiert die Berechtigungen und Aktivierungsdateien von OSMates und erhält dabei ihren Inhalt.
 
 Konten aus dem früheren Kontodienst von OSMates unter account.osmates.com ziehen nach diesen Regeln in das TablePro-Konto um. Ein Konto, dessen E-Mail-Adresse der eines TablePro-Kontos entspricht, wird mit diesem zusammengeführt, wenn beide Adressen bestätigt sind. Ein Konto ohne Treffer zieht als eigenes Konto um. Stimmt nur eine unbestätigte Adresse oder eine verknüpfte Anmeldung überein, führen wir das Konto von Hand mit diesem Konto zusammen oder lassen es zurück; ein zurückgelassenes Konto wird mit der früheren Datenbank gelöscht. Die frühere Konto-ID bleibt mit dem Konto verknüpft, damit der Support es findet, auch über Aktivierungsdateien von vor dem Umzug. Passkeys für osmates.com ziehen nicht mit um; lege im Portal neue an. Umzug und Zusammenführung stützen sich auf unser berechtigtes Interesse, für jede Person ein Konto mit ihren Lizenzen und Geräten zu führen; widersprechen kannst du über [deine Rechte](#rights).
+
+### Berichte von Macs an ein OSMates-Team {#osmates-team-macs}
+
+Eigentümer und Admins eines OSMates-Teams können tägliche Berichte der Macs des Teams einschalten. Ein Mac berichtet nur, wenn er die offizielle OSMates-App ausführt und mit einem Konto mit Arbeitsplatz im Team angemeldet ist, das Konfigurationsprofil der Organisation das Team auf diesem Mac nennt und ein Eigentümer oder Admin diesen Mac auf der Macs-Seite des Teams im Portal freigegeben hat. Bis dahin fragt der Mac nur an, und das Team sieht seinen Gerätenamen und Namen oder E-Mail seines Mitglieds.
+
+Ein Bericht enthält Version, Kanal und Edition der App; Modell, macOS-Version, Arbeitsspeicher und freien Speicher des Macs und ob sein Anmeldeschlüssel in der Secure Enclave liegt; jede erzwungene verwaltete Einstellung mit Namen und SHA-256-Hash ihres Werts; Tag und Ergebnis des letzten täglichen Audit-Exports; die Zahl temporärer Maschinen; und für bis zu 256 weitere Maschinen eine undurchsichtige ID, System und Version, ihre Herkunft, Einstellungen für Netzwerk, Ordnerfreigabe, Zwischenablage und Sandbox sowie Prozessoren, Arbeitsspeicher und Festplattengröße. Er enthält keine Maschinennamen, keinen Gerätenamen, keine Dateipfade, keine Inhalte aus einer Maschine und keine Nutzung. [Die Liste von OSMates](https://osmates.com/privacy/macs) nennt jedes Feld.
+
+Bei diesen Berichten bestimmt das Team, was erhoben wird und wozu; es ist daher Verantwortlicher und wir sind sein Auftragsverarbeiter. Wir speichern sie auf unserem OVH-Server, zeigen sie den Eigentümern und Admins des Teams nach dessen Weisung und nutzen sie für nichts anderes. Sie gelangen nie zu PostHog oder Crisp, werden nie per E-Mail versandt und fehlen im Kontoexport, da sie Aufzeichnungen des Teams sind. Die Audit-Ereignisse des Teams halten fest, wann ein Mac anfragte, freigegeben wurde oder ausschied, ohne einen Bericht. [Aufbewahrung](#retention) sagt, wann Berichte gelöscht werden.
 
 ### Käufe {#purchases}
 
@@ -195,7 +203,7 @@ Cloudflare Web Analytics speichert nichts im Browser. Öffentliche Seiten setzen
 
 | Empfänger | Daten und Zweck |
 | --- | --- |
-| [OVH]({ovhPrivacy}) | Server, Dienstdaten und Daten von TablePro Sync |
+| [OVH]({ovhPrivacy}) | Server, Dienstdaten, Daten von TablePro Sync und Mac-Berichte von OSMates-Teams |
 | [Cloudflare]({cloudflarePrivacy}) | DNS/Proxy, R2 und Backups, Schul- und Hochschuldokumente in Prüfung, Turnstile, Cloudflare Web Analytics |
 | [Amazon Web Services]({awsPrivacy}) | Amazon SES Mail, Zustellung und Newsletterinteraktion; CloudFront-Links, SNS/SQS-Ereignisse; KMS signiert Berechtigungen und Aktivierungsdateien von OSMates |
 | [PostHog EU]({posthogPrivacy}) | App-/Serveranalyse; IDs ohne Namen/E-Mail; direkte Anfragen mit IP; Serverereignisse nennen TablePro oder OSMates |
@@ -226,6 +234,7 @@ Wo angegeben, haben wir keine Zeitgrenze festgelegt. Kontolöschung löscht nich
 | Bestellungen und Anbieterhinweise | Steuer-/Buchhaltungsbestellungen ohne feste Grenze. Konto-/E-Mail-Verknüpfung wird entfernt. {merchant}-, Amazon-SES- und Apple-Ereignisse bleiben; persönliche Kauf- und Mail-Empfänger/Interaktionsdaten werden für das gelöschte Konto bereinigt. |
 | TablePro Sync | Synchronisierte Datensätze und Abfrageverlauf bleiben, bis du sie löschst, deine Schlüssel zurücksetzt oder dein Konto löschst, auch nach Ende deines Tarifs. Ein gelöschtes Element hinterlässt eine Markierung ohne Inhalt, damit deine anderen Geräte es ebenfalls löschen. Setzt du die Schlüssel zurück und beginnst leer, werden deine synchronisierten Datensätze und dein Verlauf gelöscht. Kontolöschung löscht sie sofort, zusammen mit deinen Schlüsseln und Geräten; deine Änderungen an der Bibliothek eines Teams bleiben ohne deinen Namen beim Team. Backups behalten frühere Kopien. |
 | Team Library | Gelöschtes Element behält letzte Version für Sync. Normale Teamlöschung entfernt Bibliothek nach 30 Tagen, davor wiederherstellbar. Konto des einzigen Eigentümers löschen entfernt beides sofort. Lizenzende löscht nicht. |
+| Mac-Berichte von OSMates | Ein Bericht je Mac, ersetzt durch jeden neuen, mit der Stunde seines Eingangs. Gelöscht, wenn ein Team-Admin den Mac entfernt oder Berichte ausschaltet, sein Mitglied sich abmeldet oder den Arbeitsplatz verliert, der Tarif des Teams keine Berichte mehr umfasst oder das Profil ein anderes Team nennt, und wenn Gerät, Konto oder Team gelöscht werden. Ein Eintrag je Löschung (Geräte- und Team-ID, Grund und Zeit) bleibt ohne Frist, damit eine Wiederherstellung den Bericht erneut löscht. Backups enthalten frühere Kopien. |
 | Authentifizierung | Links/Codes verfallen nach 15 Minuten, Löschung 7 Tage später. Portalsitzung 30 Tage. Apptokens verfallen 90 Tage nach Nutzung, Löschung 30 Tage danach. Mailjobs behalten Klartext bis Bereinigung: einen Tag nach Versand oder 7 nach Aufgabe. |
 | Newsletter | Neue unbestätigte Adressen nach 30 Tagen gelöscht. Bestätigte/migrierte bis Anfrage oder Löschung des zugehörigen Kontos. Abmeldung behält Adresse als abgemeldet. |
 | Sperrliste | Rückläufer-/Beschwerdeadressen und erste/letzte Daten bleiben nach Konto-/Abolöschung gegen weitere Mail. Keine Grenze. |

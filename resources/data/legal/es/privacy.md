@@ -1,7 +1,7 @@
 ---
 title: Política de privacidad
 description: Qué recoge TablePro, para qué, quién lo recibe, cuánto se conserva y tus opciones y derechos.
-updatedAt: "2026-12-04"
+updatedAt: "2026-12-06"
 ---
 
 Esta política cubre TablePro para Mac, Linux, iPhone y iPad; tablepro.app; docs.tablepro.app; y los servicios de cuentas, compras, soporte y boletines. El [inventario técnico](https://docs.tablepro.app/security/privacy) enumera campos, destinos y controles. El código está en el [repositorio público]({github}). La cuenta de TablePro es también la cuenta de OSMates, así que esta política cubre lo que OSMates le envía y las compras de OSMates. La [política de privacidad de OSMates](https://osmates.com/privacy) cubre su aplicación y su web.
@@ -20,7 +20,7 @@ Una cuenta de TablePro sirve para TablePro y OSMates. Los datos de cuenta de amb
 
 ## Responsable {#controller}
 
-{publisherName}, desarrollador independiente en {publisherCountry}, es el responsable de estos datos personales. Contacta en [{email}](mailto:{email}). No tenemos delegado de protección de datos. Para equipos, somos responsables de los registros de cuenta, invitaciones y servicio. Tratamos el contenido publicado en Team Library según las instrucciones del equipo, que decide qué publicar y quién accede. {publisherName} también desarrolla OSMates y es responsable de los datos de OSMates en la cuenta de TablePro.
+{publisherName}, desarrollador independiente en {publisherCountry}, es el responsable de estos datos personales. Contacta en [{email}](mailto:{email}). No tenemos delegado de protección de datos. Para equipos, somos responsables de los registros de cuenta, invitaciones y servicio. Tratamos el contenido publicado en Team Library según las instrucciones del equipo, que decide qué publicar y quién accede. {publisherName} también desarrolla OSMates y es responsable de los datos de OSMates en la cuenta de TablePro. Para los informes de los Mac de un equipo de OSMates, el equipo es el responsable y nosotros su encargado del tratamiento, como describe [Informes de Mac a un equipo de OSMates](#osmates-team-macs).
 
 <span id="lawful-basis"></span>
 
@@ -45,6 +45,14 @@ La cuenta de TablePro es una sola cuenta para TablePro y OSMates, en el mismo se
 Acceder en OSMates registra el Mac como se describe en [cuentas](#account), con un identificador derivado de su UUID de hardware, nunca el UUID en sí. Después el Mac recibe sus licencias de OSMates como un derecho firmado. Un Mac sin internet se activa con un archivo de activación hecho para su identificador, que contiene tu ID de cuenta y sus licencias; guardamos un registro de cada archivo. AWS KMS firma los derechos y archivos de activación de OSMates, por lo que recibe su contenido.
 
 Las cuentas del servicio de cuentas anterior de OSMates, en account.osmates.com, pasan a la cuenta de TablePro según estas reglas. Una cuenta cuyo correo coincide con el de una cuenta de TablePro se fusiona con ella si ambos correos están verificados. Una cuenta sin coincidencia pasa como cuenta propia. Si solo coincide un correo sin verificar o un acceso vinculado, fusionamos la cuenta con esa cuenta a mano o la dejamos atrás; una cuenta que se deja atrás se borra con la base de datos anterior. Guardamos el ID de cuenta anterior vinculado a la cuenta para encontrarla en soporte, también desde archivos de activación emitidos antes del traslado. Las passkeys creadas para osmates.com no se trasladan; crea otras nuevas en el portal. Trasladar y fusionar cuentas se basa en nuestro interés legítimo en mantener una sola cuenta por persona, con sus licencias y dispositivos; puedes oponerte ejerciendo [tus derechos](#rights).
+
+### Informes de Mac a un equipo de OSMates {#osmates-team-macs}
+
+Los propietarios y administradores de un equipo de OSMates pueden activar informes diarios de los Mac del equipo. Un Mac informa solo si ejecuta la app oficial de OSMates con una cuenta que tiene plaza en ese equipo, el perfil de configuración de la organización nombra el equipo en ese Mac y un propietario o administrador aprobó ese Mac en la página Macs del equipo en el portal. Hasta entonces, el Mac solo lo solicita, y el equipo ve su nombre de dispositivo y el nombre o correo de su miembro.
+
+Un informe contiene la versión, el canal y la edición de la app; el modelo, la versión de macOS, la memoria y el espacio libre del Mac, y si su clave de inicio de sesión está en su Secure Enclave; cada ajuste gestionado en vigor, por nombre y con un hash SHA-256 de su valor; el día y el resultado de la última exportación diaria de auditoría; el número de máquinas temporales; y, para hasta 256 máquinas más, un ID opaco, el sistema y la versión, su origen, sus ajustes de red, carpetas compartidas, portapapeles y sandbox, y sus procesadores, memoria y tamaño de disco. No contiene nombres de máquinas, nombre del dispositivo, rutas de archivos, contenido de dentro de una máquina ni uso. [La lista de OSMates](https://osmates.com/privacy/macs) nombra cada campo.
+
+En estos informes, el equipo decide qué se recoge y para qué, así que es el responsable y nosotros su encargado del tratamiento. Los guardamos en nuestro servidor de OVH, los mostramos a los propietarios y administradores del equipo según sus instrucciones y no los usamos para nada más. Nunca llegan a PostHog ni a Crisp, nunca se envían por correo y quedan fuera de la exportación de la cuenta, porque son registros del equipo. Los eventos de auditoría del equipo registran cuándo un Mac lo solicitó, fue aprobado o salió, sin ningún informe. [Conservación](#retention) indica cuándo se borran los informes.
 
 ### Compras {#purchases}
 
@@ -195,7 +203,7 @@ Cambia el consentimiento con Cookie settings en el pie o aquí:
 
 | Destinatario | Datos y fin |
 | --- | --- |
-| [OVH]({ovhPrivacy}) | Servidor, registros del servicio y datos de TablePro Sync |
+| [OVH]({ovhPrivacy}) | Servidor, registros del servicio, datos de TablePro Sync e informes de Mac de equipos de OSMates |
 | [Cloudflare]({cloudflarePrivacy}) | DNS/proxy, almacenamiento R2/copias, documentos de instituciones educativas pendientes de revisión, Turnstile, Cloudflare Web Analytics |
 | [Amazon Web Services]({awsPrivacy}) | Amazon SES: correo, entrega e interacción; enlaces CloudFront, eventos SNS/SQS; KMS firma derechos y archivos de activación de OSMates |
 | [PostHog EU]({posthogPrivacy}) | Analítica de aplicación/servidor; IDs sin nombres/correos; solicitudes directas con IP; eventos del servidor indican TablePro u OSMates |
@@ -226,6 +234,7 @@ No hemos fijado límite donde así se indica. Borrar la cuenta no borra PostHog 
 | Pedidos y avisos de proveedores | Pedidos por impuestos/contabilidad sin límite fijado. Se quitan enlaces de cuenta/correo. Quedan eventos de {merchant}, Amazon SES y Apple; se limpian datos personales de compra y destinatario/interacción de correo de la cuenta borrada. |
 | TablePro Sync | Los registros sincronizados y el historial de consultas se conservan hasta que los borres, restablezcas tus claves o borres la cuenta, también tras terminar el plan. Un elemento borrado deja una marca sin su contenido, para que tus otros dispositivos también lo borren. Un restablecimiento de claves que empieza sin datos borra tus registros sincronizados y tu historial. Borrar la cuenta los borra al momento, junto con tus claves y dispositivos; tus cambios en la biblioteca de un equipo quedan en el equipo sin tu nombre. Las copias de seguridad conservan copias anteriores. |
 | Team Library | Elementos borrados conservan última versión para sincronizar. Borrado normal de equipo elimina biblioteca a los 30 días, restaurable antes. Borrar cuenta del único propietario elimina ambos al momento. Fin de licencia no la borra. |
+| Informes de Mac de OSMates | Un informe por Mac, sustituido por cada nuevo, con la hora en que llegó. Se borra cuando un administrador del equipo quita el Mac o desactiva los informes, cuando su miembro cierra sesión o pierde la plaza, cuando el plan del equipo ya no incluye informes o el perfil nombra otro equipo, y cuando se borra el dispositivo, la cuenta o el equipo. Un registro de cada borrado (IDs del dispositivo y del equipo, motivo y hora) se conserva sin plazo, para que una restauración vuelva a borrar el informe. Las copias de seguridad guardan copias anteriores. |
 | Autenticación | Enlaces/códigos caducan en 15 minutos, se borran 7 días después. Sesión: 30 días. Tokens: caducan 90 días tras uso, se borran 30 días después. Tareas de correo guardan texto claro hasta limpieza: un día tras enviar o 7 tras abandonar. |
 | Boletín | Direcciones nuevas no confirmadas: 30 días. Confirmadas/migradas hasta petición o borrado de cuenta con ese correo. La baja conserva dirección como dada de baja. |
 | Supresión | Direcciones con rebotes/quejas y fechas primera/última quedan tras borrar cuenta/suscripción para impedir más envíos. Sin límite. |

@@ -1,7 +1,7 @@
 ---
 title: Informativa sulla privacy
 description: Dati raccolti da TablePro, finalità, destinatari, conservazione, scelte e diritti.
-updatedAt: "2026-12-04"
+updatedAt: "2026-12-06"
 ---
 
 Questa informativa copre TablePro per Mac, Linux, iPhone e iPad; tablepro.app; docs.tablepro.app; e servizi di account, acquisto, assistenza e newsletter. L'[inventario tecnico](https://docs.tablepro.app/security/privacy) elenca campi, destinazioni e controlli. Il codice è nel [repository pubblico]({github}). L'account TablePro è anche l'account di OSMates, quindi questa informativa copre ciò che OSMates gli invia e gli acquisti di OSMates. L'[informativa privacy di OSMates](https://osmates.com/privacy) copre la sua app e il suo sito.
@@ -20,7 +20,7 @@ Un account TablePro serve TablePro e OSMates. I dati account dei due prodotti st
 
 ## Titolare {#controller}
 
-{publisherName}, sviluppatore indipendente in {publisherCountry}, è titolare dei dati personali descritti. Contatto: [{email}](mailto:{email}). Non abbiamo un responsabile della protezione dei dati. Per i gruppi siamo titolari dei dati di account, inviti e servizio. Trattiamo i contenuti Team Library su istruzione del gruppo, che decide cosa pubblicare e chi accede. {publisherName} sviluppa anche OSMates ed è titolare dei dati di OSMates nell'account TablePro.
+{publisherName}, sviluppatore indipendente in {publisherCountry}, è titolare dei dati personali descritti. Contatto: [{email}](mailto:{email}). Non abbiamo un responsabile della protezione dei dati. Per i gruppi siamo titolari dei dati di account, inviti e servizio. Trattiamo i contenuti Team Library su istruzione del gruppo, che decide cosa pubblicare e chi accede. {publisherName} sviluppa anche OSMates ed è titolare dei dati di OSMates nell'account TablePro. Per i rapporti dei Mac di un gruppo OSMates, il gruppo è titolare e noi siamo il suo responsabile del trattamento, come descrive [Rapporti dei Mac a un gruppo OSMates](#osmates-team-macs).
 
 <span id="lawful-basis"></span>
 
@@ -45,6 +45,14 @@ L'account TablePro è un unico account per TablePro e OSMates, sullo stesso serv
 Accedere in OSMates registra il Mac come descritto in [account](#account), con un identificativo derivato dal suo UUID hardware, mai l'UUID stesso. Il Mac riceve poi le sue licenze OSMates come diritto firmato. Un Mac senza internet si attiva con un file di attivazione creato per il suo identificativo, che contiene il tuo ID account e le sue licenze; conserviamo una registrazione di ogni file. AWS KMS firma diritti e file di attivazione di OSMates e ne riceve quindi il contenuto.
 
 Gli account del precedente servizio account di OSMates, su account.osmates.com, passano all'account TablePro secondo queste regole. Un account la cui e-mail coincide con quella di un account TablePro viene unito a esso se entrambi gli indirizzi sono verificati. Un account senza corrispondenza passa come account a sé. Se coincide solo un indirizzo non verificato o un accesso collegato, uniamo a mano l'account a quell'account o lo lasciamo indietro; un account lasciato indietro viene cancellato con il precedente database. Conserviamo il precedente ID account collegato all'account per trovarlo in assistenza, anche da file di attivazione emessi prima del passaggio. Le passkey create per osmates.com non passano; creane di nuove nel portale. Trasferimento e unione degli account si basano sul nostro legittimo interesse a mantenere un solo account per persona, con le sue licenze e i suoi dispositivi; puoi opporti con i tuoi [diritti](#rights).
+
+### Rapporti dei Mac a un gruppo OSMates {#osmates-team-macs}
+
+Proprietari e amministratori di un gruppo OSMates possono attivare rapporti giornalieri dai Mac del gruppo. Un Mac invia rapporti solo se esegue l'app ufficiale OSMates con un account che ha un posto nel gruppo, il profilo di configurazione dell'organizzazione nomina il gruppo su quel Mac e un proprietario o amministratore ha approvato quel Mac nella pagina Macs del gruppo nel portale. Fino ad allora il Mac chiede soltanto, e il gruppo vede il nome del dispositivo e il nome o l'e-mail del suo membro.
+
+Un rapporto contiene versione, canale ed edizione dell'app; modello, versione di macOS, memoria e spazio libero del Mac, e se la sua chiave di accesso è nella Secure Enclave; ogni impostazione gestita in vigore, per nome con un hash SHA-256 del valore; giorno ed esito dell'ultima esportazione giornaliera dell'audit; il numero di macchine temporanee; e, per un massimo di 256 altre macchine, un ID opaco, sistema e versione, l'origine, le impostazioni di rete, condivisione cartelle, appunti e sandbox, e processori, memoria e dimensione del disco. Non contiene nomi delle macchine, nome del dispositivo, percorsi di file, contenuti interni a una macchina né dati d'uso. [L'elenco di OSMates](https://osmates.com/privacy/macs) indica ogni campo.
+
+Per questi rapporti il gruppo decide cosa raccogliere e perché, quindi è titolare e noi siamo il suo responsabile del trattamento. Li conserviamo sul nostro server OVH, li mostriamo a proprietari e amministratori del gruppo su sua istruzione e non li usiamo per altro. Non arrivano mai a PostHog o Crisp, non vengono mai inviati per e-mail e restano fuori dall'esportazione dell'account, perché sono dati del gruppo. Gli eventi di audit del gruppo registrano quando un Mac ha chiesto, è stato approvato o è uscito, senza alcun rapporto. [Conservazione](#retention) indica quando i rapporti vengono cancellati.
 
 ### Acquisti {#purchases}
 
@@ -195,7 +203,7 @@ Modifica il consenso con Cookie settings nel piè di pagina o qui:
 
 | Destinatario | Dati e scopo |
 | --- | --- |
-| [OVH]({ovhPrivacy}) | Server, dati del servizio e dati TablePro Sync |
+| [OVH]({ovhPrivacy}) | Server, dati del servizio, dati TablePro Sync e rapporti dei Mac dei gruppi OSMates |
 | [Cloudflare]({cloudflarePrivacy}) | DNS/proxy, R2 e backup, documenti scolastici in attesa di verifica, Turnstile, Cloudflare Web Analytics |
 | [Amazon Web Services]({awsPrivacy}) | E-mail Amazon SES, consegna e interazione; link CloudFront, eventi SNS/SQS; KMS firma diritti e file di attivazione OSMates |
 | [PostHog EU]({posthogPrivacy}) | Analisi app/server; ID senza nomi/e-mail; richieste dirette con IP; eventi server indicano TablePro o OSMates |
@@ -226,6 +234,7 @@ Non abbiamo fissato limiti dove indicato. Eliminare l'account non elimina PostHo
 | Ordini e avvisi fornitori | Ordini per fisco/contabilità senza limite. Rimossi legami account/e-mail. Eventi {merchant}, Amazon SES e Apple restano; dati personali d'acquisto e destinatario/interazione e-mail sono ripuliti per l'account eliminato. |
 | TablePro Sync | Record sincronizzati e cronologia query restano finché non li elimini, reimposti le chiavi o elimini l'account, anche dopo la fine del piano. Un elemento eliminato lascia un indicatore senza contenuto, così anche gli altri tuoi dispositivi lo eliminano. Una reimpostazione delle chiavi che parte senza dati elimina record sincronizzati e cronologia. Eliminare l'account li elimina subito, con chiavi e dispositivi; le tue modifiche alla libreria di un gruppo restano al gruppo senza il tuo nome. I backup conservano copie precedenti. |
 | Team Library | Elementi cancellati mantengono ultima versione per sync. Cancellazione normale gruppo: libreria dopo 30 giorni, prima ripristinabile. Eliminare account dell'unico proprietario rimuove entrambi subito. Fine licenza non elimina. |
+| Rapporti dei Mac OSMates | Un rapporto per Mac, sostituito da ogni nuovo, con l'ora di arrivo. Cancellato quando un amministratore del gruppo rimuove il Mac o disattiva i rapporti, quando il suo membro esce dall'account o perde il posto, quando il piano del gruppo non include più i rapporti o il profilo nomina un altro gruppo, e quando il dispositivo, l'account o il gruppo viene cancellato. Una traccia di ogni cancellazione (ID di dispositivo e gruppo, motivo e ora) resta senza limite di tempo, così un ripristino cancella di nuovo il rapporto. I backup conservano copie precedenti. |
 | Autenticazione | Link/codici scadono in 15 minuti, cancellati 7 giorni dopo. Sessioni 30 giorni. Token scadono 90 giorni dopo uso, cancellati 30 dopo. Job e-mail mantengono testo chiaro fino alla pulizia: un giorno dopo invio o 7 dopo rinuncia. |
 | Newsletter | Nuovi indirizzi non confermati dopo 30 giorni. Confermati/migrati fino a richiesta o eliminazione account con quell'indirizzo. Disiscrizione conserva indirizzo segnato come tale. |
 | Soppressione | Indirizzi respinti/segnalati e prime/ultime date restano dopo cancellazione account/iscrizione per impedire invii. Nessun limite. |

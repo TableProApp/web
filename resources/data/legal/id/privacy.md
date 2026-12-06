@@ -1,7 +1,7 @@
 ---
 title: Kebijakan privasi
 description: Data yang dikumpulkan TablePro, tujuan, penerima, masa penyimpanan, pilihan dan hak Anda.
-updatedAt: "2026-12-04"
+updatedAt: "2026-12-06"
 ---
 
 Kebijakan ini mencakup TablePro untuk Mac, Linux, iPhone dan iPad; tablepro.app; docs.tablepro.app; serta layanan akun, pembelian, dukungan dan newsletter. [Inventaris teknis](https://docs.tablepro.app/security/privacy) memuat kolom, tujuan jaringan dan kontrol. Kode ada di [repositori publik]({github}). Akun TablePro juga merupakan akun untuk OSMates, jadi kebijakan ini mencakup apa yang dikirim OSMates ke akun itu dan pembelian OSMates. [Kebijakan privasi OSMates](https://osmates.com/privacy) mencakup aplikasi dan situsnya.
@@ -20,7 +20,7 @@ Satu akun TablePro melayani TablePro dan OSMates. Data akun kedua produk ada dal
 
 ## Penanggung jawab {#controller}
 
-{publisherName}, pengembang perorangan di {publisherCountry}, adalah pengendali data pribadi yang dijelaskan di sini. Hubungi [{email}](mailto:{email}). Kami tidak memiliki petugas perlindungan data. Untuk tim, kami mengendalikan catatan akun, undangan dan layanan. Konten Team Library diproses menurut instruksi tim; tim menentukan isi dan akses. {publisherName} juga membuat OSMates dan menjadi pengendali data OSMates di akun TablePro.
+{publisherName}, pengembang perorangan di {publisherCountry}, adalah pengendali data pribadi yang dijelaskan di sini. Hubungi [{email}](mailto:{email}). Kami tidak memiliki petugas perlindungan data. Untuk tim, kami mengendalikan catatan akun, undangan dan layanan. Konten Team Library diproses menurut instruksi tim; tim menentukan isi dan akses. {publisherName} juga membuat OSMates dan menjadi pengendali data OSMates di akun TablePro. Untuk laporan dari Mac milik tim OSMates, tim adalah pengendali dan kami pemrosesnya, seperti dijelaskan di [Laporan Mac ke tim OSMates](#osmates-team-macs).
 
 <span id="lawful-basis"></span>
 
@@ -45,6 +45,14 @@ Akun TablePro adalah satu akun untuk TablePro dan OSMates, di server yang sama. 
 Masuk di OSMates mendaftarkan Mac seperti dijelaskan di [akun](#account), dengan pengenal yang diturunkan dari UUID perangkat kerasnya, tidak pernah UUID itu sendiri. Mac lalu menerima lisensi OSMates-nya sebagai hak yang ditandatangani. Mac tanpa internet diaktifkan dengan file aktivasi yang dibuat untuk pengenalnya, berisi ID akun Anda dan lisensinya; kami menyimpan catatan setiap file. AWS KMS menandatangani hak dan file aktivasi OSMates, sehingga menerima isinya.
 
 Akun dari layanan akun OSMates sebelumnya di account.osmates.com pindah ke akun TablePro menurut aturan berikut. Akun yang emailnya sama dengan email akun TablePro digabungkan ke akun itu jika kedua alamat terverifikasi. Akun tanpa kecocokan pindah sebagai akun tersendiri. Jika yang cocok hanya alamat yang belum terverifikasi atau cara masuk yang tertaut, kami menggabungkan akun itu ke akun tersebut secara manual atau meninggalkannya; akun yang ditinggalkan dihapus bersama basis data lama. Kami menyimpan ID akun lama yang terhubung ke akun untuk menemukannya saat dukungan, termasuk dari file aktivasi yang terbit sebelum perpindahan. Passkey untuk osmates.com tidak ikut pindah; buat yang baru di portal. Pemindahan dan penggabungan akun didasarkan pada kepentingan sah kami untuk menjaga satu akun per orang, beserta lisensi dan perangkatnya; Anda dapat menolaknya melalui [hak](#rights) Anda.
+
+### Laporan Mac ke tim OSMates {#osmates-team-macs}
+
+Pemilik dan admin tim OSMates dapat menyalakan laporan harian dari Mac tim. Mac hanya melapor jika menjalankan aplikasi OSMates resmi yang masuk dengan akun yang memiliki seat di tim itu, profil konfigurasi organisasi menyebut tim tersebut di Mac itu, dan pemilik atau admin menyetujui Mac itu di halaman Macs tim di portal. Sebelum itu Mac hanya meminta, dan tim melihat nama perangkatnya serta nama atau email anggotanya.
+
+Laporan berisi versi, kanal dan edisi aplikasi; model, versi macOS, memori dan ruang kosong Mac, serta apakah kunci masuknya berada di Secure Enclave; setiap pengaturan terkelola yang berlaku, menurut nama dengan hash SHA-256 nilainya; hari dan hasil ekspor audit harian terakhir; jumlah mesin sementara; dan, untuk hingga 256 mesin lain, ID buram, sistem dan versi, asal pembuatannya, pengaturan jaringan, berbagi folder, clipboard dan sandbox, serta prosesor, memori dan ukuran disk. Laporan tidak berisi nama mesin, nama perangkat, path file, isi dari dalam mesin atau penggunaan. [Daftar OSMates](https://osmates.com/privacy/macs) menyebut setiap kolom.
+
+Untuk laporan ini, tim menentukan apa yang dikumpulkan dan untuk apa, jadi tim adalah pengendali dan kami pemrosesnya. Kami menyimpannya di server OVH kami, menampilkannya kepada pemilik dan admin tim sesuai instruksi tim, dan tidak menggunakannya untuk hal lain. Laporan tidak pernah sampai ke PostHog atau Crisp, tidak pernah dikirim lewat email, dan tidak termasuk ekspor akun karena merupakan catatan tim. Peristiwa audit tim mencatat kapan Mac meminta, disetujui atau keluar, tanpa isi laporan. [Masa penyimpanan](#retention) menjelaskan kapan laporan dihapus.
 
 ### Pembelian {#purchases}
 
@@ -195,7 +203,7 @@ Ubah persetujuan dengan Cookie settings di footer atau di sini:
 
 | Penerima | Data dan tujuan |
 | --- | --- |
-| [OVH]({ovhPrivacy}) | Server, catatan layanan dan data TablePro Sync |
+| [OVH]({ovhPrivacy}) | Server, catatan layanan, data TablePro Sync dan laporan Mac tim OSMates |
 | [Cloudflare]({cloudflarePrivacy}) | DNS/proxy, R2/backup, dokumen sekolah yang menunggu tinjauan, Turnstile, Cloudflare Web Analytics |
 | [Amazon Web Services]({awsPrivacy}) | Email Amazon SES, pengiriman dan interaksi; tautan CloudFront, peristiwa SNS/SQS; KMS menandatangani hak dan file aktivasi OSMates |
 | [PostHog EU]({posthogPrivacy}) | Analitik aplikasi/server; ID tanpa nama/email; permintaan langsung memuat IP; peristiwa server menyebut TablePro atau OSMates |
@@ -226,6 +234,7 @@ Kami belum menetapkan batas bila tabel menyatakan demikian. Menghapus akun tidak
 | Pesanan dan notifikasi penyedia | Pesanan pajak/akuntansi tanpa batas. Tautan akun/email dihapus. Peristiwa {merchant}, Amazon SES dan Apple tetap; data pribadi pembelian dan penerima/interaksi email dibersihkan untuk akun yang dihapus. |
 | TablePro Sync | Catatan tersinkron dan riwayat kueri disimpan sampai Anda menghapusnya, mengatur ulang kunci atau menghapus akun, termasuk setelah paket berakhir. Item yang dihapus meninggalkan penanda tanpa isinya, sehingga perangkat Anda yang lain juga menghapusnya. Pengaturan ulang kunci yang dimulai kosong menghapus catatan tersinkron dan riwayat Anda. Menghapus akun menghapus semuanya segera, beserta kunci dan perangkat Anda; perubahan Anda pada pustaka tim tetap di tim tanpa nama Anda. Backup menyimpan salinan sebelumnya. |
 | Team Library | Item dihapus mempertahankan versi terakhir untuk sync. Penghapusan tim biasa menghapus pustaka setelah 30 hari, dapat dipulihkan sebelumnya. Menghapus akun pemilik tunggal menghapus keduanya segera. Lisensi berakhir tidak menghapus. |
+| Laporan Mac OSMates | Satu laporan per Mac, diganti oleh setiap laporan baru, dengan jam kedatangannya. Dihapus saat admin tim mengeluarkan Mac atau mematikan laporan, saat anggotanya keluar dari akun atau kehilangan seat, saat paket tim tidak lagi mencakup laporan atau profil menyebut tim lain, dan saat perangkat, akun atau tim dihapus. Catatan setiap penghapusan (ID perangkat dan tim, alasan dan waktu) disimpan tanpa batas waktu, agar pemulihan menghapus laporan itu lagi. Backup menyimpan salinan sebelumnya. |
 | Autentikasi | Link/kode kedaluwarsa 15 menit, dihapus 7 hari kemudian. Sesi 30 hari. Token kedaluwarsa 90 hari setelah dipakai, dihapus 30 hari kemudian. Job email menyimpan teks biasa sampai pembersihan: sehari setelah kirim atau 7 hari setelah menyerah. |
 | Newsletter | Alamat baru belum dikonfirmasi dihapus setelah 30 hari. Terkonfirmasi/migrasi sampai diminta atau akun dengan alamat itu dihapus. Berhenti tetap menyimpan alamat sebagai berhenti. |
 | Penekanan kirim | Alamat pantulan/keluhan dan tanggal pertama/terakhir tetap setelah akun/langganan dihapus untuk mencegah kiriman. Tanpa batas. |

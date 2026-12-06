@@ -1,7 +1,7 @@
 ---
 title: Politique de confidentialité
 description: Les données recueillies par TablePro, leurs usages, destinataires et durées de conservation, vos choix et droits.
-updatedAt: "2026-12-04"
+updatedAt: "2026-12-06"
 ---
 
 Cette politique couvre TablePro sur Mac, Linux, iPhone et iPad ; tablepro.app ; docs.tablepro.app ; et nos services de compte, achats, assistance et newsletter. L'[inventaire technique](https://docs.tablepro.app/security/privacy) précise champs, destinations et réglages. Le code figure dans le [dépôt public]({github}). Le compte TablePro est aussi le compte d'OSMates : cette politique couvre donc ce qu'OSMates lui envoie et les achats OSMates. La [politique de confidentialité d'OSMates](https://osmates.com/privacy) couvre son app et son site.
@@ -20,7 +20,7 @@ Un compte TablePro sert TablePro et OSMates. Les données de compte des deux pro
 
 ## Responsable {#controller}
 
-{publisherName}, développeur indépendant installé au {publisherCountry}, est responsable des données personnelles décrites ici. Contact : [{email}](mailto:{email}). Nous n'avons pas de délégué à la protection des données. Pour les équipes, nous contrôlons les dossiers de compte, d'invitation et de service. Le contenu Team Library est traité sur instruction de l'équipe, qui choisit ce qu'elle publie et qui y accède. {publisherName} développe aussi OSMates et est responsable des données d'OSMates dans le compte TablePro.
+{publisherName}, développeur indépendant installé au {publisherCountry}, est responsable des données personnelles décrites ici. Contact : [{email}](mailto:{email}). Nous n'avons pas de délégué à la protection des données. Pour les équipes, nous contrôlons les dossiers de compte, d'invitation et de service. Le contenu Team Library est traité sur instruction de l'équipe, qui choisit ce qu'elle publie et qui y accède. {publisherName} développe aussi OSMates et est responsable des données d'OSMates dans le compte TablePro. Pour les rapports des Mac d'une équipe OSMates, l'équipe est responsable du traitement et nous sommes son sous-traitant, comme le décrit [Rapports des Mac à une équipe OSMates](#osmates-team-macs).
 
 <span id="lawful-basis"></span>
 
@@ -45,6 +45,14 @@ Le compte TablePro est un seul compte pour TablePro et OSMates, sur le même ser
 Se connecter dans OSMates enregistre le Mac comme décrit sous [comptes](#account), avec un identifiant dérivé de son UUID matériel, jamais l'UUID lui-même. Le Mac reçoit ensuite ses licences OSMates sous forme de droit signé. Un Mac sans internet s'active avec un fichier d'activation créé pour son identifiant, qui contient votre ID de compte et ses licences ; nous gardons une trace de chaque fichier. AWS KMS signe les droits et fichiers d'activation d'OSMates et en reçoit donc le contenu.
 
 Les comptes de l'ancien service de comptes d'OSMates, sur account.osmates.com, passent dans le compte TablePro selon ces règles. Un compte dont l'e-mail correspond à celui d'un compte TablePro est fusionné avec lui si les deux adresses sont vérifiées. Un compte sans correspondance passe comme compte distinct. Si seule une adresse non vérifiée ou une connexion liée correspond, nous fusionnons le compte avec ce compte à la main ou le laissons de côté ; un compte laissé de côté est supprimé avec l'ancienne base de données. Nous gardons l'ancien ID de compte lié au compte pour le retrouver en assistance, y compris depuis des fichiers d'activation émis avant le transfert. Les passkeys créées pour osmates.com ne sont pas transférées ; créez-en de nouvelles dans le portail. Le transfert et la fusion des comptes reposent sur notre intérêt légitime à garder un seul compte par personne, avec ses licences et appareils ; vous pouvez vous y opposer via [vos droits](#rights).
+
+### Rapports des Mac à une équipe OSMates {#osmates-team-macs}
+
+Les propriétaires et administrateurs d'une équipe OSMates peuvent activer des rapports quotidiens des Mac de l'équipe. Un Mac n'envoie de rapport que s'il exécute l'app officielle OSMates connectée à un compte qui a une place dans cette équipe, que le profil de configuration de l'organisation nomme l'équipe sur ce Mac et qu'un propriétaire ou administrateur a approuvé ce Mac sur la page Macs de l'équipe dans le portail. D'ici là, le Mac ne fait que demander, et l'équipe voit le nom de l'appareil et le nom ou l'e-mail de son membre.
+
+Un rapport contient la version, le canal et l'édition de l'app ; le modèle, la version de macOS, la mémoire et l'espace libre du Mac, et si sa clé de connexion est dans sa Secure Enclave ; chaque réglage géré en vigueur, par nom avec un hachage SHA-256 de sa valeur ; le jour et le résultat du dernier export d'audit quotidien ; le nombre de machines temporaires ; et, pour jusqu'à 256 autres machines, un ID opaque, le système et la version, leur origine, leurs réglages de réseau, de partage de dossiers, de presse-papiers et de sandbox, ainsi que processeurs, mémoire et taille du disque. Il ne contient ni noms de machines, ni nom de l'appareil, ni chemins de fichiers, ni contenu d'une machine, ni usage. [La liste d'OSMates](https://osmates.com/privacy/macs) nomme chaque champ.
+
+Pour ces rapports, l'équipe décide de ce qui est collecté et pourquoi : elle est donc responsable du traitement et nous sommes son sous-traitant. Nous les conservons sur notre serveur OVH, les montrons aux propriétaires et administrateurs de l'équipe selon ses instructions et ne les utilisons à rien d'autre. Ils n'arrivent jamais chez PostHog ni Crisp, ne sont jamais envoyés par e-mail et restent hors de l'export du compte, car ce sont des dossiers de l'équipe. Les événements d'audit de l'équipe notent quand un Mac a demandé, a été approuvé ou est parti, sans aucun rapport. [Conservation](#retention) indique quand les rapports sont supprimés.
 
 ### Achats {#purchases}
 
@@ -195,7 +203,7 @@ Modifiez l'accord analytique avec Cookie settings au pied de page ou ici :
 
 | Destinataire | Données et but |
 | --- | --- |
-| [OVH]({ovhPrivacy}) | Serveur, dossiers du service et données TablePro Sync |
+| [OVH]({ovhPrivacy}) | Serveur, dossiers du service, données TablePro Sync et rapports des Mac des équipes OSMates |
 | [Cloudflare]({cloudflarePrivacy}) | DNS/proxy, R2 et sauvegardes, documents scolaires en attente d'examen, Turnstile, Cloudflare Web Analytics |
 | [Amazon Web Services]({awsPrivacy}) | E-mails Amazon SES, livraison et engagement ; liens CloudFront, événements SNS/SQS ; KMS signe droits et fichiers d'activation d'OSMates |
 | [PostHog EU]({posthogPrivacy}) | Analyse app/serveur ; IDs sans noms/e-mails ; requêtes directes avec IP ; événements serveur indiquant TablePro ou OSMates |
@@ -226,6 +234,7 @@ Aucune limite n'est fixée là où le tableau le dit. Supprimer le compte n'effa
 | Commandes et avis fournisseurs | Commandes pour fiscalité/comptabilité sans limite fixée. Les liens compte/e-mail sont retirés. Les événements {merchant}, Amazon SES et Apple restent ; données personnelles d'achat et de destinataire/engagement sont nettoyées pour le compte supprimé. |
 | TablePro Sync | Les enregistrements synchronisés et l'historique des requêtes restent jusqu'à ce que vous les supprimiez, réinitialisiez vos clés ou supprimiez votre compte, y compris après la fin de votre formule. Un élément supprimé laisse un marqueur sans son contenu, pour que vos autres appareils le suppriment aussi. Une réinitialisation des clés qui repart à vide supprime vos enregistrements synchronisés et votre historique. Supprimer votre compte les supprime immédiatement, avec vos clés et vos appareils ; vos modifications de la bibliothèque d'une équipe restent à l'équipe, sans votre nom. Les sauvegardes gardent des copies antérieures. |
 | Team Library | Un élément supprimé garde sa dernière version pour sync. Suppression ordinaire d'équipe : bibliothèque effacée après 30 jours, restaurable avant. Suppression du compte du seul propriétaire : équipe/bibliothèque effacées immédiatement. Fin de licence sans effacement. |
+| Rapports des Mac OSMates | Un rapport par Mac, remplacé par chaque nouveau, avec l'heure de son arrivée. Supprimé quand un administrateur de l'équipe retire le Mac ou désactive les rapports, quand son membre se déconnecte ou perd sa place, quand la formule de l'équipe n'inclut plus les rapports ou que le profil nomme une autre équipe, et quand l'appareil, le compte ou l'équipe est supprimé. Une trace de chaque suppression (ID de l'appareil et de l'équipe, motif et heure) reste sans limite de durée, pour qu'une restauration supprime de nouveau le rapport. Les sauvegardes gardent des copies antérieures. |
 | Authentification | Liens/codes expirent après 15 minutes, effacés 7 jours plus tard. Sessions : 30 jours. Jetons : expirent 90 jours après usage, effacés 30 jours après. Tâches e-mail gardent le texte clair jusqu'au nettoyage : un jour après envoi ou 7 après abandon. |
 | Newsletter | Nouvelles adresses non confirmées : 30 jours. Confirmées/migrées jusqu'à demande ou suppression du compte de cette adresse. Désinscription garde l'adresse marquée désinscrite. |
 | Suppression d'envoi | Adresses rejetées/plaignantes et premières/dernières dates restent après suppression du compte/inscription pour bloquer l'envoi. Aucune limite. |

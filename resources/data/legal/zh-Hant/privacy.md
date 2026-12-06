@@ -1,7 +1,7 @@
 ---
 title: 隱私政策
 description: TablePro 收集的資料、用途、接收方、儲存時間，以及您的選擇和權利。
-updatedAt: "2026-12-04"
+updatedAt: "2026-12-06"
 ---
 
 本政策涵蓋 Mac、Linux、iPhone 和 iPad 上的 TablePro；tablepro.app；docs.tablepro.app；以及帳戶、購買、支援和郵件訂閱服務。[技術清單](https://docs.tablepro.app/security/privacy)列出欄位、端點和控制選項。App原始碼位於[公開倉庫]({github})。TablePro 帳戶也是 OSMates 的帳戶，因此本政策也涵蓋 OSMates 傳送到帳戶的內容和 OSMates 的購買。OSMates 的 App 和網站適用 [OSMates 隱私政策](https://osmates.com/privacy)。
@@ -20,7 +20,7 @@ Mac 和 Linux 預設開啟使用資料，可關閉。已發布的 iPhone 和 iPa
 
 ## 負責方 {#controller}
 
-{publisherName} 是位於{publisherCountry}的獨立開發者，也是本政策所述個人資料的控制者。聯絡 [{email}](mailto:{email})。我們沒有資料保護官。對於團隊，我們作為控制者管理帳戶、邀請和服務記錄。Team Library 釋出內容按團隊指示處理；團隊決定釋出什麼及誰能訪問。{publisherName} 也開發 OSMates，是 TablePro 帳戶中 OSMates 資料的控制者。
+{publisherName} 是位於{publisherCountry}的獨立開發者，也是本政策所述個人資料的控制者。聯絡 [{email}](mailto:{email})。我們沒有資料保護官。對於團隊，我們作為控制者管理帳戶、邀請和服務記錄。Team Library 釋出內容按團隊指示處理；團隊決定釋出什麼及誰能訪問。{publisherName} 也開發 OSMates，是 TablePro 帳戶中 OSMates 資料的控制者。對於 OSMates 團隊的 Mac 報告，團隊是控制者，我們是其處理者，詳見[傳送給 OSMates 團隊的 Mac 報告](#osmates-team-macs)。
 
 <span id="lawful-basis"></span>
 
@@ -45,6 +45,14 @@ TablePro 帳戶是 TablePro 和 OSMates 共用的一個帳戶，執行在同一�
 在 OSMates 中登入會按[帳戶和裝置](#account)所述註冊該 Mac，使用由其硬體 UUID 衍生的識別碼，從不傳送 UUID 本身。之後 Mac 以簽章的使用權憑證接收其 OSMates 授權。無網路的 Mac 使用為其識別碼產生的啟用檔案啟用，檔案包含您的帳戶 ID 和該 Mac 的授權；我們保存每個檔案的記錄。AWS KMS 為 OSMates 的使用權憑證和啟用檔案簽章，因此會收到其內容。
 
 OSMates 以前位於 account.osmates.com 的帳戶服務中的帳戶按以下規則遷入 TablePro 帳戶。郵箱與某個 TablePro 帳戶的郵箱相同且雙方均已驗證的帳戶會合併到該帳戶。沒有匹配的帳戶作為獨立帳戶遷入。若只有未驗證的地址或已連結的登入方式相同，我們會手動將其合併到該帳戶，或不遷移它；未遷移的帳戶隨舊資料庫一起刪除。我們將以前的帳戶 ID 與帳戶關聯保存，以便支援時查找，包括透過遷移前簽發的啟用檔案查找。為 osmates.com 建立的通行金鑰不會遷移；請在門戶中新建。遷移和合併帳戶基於我們讓每人保留一個帳戶及其授權和裝置的合法利益；您可透過[權利](#rights)提出反對。
+
+### 傳送給 OSMates 團隊的 Mac 報告 {#osmates-team-macs}
+
+OSMates 團隊的所有者和管理員可以開啟團隊 Mac 的每日報告。只有當 Mac 執行官方 OSMates 應用程式並以在該團隊擁有席位的帳戶登入、組織的設定描述檔在該 Mac 上指定該團隊，且所有者或管理員已在入口網站的團隊 Macs 頁面核准該 Mac 時，它才會傳送報告。在此之前，Mac 只會提出申請，團隊可看到其裝置名稱及成員的姓名或郵箱。
+
+報告包含：應用程式的版本、通道和版本類型；Mac 的型號、macOS 版本、記憶體、可用空間，以及登入金鑰是否位於 Secure Enclave；每項生效的託管設定，按名稱附其值的 SHA-256 雜湊；最近一次每日審計匯出的日期和結果；臨時虛擬機的數量；以及最多 256 台其他虛擬機各自的不透明 ID、系統與版本、建立來源、網路、資料夾共享、剪貼簿和沙盒設定，以及處理器、記憶體和磁碟大小。報告不含虛擬機名稱、裝置名稱、檔案路徑、虛擬機內部內容或使用情況。[OSMates 的清單](https://osmates.com/privacy/macs)列出每個欄位。
+
+對於這些報告，由團隊決定收集什麼以及用途，因此團隊是控制者，我們是其處理者。我們將報告儲存在 OVH 伺服器上，按團隊指示向團隊所有者和管理員展示，不作他用。報告絕不會傳送到 PostHog 或 Crisp，也不會透過郵件傳送，並作為團隊的記錄不包含在帳戶匯出中。團隊審計事件記錄 Mac 申請、獲准或退出的時間，但不含報告內容。報告何時刪除見[儲存期限](#retention)。
 
 ### 購買 {#purchases}
 
@@ -195,7 +203,7 @@ Cloudflare Web Analytics 不在瀏覽器儲存內容。公開頁面不設第一�
 
 | 接收方 | 資料與目的 |
 | --- | --- |
-| [OVH]({ovhPrivacy}) | 伺服器、服務記錄和 TablePro Sync 資料託管 |
+| [OVH]({ovhPrivacy}) | 伺服器、服務記錄、TablePro Sync 資料和 OSMates 團隊 Mac 報告託管 |
 | [Cloudflare]({cloudflarePrivacy}) | DNS/代理、R2/備份、待審核的學校文件、Turnstile、Cloudflare Web Analytics |
 | [Amazon Web Services]({awsPrivacy}) | Amazon SES 郵件、投遞及互動；CloudFront 連結、SNS/SQS 事件；KMS 為 OSMates 使用權憑證和啟用檔案簽章 |
 | [PostHog EU]({posthogPrivacy}) | App/伺服器分析；帳戶 ID，無姓名/郵箱；直接請求含 IP；伺服器事件註明 TablePro 或 OSMates |
@@ -226,6 +234,7 @@ OVH 伺服器和 Amazon SES 在新加坡（SES 為 `ap-southeast-1`）。為 OSM
 | 訂單和提供方通知 | 稅務/會計訂單未設期限。刪除移除帳戶/郵箱關聯。{merchant}、Amazon SES 和 Apple 事件保留；清理被刪帳戶的購買個人資訊、郵件收件人/互動詳情。 |
 | TablePro Sync | 已同步記錄和查詢歷史保留至您刪除它們、重置金鑰或刪除帳戶為止，套餐結束後也是如此。已刪除的項目留下不含內容的標記，以便您的其他裝置也將其刪除。從空資料開始的金鑰重置會刪除您的已同步記錄和歷史。刪除帳戶會立即刪除它們以及您的金鑰和裝置；您對團隊庫的變更保留在團隊中，不帶您的姓名。備份保留較早的副本。 |
 | Team Library | 已刪專案保留最後版本用於同步。普通刪除團隊後 30 天刪庫，期間可恢復。刪除唯一所有者帳戶立即刪團隊和庫。授權結束不刪庫。 |
+| OSMates Mac 報告 | 每台 Mac 一份，每次新報告取代舊報告，並記錄到達時間（精確到小時）。團隊管理員移除 Mac 或關閉報告、成員登出或失去席位、團隊套餐不再包含報告或描述檔指定其他團隊，以及裝置、帳戶或團隊被刪除時刪除。每次刪除的記錄（裝置和團隊 ID、原因和時間）無期限保留，以便還原後再次刪除報告。備份保留較早的副本。 |
 | 認證 | 連結/驗證碼 15 分鐘過期，7 天后刪除。門戶會話 30 天。App令牌末次使用 90 天后過期，再過 30 天刪除。郵件任務儲存明文直到清理：傳送後一天或放棄傳送後 7 天。 |
 | 郵件訂閱 | 新未確認地址 30 天后刪除。已確認/遷移地址到請求刪除或同郵箱帳戶刪除為止。退訂仍保留地址並標為退訂。 |
 | 抑制名單 | 退信/投訴地址及首次/末次日期在帳戶/訂閱刪除後仍保留，以阻止再發。未設期限。 |
