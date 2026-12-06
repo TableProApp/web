@@ -1,7 +1,7 @@
 ---
 title: Política de privacidade
 description: Dados coletados pelo TablePro, finalidades, destinatários, retenção, escolhas e direitos.
-updatedAt: "2026-12-06"
+updatedAt: "2026-12-07"
 ---
 
 Esta política cobre TablePro para Mac, Linux, iPhone e iPad; tablepro.app; docs.tablepro.app; e serviços de conta, compras, suporte e newsletter. O [inventário técnico](https://docs.tablepro.app/security/privacy) lista campos, destinos e controles. O código está no [repositório público]({github}). A conta TablePro também é a conta do OSMates, então esta política cobre o que o OSMates envia a ela e as compras do OSMates. A [política de privacidade do OSMates](https://osmates.com/privacy) cobre o app e o site dele.
@@ -234,7 +234,7 @@ Não fixamos limite onde indicado. Excluir conta não exclui PostHog ou Crisp. E
 | Pedidos e avisos provedores | Pedidos fiscais/contábeis sem limite. Vínculos conta/e-mail removidos. Eventos {merchant}, Amazon SES e Apple ficam; dados pessoais de compra e destinatário/interação de e-mail são limpos para a conta excluída. |
 | TablePro Sync | Registros sincronizados e histórico de consultas ficam até você excluí-los, redefinir suas chaves ou excluir a conta, inclusive após o fim do plano. Item excluído deixa um marcador sem o conteúdo, para que seus outros dispositivos também o excluam. Uma redefinição de chaves que começa sem dados exclui seus registros sincronizados e histórico. Excluir a conta os exclui imediatamente, com suas chaves e dispositivos; suas alterações na biblioteca de uma equipe ficam com a equipe sem seu nome. Backups mantêm cópias anteriores. |
 | Team Library | Item excluído mantém última versão para sync. Exclusão normal de equipe remove biblioteca após 30 dias, restaurável antes. Excluir conta do único proprietário remove ambos imediatamente. Fim da licença não exclui. |
-| Relatórios de Macs do OSMates | Um relatório por Mac, substituído a cada novo, com a hora em que chegou. Excluído quando um administrador da equipe remove o Mac ou desativa os relatórios, quando o membro sai da conta ou perde o assento, quando o plano da equipe não inclui mais relatórios ou o perfil nomeia outra equipe, e quando a conta ou a equipe é excluída. Um registro de cada exclusão (IDs do dispositivo e da equipe, motivo e hora) fica sem prazo, para que uma restauração exclua o relatório de novo. Backups guardam cópias anteriores. |
+| Relatórios de Macs do OSMates | Um relatório por Mac, substituído a cada novo, com a hora em que chegou. Excluído quando um proprietário ou administrador da equipe remove o Mac ou desativa os relatórios, quando o membro sai da conta ou perde o assento, quando o plano da equipe não inclui mais relatórios ou o perfil nomeia outra equipe, e quando a conta ou a equipe é excluída. Um registro de cada exclusão (IDs do dispositivo e da equipe, motivo e hora) fica sem prazo, para que uma restauração exclua o relatório de novo. Backups guardam cópias anteriores. |
 | Autenticação | Links/códigos expiram em 15 minutos, excluídos 7 dias depois. Sessões 30 dias. Tokens expiram 90 dias após uso, excluídos 30 depois. Jobs e-mail guardam texto claro até limpeza: um dia após enviar ou 7 após desistir. |
 | Newsletter | Novos endereços não confirmados após 30 dias. Confirmados/migrados até solicitação ou exclusão da conta com o endereço. Cancelar mantém endereço marcado cancelado. |
 | Supressão | Endereços com falhas/denúncias e primeiras/últimas datas ficam após excluir conta/inscrição para impedir envios. Sem limite. |
