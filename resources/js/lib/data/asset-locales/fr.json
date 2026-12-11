@@ -949,5 +949,29 @@
         "caption": {
             "en": "0.88 finishes the same 200,000-row export while 0.87 is still writing rows."
         }
+    },
+    "blog-tablepro-0-90-1": {
+        "alt": {
+            "en": "TablePro 0.90 window. The connections strip on the left lists Shop, marked Staging, with its analytics and shop databases under it, then Billing and Chinook. The shop tables and the orders table fill the rest."
+        },
+        "caption": {
+            "en": "One row per connection, with the databases open on it listed under it."
+        }
+    },
+    "blog-tablepro-0-90-2": {
+        "alt": {
+            "en": "Bar chart of memory in MB, 0.89.0 against 0.90.0. TablePro holding a 1,000,000-row result: 759 against 496. The result alone: 669 against 407."
+        },
+        "caption": {
+            "en": "Physical footprint with one 1,000,000-row, 20-column PostgreSQL result held, median of 3 runs per version."
+        }
+    },
+    "blog-tablepro-0-90-3": {
+        "alt": {
+            "en": "Two crops of the same window. Left, 0.89: four tiles, Shop analytics, Shop shop, Billing and Chinook. Right, 0.90: a Shop row marked Staging with analytics and shop under it, then Billing, marked Production, and Chinook, marked Local."
+        },
+        "caption": {
+            "en": "Left, 0.89: every open database is a tile of its own. Right, 0.90: one row per connection, with its databases under it."
+        }
     }
 }

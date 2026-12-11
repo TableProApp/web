@@ -10207,6 +10207,195 @@
         }
       },
       "legacySource": null
+    },
+    "blog-tablepro-0-90-1": {
+      "kind": "figure",
+      "type": "screenshot",
+      "family": "blog",
+      "ownerRepo": "web",
+      "slot": true,
+      "handoffPriority": "P3",
+      "usedOn": [
+        {
+          "path": "/blog/tablepro-0-90",
+          "section": "figure-1"
+        }
+      ],
+      "aspect": "2432:1368",
+      "priority": false,
+      "theme": "both",
+      "locale": "shared",
+      "mobile": null,
+      "description": {
+        "en": "Whole TablePro 0.90 window: the connections strip with Shop (two databases), Billing and Chinook, beside the shop tables and the orders table.",
+        "vi": null
+      },
+      "alt": {
+        "en": "TablePro 0.90 window. The connections strip on the left lists Shop, marked Staging, with its analytics and shop databases under it, then Billing and Chinook. The shop tables and the orders table fill the rest.",
+        "vi": null
+      },
+      "caption": {
+        "en": "One row per connection, with the databases open on it listed under it.",
+        "vi": null
+      },
+      "replacement": {
+        "dir": "public/images/blog",
+        "base": "blog-tablepro-0-90-1"
+      },
+      "status": "supplied",
+      "src": {
+        "light": {
+          "widths": [
+            704,
+            1408
+          ],
+          "formats": [
+            "avif",
+            "webp"
+          ],
+          "width": 1408,
+          "height": 792
+        },
+        "dark": {
+          "widths": [
+            704,
+            1408
+          ],
+          "formats": [
+            "avif",
+            "webp"
+          ],
+          "width": 1408,
+          "height": 792
+        }
+      },
+      "legacySource": null
+    },
+    "blog-tablepro-0-90-2": {
+      "kind": "figure",
+      "type": "detail",
+      "family": "blog",
+      "ownerRepo": "web",
+      "slot": true,
+      "handoffPriority": "P3",
+      "usedOn": [
+        {
+          "path": "/blog/tablepro-0-90",
+          "section": "figure-2"
+        }
+      ],
+      "aspect": "1408:704",
+      "priority": false,
+      "theme": "both",
+      "locale": "shared",
+      "mobile": null,
+      "description": {
+        "en": "Bar chart of TablePro's memory footprint holding one 1,000,000-row result, 0.89.0 against 0.90.0.",
+        "vi": null
+      },
+      "alt": {
+        "en": "Bar chart of memory in MB, 0.89.0 against 0.90.0. TablePro holding a 1,000,000-row result: 759 against 496. The result alone: 669 against 407.",
+        "vi": null
+      },
+      "caption": {
+        "en": "Physical footprint with one 1,000,000-row, 20-column PostgreSQL result held, median of 3 runs per version.",
+        "vi": null
+      },
+      "replacement": {
+        "dir": "public/images/blog",
+        "base": "blog-tablepro-0-90-2"
+      },
+      "status": "supplied",
+      "src": {
+        "light": {
+          "widths": [
+            704,
+            1408
+          ],
+          "formats": [
+            "avif",
+            "webp"
+          ],
+          "width": 1408,
+          "height": 704
+        },
+        "dark": {
+          "widths": [
+            704,
+            1408
+          ],
+          "formats": [
+            "avif",
+            "webp"
+          ],
+          "width": 1408,
+          "height": 704
+        }
+      },
+      "legacySource": null
+    },
+    "blog-tablepro-0-90-3": {
+      "kind": "figure",
+      "type": "detail",
+      "family": "blog",
+      "ownerRepo": "web",
+      "slot": true,
+      "handoffPriority": "P3",
+      "usedOn": [
+        {
+          "path": "/blog/tablepro-0-90",
+          "section": "figure-3"
+        }
+      ],
+      "aspect": "1272:720",
+      "priority": false,
+      "theme": "both",
+      "locale": "shared",
+      "mobile": null,
+      "description": {
+        "en": "The connections strip of 0.89 and 0.90 side by side, same three connections and the same two Shop databases.",
+        "vi": null
+      },
+      "alt": {
+        "en": "Two crops of the same window. Left, 0.89: four tiles, Shop analytics, Shop shop, Billing and Chinook. Right, 0.90: a Shop row marked Staging with analytics and shop under it, then Billing, marked Production, and Chinook, marked Local.",
+        "vi": null
+      },
+      "caption": {
+        "en": "Left, 0.89: every open database is a tile of its own. Right, 0.90: one row per connection, with its databases under it.",
+        "vi": null
+      },
+      "replacement": {
+        "dir": "public/images/blog",
+        "base": "blog-tablepro-0-90-3"
+      },
+      "status": "supplied",
+      "src": {
+        "light": {
+          "widths": [
+            704,
+            1272
+          ],
+          "formats": [
+            "avif",
+            "webp"
+          ],
+          "width": 1272,
+          "height": 720
+        },
+        "dark": {
+          "widths": [
+            704,
+            1272
+          ],
+          "formats": [
+            "avif",
+            "webp"
+          ],
+          "width": 1272,
+          "height": 720
+        }
+      },
+      "legacySource": null
     }
   }
 }
