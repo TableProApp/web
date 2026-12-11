@@ -11,10 +11,9 @@ date: 2026-10-16
 release: "TablePro 9.9"
 author: TablePro Team
 tags: [release, connections]
-ogPunchline: Each database keeps its own tabs.
 ---
 
-TablePro 9.9 is out: 12 changes, 8 of them fixes.
+TablePro 9.9 gives each database on a connection its own tabs. 12 changes, 8 of them fixes.
 
 <asset-slot id="blog-tablepro-0-81-1"></asset-slot>
 
@@ -24,19 +23,25 @@ Each database in the connections strip keeps its own tabs, and the tab bar shows
 
 ## Getting it
 
-Choose **TablePro > Check for Updates**.
+Choose **TablePro > Check for Updates…**.
 MD;
 
 const LINT_DRAFT_NEWSLETTER = <<<'MD'
-**Subject:** TablePro 9.9: tabs per database
+**Subject:** TablePro 9.9: tabs per database, eight fixes
 
-**Preview text:** Plus eight fixes, and query tabs that remember their database.
+**Preview text:** Query tabs remember their database, and switching brings back your last tab.
 
 ---
 
 # TablePro 9.9
 
 Each database on a connection keeps its own tabs.
+
+- **Tabs per database**: the tab bar shows the tabs of the database you are on.
+- **Query tabs**: a query tab stays on the database it was opened in.
+- **Fixes**: eight of them, listed in the post.
+
+[Read the full post](https://tablepro.app/blog/a-post)
 MD;
 
 const LINT_DRAFT_X = <<<'MD'
@@ -56,7 +61,7 @@ function lintDraft(string $text, string ...$options): array
     $draft = "{$directory}/a-post.md";
     file_put_contents($draft, $text);
 
-    $process = new Process(['python3', base_path('.claude/skills/announce/scripts/lint-draft.py'), ...$options, $draft]);
+    $process = new Process(['python3', base_path('.claude/skills/announce/scripts/lint-draft.py'), ...$options, $draft], base_path());
     $process->run();
 
     unlink($draft);
@@ -78,15 +83,20 @@ it('fails a release post that would not ship', function (string $from, string $t
         ->and($output)->toContain($finding);
 })->with([
     'no figure' => ['<asset-slot id="blog-tablepro-0-81-1"></asset-slot>', '', 'no <asset-slot>'],
-    'a slot with no manifest entry' => ['blog-tablepro-0-81-1', 'blog-no-such-slot', 'has no entry in resources/data/assets.json'],
+    'a slot with no manifest entry' => ['blog-tablepro-0-81-1', 'blog-no-such-slot', 'has no entry in assets.json'],
     'a raw image' => ['<asset-slot id="blog-tablepro-0-81-1"></asset-slot>', "<asset-slot id=\"blog-tablepro-0-81-1\"></asset-slot>\n\n![Tabs](/images/blog/tabs.png)", 'raw image'],
-    'a description over the SEO budget' => ['keeps its own tabs.', 'keeps its own tabs. ' . str_repeat('Long. ', 30), 'allows 155'],
+    'a description over the SEO budget' => ['keeps its own tabs.', 'keeps its own tabs. ' . str_repeat('Long. ', 30), 'at most 155'],
     'no release' => ["release: \"TablePro 9.9\"\n", '', 'missing release'],
-    'a slug that is not the filename' => ['slug: a-post', 'slug: another-post', 'does not match the filename'],
+    'a slug that is not the filename' => ['slug: a-post', 'slug: another-post', 'is not the filename'],
+    'hype in the opening' => ['TablePro 9.9 gives', 'TablePro 9.9 is out and gives', 'hype'],
+    'a degree word with no number' => ['Switching database brings', 'Switching database is faster and brings', 'degree without a number'],
+    'TablePro after the colon of the title' => ['9.9: Tabs per Database', '9.9: TablePro Tabs', 'must not contain'],
+    'a measured number with no method section' => ['## Getting it', "A tab opens in 120 ms instead of 300 ms.\n\n## Getting it", 'a measured number needs'],
+    'the first figure past 150 words' => ['8 of them fixes.', '8 of them fixes. ' . str_repeat('More words here. ', 55), 'words before it'],
 ]);
 
 it('holds the newsletter to no first person', function (string $sentence, bool $flagged): void {
-    [$exit, $output] = lintDraft(str_replace('Each database on a connection keeps its own tabs.', $sentence, LINT_DRAFT_NEWSLETTER));
+    [$exit, $output] = lintDraft(str_replace('Each database on a connection keeps its own tabs.', $sentence, LINT_DRAFT_NEWSLETTER), '--newsletter');
 
     expect($exit)->toBe($flagged ? 1 : 0, $output)
         ->and(str_contains($output, 'first person'))->toBe($flagged);
@@ -97,6 +107,17 @@ it('holds the newsletter to no first person', function (string $sentence, bool $
     'my' => ['My latest release keeps tabs per database.', true],
     'a US App Store link' => ['Get it from [the App Store](https://apps.apple.com/us/app/tablepro/id6761621829).', false],
     'US spelling' => ['Colors follow US spelling.', false],
+]);
+
+it('fails a newsletter outside its envelope', function (string $from, string $to, string $finding): void {
+    [$exit, $output] = lintDraft(str_replace($from, $to, LINT_DRAFT_NEWSLETTER), '--newsletter');
+
+    expect($exit)->toBe(1)
+        ->and($output)->toContain($finding);
+})->with([
+    'two bullets' => ["- **Fixes**: eight of them, listed in the post.\n", '', 'three to five'],
+    'a heading in the body' => ['- **Tabs per database**', "## Tabs\n\n- **Tabs per database**", 'the title is the only heading'],
+    'a subject whose first item runs long' => ['tabs per database, eight', 'tabs per database and every query tab, eight', 'Gmail on iOS'],
 ]);
 
 it('passes X posts that speak as the developer and fit the limit', function (string $posts): void {
@@ -118,4 +139,6 @@ it('fails an X post that X would cut or print as markdown', function (string $fr
     'CJK text, which X counts double' => ['is out.', 'is out. ' . str_repeat('表', 110), 'X allows 280'],
     'a link that ends a sentence' => ['Full post: https://tablepro.app/blog/a-post', str_repeat('a', 256) . ' https://tablepro.app/download.', 'X allows 280'],
     'bold text' => ['tabs follow', '**tabs** follow', 'markdown'],
+    'a link before the last post' => ["you're on.", "you're on. https://tablepro.app/download", 'links go in the last post'],
+    'an attachment that is not on the site' => ['## 1/2', '## 1/2 (attach: no-such-figure.webp; alt: A window.)', 'is not in public/'],
 ]);
