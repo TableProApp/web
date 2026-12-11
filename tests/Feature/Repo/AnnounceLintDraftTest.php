@@ -37,12 +37,23 @@ const LINT_DRAFT_NEWSLETTER = <<<'MD'
 
 Each database on a connection keeps its own tabs.
 
+{image}
+
 - **Tabs per database**: the tab bar shows the tabs of the database you are on.
 - **Query tabs**: a query tab stays on the database it was opened in.
 - **Fixes**: eight of them, listed in the post.
 
 [Read the full post](https://tablepro.app/blog/a-post)
 MD;
+
+function lintNewsletter(string $from = '', string $to = ''): array
+{
+    $alt = json_decode(file_get_contents(base_path('resources/data/assets.json')), true)['assets']['blog-tablepro-0-81-1']['alt']['en'];
+    $image = '<img src="https://tablepro.app/images/blog/blog-tablepro-0-81-1-light-1408.webp" width="570" alt="' . $alt . '">';
+    $draft = str_replace('{image}', $image, LINT_DRAFT_NEWSLETTER);
+
+    return lintDraft($from === '' ? $draft : str_replace($from, $to, $draft), '--newsletter');
+}
 
 const LINT_DRAFT_X = <<<'MD'
 ## 1/2
@@ -96,7 +107,7 @@ it('fails a release post that would not ship', function (string $from, string $t
 ]);
 
 it('holds the newsletter to no first person', function (string $sentence, bool $flagged): void {
-    [$exit, $output] = lintDraft(str_replace('Each database on a connection keeps its own tabs.', $sentence, LINT_DRAFT_NEWSLETTER), '--newsletter');
+    [$exit, $output] = lintNewsletter('Each database on a connection keeps its own tabs.', $sentence);
 
     expect($exit)->toBe($flagged ? 1 : 0, $output)
         ->and(str_contains($output, 'first person'))->toBe($flagged);
@@ -110,7 +121,7 @@ it('holds the newsletter to no first person', function (string $sentence, bool $
 ]);
 
 it('fails a newsletter outside its envelope', function (string $from, string $to, string $finding): void {
-    [$exit, $output] = lintDraft(str_replace($from, $to, LINT_DRAFT_NEWSLETTER), '--newsletter');
+    [$exit, $output] = lintNewsletter($from, $to);
 
     expect($exit)->toBe(1)
         ->and($output)->toContain($finding);
@@ -118,7 +129,19 @@ it('fails a newsletter outside its envelope', function (string $from, string $to
     'two bullets' => ["- **Fixes**: eight of them, listed in the post.\n", '', 'three to five'],
     'a heading in the body' => ['- **Tabs per database**', "## Tabs\n\n- **Tabs per database**", 'the title is the only heading'],
     'a subject whose first item runs long' => ['tabs per database, eight', 'tabs per database and every query tab, eight', 'Gmail on iOS'],
+    'no figure' => ['<img src', '<span src', '0 images'],
+    'a markdown image' => ['<img src="https://tablepro.app/images/blog/blog-tablepro-0-81-1-light-1408.webp" width="570" alt="', '![', 'not markdown'],
+    'an image the site does not serve' => ['0-81-1-light-1408.webp', '0-81-1-light-9999.webp', 'is not in public/images/blog'],
+    'a dark image' => ['-light-1408.webp', '-dark-1408.webp', 'light .webp'],
+    'an alt that is not the slot\'s' => ['width="570" alt="', 'width="570" alt="A window. ', 'is not its assets.json alt'],
+    'no mail width' => ['width="570"', 'width="1408"', 'the mail column'],
 ]);
+
+it('passes a newsletter with a figure from the post', function (): void {
+    [$exit, $output] = lintNewsletter();
+
+    expect($exit)->toBe(0, $output);
+});
 
 it('passes X posts that speak as the developer and fit the limit', function (string $posts): void {
     [$exit, $output] = lintDraft($posts, '--x');
