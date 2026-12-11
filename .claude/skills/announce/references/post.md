@@ -187,7 +187,9 @@ python3 .claude/skills/announce/scripts/lint-draft.py --blog resources/blog/<slu
 php artisan test --compact
 ```
 
-Look at the OG card (`public/og/blog/<slug>.png`): a long title wraps to three lines.
+Look at the OG card (`public/og/blog/<slug>.png`): a long title wraps to three lines. The card
+prints the title, so rerun `og:generate` after any title edit and look again. "Generated 0 OG
+image(s)" means Chromium was not found, not that the card is current.
 
 The pull request body, as bullets: what the post covers, each figure and where it came from, the
 numbers and how they were measured, the test edits, and the blockers still open (the docs
