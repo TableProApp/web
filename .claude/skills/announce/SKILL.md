@@ -59,7 +59,13 @@ figures and their `assets.json` entries, the regenerated catalogs and the OG car
 ## 2. The newsletter
 
 `references/newsletter.md`. Drafts go in the session scratchpad as `newsletter-v<version>.md`,
-never in this repository, which is public.
+never in this repository, which is public. It carries one or two of the post's figures, as hosted
+images (rules 12 and 13 there).
+
+Hand the newsletter and the X posts over as one private artifact page, not as a path: the user may
+read the session from another machine. Per block a Copy button; the mail rendered with its images;
+each X post with its count, its attachment embedded, a link to the image on tablepro.app and its alt
+text.
 
 Sending is out of scope. If the user asks to send it, warn them first: in the license backend the
 `all` audience means verified subscribers only, a small fraction of the list, and `everyone` is

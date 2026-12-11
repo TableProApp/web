@@ -69,6 +69,9 @@ MIN_ASPECT, MAX_ASPECT = 0.75, 2.0
 SUBJECT_FIRST_ITEM = 40
 PREVIEW_MIN, PREVIEW_MAX = 40, 90
 NEWSLETTER_WORDS = (150, 250)
+MAIL_IMAGE = re.compile(r"<img\b[^>]*>")
+MAIL_IMAGE_HOST = "https://tablepro.app/images/blog/"
+MAIL_IMAGE_SRC = re.compile(re.escape(MAIL_IMAGE_HOST) + r"(?P<file>(?P<slot>[a-z0-9-]+?)-light-\d+\.webp)$")
 X_POST_MAX, X_LINK = 280, 23
 X_LIGHT = ((0x0000, 0x10FF), (0x2000, 0x200D), (0x2010, 0x201F), (0x2032, 0x2037))
 PLACEHOLDER_SIZE = (1560, 960)
@@ -363,9 +366,25 @@ def check_newsletter(text, add):
         add(HARD, "bullets", "%d bullets, three to five" % len(bullets))
     if re.search(r"(?m)^##+ ", body):
         add(HARD, "headings", "the title is the only heading")
-    if re.search(r"!\[|<img", body):
-        add(HARD, "image", "no images in the mail")
-    words = word_count(strip_links(body))
+    if re.search(r"!\[", body):
+        add(HARD, "image", "write a mail image as <img>, not markdown")
+    images = MAIL_IMAGE.findall(body)
+    if not 1 <= len(images) <= 2:
+        add(HARD, "image", "%d images, one or two figures from the post" % len(images))
+    assets = load_assets() or {}
+    for tag in images:
+        attributes = dict(re.findall(r'(\w+)="([^"]*)"', tag))
+        src = attributes.get("src", "")
+        match = MAIL_IMAGE_SRC.match(src)
+        if not match:
+            add(HARD, "image", "src must be a light .webp on %s" % MAIL_IMAGE_HOST)
+        elif not (WEB_ROOT / "public" / "images" / "blog" / match.group("file")).is_file():
+            add(HARD, "image", "%s is not in public/images/blog" % match.group("file"))
+        elif attributes.get("alt") != ((assets.get(match.group("slot")) or {}).get("alt") or {}).get("en"):
+            add(HARD, "image", "alt of %s is not its assets.json alt" % match.group("slot"))
+        if attributes.get("width") != "570":
+            add(HARD, "image", 'width="570", the mail column')
+    words = word_count(strip_links(MAIL_IMAGE.sub("", body)))
     if not NEWSLETTER_WORDS[0] <= words <= NEWSLETTER_WORDS[1]:
         add(SOFT, "length", "%d words, aim for %d to %d" % (words, *NEWSLETTER_WORDS))
 
