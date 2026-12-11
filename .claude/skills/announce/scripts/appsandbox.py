@@ -140,7 +140,10 @@ class Sandbox:
         return self
 
     def remove(self):
-        subprocess.run(["defaults", "delete", defaults_suite(self.path)], capture_output=True)
+        suite = defaults_suite(self.path)
+        subprocess.run(["defaults", "delete", suite], capture_output=True)
+        # `defaults delete` leaves an empty plist behind, one per sandbox.
+        (Path.home() / "Library" / "Preferences" / ("%s.plist" % suite)).unlink(missing_ok=True)
         shutil.rmtree(self.path, ignore_errors=True)
 
 
