@@ -1521,12 +1521,12 @@ Hero #top    app icon (64, 80 from 768) · H1 "TablePro 0.85" (Home's size) · "
              the action for the reader's machine:
                Mac        ( Apple silicon | Intel ) SegmentedControl lg · [Download for Mac] primary lg ·
                           "Requires macOS 13 Ventura or later."
-               Linux      H1 "TablePro 0.1 (Beta)" · [Install on Linux] → #linux · "Runs on Ubuntu 26.04+, …"
+               Linux      H1 "TablePro 0.1" · [Install on Linux] → #linux · "Runs on Ubuntu 26.04+, …"
                iOS        H1 "TablePro 1.0" · App Store badge · "Free. Requires iOS and iPadOS 18 or later."
                other      "TablePro runs on Mac, Linux, iPhone and iPad." No download.
 #mac         cols 1–3: Mac   cols 4–12: requirement, architectures, updates itself · ( Apple silicon | Intel ) ·
              [Download for Mac] secondary · Homebrew: one CommandBlock with Copy
-#linux       cols 1–3: Linux · Beta badge   cols 4–12: architectures and updates in one sentence · Ubuntu 26.04 and
+#linux       cols 1–3: Linux   cols 4–12: architectures and updates in one sentence · Ubuntu 26.04 and
              26.10 / Fedora 44 and 45 / Other distributions, with Flatpak: a heading and one CommandBlock each ·
              Packages on GitHub ↗
 #ios         cols 1–3: iPhone & iPad   cols 4–12: App Store badge · requirement · /ios →   ▒ QR code, 112 px

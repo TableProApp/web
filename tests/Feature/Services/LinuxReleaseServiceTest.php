@@ -55,7 +55,20 @@ function linuxReleaseList(): array
     ];
 }
 
+function bindLinuxChannel(string $channel): string
+{
+    $data = json_decode(File::get(resource_path('data/platforms.json')), true);
+    $data['platforms'] = array_map(fn(array $platform): array => $platform['id'] === 'linux' ? [...$platform, 'channel' => $channel] : $platform, $data['platforms']);
+    $path = storage_path("framework/testing/platforms-{$channel}-" . uniqid() . '.json');
+    File::ensureDirectoryExists(dirname($path));
+    File::put($path, json_encode($data));
+    app()->instance(PlatformCatalog::class, new PlatformCatalog($path));
+
+    return $path;
+}
+
 it('takes the newest published linux-v release on the beta channel, with its packages, digests and checksums', function (): void {
+    $path = bindLinuxChannel('beta');
     Http::fake(['api.github.com/repos/*/releases*' => Http::response(linuxReleaseList())]);
 
     $release = linuxReleases()->refresh();
@@ -73,15 +86,12 @@ it('takes the newest published linux-v release on the beta channel, with its pac
         ->and($release->assets[1]['sha256'])->toBeNull()
         ->and($release->checksumsUrl)->toEndWith('/linux-v0.1.0-beta.2/SHA256SUMS')
         ->and(linuxReleases()->latest()->version)->toBe('0.1.0-beta.2');
+
+    File::delete($path);
 });
 
 it('skips pre-releases once the channel is stable', function (): void {
-    $data = json_decode(File::get(resource_path('data/platforms.json')), true);
-    $data['platforms'] = array_map(fn(array $platform): array => $platform['id'] === 'linux' ? [...$platform, 'channel' => 'stable'] : $platform, $data['platforms']);
-    $path = storage_path('framework/testing/platforms-stable-' . uniqid() . '.json');
-    File::ensureDirectoryExists(dirname($path));
-    File::put($path, json_encode($data));
-    app()->instance(PlatformCatalog::class, new PlatformCatalog($path));
+    $path = bindLinuxChannel('stable');
 
     $list = linuxReleaseList();
     $list[] = ['tag_name' => 'linux-v0.1.0', 'draft' => false, 'prerelease' => false, 'published_at' => '2026-12-01T09:00:00Z', 'assets' => [linuxAsset('tablepro-0.1.0-x86_64.flatpak')]];
