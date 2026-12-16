@@ -973,5 +973,29 @@
         "caption": {
             "en": "Left, 0.89: every open database is a tile of its own. Right, 0.90: one row per connection, with its databases under it."
         }
+    },
+    "blog-tablepro-for-linux-0-1-1": {
+        "alt": {
+            "en": "TablePro for Linux with the Shop and Billing connections in the sidebar and the products table open, the stock of Hand Grinder changed to 18, and Discard and Save under the grid"
+        },
+        "caption": {
+            "en": "Two PostgreSQL connections share one window, and the edited stock waits for Save."
+        }
+    },
+    "blog-tablepro-for-linux-0-1-2": {
+        "alt": {
+            "en": "SQL editor tab on the Shop connection with a query that groups active products by category, above its four result rows for Coffee, Accessories, Tea and Brewing"
+        },
+        "caption": {
+            "en": "The result of each statement opens under the editor."
+        }
+    },
+    "blog-tablepro-for-linux-0-1-3": {
+        "alt": {
+            "en": "Terminal tab running psql on the Shop connection, listing five tables with \\dt, then five low-stock products from a SELECT on the low_stock view"
+        },
+        "caption": {
+            "en": "Open in Command-Line Client starts psql signed in to the session's database."
+        }
     }
 }

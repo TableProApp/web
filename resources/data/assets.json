@@ -10396,6 +10396,195 @@
         }
       },
       "legacySource": null
+    },
+    "blog-tablepro-for-linux-0-1-1": {
+      "kind": "figure",
+      "type": "screenshot",
+      "family": "blog",
+      "ownerRepo": "web",
+      "slot": true,
+      "handoffPriority": "P3",
+      "usedOn": [
+        {
+          "path": "/blog/tablepro-for-linux-0-1",
+          "section": "figure-1"
+        }
+      ],
+      "aspect": "2432:1520",
+      "priority": false,
+      "theme": "both",
+      "locale": "shared",
+      "mobile": null,
+      "description": {
+        "en": "The main window with two connections and a pending edit in the products table.",
+        "vi": null
+      },
+      "alt": {
+        "en": "TablePro for Linux with the Shop and Billing connections in the sidebar and the products table open, the stock of Hand Grinder changed to 18, and Discard and Save under the grid",
+        "vi": null
+      },
+      "caption": {
+        "en": "Two PostgreSQL connections share one window, and the edited stock waits for Save.",
+        "vi": null
+      },
+      "replacement": {
+        "dir": "public/images/blog",
+        "base": "blog-tablepro-for-linux-0-1-1"
+      },
+      "status": "supplied",
+      "src": {
+        "light": {
+          "widths": [
+            704,
+            1408
+          ],
+          "formats": [
+            "avif",
+            "webp"
+          ],
+          "width": 1408,
+          "height": 880
+        },
+        "dark": {
+          "widths": [
+            704,
+            1408
+          ],
+          "formats": [
+            "avif",
+            "webp"
+          ],
+          "width": 1408,
+          "height": 880
+        }
+      },
+      "legacySource": null
+    },
+    "blog-tablepro-for-linux-0-1-2": {
+      "kind": "figure",
+      "type": "screenshot",
+      "family": "blog",
+      "ownerRepo": "web",
+      "slot": true,
+      "handoffPriority": "P3",
+      "usedOn": [
+        {
+          "path": "/blog/tablepro-for-linux-0-1",
+          "section": "figure-2"
+        }
+      ],
+      "aspect": "1872:1520",
+      "priority": false,
+      "theme": "both",
+      "locale": "shared",
+      "mobile": null,
+      "description": {
+        "en": "An SQL editor tab with a grouped query and its four-row result.",
+        "vi": null
+      },
+      "alt": {
+        "en": "SQL editor tab on the Shop connection with a query that groups active products by category, above its four result rows for Coffee, Accessories, Tea and Brewing",
+        "vi": null
+      },
+      "caption": {
+        "en": "The result of each statement opens under the editor.",
+        "vi": null
+      },
+      "replacement": {
+        "dir": "public/images/blog",
+        "base": "blog-tablepro-for-linux-0-1-2"
+      },
+      "status": "supplied",
+      "src": {
+        "light": {
+          "widths": [
+            704,
+            1408
+          ],
+          "formats": [
+            "avif",
+            "webp"
+          ],
+          "width": 1408,
+          "height": 1143
+        },
+        "dark": {
+          "widths": [
+            704,
+            1408
+          ],
+          "formats": [
+            "avif",
+            "webp"
+          ],
+          "width": 1408,
+          "height": 1143
+        }
+      },
+      "legacySource": null
+    },
+    "blog-tablepro-for-linux-0-1-3": {
+      "kind": "figure",
+      "type": "screenshot",
+      "family": "blog",
+      "ownerRepo": "web",
+      "slot": true,
+      "handoffPriority": "P3",
+      "usedOn": [
+        {
+          "path": "/blog/tablepro-for-linux-0-1",
+          "section": "figure-3"
+        }
+      ],
+      "aspect": "1872:1520",
+      "priority": false,
+      "theme": "both",
+      "locale": "shared",
+      "mobile": null,
+      "description": {
+        "en": "A terminal tab with psql connected to the Shop database.",
+        "vi": null
+      },
+      "alt": {
+        "en": "Terminal tab running psql on the Shop connection, listing five tables with \\dt, then five low-stock products from a SELECT on the low_stock view",
+        "vi": null
+      },
+      "caption": {
+        "en": "Open in Command-Line Client starts psql signed in to the session's database.",
+        "vi": null
+      },
+      "replacement": {
+        "dir": "public/images/blog",
+        "base": "blog-tablepro-for-linux-0-1-3"
+      },
+      "status": "supplied",
+      "src": {
+        "light": {
+          "widths": [
+            704,
+            1408
+          ],
+          "formats": [
+            "avif",
+            "webp"
+          ],
+          "width": 1408,
+          "height": 1143
+        },
+        "dark": {
+          "widths": [
+            704,
+            1408
+          ],
+          "formats": [
+            "avif",
+            "webp"
+          ],
+          "width": 1408,
+          "height": 1143
+        }
+      },
+      "legacySource": null
     }
   }
 }
