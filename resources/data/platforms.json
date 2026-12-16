@@ -1,5 +1,5 @@
 {
-    "verifiedAt": "2026-12-11",
+    "verifiedAt": "2026-12-16",
     "platforms": [
         {
             "id": "mac",
@@ -38,11 +38,11 @@
                 }
             ],
             "release": {
-                "version": "0.90.0",
-                "build": "900099",
-                "publishedAt": "2026-12-11"
+                "version": "0.91.1",
+                "build": "910199",
+                "publishedAt": "2026-12-15"
             },
-            "floorVersion": "0.89.0",
+            "floorVersion": "0.91.1",
             "appLanguages": [
                 "en",
                 "vi",
@@ -60,7 +60,7 @@
         {
             "id": "linux",
             "status": "released",
-            "channel": "beta",
+            "channel": "stable",
             "deviceNames": [
                 "Linux"
             ],
@@ -102,33 +102,33 @@
             "destinations": [
                 {
                     "kind": "ppa",
-                    "channel": "beta",
-                    "repository": "ppa:tablepro/tablepro-beta",
+                    "channel": "stable",
+                    "repository": "ppa:tablepro/tablepro",
                     "commands": [
-                        "sudo add-apt-repository ppa:tablepro/tablepro-beta",
+                        "sudo add-apt-repository ppa:tablepro/tablepro",
                         "sudo apt install tablepro"
                     ],
                     "update": "sudo apt upgrade"
                 },
                 {
                     "kind": "copr",
-                    "channel": "beta",
-                    "repository": "@tablepro/tablepro-beta",
+                    "channel": "stable",
+                    "repository": "@tablepro/tablepro",
                     "commands": [
-                        "sudo dnf copr enable @tablepro/tablepro-beta",
+                        "sudo dnf copr enable @tablepro/tablepro",
                         "sudo dnf install tablepro"
                     ],
                     "update": "sudo dnf upgrade"
                 },
                 {
                     "kind": "flatpak",
-                    "channel": "beta",
+                    "channel": "stable",
                     "appId": "app.tablepro.TablePro",
-                    "branch": "beta",
-                    "url": "https://flatpak.tablepro.app/beta-repo/app.tablepro.TablePro.flatpakref",
+                    "branch": "stable",
+                    "url": "https://flatpak.tablepro.app/repo/app.tablepro.TablePro.flatpakref",
                     "commands": [
-                        "flatpak install --from https://flatpak.tablepro.app/beta-repo/app.tablepro.TablePro.flatpakref",
-                        "flatpak run --branch=beta app.tablepro.TablePro"
+                        "flatpak install --from https://flatpak.tablepro.app/repo/app.tablepro.TablePro.flatpakref",
+                        "flatpak run app.tablepro.TablePro"
                     ],
                     "update": "flatpak update"
                 },
@@ -177,9 +177,9 @@
                 }
             ],
             "release": {
-                "version": "0.1.0-beta.5",
+                "version": "0.1.0",
                 "build": null,
-                "publishedAt": "2026-11-18"
+                "publishedAt": "2026-12-15"
             },
             "appLanguages": [
                 "en",
@@ -212,9 +212,9 @@
                 }
             ],
             "release": {
-                "version": "1.2.0",
-                "build": "26",
-                "publishedAt": "2026-11-23"
+                "version": "1.3.0",
+                "build": "27",
+                "publishedAt": "2026-12-11"
             },
             "iosEngines": [
                 "mysql",

@@ -195,14 +195,14 @@ it('takes the Linux release from the newest GitHub release', function (): void {
         RELEASES_FAKE_GITHUB_LATEST => Http::response(githubReleasePayload()),
         RELEASES_FAKE_APPCAST => Http::response(appcastXml()),
         'api.github.com/repos/TableProApp/TablePro/releases?per_page=*' => Http::response([[
-            'tag_name' => 'linux-v0.1.0-beta.2',
+            'tag_name' => 'linux-v0.1.1',
             'draft' => false,
-            'prerelease' => true,
-            'published_at' => '2026-11-10T09:30:00Z',
-            'html_url' => 'https://github.com/TableProApp/TablePro/releases/tag/linux-v0.1.0-beta.2',
+            'prerelease' => false,
+            'published_at' => '2026-12-20T09:30:00Z',
+            'html_url' => 'https://github.com/TableProApp/TablePro/releases/tag/linux-v0.1.1',
             'assets' => [
-                githubAsset('tablepro-0.1.0-beta.2-fedora-45-aarch64.rpm', 31_000_000, 'linux-v0.1.0-beta.2'),
-                githubAsset('SHA256SUMS', 900, 'linux-v0.1.0-beta.2'),
+                githubAsset('tablepro-0.1.1-fedora-45-aarch64.rpm', 31_000_000, 'linux-v0.1.1'),
+                githubAsset('SHA256SUMS', 900, 'linux-v0.1.1'),
             ],
         ]]),
     ]);
@@ -210,10 +210,10 @@ it('takes the Linux release from the newest GitHub release', function (): void {
     app(App\Services\Releases\LinuxReleaseService::class)->refresh();
 
     get('/download')->assertInertia(fn(AssertableInertia $page) => $page
-        ->where('linux.release.version', '0.1.0-beta.2')
+        ->where('linux.release.version', '0.1.1')
         ->where('linux.release.shortVersion', '0.1')
-        ->where('linux.release.publishedOn', 'November 10, 2026')
-        ->where('linux.release.releaseUrl', 'https://github.com/TableProApp/TablePro/releases/tag/linux-v0.1.0-beta.2'));
+        ->where('linux.release.publishedOn', 'December 20, 2026')
+        ->where('linux.release.releaseUrl', 'https://github.com/TableProApp/TablePro/releases/tag/linux-v0.1.1'));
 });
 
 it('keeps the page to downloads: no feature table, engine counts, screenshot, file table or checksum', function (): void {
@@ -254,7 +254,7 @@ it('shows each machine its own release and one action, and any other machine a s
         ->and(downloadText($mac['lead'][0]))->toStartWith('Released October 2, 2026.')
         ->and($mac['action'][0]->querySelector('a')?->getAttribute('href'))->toBe('https://github.com/TableProApp/TablePro/releases/download/v0.77.0/TablePro-0.77.0-arm64.dmg')
         ->and(downloadText($mac['action'][0]))->toContain('Requires macOS 13 Ventura or later.')->not->toContain('Universal app')
-        ->and(downloadText($linux['title'][0]))->toBe('TablePro 0.1 Beta')
+        ->and(downloadText($linux['title'][0]))->toBe('TablePro 0.1')
         ->and(downloadText($linux['lead'][0]))->toStartWith('Released ' . CarbonImmutable::parse($linuxRelease['publishedAt'])->format('F j, Y') . '.')
         ->and($linux['action'][0]->querySelector('a')?->getAttribute('href'))->toBe('#linux')
         ->and(downloadText($ios['title'][0]))->toBe('TablePro 1.0')
@@ -384,7 +384,7 @@ it('renders the Linux band with platforms.json’s commands under their distribu
 
     expect($blocks)->toBe($expected)
         ->and($headings)->toBe(['Ubuntu 26.04 and 26.10', 'Fedora 44 and 45', 'Other distributions, with Flatpak'])
-        ->and(downloadText($document->querySelector('#linux h2 + span')))->toBe('Beta')
+        ->and($document->querySelector('#linux h2 + span'))->toBeNull()
         ->and(downloadText($document->querySelector('#linux p')))->toBe('Builds for x86_64 and arm64. Your package manager picks the right one and keeps it up to date.')
         ->and($document->querySelector('#linux a[href="https://github.com/TableProApp/TablePro/releases/tag/linux-v' . $linux['release']['version'] . '"]'))->not->toBeNull()
         ->and(collect(downloadJsonLdIds($document))->filter(fn(string $id): bool => str_ends_with($id, '#linux-app')))->toHaveCount(1);

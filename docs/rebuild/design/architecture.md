@@ -457,20 +457,20 @@ unique; no prefix collides with a root slug.
       "appLanguages": ["…"]
     },
     {
-      "id": "linux", "status": "prototype",   // carries its record before it ships; status alone decides whether it shows
-      "channel": "beta",                      // beta | stable: which repositories the commands name
+      "id": "linux", "status": "released",    // carries its record before it ships; status alone decides whether it shows
+      "channel": "stable",                    // beta | stable: which repositories the commands name
       "deviceNames": ["Linux"],
       "distributions": [{ "id": "ubuntu", "name": "Ubuntu", "versions": ["26.04", "26.10"], "via": "ppa" },
                         { "id": "fedora", "name": "Fedora", "versions": ["44", "45"], "via": "copr" },
                         { "id": "other", "name": null, "versions": [], "via": "flatpak" }],
       "desktop": { "name": "GNOME", "version": "50" },   // the .deb and .rpm floor; the Flatpak brings its runtime
       "architectures": ["x86_64", "arm64"],
-      "destinations": [{ "kind": "ppa", "repository": "ppa:tablepro/tablepro-beta", "commands": ["…"], "update": "sudo apt upgrade" },
-                       { "kind": "copr", "repository": "@tablepro/tablepro-beta", "commands": ["…"], "update": "sudo dnf upgrade" },
-                       { "kind": "flatpak", "url": "https://flatpak.tablepro.app/beta-repo/…flatpakref", "commands": ["…"] },
+      "destinations": [{ "kind": "ppa", "repository": "ppa:tablepro/tablepro", "commands": ["…"], "update": "sudo apt upgrade" },
+                       { "kind": "copr", "repository": "@tablepro/tablepro", "commands": ["…"], "update": "sudo dnf upgrade" },
+                       { "kind": "flatpak", "url": "https://flatpak.tablepro.app/repo/…flatpakref", "commands": ["…"] },
                        { "kind": "packages", "tagPrefix": "linux-v", "assets": [{ "format": "deb", "template": "tablepro-{version}-ubuntu-{series}-{arch}.deb", "series": ["…"], "arch": { "x86_64": "amd64", "arm64": "arm64" } }],
                          "checksums": "SHA256SUMS", "verify": "gh attestation verify {file} --repo TableProApp/TablePro" }],
-      "release": { "version": "0.1.0-beta.1", "build": null, "publishedAt": "2026-11-06" },
+      "release": { "version": "0.1.0", "build": null, "publishedAt": "2026-12-15" },
       "appLanguages": ["en", "vi"]
     },
     { "id": "windows", "status": "none" }
