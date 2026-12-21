@@ -997,5 +997,37 @@
         "caption": {
             "en": "Open in Command-Line Client starts psql signed in to the session's database."
         }
+    },
+    "blog-tablepro-0-92-1": {
+        "alt": {
+            "vi": "Hai inspector trên cùng một dòng của bảng products. Bên trái, field number chỉ chiếm một dòng, còn field string dùng ô nhập cao. Bên phải, field integer, text, numeric, boolean, timestamptz, text[] và jsonb, mỗi field vừa với giá trị."
+        },
+        "caption": {
+            "vi": "Trái, 0.91: field text là ô cao ghi string. Phải, 0.92: mỗi field ghi type của database và vừa với giá trị."
+        }
+    },
+    "blog-tablepro-0-92-2": {
+        "alt": {
+            "vi": "Tab Privileges trong Structure của bảng orders: grant cho shop_owner, app_reader, app_writer, và Select trên bốn cột cho analytics. Inspector ghi Owner là shop_owner."
+        },
+        "caption": {
+            "vi": "Mỗi grant một dòng, có tên cột cho grant trên một cột, và owner nằm trong inspector."
+        }
+    },
+    "blog-tablepro-0-92-3": {
+        "alt": {
+            "vi": "Pane Assistant cạnh bảng products, tiêu đề Ask About “Shop”, với ba câu gợi ý: What does each table hold?, Show the latest rows in customers, và How are customers and orders related?"
+        },
+        "caption": {
+            "vi": "Câu gợi ý dùng đúng tên bảng của connection."
+        }
+    },
+    "blog-tablepro-0-92-4": {
+        "alt": {
+            "vi": "TablePro cho Linux với một terminal tab sau Run File in Client: psql in Paid orders by country, năm dòng gồm country, orders và revenue, rồi COPY 15, dưới banner The program exited và nút Run Again."
+        },
+        "caption": {
+            "vi": "psql chạy toàn bộ text của query tab, kể cả \\echo và \\copy mà chỉ client mới hiểu."
+        }
     }
 }

@@ -997,5 +997,37 @@
         "caption": {
             "en": "Open in Command-Line Client starts psql signed in to the session's database."
         }
+    },
+    "blog-tablepro-0-92-1": {
+        "alt": {
+            "en": "Two inspectors on the same products row. Left, compact number fields and tall text boxes labeled string. Right, integer, text, numeric, boolean, timestamptz, text[] and jsonb fields, each sized to its value."
+        },
+        "caption": {
+            "en": "Left, 0.91: text fields are tall boxes labeled string. Right, 0.92: each field names its database type and fits its value."
+        }
+    },
+    "blog-tablepro-0-92-2": {
+        "alt": {
+            "en": "Structure view of the orders table on the Privileges tab: grants to shop_owner, app_reader and app_writer, and Select on four columns for analytics. The inspector shows Owner shop_owner."
+        },
+        "caption": {
+            "en": "One row per grant, the column named for a grant on one column, and the owner in the inspector."
+        }
+    },
+    "blog-tablepro-0-92-3": {
+        "alt": {
+            "en": "Assistant pane beside the products table, titled Ask About “Shop”, with three suggestions: What does each table hold?, Show the latest rows in customers, and How are customers and orders related?"
+        },
+        "caption": {
+            "en": "The suggestions use the connection's own table names."
+        }
+    },
+    "blog-tablepro-0-92-4": {
+        "alt": {
+            "en": "TablePro for Linux with a terminal tab after Run File in Client: psql printed Paid orders by country, five rows of country, orders and revenue, then COPY 15, under a banner The program exited with Run Again."
+        },
+        "caption": {
+            "en": "psql ran the query tab's whole text, including \\echo and \\copy, which only the client understands."
+        }
     }
 }
