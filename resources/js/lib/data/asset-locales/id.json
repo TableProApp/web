@@ -1000,10 +1000,10 @@
     },
     "blog-tablepro-0-92-1": {
         "alt": {
-            "en": "Two inspectors on the same products row. Left, fields labelled number and string in tall text boxes. Right, integer, text, numeric, boolean, timestamptz, text[] and jsonb fields, each sized to its value."
+            "en": "Two inspectors on the same products row. Left, compact number fields and tall text boxes labeled string. Right, integer, text, numeric, boolean, timestamptz, text[] and jsonb fields, each sized to its value."
         },
         "caption": {
-            "en": "Left, 0.91: every text field is a tall box labelled string. Right, 0.92: each field names its database type and fits its value."
+            "en": "Left, 0.91: text fields are tall boxes labeled string. Right, 0.92: each field names its database type and fits its value."
         }
     },
     "blog-tablepro-0-92-2": {
@@ -1016,7 +1016,7 @@
     },
     "blog-tablepro-0-92-3": {
         "alt": {
-            "en": "Assistant pane beside the products table, titled Ask About Shop, with three suggestions: What does each table hold?, Show the latest rows in customers, and How are customers and orders related?"
+            "en": "Assistant pane beside the products table, titled Ask About “Shop”, with three suggestions: What does each table hold?, Show the latest rows in customers, and How are customers and orders related?"
         },
         "caption": {
             "en": "The suggestions use the connection's own table names."

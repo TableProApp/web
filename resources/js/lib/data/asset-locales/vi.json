@@ -1000,10 +1000,10 @@
     },
     "blog-tablepro-0-92-1": {
         "alt": {
-            "vi": "Hai inspector trên cùng một dòng của bảng products. Bên trái, field ghi number và string trong ô text cao. Bên phải, field integer, text, numeric, boolean, timestamptz, text[] và jsonb, mỗi field vừa với giá trị."
+            "vi": "Hai inspector trên cùng một dòng của bảng products. Bên trái, field number chỉ chiếm một dòng, còn field string dùng ô nhập cao. Bên phải, field integer, text, numeric, boolean, timestamptz, text[] và jsonb, mỗi field vừa với giá trị."
         },
         "caption": {
-            "vi": "Trái, 0.91: field text nào cũng là một ô cao ghi string. Phải, 0.92: mỗi field ghi type của database và vừa với giá trị."
+            "vi": "Trái, 0.91: field text là ô cao ghi string. Phải, 0.92: mỗi field ghi type của database và vừa với giá trị."
         }
     },
     "blog-tablepro-0-92-2": {
@@ -1016,7 +1016,7 @@
     },
     "blog-tablepro-0-92-3": {
         "alt": {
-            "vi": "Pane Assistant cạnh bảng products, tiêu đề Ask About Shop, với ba câu gợi ý: What does each table hold?, Show the latest rows in customers, và How are customers and orders related?"
+            "vi": "Pane Assistant cạnh bảng products, tiêu đề Ask About “Shop”, với ba câu gợi ý: What does each table hold?, Show the latest rows in customers, và How are customers and orders related?"
         },
         "caption": {
             "vi": "Câu gợi ý dùng đúng tên bảng của connection."

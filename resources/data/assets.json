@@ -10609,12 +10609,12 @@
         "vi": "Inspector trước và sau trên cùng một dòng products: bên trái 0.91.1, bên phải 0.92.0."
       },
       "alt": {
-        "en": "Two inspectors on the same products row. Left, fields labelled number and string in tall text boxes. Right, integer, text, numeric, boolean, timestamptz, text[] and jsonb fields, each sized to its value.",
-        "vi": "Hai inspector trên cùng một dòng của bảng products. Bên trái, field ghi number và string trong ô text cao. Bên phải, field integer, text, numeric, boolean, timestamptz, text[] và jsonb, mỗi field vừa với giá trị."
+        "en": "Two inspectors on the same products row. Left, compact number fields and tall text boxes labeled string. Right, integer, text, numeric, boolean, timestamptz, text[] and jsonb fields, each sized to its value.",
+        "vi": "Hai inspector trên cùng một dòng của bảng products. Bên trái, field number chỉ chiếm một dòng, còn field string dùng ô nhập cao. Bên phải, field integer, text, numeric, boolean, timestamptz, text[] và jsonb, mỗi field vừa với giá trị."
       },
       "caption": {
-        "en": "Left, 0.91: every text field is a tall box labelled string. Right, 0.92: each field names its database type and fits its value.",
-        "vi": "Trái, 0.91: field text nào cũng là một ô cao ghi string. Phải, 0.92: mỗi field ghi type của database và vừa với giá trị."
+        "en": "Left, 0.91: text fields are tall boxes labeled string. Right, 0.92: each field names its database type and fits its value.",
+        "vi": "Trái, 0.91: field text là ô cao ghi string. Phải, 0.92: mỗi field ghi type của database và vừa với giá trị."
       },
       "replacement": {
         "dir": "public/images/blog",
@@ -10735,8 +10735,8 @@
         "vi": "Conversation mới của Assistant trên connection Shop, với ba câu hỏi gợi ý."
       },
       "alt": {
-        "en": "Assistant pane beside the products table, titled Ask About Shop, with three suggestions: What does each table hold?, Show the latest rows in customers, and How are customers and orders related?",
-        "vi": "Pane Assistant cạnh bảng products, tiêu đề Ask About Shop, với ba câu gợi ý: What does each table hold?, Show the latest rows in customers, và How are customers and orders related?"
+        "en": "Assistant pane beside the products table, titled Ask About “Shop”, with three suggestions: What does each table hold?, Show the latest rows in customers, and How are customers and orders related?",
+        "vi": "Pane Assistant cạnh bảng products, tiêu đề Ask About “Shop”, với ba câu gợi ý: What does each table hold?, Show the latest rows in customers, và How are customers and orders related?"
       },
       "caption": {
         "en": "The suggestions use the connection's own table names.",
