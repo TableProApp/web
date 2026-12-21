@@ -112,4 +112,4 @@ TablePro cho Linux 0.2.0 sửa các lỗi sau:
 
 ## Cập nhật
 
-Trên Mac, TablePro tự cập nhật, hoặc chọn **TablePro > Check for Updates…**, hoặc tải ở [tablepro.app](https://tablepro.app/download). Driver từ plugin registry, như Oracle, cập nhật cùng app. Trên Linux, cập nhật bằng package manager (`apt`, `dnf`) hoặc `flatpak update`.
+Trên Mac, TablePro tự cập nhật, hoặc chọn **TablePro > Check for Updates…**, hoặc tải ở [tablepro.app](/vi/download). Driver từ plugin registry, như Oracle, cập nhật cùng app. Trên Linux, cập nhật bằng package manager (`apt`, `dnf`) hoặc `flatpak update`.
