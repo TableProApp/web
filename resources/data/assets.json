@@ -10585,6 +10585,258 @@
         }
       },
       "legacySource": null
+    },
+    "blog-tablepro-0-92-1": {
+      "kind": "figure",
+      "type": "screenshot",
+      "family": "blog",
+      "ownerRepo": "web",
+      "slot": true,
+      "handoffPriority": "P3",
+      "usedOn": [
+        {
+          "path": "/blog/tablepro-0-92",
+          "section": "figure-1"
+        }
+      ],
+      "aspect": "1272:1200",
+      "priority": false,
+      "theme": "both",
+      "locale": "shared",
+      "mobile": null,
+      "description": {
+        "en": "Inspector before and after on the same products row: 0.91.1 on the left, 0.92.0 on the right.",
+        "vi": "Inspector trước và sau trên cùng một dòng products: bên trái 0.91.1, bên phải 0.92.0."
+      },
+      "alt": {
+        "en": "Two inspectors on the same products row. Left, fields labelled number and string in tall text boxes. Right, integer, text, numeric, boolean, timestamptz, text[] and jsonb fields, each sized to its value.",
+        "vi": "Hai inspector trên cùng một dòng của bảng products. Bên trái, field ghi number và string trong ô text cao. Bên phải, field integer, text, numeric, boolean, timestamptz, text[] và jsonb, mỗi field vừa với giá trị."
+      },
+      "caption": {
+        "en": "Left, 0.91: every text field is a tall box labelled string. Right, 0.92: each field names its database type and fits its value.",
+        "vi": "Trái, 0.91: field text nào cũng là một ô cao ghi string. Phải, 0.92: mỗi field ghi type của database và vừa với giá trị."
+      },
+      "replacement": {
+        "dir": "public/images/blog",
+        "base": "blog-tablepro-0-92-1"
+      },
+      "status": "supplied",
+      "src": {
+        "light": {
+          "widths": [
+            704,
+            1272
+          ],
+          "formats": [
+            "avif",
+            "webp"
+          ],
+          "width": 1272,
+          "height": 1200
+        },
+        "dark": {
+          "widths": [
+            704,
+            1272
+          ],
+          "formats": [
+            "avif",
+            "webp"
+          ],
+          "width": 1272,
+          "height": 1200
+        }
+      },
+      "legacySource": null
+    },
+    "blog-tablepro-0-92-2": {
+      "kind": "figure",
+      "type": "screenshot",
+      "family": "blog",
+      "ownerRepo": "web",
+      "slot": true,
+      "handoffPriority": "P3",
+      "usedOn": [
+        {
+          "path": "/blog/tablepro-0-92",
+          "section": "figure-2"
+        }
+      ],
+      "aspect": "1872:940",
+      "priority": false,
+      "theme": "both",
+      "locale": "shared",
+      "mobile": null,
+      "description": {
+        "en": "Structure > Privileges on a PostgreSQL orders table, with the inspector showing its owner.",
+        "vi": "Structure > Privileges của bảng orders trên PostgreSQL, inspector ghi owner của bảng."
+      },
+      "alt": {
+        "en": "Structure view of the orders table on the Privileges tab: grants to shop_owner, app_reader and app_writer, and Select on four columns for analytics. The inspector shows Owner shop_owner.",
+        "vi": "Tab Privileges trong Structure của bảng orders: grant cho shop_owner, app_reader, app_writer, và Select trên bốn cột cho analytics. Inspector ghi Owner là shop_owner."
+      },
+      "caption": {
+        "en": "One row per grant, the column named for a grant on one column, and the owner in the inspector.",
+        "vi": "Mỗi grant một dòng, có tên cột cho grant trên một cột, và owner nằm trong inspector."
+      },
+      "replacement": {
+        "dir": "public/images/blog",
+        "base": "blog-tablepro-0-92-2"
+      },
+      "status": "supplied",
+      "src": {
+        "light": {
+          "widths": [
+            704,
+            1408
+          ],
+          "formats": [
+            "avif",
+            "webp"
+          ],
+          "width": 1408,
+          "height": 707
+        },
+        "dark": {
+          "widths": [
+            704,
+            1408
+          ],
+          "formats": [
+            "avif",
+            "webp"
+          ],
+          "width": 1408,
+          "height": 707
+        }
+      },
+      "legacySource": null
+    },
+    "blog-tablepro-0-92-3": {
+      "kind": "figure",
+      "type": "screenshot",
+      "family": "blog",
+      "ownerRepo": "web",
+      "slot": true,
+      "handoffPriority": "P3",
+      "usedOn": [
+        {
+          "path": "/blog/tablepro-0-92",
+          "section": "figure-3"
+        }
+      ],
+      "aspect": "1522:1368",
+      "priority": false,
+      "theme": "both",
+      "locale": "shared",
+      "mobile": null,
+      "description": {
+        "en": "A new Assistant conversation on the Shop connection, showing its three suggested questions.",
+        "vi": "Conversation mới của Assistant trên connection Shop, với ba câu hỏi gợi ý."
+      },
+      "alt": {
+        "en": "Assistant pane beside the products table, titled Ask About Shop, with three suggestions: What does each table hold?, Show the latest rows in customers, and How are customers and orders related?",
+        "vi": "Pane Assistant cạnh bảng products, tiêu đề Ask About Shop, với ba câu gợi ý: What does each table hold?, Show the latest rows in customers, và How are customers and orders related?"
+      },
+      "caption": {
+        "en": "The suggestions use the connection's own table names.",
+        "vi": "Câu gợi ý dùng đúng tên bảng của connection."
+      },
+      "replacement": {
+        "dir": "public/images/blog",
+        "base": "blog-tablepro-0-92-3"
+      },
+      "status": "supplied",
+      "src": {
+        "light": {
+          "widths": [
+            704,
+            1408
+          ],
+          "formats": [
+            "avif",
+            "webp"
+          ],
+          "width": 1408,
+          "height": 1266
+        },
+        "dark": {
+          "widths": [
+            704,
+            1408
+          ],
+          "formats": [
+            "avif",
+            "webp"
+          ],
+          "width": 1408,
+          "height": 1266
+        }
+      },
+      "legacySource": null
+    },
+    "blog-tablepro-0-92-4": {
+      "kind": "figure",
+      "type": "screenshot",
+      "family": "blog",
+      "ownerRepo": "web",
+      "slot": true,
+      "handoffPriority": "P3",
+      "usedOn": [
+        {
+          "path": "/blog/tablepro-0-92",
+          "section": "figure-4"
+        }
+      ],
+      "aspect": "2432:1520",
+      "priority": false,
+      "theme": "both",
+      "locale": "shared",
+      "mobile": null,
+      "description": {
+        "en": "Linux 0.2.0 Flatpak: a terminal tab with the output of Run File in Client on the Shop connection.",
+        "vi": "Flatpak Linux 0.2.0: terminal tab với output của Run File in Client trên connection Shop."
+      },
+      "alt": {
+        "en": "TablePro for Linux with a terminal tab after Run File in Client: psql printed Paid orders by country, five rows of country, orders and revenue, then COPY 15, under a banner The program exited with Run Again.",
+        "vi": "TablePro cho Linux với một terminal tab sau Run File in Client: psql in Paid orders by country, năm dòng gồm country, orders và revenue, rồi COPY 15, dưới banner The program exited và nút Run Again."
+      },
+      "caption": {
+        "en": "psql ran the query tab's whole text, including \\echo and \\copy, which only the client understands.",
+        "vi": "psql chạy toàn bộ text của query tab, kể cả \\echo và \\copy mà chỉ client mới hiểu."
+      },
+      "replacement": {
+        "dir": "public/images/blog",
+        "base": "blog-tablepro-0-92-4"
+      },
+      "status": "supplied",
+      "src": {
+        "light": {
+          "widths": [
+            704,
+            1408
+          ],
+          "formats": [
+            "avif",
+            "webp"
+          ],
+          "width": 1408,
+          "height": 880
+        },
+        "dark": {
+          "widths": [
+            704,
+            1408
+          ],
+          "formats": [
+            "avif",
+            "webp"
+          ],
+          "width": 1408,
+          "height": 880
+        }
+      },
+      "legacySource": null
     }
   }
 }
