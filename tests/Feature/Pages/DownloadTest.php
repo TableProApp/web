@@ -184,7 +184,7 @@ it('sends the Linux install methods and release once Linux is released', functio
     get('/download')->assertInertia(fn(AssertableInertia $page) => $page
         ->where('linux.methods', $methods)
         ->where('linux.release.version', $linux['release']['version'])
-        ->where('linux.release.shortVersion', '0.1')
+        ->where('linux.release.shortVersion', '0.2')
         ->where('linux.architectures', $linux['architectures'])
         ->where('unreleased', ['windows']));
 });
@@ -254,7 +254,7 @@ it('shows each machine its own release and one action, and any other machine a s
         ->and(downloadText($mac['lead'][0]))->toStartWith('Released October 2, 2026.')
         ->and($mac['action'][0]->querySelector('a')?->getAttribute('href'))->toBe('https://github.com/TableProApp/TablePro/releases/download/v0.77.0/TablePro-0.77.0-arm64.dmg')
         ->and(downloadText($mac['action'][0]))->toContain('Requires macOS 13 Ventura or later.')->not->toContain('Universal app')
-        ->and(downloadText($linux['title'][0]))->toBe('TablePro 0.1')
+        ->and(downloadText($linux['title'][0]))->toBe('TablePro 0.2')
         ->and(downloadText($linux['lead'][0]))->toStartWith('Released ' . CarbonImmutable::parse($linuxRelease['publishedAt'])->format('F j, Y') . '.')
         ->and($linux['action'][0]->querySelector('a')?->getAttribute('href'))->toBe('#linux')
         ->and(downloadText($ios['title'][0]))->toBe('TablePro 1.0')
