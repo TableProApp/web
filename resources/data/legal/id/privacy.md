@@ -1,10 +1,10 @@
 ---
 title: Kebijakan privasi
 description: Data yang dikumpulkan TablePro, tujuan, penerima, masa penyimpanan, pilihan dan hak Anda.
-updatedAt: "2026-12-07"
+updatedAt: "2026-12-23"
 ---
 
-Kebijakan ini mencakup TablePro untuk Mac, Linux, iPhone dan iPad; tablepro.app; docs.tablepro.app; serta layanan akun, pembelian, dukungan dan newsletter. [Inventaris teknis](https://docs.tablepro.app/security/privacy) memuat kolom, tujuan jaringan dan kontrol. Kode ada di [repositori publik]({github}). Akun TablePro juga merupakan akun untuk OSMates, jadi kebijakan ini mencakup apa yang dikirim OSMates ke akun itu dan pembelian OSMates. [Kebijakan privasi OSMates](https://osmates.com/privacy) mencakup aplikasi dan situsnya.
+Kebijakan ini mencakup TablePro untuk Mac, Linux, iPhone dan iPad; tablepro.app; docs.tablepro.app; serta layanan akun, pembelian, dukungan dan newsletter. [Inventaris teknis](https://docs.tablepro.app/account/privacy) memuat kolom, tujuan jaringan dan kontrol. Kode ada di [repositori publik]({github}). Akun TablePro juga merupakan akun untuk OSMates, jadi kebijakan ini mencakup apa yang dikirim OSMates ke akun itu dan pembelian OSMates. [Kebijakan privasi OSMates](https://osmates.com/privacy) mencakup aplikasi dan situsnya.
 
 ## Ringkasan {#summary}
 
@@ -122,23 +122,23 @@ Analitik langsung dan perilaku akun ini dimulai pada 0.86.0, termasuk 0.86.0-bet
 
 Aktif secara bawaan, tanpa bertanya sebelum peristiwa pertama. Matikan **Share usage data** di **Settings > General > Privacy**. Memulai saat mati tidak menjalankan pustaka PostHog. Tidak ada laporan crash otomatis; perekam crash PostHog dinonaktifkan.
 
-Peristiwa mencakup penggunaan harian dengan jenis/jumlah koneksi terbuka, percobaan, keberhasilan dan kueri pertama menurut jenis database, pembatasan fitur berbayar beserta alasan, klik upgrade, metode masuk/keluar dan permintaan pembelian lisensi beserta jawaban. PostHog menambah konteks perangkat, layar, jaringan, sesi, aplikasi dan sistem. IP diterima untuk memperkirakan lokasi. Sebelum masuk, ID instalasi acak tanpa profil orang. Sesudah masuk, ID akun dengan profil versi, arsitektur, bahasa dan lokasi. Keluar membuat ID baru. Lihat [kolom dan tujuan](https://docs.tablepro.app/security/privacy#usage-data).
+Peristiwa mencakup penggunaan harian dengan jenis/jumlah koneksi terbuka, percobaan, keberhasilan dan kueri pertama menurut jenis database, pembatasan fitur berbayar beserta alasan, klik upgrade, metode masuk/keluar dan permintaan pembelian lisensi beserta jawaban. PostHog menambah konteks perangkat, layar, jaringan, sesi, aplikasi dan sistem. IP diterima untuk memperkirakan lokasi. Sebelum masuk, ID instalasi acak tanpa profil orang. Sesudah masuk, ID akun dengan profil versi, arsitektur, bahasa dan lokasi. Keluar membuat ID baru. Lihat [kolom dan tujuan](https://docs.tablepro.app/account/usage-data).
 
 #### Pembaruan dan plugin {#mac-updates}
 
-Feed pembaruan/katalog berasal dari GitHub melalui updates.tablepro.app. Unduhan dan jumlahnya juga mencapai GitHub. Permintaan memuat IP/user agent. Matikan **Automatically check for updates** di **Settings > General > Software Update** untuk menghentikan pemeriksaan otomatis. Katalog tidak memiliki sakelar. [Detail teknis](https://docs.tablepro.app/security/privacy#update-checks) mencakup feed lama.
+Feed pembaruan/katalog berasal dari GitHub melalui updates.tablepro.app. Unduhan dan jumlahnya juga mencapai GitHub. Permintaan memuat IP/user agent. Matikan **Automatically check for updates** di **Settings > General > Software Update** untuk menghentikan pemeriksaan otomatis. Katalog tidak memiliki sakelar. [Detail teknis](https://docs.tablepro.app/account/usage-data#older-versions) mencakup feed lama.
 
 #### Mac versi lama {#mac-license}
 
 Sebelum 0.86.0, sakelar aktif yang sama mengontrol laporan ke server. Isinya ID mesin hash, detail sistem/aplikasi, jenis/jumlah koneksi, status lisensi dan tanggal percobaan/keberhasilan pertama. Pengaturan pembaruan yang dikirim dibuang. Server kini meneruskan ke PostHog dengan negara Cloudflare, tanpa IP/kunci atau profil orang. ID dapat menghubungkan perangkat akun. Tidak ada riwayat heartbeat khusus sekarang, tetapi job, log, backup dan arsip lama bisa menyimpan data. Lihat [penyimpanan](#retention).
 
-Versi lama menghubungi lisensi hanya setelah kunci dimasukkan. Pemeriksaan mengirim kunci, ID, nama Mac dan versi. Perangkat milik akun; aktivasi/deaktivasi diaudit dengan IP/user agent. [Inventaris](https://docs.tablepro.app/security/privacy#older-mac-reports) memuat kolom dan jadwal.
+Versi lama menghubungi lisensi hanya setelah kunci dimasukkan. Pemeriksaan mengirim kunci, ID, nama Mac dan versi. Perangkat milik akun; aktivasi/deaktivasi diaudit dengan IP/user agent. [Inventaris](https://docs.tablepro.app/account/usage-data#older-versions) memuat kolom dan jadwal.
 
 ### iPhone dan iPad {#ios-app}
 
 Aplikasi yang dirilis tidak melapor sebelum **Share Usage Data** diaktifkan saat awal atau di **Settings > Privacy**. Dasarnya persetujuan. Laporan harian lewat server ke PostHog tanpa IP, dengan negara Cloudflare dan tanpa profil. Isinya ID Apple hash, platform, versi, arsitektur, bahasa, jenis/jumlah koneksi dan tanggal percobaan, keberhasilan serta kueri pertama. Selalu melaporkan tanpa lisensi; tidak ada pengaturan pembaruan. Tidak memeriksa akun, lisensi, pembaruan atau plugin.
 
-Database/SSH, iCloud opsional dan masuk Microsoft Entra untuk SQL Server mengirim ke layanan itu. Kata sandi/kunci ditempel tetap di Rantai Kunci; sertifikat/riwayat lokal. Koneksi masuk indeks Spotlight lokal. Live Activity dapat menampilkan SQL di layar terkunci kecuali Hide Query aktif. Secara terpisah, Share With App Developers Apple bisa memberi kami crash/statistik lewat App Store Connect. Aplikasi tidak punya pelapor crash atau pustaka analitik pihak ketiga. Lihat [iOS](https://docs.tablepro.app/ios#privacy).
+Database/SSH, iCloud opsional dan masuk Microsoft Entra untuk SQL Server mengirim ke layanan itu. Kata sandi/kunci ditempel tetap di Rantai Kunci; sertifikat/riwayat lokal. Koneksi masuk indeks Spotlight lokal. Live Activity dapat menampilkan SQL di layar terkunci kecuali Hide Query aktif. Secara terpisah, Share With App Developers Apple bisa memberi kami crash/statistik lewat App Store Connect. Aplikasi tidak punya pelapor crash atau pustaka analitik pihak ketiga. Lihat [iOS](https://docs.tablepro.app/ios/security).
 
 ### Linux {#linux-app}
 
@@ -148,7 +148,7 @@ Mulai 0.1.0-beta.1, masuk mendaftarkan perangkat menurut [akun](#account). Rahas
 
 Aktif secara bawaan mulai 0.1.0-beta.1. Matikan Share usage data di Preferences > General > Privacy. Langsung ke PostHog EU: penggunaan harian dengan jenis/jumlah koneksi, percobaan/keberhasilan dan kueri pertama menurut jenis, masuk/keluar, klik upgrade, tampilan pertanyaan lisensi/jawaban Buy. Memuat ID instalasi/akun, versi, arsitektur, bahasa dan metadata SDK. PostHog menerima IP dan memperkirakan lokasi. Sebelum masuk ID acak tanpa profil; sesudahnya profil menghubungkan penggunaan/pembelian. Keluar mengatur ulang ID. Tanpa hostname, SQL, baris atau kredensial. Pendaftaran perangkat memuat hostname secara terpisah.
 
-Mematikan menghentikan kiriman baru. Permintaan berjalan bisa selesai. Tidak menghapus peristiwa lama atau menghentikan akun/analitik server. Lihat [penyimpanan](#retention), [hak](#rights) dan [inventaris](https://docs.tablepro.app/security/privacy#linux-usage-data).
+Mematikan menghentikan kiriman baru. Permintaan berjalan bisa selesai. Tidak menghapus peristiwa lama atau menghentikan akun/analitik server. Lihat [penyimpanan](#retention), [hak](#rights) dan [inventaris](https://docs.tablepro.app/account/usage-data).
 
 <span id="mac-third-parties"></span>
 
@@ -158,13 +158,13 @@ Penyedia database, SSH dan proxy menerima lalu lintas pilihan langsung. Layanan 
 
 ### iCloud dan Handoff {#icloud}
 
-iCloud Sync opsional menyimpan koneksi, grup, tag, pengaturan, kueri dan profil SSH di CloudKit pribadi. Di Mac, sinkronisasi juga mencakup favorit dan folder tabel/database, serta nama profil kredensial, nama pengguna dan mode kata sandi, bukan kata sandi profil. Apple menghosting; kami tidak bisa membacanya. Sinkronisasi kata sandi terpisah, mati secara bawaan, memakai iCloud Rantai Kunci terenkripsi end-to-end. Di Mac termasuk rahasia lain yang ditulis di sana, misalnya kunci AI/lisensi lama. Token akun tidak pernah sinkron. Mac perlu Pro atau Team; iOS gratis. Handoff meneruskan ID koneksi dan nama tabel, atau nama/host bila tanpa tabel, antarperangkat Apple tanpa kredensial. Lihat [kontrol](https://docs.tablepro.app/features/icloud-sync).
+iCloud Sync opsional menyimpan koneksi, grup, tag, pengaturan, kueri dan profil SSH di CloudKit pribadi. Di Mac, sinkronisasi juga mencakup favorit dan folder tabel/database, serta nama profil kredensial, nama pengguna dan mode kata sandi, bukan kata sandi profil. Apple menghosting; kami tidak bisa membacanya. Sinkronisasi kata sandi terpisah, mati secara bawaan, memakai iCloud Rantai Kunci terenkripsi end-to-end. Di Mac termasuk rahasia lain yang ditulis di sana, misalnya kunci AI/lisensi lama. Token akun tidak pernah sinkron. Mac perlu Pro atau Team; iOS gratis. Handoff meneruskan ID koneksi dan nama tabel, atau nama/host bila tanpa tabel, antarperangkat Apple tanpa kredensial. Lihat [kontrol](https://docs.tablepro.app/account/sync).
 
 ### AI dan alat eksternal {#ai-tools}
 
 AI mengirim langsung ke penyedia atau model lokal pilihan. Prompt, skema, SQL dan percakapan dapat dikirim. Melampirkan baris grid mati secara bawaan. Hasil alat kueri AI berizin juga masuk percakapan dan penyedia, terlepas dari sakelar lampiran. GitHub Copilot mengunduh helper dari npm dan memulai dengan Send telemetry to GitHub aktif.
 
-MCP mati secara bawaan dan tidak dapat berjalan saat mati, termasuk lewat bridge/pemasangan. Saat aktif, klien terautentikasi meminta data sesuai izin Anda. Klien AI bisa mengirim hasil ke layanannya. Server MCP eksternal menerima argumen disetujui. Lihat [kontrol AI/MCP](https://docs.tablepro.app/security/privacy#ai-providers).
+MCP mati secara bawaan dan tidak dapat berjalan saat mati, termasuk lewat bridge/pemasangan. Saat aktif, klien terautentikasi meminta data sesuai izin Anda. Klien AI bisa mengirim hasil ke layanannya. Server MCP eksternal menerima argumen disetujui. Lihat [kontrol AI/MCP](https://docs.tablepro.app/account/privacy#ai).
 
 ## Situs dan penyimpanan browser {#website}
 
@@ -178,7 +178,7 @@ Kunjungan pertama membuat `tablepro:attribution` selama 90 hari: tag/perujuk, ha
 
 ### Situs dokumentasi {#docs}
 
-Mintlify menghosting docs.tablepro.app. Permintaan halaman, Google Fonts dan jumlah bintang GitHub memberi IP/browser kepada penyedia. Docs meminta persetujuan terpisah. Sebelum Allow, tidak menyimpan cookie analitik/ID. Allow mengaktifkan Google Analytics dan ID Mintlify. Cookie settings di footer docs mencabut pilihan dan menghapusnya. Pilihan situs tidak berlaku pada origin tersebut.
+Mintlify menghosting docs.tablepro.app dan menerima IP serta data browser pada setiap permintaan halaman. Jumlah bintang mengirim data yang sama ke GitHub. PostHog di UE menghitung kunjungan docs. Di sana PostHog tidak memasang cookie dan tidak menyimpan ID di browser Anda. IP dan data browser dipakai untuk membedakan kunjungan dalam satu hari. Kepentingan sah kami adalah mengetahui halaman mana yang dipakai.
 
 ### Cookie dan penyimpanan {#cookies}
 
@@ -206,11 +206,11 @@ Ubah persetujuan dengan Cookie settings di footer atau di sini:
 | [OVH]({ovhPrivacy}) | Server, catatan layanan, data TablePro Sync dan laporan Mac tim OSMates |
 | [Cloudflare]({cloudflarePrivacy}) | DNS/proxy, R2/backup, dokumen sekolah yang menunggu tinjauan, Turnstile, Cloudflare Web Analytics |
 | [Amazon Web Services]({awsPrivacy}) | Email Amazon SES, pengiriman dan interaksi; tautan CloudFront, peristiwa SNS/SQS; KMS menandatangani hak dan file aktivasi OSMates |
-| [PostHog EU]({posthogPrivacy}) | Analitik aplikasi/server; ID tanpa nama/email; permintaan langsung memuat IP; peristiwa server menyebut TablePro atau OSMates |
+| [PostHog EU]({posthogPrivacy}) | Analitik aplikasi/server/docs; ID tanpa nama/email; permintaan langsung memuat IP; peristiwa server menyebut TablePro atau OSMates |
 | [{merchant}]({merchantPrivacy}) | Merchant of record independen; checkout, tagihan dan pembelian; menjual TablePro dan OSMates |
 | [Crisp]({crispPrivacy}) | Chat, browser/halaman, identitas akun masuk; produk pada chat portal |
-| [Google]({googlePrivacy}) | Analitik situs/docs dan font; masuk opsional |
-| [Mintlify]({mintlifyPrivacy}) | Hosting docs dan pengukuran disetujui |
+| [Google]({googlePrivacy}) | Analitik situs; masuk opsional |
+| [Mintlify]({mintlifyPrivacy}) | Hosting docs |
 | [GitHub]({githubPrivacy}) | Unduhan, pembaruan, plugin, bintang, issue publik dan masuk opsional |
 | [Apple]({applePrivacy}) | Masuk opsional; layanan/diagnostik pada aplikasi/integrasi |
 | [jsDelivr]({jsdelivrPrivacy}) | Skrip checkout dengan IP/browser |
@@ -246,7 +246,7 @@ Kami belum menetapkan batas bila tabel menyatakan demikian. Menghapus akun tidak
 
 ## Pilihan dan hak {#rights}
 
-Gunakan sakelar, Cookie settings situs/docs dan berhenti newsletter. Penarikan persetujuan berlaku ke depan, tidak membatalkan pemrosesan sebelumnya. Sakelar tidak menghapus data lama atau menghentikan analitik server. Di [Settings portal]({account}) ekspor/hapus akun; ini tidak mencakup setiap catatan tersimpan. Ekspor tidak menyertakan data TablePro Sync, yang disimpan di perangkat Anda.
+Gunakan sakelar, Cookie settings situs dan berhenti newsletter. Penarikan persetujuan berlaku ke depan, tidak membatalkan pemrosesan sebelumnya. Sakelar tidak menghapus data lama atau menghentikan analitik server. Di [Settings portal]({account}) ekspor/hapus akun; ini tidak mencakup setiap catatan tersimpan. Ekspor tidak menyertakan data TablePro Sync, yang disimpan di perangkat Anda.
 
 Menurut tempat tinggal, minta akses, koreksi, penghapusan, pembatasan, portabilitas atau penolakan kepentingan sah. Tanpa akun pun: email [kontak](#controller). Kami dapat meminta detail untuk menemukan catatan, seperti ID instalasi. Jangan pernah mengirim kunci lisensi teks biasa lewat email. Kami menjawab dalam satu bulan. Anda dapat mengadu ke otoritas perlindungan data. Kewajiban hukum dapat membatasi penghapusan.
 

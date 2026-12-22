@@ -1,10 +1,10 @@
 ---
 title: 개인정보 처리방침
 description: TablePro가 수집하는 데이터, 목적, 수신자, 보관 기간과 선택 및 권리.
-updatedAt: "2026-12-07"
+updatedAt: "2026-12-23"
 ---
 
-이 방침은 Mac, Linux, iPhone, iPad용 TablePro, tablepro.app, docs.tablepro.app, 계정, 구매, 지원, 뉴스레터 서비스에 적용됩니다. [기술 목록](https://docs.tablepro.app/security/privacy)은 필드, 엔드포인트와 설정을 설명합니다. 소스는 [공개 저장소]({github})에 있습니다. TablePro 계정은 OSMates의 계정이기도 하므로, 이 방침은 OSMates가 계정에 보내는 정보와 OSMates 구매에도 적용됩니다. OSMates의 앱과 웹사이트에는 [OSMates 개인정보 처리방침](https://osmates.com/privacy)이 적용됩니다.
+이 방침은 Mac, Linux, iPhone, iPad용 TablePro, tablepro.app, docs.tablepro.app, 계정, 구매, 지원, 뉴스레터 서비스에 적용됩니다. [기술 목록](https://docs.tablepro.app/account/privacy)은 필드, 엔드포인트와 설정을 설명합니다. 소스는 [공개 저장소]({github})에 있습니다. TablePro 계정은 OSMates의 계정이기도 하므로, 이 방침은 OSMates가 계정에 보내는 정보와 OSMates 구매에도 적용됩니다. OSMates의 앱과 웹사이트에는 [OSMates 개인정보 처리방침](https://osmates.com/privacy)이 적용됩니다.
 
 ## 요약 {#summary}
 
@@ -122,23 +122,23 @@ Amazon SES가 코드, 초대, 알림과 뉴스레터를 보냅니다. 로그인,
 
 기본으로 켜져 있고 첫 이벤트 전 묻지 않습니다. **설정 > 일반 > 개인정보 보호 (Settings > General > Privacy)** 에서 **사용 데이터 공유 (Share usage data)** 를 끄세요. 끈 상태로 시작하면 PostHog 라이브러리를 시작하지 않습니다. 자동 충돌 보고는 없으며 PostHog의 충돌 수집도 꺼져 있습니다.
 
-이벤트는 열린 연결 종류/수를 포함한 일일 사용, 첫 연결 시도/성공 및 DB 종류별 첫 쿼리, 유료 기능 제한과 이유, 업그레이드 클릭, 로그인 방법/로그아웃, 라이선스 구매 안내 표시와 답변입니다. PostHog는 기기, 화면, 네트워크, 세션, 앱과 시스템 정보를 추가하고 IP로 대략적 위치를 구합니다. 로그인 전에는 임의 설치 ID만 있고 개인 프로필은 없습니다. 후에는 계정 ID와 버전, 아키텍처, 언어, 위치 프로필을 씁니다. 로그아웃은 새 ID를 만듭니다. [필드와 주소](https://docs.tablepro.app/security/privacy#usage-data)를 보세요.
+이벤트는 열린 연결 종류/수를 포함한 일일 사용, 첫 연결 시도/성공 및 DB 종류별 첫 쿼리, 유료 기능 제한과 이유, 업그레이드 클릭, 로그인 방법/로그아웃, 라이선스 구매 안내 표시와 답변입니다. PostHog는 기기, 화면, 네트워크, 세션, 앱과 시스템 정보를 추가하고 IP로 대략적 위치를 구합니다. 로그인 전에는 임의 설치 ID만 있고 개인 프로필은 없습니다. 후에는 계정 ID와 버전, 아키텍처, 언어, 위치 프로필을 씁니다. 로그아웃은 새 ID를 만듭니다. [필드와 주소](https://docs.tablepro.app/account/usage-data)를 보세요.
 
 #### 업데이트와 플러그인 {#mac-updates}
 
-업데이트 피드와 카탈로그는 updates.tablepro.app을 통해 GitHub에서 받습니다. 다운로드와 건수도 GitHub로 요청하며 IP와 사용자 에이전트를 보냅니다. **설정 > 일반 > 소프트웨어 업데이트 (Settings > General > Software Update)** 의 **업데이트 자동 확인 (Automatically check for updates)** 을 끄면 자동 확인을 멈춥니다. 카탈로그에는 끄기 설정이 없습니다. [기술 설명](https://docs.tablepro.app/security/privacy#update-checks)에 이전 피드도 있습니다.
+업데이트 피드와 카탈로그는 updates.tablepro.app을 통해 GitHub에서 받습니다. 다운로드와 건수도 GitHub로 요청하며 IP와 사용자 에이전트를 보냅니다. **설정 > 일반 > 소프트웨어 업데이트 (Settings > General > Software Update)** 의 **업데이트 자동 확인 (Automatically check for updates)** 을 끄면 자동 확인을 멈춥니다. 카탈로그에는 끄기 설정이 없습니다. [기술 설명](https://docs.tablepro.app/account/usage-data#older-versions)에 이전 피드도 있습니다.
 
 #### 이전 Mac 버전 {#mac-license}
 
 0.86.0 전에는 같은 기본 활성 스위치가 서버 보고를 제어합니다. 해시 머신 ID, 시스템/앱 정보, 연결 종류/수, 라이선스 상태와 첫 시도/성공 날짜를 포함합니다. 업데이트 설정도 보내지만 서버가 버립니다. 현재 서버는 Cloudflare 국가를 붙여 IP/라이선스 키와 개인 프로필 없이 PostHog로 전달합니다. ID는 계정 기기와 연결될 수 있습니다. 전용 하트비트 이력은 없지만 작업, 로그, 백업, 옛 보관본에는 남을 수 있습니다. [보관](#retention)을 보세요.
 
-이전 앱은 키 입력 후에만 라이선스 서비스에 접속합니다. 키, ID, Mac 이름과 버전을 보냅니다. 기기는 계정에 속하며 활성화/해제는 IP/사용자 에이전트와 함께 기록됩니다. [목록](https://docs.tablepro.app/security/privacy#older-mac-reports)에 필드와 주기가 있습니다.
+이전 앱은 키 입력 후에만 라이선스 서비스에 접속합니다. 키, ID, Mac 이름과 버전을 보냅니다. 기기는 계정에 속하며 활성화/해제는 IP/사용자 에이전트와 함께 기록됩니다. [목록](https://docs.tablepro.app/account/usage-data#older-versions)에 필드와 주기가 있습니다.
 
 ### iPhone과 iPad {#ios-app}
 
 출시 앱은 첫 실행이나 **설정 > 개인정보 보호 (Settings > Privacy)** 의 **사용 데이터 공유 (Share Usage Data)** 를 켜기 전 사용 보고를 하지 않습니다. 근거는 동의입니다. 일일 보고는 서버를 거쳐 IP 없이 Cloudflare 국가와 함께 개인 프로필 없이 PostHog로 갑니다. Apple 기기 ID 해시, 플랫폼, 버전, 아키텍처, 언어, 연결 종류/수, 첫 시도/성공과 첫 쿼리 날짜를 포함합니다. 항상 라이선스 없음으로 보고하고 업데이트 설정은 없습니다. 계정, 라이선스, 업데이트, 플러그인 확인도 없습니다.
 
-DB/SSH, 선택한 iCloud, SQL Server의 Microsoft Entra 로그인은 해당 서비스에 보냅니다. 암호/붙여넣은 SSH 키는 Keychain에, 인증서/이력은 기기에 남습니다. 연결은 로컬 Spotlight에 들어갑니다. Live Activity는 Hide Query를 켜지 않으면 잠금 화면에 SQL을 표시할 수 있습니다. 별도 Apple Share With App Developers 설정은 App Store Connect를 통해 충돌과 통계를 제공할 수 있습니다. 앱 자체에는 충돌 보고기나 외부 분석 라이브러리가 없습니다. [iOS 설명](https://docs.tablepro.app/ios#privacy)을 보세요.
+DB/SSH, 선택한 iCloud, SQL Server의 Microsoft Entra 로그인은 해당 서비스에 보냅니다. 암호/붙여넣은 SSH 키는 Keychain에, 인증서/이력은 기기에 남습니다. 연결은 로컬 Spotlight에 들어갑니다. Live Activity는 Hide Query를 켜지 않으면 잠금 화면에 SQL을 표시할 수 있습니다. 별도 Apple Share With App Developers 설정은 App Store Connect를 통해 충돌과 통계를 제공할 수 있습니다. 앱 자체에는 충돌 보고기나 외부 분석 라이브러리가 없습니다. [iOS 설명](https://docs.tablepro.app/ios/security)을 보세요.
 
 ### Linux {#linux-app}
 
@@ -148,7 +148,7 @@ DB/SSH, 선택한 iCloud, SQL Server의 Microsoft Entra 로그인은 해당 서�
 
 0.1.0-beta.1부터 기본 켜짐입니다. Preferences > General > Privacy의 Share usage data를 끄세요. PostHog EU로 일일 사용/연결 종류·수, 첫 시도·성공·종류별 쿼리, 로그인/아웃, 업그레이드 클릭, 구매 안내/Buy 답변을 직접 보냅니다. 설치/계정 ID, 버전, 아키텍처, 언어와 SDK 메타데이터가 있습니다. PostHog는 IP로 위치를 구합니다. 로그인 전 임의 ID만 있고 프로필은 없으며 후에는 계정 프로필이 사용과 구매를 연결합니다. 로그아웃은 ID를 재설정합니다. 호스트명, SQL, 행, 자격 증명은 없습니다. 별도 기기 등록에는 호스트명이 있습니다.
 
-끄면 새 전송을 멈춥니다. 진행 중인 요청은 끝날 수 있습니다. 이전 이벤트를 지우거나 계정/서버 분석을 멈추지 않습니다. [보관](#retention), [권리](#rights), [기술 목록](https://docs.tablepro.app/security/privacy#linux-usage-data)을 보세요.
+끄면 새 전송을 멈춥니다. 진행 중인 요청은 끝날 수 있습니다. 이전 이벤트를 지우거나 계정/서버 분석을 멈추지 않습니다. [보관](#retention), [권리](#rights), [기술 목록](https://docs.tablepro.app/account/usage-data)을 보세요.
 
 <span id="mac-third-parties"></span>
 
@@ -158,13 +158,13 @@ DB, SSH, 프록시 제공자는 요청한 트래픽을 직접 받습니다. 설�
 
 ### iCloud와 Handoff {#icloud}
 
-선택적 iCloud Sync는 연결, 그룹, 태그, 설정, 쿼리, SSH 프로필을 개인 CloudKit에 저장합니다. Mac에서는 테이블과 데이터베이스 즐겨찾기 및 폴더, 자격 증명 프로필 이름, 사용자 이름과 비밀번호 모드도 동기화합니다. 프로필 비밀번호는 포함하지 않습니다. Apple이 호스팅하며 개발자는 읽을 수 없습니다. 암호 동기화는 별도이며 기본 꺼짐이고 종단 간 암호화 iCloud Keychain을 씁니다. Mac에서는 같은 저장소에 쓰는 AI 키/옛 라이선스 키 등도 대상입니다. 계정 토큰은 동기화하지 않습니다. Mac은 Pro 또는 Team이 필요하고 iOS는 무료입니다. Handoff는 Apple 기기 사이에 연결 ID와 테이블명, 테이블이 없으면 연결명/호스트를 전송하며 자격 증명은 보내지 않습니다. [설정](https://docs.tablepro.app/features/icloud-sync)을 보세요.
+선택적 iCloud Sync는 연결, 그룹, 태그, 설정, 쿼리, SSH 프로필을 개인 CloudKit에 저장합니다. Mac에서는 테이블과 데이터베이스 즐겨찾기 및 폴더, 자격 증명 프로필 이름, 사용자 이름과 비밀번호 모드도 동기화합니다. 프로필 비밀번호는 포함하지 않습니다. Apple이 호스팅하며 개발자는 읽을 수 없습니다. 암호 동기화는 별도이며 기본 꺼짐이고 종단 간 암호화 iCloud Keychain을 씁니다. Mac에서는 같은 저장소에 쓰는 AI 키/옛 라이선스 키 등도 대상입니다. 계정 토큰은 동기화하지 않습니다. Mac은 Pro 또는 Team이 필요하고 iOS는 무료입니다. Handoff는 Apple 기기 사이에 연결 ID와 테이블명, 테이블이 없으면 연결명/호스트를 전송하며 자격 증명은 보내지 않습니다. [설정](https://docs.tablepro.app/account/sync)을 보세요.
 
 ### AI와 외부 도구 {#ai-tools}
 
 AI 요청은 선택한 제공자나 로컬 모델로 직접 갑니다. 프롬프트, 스키마, SQL, 대화를 포함할 수 있습니다. 그리드 행 첨부는 기본 꺼짐입니다. 허용한 쿼리 도구 결과도 대화에 들어가 첨부 설정과 별개로 제공자에게 갑니다. GitHub Copilot은 npm에서 보조 프로그램을 받으며 GitHub에 텔레메트리 보내기 (Send telemetry to GitHub)는 처음에 켜져 있습니다.
 
-MCP는 기본 꺼짐이며 그 상태에서는 브리지나 페어링으로도 시작할 수 없습니다. 켜면 인증된 클라이언트가 허용 범위 내 데이터를 요청합니다. AI 클라이언트는 결과를 자체 서비스로 보낼 수 있습니다. 외부 MCP 서버는 승인한 인수를 받습니다. [AI/MCP 설정](https://docs.tablepro.app/security/privacy#ai-providers)을 보세요.
+MCP는 기본 꺼짐이며 그 상태에서는 브리지나 페어링으로도 시작할 수 없습니다. 켜면 인증된 클라이언트가 허용 범위 내 데이터를 요청합니다. AI 클라이언트는 결과를 자체 서비스로 보낼 수 있습니다. 외부 MCP 서버는 승인한 인수를 받습니다. [AI/MCP 설정](https://docs.tablepro.app/account/privacy#ai)을 보세요.
 
 ## 웹사이트와 브라우저 저장 {#website}
 
@@ -178,7 +178,7 @@ Crisp는 [지원](#support)대로 모든 사이트/포털 페이지에서 로드
 
 ### 문서 사이트 {#docs}
 
-Mintlify가 docs.tablepro.app을 호스팅합니다. 페이지, Google Fonts, GitHub 별 수 요청은 제공자에게 IP/브라우저를 전달합니다. 문서는 별도 동의를 묻습니다. Allow 전 분석 쿠키/방문자 ID는 없습니다. Allow는 Google Analytics와 Mintlify ID를 켭니다. 문서 하단 Cookie settings로 철회하고 제거합니다. 사이트의 선택은 이 출처로 이어지지 않습니다.
+Mintlify가 docs.tablepro.app을 호스팅하며 페이지를 요청할 때마다 IP와 브라우저 정보를 받습니다. GitHub 별 수 표시도 같은 정보를 GitHub에 보냅니다. 문서 방문은 EU의 PostHog로 셉니다. 문서에서는 쿠키를 설정하지 않고 브라우저에 ID를 저장하지 않습니다. IP와 브라우저 정보는 하루 안의 방문을 구분하는 데 씁니다. 어떤 페이지가 쓰이는지 아는 것이 정당한 이익입니다.
 
 ### 쿠키와 저장 {#cookies}
 
@@ -206,11 +206,11 @@ Cloudflare Web Analytics는 브라우저에 저장하지 않습니다. 공개 �
 | [OVH]({ovhPrivacy}) | 서버, 서비스 기록, TablePro Sync 데이터 및 OSMates 팀의 Mac 보고서 호스팅 |
 | [Cloudflare]({cloudflarePrivacy}) | DNS/프록시, R2/백업, 검토 대기 중인 학교 서류, Turnstile, Cloudflare Web Analytics |
 | [Amazon Web Services]({awsPrivacy}) | Amazon SES 메일, 전송/반응, CloudFront 링크, SNS/SQS 이벤트, OSMates 이용 권한과 활성화 파일의 KMS 서명 |
-| [PostHog EU]({posthogPrivacy}) | 앱/서버 분석, 이름/이메일 없는 ID, 직접 요청 IP, TablePro 또는 OSMates를 표시하는 서버 이벤트 |
+| [PostHog EU]({posthogPrivacy}) | 앱/서버/문서 분석, 이름/이메일 없는 ID, 직접 요청 IP, TablePro 또는 OSMates를 표시하는 서버 이벤트 |
 | [{merchant}]({merchantPrivacy}) | 독립 merchant of record, 결제/청구/구매, TablePro와 OSMates 판매 |
 | [Crisp]({crispPrivacy}) | 채팅, 브라우저/페이지, 로그인한 계정 신원, 포털 채팅의 제품 |
-| [Google]({googlePrivacy}) | 사이트/문서 분석과 글꼴, 선택한 로그인 |
-| [Mintlify]({mintlifyPrivacy}) | 문서 호스팅과 동의한 측정 |
+| [Google]({googlePrivacy}) | 사이트 분석, 선택한 로그인 |
+| [Mintlify]({mintlifyPrivacy}) | 문서 호스팅 |
 | [GitHub]({githubPrivacy}) | 다운로드, 업데이트, 플러그인, 별 수, 공개 이슈, 선택 로그인 |
 | [Apple]({applePrivacy}) | 선택 로그인, 앱/통합의 서비스와 진단 |
 | [jsDelivr]({jsdelivrPrivacy}) | IP/브라우저가 있는 결제 스크립트 요청 |
@@ -246,7 +246,7 @@ OVH와 Amazon SES는 싱가포르(SES는 `ap-southeast-1`), PostHog는 EU, Crisp
 
 ## 선택과 권리 {#rights}
 
-앱 스위치, 사이트/문서 Cookie settings, 뉴스레터 해지를 사용하세요. 동의 철회는 향후 적용되며 이전 처리를 무효화하지 않습니다. 스위치는 옛 데이터를 지우거나 서버 분석을 멈추지 않습니다. [포털 Settings]({account})에서 내보내기/삭제를 하되 모든 보관 기록을 포함하지는 않습니다. 내보내기에는 TablePro Sync 데이터가 빠지며, 이 데이터는 기기가 보유합니다.
+앱 스위치, 사이트 Cookie settings, 뉴스레터 해지를 사용하세요. 동의 철회는 향후 적용되며 이전 처리를 무효화하지 않습니다. 스위치는 옛 데이터를 지우거나 서버 분석을 멈추지 않습니다. [포털 Settings]({account})에서 내보내기/삭제를 하되 모든 보관 기록을 포함하지는 않습니다. 내보내기에는 TablePro Sync 데이터가 빠지며, 이 데이터는 기기가 보유합니다.
 
 거주지에 따라 접근, 정정, 삭제, 제한, 이동 또는 정당한 이익 처리에 반대할 수 있습니다. 계정 없이 [연락처](#controller)로 이메일하세요. 기록 검색을 위해 설치 ID 같은 정보를 요청할 수 있습니다. 라이선스 키를 평문 이메일로 보내지 마세요. 한 달 내 답변합니다. 개인정보 보호 당국에 불만을 제기할 수 있습니다. 법적 보관 의무로 삭제가 제한될 수 있습니다.
 
