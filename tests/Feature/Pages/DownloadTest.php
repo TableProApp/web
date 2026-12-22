@@ -184,7 +184,7 @@ it('sends the Linux install methods and release once Linux is released', functio
     get('/download')->assertInertia(fn(AssertableInertia $page) => $page
         ->where('linux.methods', $methods)
         ->where('linux.release.version', $linux['release']['version'])
-        ->where('linux.release.shortVersion', '0.1')
+        ->where('linux.release.shortVersion', '0.2')
         ->where('linux.architectures', $linux['architectures'])
         ->where('unreleased', ['windows']));
 });
