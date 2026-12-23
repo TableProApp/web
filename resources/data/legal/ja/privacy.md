@@ -1,10 +1,10 @@
 ---
 title: プライバシーポリシー
 description: TablePro が収集するデータ、目的、受領者、保存期間、および選択肢と権利。
-updatedAt: "2026-12-07"
+updatedAt: "2026-12-23"
 ---
 
-本方針は Mac、Linux、iPhone、iPad の TablePro、tablepro.app、docs.tablepro.app、アカウント、購入、サポート、ニュースレターに適用されます。[技術一覧](https://docs.tablepro.app/security/privacy)にフィールド、接続先、設定を記載しています。ソースは[公開リポジトリ]({github})にあります。TablePro アカウントは OSMates のアカウントでもあるため、本方針は OSMates がアカウントに送る情報と OSMates の購入にも適用されます。OSMates のアプリとサイトには [OSMates のプライバシーポリシー](https://osmates.com/privacy)が適用されます。
+本方針は Mac、Linux、iPhone、iPad の TablePro、tablepro.app、docs.tablepro.app、アカウント、購入、サポート、ニュースレターに適用されます。[技術一覧](https://docs.tablepro.app/account/privacy)にフィールド、接続先、設定を記載しています。ソースは[公開リポジトリ]({github})にあります。TablePro アカウントは OSMates のアカウントでもあるため、本方針は OSMates がアカウントに送る情報と OSMates の購入にも適用されます。OSMates のアプリとサイトには [OSMates のプライバシーポリシー](https://osmates.com/privacy)が適用されます。
 
 ## 概要 {#summary}
 
@@ -122,23 +122,23 @@ Amazon SES がコード、招待、通知、ニュースレターを送ります
 
 初期状態で有効で、最初の送信前には尋ねません。**Settings > General > Privacy** の **Share usage data** を無効にしてください。無効で起動すると PostHog ライブラリは開始しません。自動クラッシュ報告はなく、PostHog の収集機能を無効にしています。
 
-イベントは接続種別/数付きの毎日の利用、初回接続試行/成功、初めてクエリを実行した際の DB 種別、有料機能の制限と理由、アップグレードクリック、ログイン方法/ログアウト、ライセンス購入案内と回答です。PostHog は端末、画面、ネットワーク、セッション、アプリ、OS 情報を付加し、IP から概略位置を求めます。ログイン前はランダムなインストール ID で個人プロフィールなし。ログイン後はアカウント ID と版、アーキテクチャ、言語、位置のプロフィールです。ログアウトで新規 ID になります。[詳細](https://docs.tablepro.app/security/privacy#usage-data)をご覧ください。
+イベントは接続種別/数付きの毎日の利用、初回接続試行/成功、初めてクエリを実行した際の DB 種別、有料機能の制限と理由、アップグレードクリック、ログイン方法/ログアウト、ライセンス購入案内と回答です。PostHog は端末、画面、ネットワーク、セッション、アプリ、OS 情報を付加し、IP から概略位置を求めます。ログイン前はランダムなインストール ID で個人プロフィールなし。ログイン後はアカウント ID と版、アーキテクチャ、言語、位置のプロフィールです。ログアウトで新規 ID になります。[詳細](https://docs.tablepro.app/account/usage-data)をご覧ください。
 
 #### 更新とプラグイン {#mac-updates}
 
-更新フィードとカタログは updates.tablepro.app 経由で GitHub から取得します。ダウンロードや件数取得も GitHub へ行き、IP とユーザーエージェントを含みます。**Settings > General > Software Update** の **Automatically check for updates** を無効にすると自動確認を止めます。カタログは無効化できません。[技術詳細](https://docs.tablepro.app/security/privacy#update-checks)に旧版のフィードもあります。
+更新フィードとカタログは updates.tablepro.app 経由で GitHub から取得します。ダウンロードや件数取得も GitHub へ行き、IP とユーザーエージェントを含みます。**Settings > General > Software Update** の **Automatically check for updates** を無効にすると自動確認を止めます。カタログは無効化できません。[技術詳細](https://docs.tablepro.app/account/usage-data#older-versions)に旧版のフィードもあります。
 
 #### 古い Mac 版 {#mac-license}
 
 0.86.0 より前は同じ既定有効の設定でサーバーに報告します。マシン ID のハッシュ、版、接続種別/数、ライセンス状態、初回試行/成功日を含みます。更新設定も送りますがサーバーは捨てます。現在は Cloudflare の国を付け、IP/キーや個人プロフィールなしで PostHog へ転送します。ID でアカウント端末と関連付けられます。専用履歴は保存しませんが、ジョブ、ログ、バックアップ、旧アーカイブには残り得ます。[保存期間](#retention)をご覧ください。
 
-旧版はキー入力後だけライセンスサービスに接続します。キー、ID、Mac 名、版を送ります。端末はアカウントに属し、有効化/解除は IP とユーザーエージェント付きで監査します。[一覧](https://docs.tablepro.app/security/privacy#older-mac-reports)にフィールドと間隔があります。
+旧版はキー入力後だけライセンスサービスに接続します。キー、ID、Mac 名、版を送ります。端末はアカウントに属し、有効化/解除は IP とユーザーエージェント付きで監査します。[一覧](https://docs.tablepro.app/account/usage-data#older-versions)にフィールドと間隔があります。
 
 ### iPhone と iPad {#ios-app}
 
 公開アプリは初回または **Settings > Privacy** で **Share Usage Data** を有効にするまで利用報告を送りません。根拠は同意です。毎日サーバーから IP を除き、Cloudflare の国付き、個人プロフィールなしで PostHog に送ります。Apple 端末 ID のハッシュ、プラットフォーム、版、アーキテクチャ、言語、接続種別/数、初回試行/成功、初めてクエリを実行した日を含みます。常にライセンスなしを報告し更新設定はありません。アカウント、ライセンス、更新、プラグイン確認もしません。
 
-DB/SSH、任意の iCloud、SQL Server 用 Microsoft Entra ログインは各サービスに送ります。パスワード/貼り付けた SSH 鍵は Keychain、証明書/履歴は端末に保存します。接続はローカル Spotlight に入ります。Live Activity は Hide Query を有効にしないとロック画面に SQL を表示し得ます。別途 Apple の Share With App Developers 設定で App Store Connect 経由のクラッシュ/利用統計を受け取る場合があります。アプリにクラッシュ収集や外部分析ライブラリはありません。[iOS 詳細](https://docs.tablepro.app/ios#privacy)をご覧ください。
+DB/SSH、任意の iCloud、SQL Server 用 Microsoft Entra ログインは各サービスに送ります。パスワード/貼り付けた SSH 鍵は Keychain、証明書/履歴は端末に保存します。接続はローカル Spotlight に入ります。Live Activity は Hide Query を有効にしないとロック画面に SQL を表示し得ます。別途 Apple の Share With App Developers 設定で App Store Connect 経由のクラッシュ/利用統計を受け取る場合があります。アプリにクラッシュ収集や外部分析ライブラリはありません。[iOS 詳細](https://docs.tablepro.app/ios/security)をご覧ください。
 
 ### Linux {#linux-app}
 
@@ -148,7 +148,7 @@ DB/SSH、任意の iCloud、SQL Server 用 Microsoft Entra ログインは各サ
 
 0.1.0-beta.1 から初期状態で有効です。Preferences > General > Privacy の Share usage data で無効にします。PostHog EU に直接、接続種別/数付き毎日の利用、初回試行/成功/クエリの種別、ログイン/アウト、アップグレード、ライセンス案内/Buy 回答を送ります。ID、版、アーキテクチャ、言語、SDK 情報を含みます。IP から概略位置を求めます。ログイン前はランダム ID でプロフィールなし、後はアカウントプロフィールで利用と購入を結びます。ログアウトで ID をリセットします。ホスト名、SQL、行、認証情報は含みません。別の端末登録にはホスト名が入ります。
 
-無効化は新しい送信を止めます。進行中の要求は完了する場合があります。過去のイベント削除やアカウント/サーバー分析停止にはなりません。[保存期間](#retention)、[権利](#rights)、[技術一覧](https://docs.tablepro.app/security/privacy#linux-usage-data)をご覧ください。
+無効化は新しい送信を止めます。進行中の要求は完了する場合があります。過去のイベント削除やアカウント/サーバー分析停止にはなりません。[保存期間](#retention)、[権利](#rights)、[技術一覧](https://docs.tablepro.app/account/usage-data)をご覧ください。
 
 <span id="mac-third-parties"></span>
 
@@ -158,13 +158,13 @@ DB、SSH、プロキシ提供者は要求した通信を直接受けます。設
 
 ### iCloud と Handoff {#icloud}
 
-任意の iCloud Sync は接続、グループ、タグ、設定、保存クエリ、SSH プロファイルを私用 CloudKit に保存します。 Mac では、テーブルやデータベースのお気に入りとフォルダー、認証情報プロファイルの名前、ユーザー名、パスワードモードも同期します。プロファイルのパスワードは同期しません。Apple がホストし、開発者は読めません。パスワード同期は別設定で既定無効、エンドツーエンド暗号化した iCloud Keychain を使います。Mac では AI 鍵や旧ライセンスキーなど同じストアの秘密も対象です。アカウントトークンは同期しません。Mac は Pro/Team が必要、iOS は無料です。Handoff は端末間で接続 ID と表名、表なしなら接続名/ホストを渡します。認証情報は渡しません。[設定](https://docs.tablepro.app/features/icloud-sync)をご覧ください。
+任意の iCloud Sync は接続、グループ、タグ、設定、保存クエリ、SSH プロファイルを私用 CloudKit に保存します。 Mac では、テーブルやデータベースのお気に入りとフォルダー、認証情報プロファイルの名前、ユーザー名、パスワードモードも同期します。プロファイルのパスワードは同期しません。Apple がホストし、開発者は読めません。パスワード同期は別設定で既定無効、エンドツーエンド暗号化した iCloud Keychain を使います。Mac では AI 鍵や旧ライセンスキーなど同じストアの秘密も対象です。アカウントトークンは同期しません。Mac は Pro/Team が必要、iOS は無料です。Handoff は端末間で接続 ID と表名、表なしなら接続名/ホストを渡します。認証情報は渡しません。[設定](https://docs.tablepro.app/account/sync)をご覧ください。
 
 ### AI と外部ツール {#ai-tools}
 
 AI は選んだ提供者かローカルモデルへ直接送ります。プロンプト、スキーマ、SQL、会話を含み得ます。グリッド行添付は既定無効です。許可したクエリツールの結果も会話に入り、添付設定とは無関係に提供者へ届きます。GitHub Copilot は npm からヘルパーを取得し、Send telemetry to GitHub は初期状態で有効です。
 
-MCP は既定無効で、その間はブリッジやペアリングでも起動できません。有効時は認証済みクライアントが権限内でデータを求めます。AI クライアントは結果を自サービスに送る場合があります。外部 MCP サーバーは承認した引数を受けます。[AI/MCP 設定](https://docs.tablepro.app/security/privacy#ai-providers)をご覧ください。
+MCP は既定無効で、その間はブリッジやペアリングでも起動できません。有効時は認証済みクライアントが権限内でデータを求めます。AI クライアントは結果を自サービスに送る場合があります。外部 MCP サーバーは承認した引数を受けます。[AI/MCP 設定](https://docs.tablepro.app/account/privacy#ai)をご覧ください。
 
 ## サイトとブラウザー保存 {#website}
 
@@ -178,7 +178,7 @@ Crisp は[サポート](#support)のとおり全ページで読み込みます�
 
 ### ドキュメント {#docs}
 
-Mintlify が docs.tablepro.app をホストします。ページ、Google Fonts、GitHub スター数の要求で各提供者に IP/ブラウザーが届きます。Docs は別途同意を聞きます。Allow 前は分析 Cookie/訪問者 ID を保存しません。Allow で Google Analytics と Mintlify ID を有効にします。フッターの Cookie settings で撤回し削除できます。サイトの選択はこのオリジンに引き継ぎません。
+Mintlify が docs.tablepro.app をホストし、ページの要求ごとに IP とブラウザー情報を受け取ります。GitHub スター数の表示でも同じ情報が GitHub に届きます。Docs の訪問は EU の PostHog で数えます。Docs では Cookie を設定せず、ブラウザーに ID も保存しません。IP とブラウザー情報は、1 日の中で訪問を区別するために使います。どのページが使われているかを知ることが正当な利益です。
 
 ### Cookie と保存 {#cookies}
 
@@ -206,11 +206,11 @@ Cloudflare Web Analytics はブラウザーに保存しません。公開ペー�
 | [OVH]({ovhPrivacy}) | サーバー、サービス記録、TablePro Sync データ、OSMates チームの Mac レポートのホスト |
 | [Cloudflare]({cloudflarePrivacy}) | DNS/プロキシ、R2/バックアップ、審査待ちの学校の書類、Turnstile、Cloudflare Web Analytics |
 | [Amazon Web Services]({awsPrivacy}) | Amazon SES メール、配信/反応、CloudFront リンク、SNS/SQS イベント、OSMates の利用権とアクティベーションファイルの KMS 署名 |
-| [PostHog EU]({posthogPrivacy}) | アプリ/サーバー分析、氏名/メールなしの ID、直接要求の IP、TablePro か OSMates を示すサーバーイベント |
+| [PostHog EU]({posthogPrivacy}) | アプリ/サーバー/Docs 分析、氏名/メールなしの ID、直接要求の IP、TablePro か OSMates を示すサーバーイベント |
 | [{merchant}]({merchantPrivacy}) | 独立した merchant of record、決済、請求、購入、TablePro と OSMates を販売 |
 | [Crisp]({crispPrivacy}) | チャット、ブラウザー/ページ、ログイン中の識別情報、ポータルのチャットの製品 |
-| [Google]({googlePrivacy}) | サイト/Docs 分析とフォント、選択したログイン |
-| [Mintlify]({mintlifyPrivacy}) | Docs ホストと同意済み計測 |
+| [Google]({googlePrivacy}) | サイト分析、選択したログイン |
+| [Mintlify]({mintlifyPrivacy}) | Docs ホスト |
 | [GitHub]({githubPrivacy}) | ダウンロード、更新、プラグイン、スター、公開 issue、任意ログイン |
 | [Apple]({applePrivacy}) | 任意ログイン、アプリ/連携のサービスと診断 |
 | [jsDelivr]({jsdelivrPrivacy}) | IP/ブラウザー付き決済スクリプト |
@@ -246,7 +246,7 @@ OVH と Amazon SES はシンガポール（SES は `ap-southeast-1`）、PostHog
 
 ## 選択と権利 {#rights}
 
-アプリ設定、サイト/Docs の Cookie settings、メール解除を使ってください。同意撤回は将来に適用され、過去の処理を無効にしません。設定は古いデータやサーバー分析を消しません。[ポータル Settings]({account})でエクスポート/削除できますが、全記録をカバーしません。エクスポートに TablePro Sync のデータは含まれません。そのデータは端末が保持しています。
+アプリ設定、サイトの Cookie settings、メール解除を使ってください。同意撤回は将来に適用され、過去の処理を無効にしません。設定は古いデータやサーバー分析を消しません。[ポータル Settings]({account})でエクスポート/削除できますが、全記録をカバーしません。エクスポートに TablePro Sync のデータは含まれません。そのデータは端末が保持しています。
 
 居住地に応じてアクセス、訂正、削除、制限、移転、正当な利益への異議を請求できます。アカウント不要で[連絡先](#controller)へメールしてください。記録特定のためインストール ID などを求める場合があります。ライセンスキーを平文メールで送らないでください。1 か月以内に回答します。データ保護当局へ苦情を申し立てられます。法的保存義務で削除が制限される場合があります。
 

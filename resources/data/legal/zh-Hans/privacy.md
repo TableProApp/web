@@ -1,10 +1,10 @@
 ---
 title: 隐私政策
 description: TablePro 收集的数据、用途、接收方、保存时间，以及您的选择和权利。
-updatedAt: "2026-12-07"
+updatedAt: "2026-12-23"
 ---
 
-本政策涵盖 Mac、Linux、iPhone 和 iPad 上的 TablePro；tablepro.app；docs.tablepro.app；以及账户、购买、支持和邮件订阅服务。[技术清单](https://docs.tablepro.app/security/privacy)列出字段、端点和控制选项。应用源码位于[公开仓库]({github})。TablePro 账户也是 OSMates 的账户，因此本政策也涵盖 OSMates 发送到账户的内容和 OSMates 的购买。OSMates 的应用和网站适用 [OSMates 隐私政策](https://osmates.com/privacy)。
+本政策涵盖 Mac、Linux、iPhone 和 iPad 上的 TablePro；tablepro.app；docs.tablepro.app；以及账户、购买、支持和邮件订阅服务。[技术清单](https://docs.tablepro.app/account/privacy)列出字段、端点和控制选项。应用源码位于[公开仓库]({github})。TablePro 账户也是 OSMates 的账户，因此本政策也涵盖 OSMates 发送到账户的内容和 OSMates 的购买。OSMates 的应用和网站适用 [OSMates 隐私政策](https://osmates.com/privacy)。
 
 ## 概要 {#summary}
 
@@ -122,23 +122,23 @@ Amazon SES 发送验证码、邀请、账户通知和订阅邮件。登录、账
 
 默认开启，发送首个事件前不会询问。在 **设置 > 通用 > 隐私 (Settings > General > Privacy)** 关闭 **共享使用数据 (Share usage data)**。关闭状态启动不会运行 PostHog 库。不发送自动崩溃报告；PostHog 崩溃捕获被禁用。
 
-事件涵盖每日使用及打开连接的类型/数量、首次尝试连接、成功连接及首次运行查询（按数据库类型）、付费功能限制及原因、升级点击、登录方式/退出，以及许可证购买提示的展示和回答。PostHog 添加设备、屏幕、网络、会话、应用和系统信息，并接收 IP 推算大致位置。登录前使用随机安装 ID，不建个人档案。登录后使用账户 ID，档案含版本、架构、语言及推算位置。退出生成新随机 ID。参阅[字段和端点](https://docs.tablepro.app/security/privacy#usage-data)。
+事件涵盖每日使用及打开连接的类型/数量、首次尝试连接、成功连接及首次运行查询（按数据库类型）、付费功能限制及原因、升级点击、登录方式/退出，以及许可证购买提示的展示和回答。PostHog 添加设备、屏幕、网络、会话、应用和系统信息，并接收 IP 推算大致位置。登录前使用随机安装 ID，不建个人档案。登录后使用账户 ID，档案含版本、架构、语言及推算位置。退出生成新随机 ID。参阅[字段和端点](https://docs.tablepro.app/account/usage-data)。
 
 #### 更新和插件 {#mac-updates}
 
-应用通过 updates.tablepro.app 从 GitHub 获取更新源和插件目录。下载及下载计数也访问 GitHub。请求带 IP 和用户代理。在 **设置 > 通用 > 软件更新 (Settings > General > Software Update)** 关闭 **自动检查更新 (Automatically check for updates)** 可停止自动检查。插件目录没有关闭选项。[技术说明](https://docs.tablepro.app/security/privacy#update-checks)也列出旧版本更新源。
+应用通过 updates.tablepro.app 从 GitHub 获取更新源和插件目录。下载及下载计数也访问 GitHub。请求带 IP 和用户代理。在 **设置 > 通用 > 软件更新 (Settings > General > Software Update)** 关闭 **自动检查更新 (Automatically check for updates)** 可停止自动检查。插件目录没有关闭选项。[技术说明](https://docs.tablepro.app/account/usage-data#older-versions)也列出旧版本更新源。
 
 #### 较早的 Mac 版本 {#mac-license}
 
 0.86.0 前，同一默认开启的开关控制发送至服务器的报告。包含机器 ID 哈希、系统/应用详情、连接类型/数量、许可证状态、首次尝试及成功日期。更新设置会发送，但服务器丢弃。当前服务器附 Cloudflare 国家信息转发 PostHog，不带 IP 或许可证密钥，不创建个人档案。机器 ID 可关联账户设备。目前不保存专门的心跳历史，但任务、日志、备份和旧档案可能保留数据。参阅[保存期限](#retention)。
 
-旧版仅在输入密钥后访问许可证服务。检查发送密钥、机器 ID、Mac 名及版本。设备记录属于账户；激活/停用审计附 IP 和用户代理。[技术清单](https://docs.tablepro.app/security/privacy#older-mac-reports)列出字段与时间。
+旧版仅在输入密钥后访问许可证服务。检查发送密钥、机器 ID、Mac 名及版本。设备记录属于账户；激活/停用审计附 IP 和用户代理。[技术清单](https://docs.tablepro.app/account/usage-data#older-versions)列出字段与时间。
 
 ### iPhone 和 iPad {#ios-app}
 
 已发布应用在首次启动或 **设置 > 隐私 (Settings > Privacy)** 启用 **共享使用数据 (Share Usage Data)** 前不发送使用报告。依据为同意。每日报告经服务器向 PostHog 转发，不含 IP，附 Cloudflare 国家且无个人档案。包含 Apple 设备标识哈希、平台、版本、架构、语言、连接类型/数量及首次尝试、成功和首次运行查询的日期。始终报告无许可证；无更新设置。应用不检查账户、许可证、更新或插件。
 
-数据库/SSH、可选 iCloud 及 SQL Server 的 Microsoft Entra 登录会向相应服务发数据。密码和粘贴的 SSH 密钥在钥匙串；证书和历史在设备。连接加入本地 Spotlight 索引。运行中查询的 Live Activity 可在锁屏显示 SQL，除非开启 Hide Query。另有 Apple 的 Share With App Developers 设置，可通过 App Store Connect 向我们提供崩溃报告及统计。应用本身无崩溃报告器或第三方分析库。参阅 [iOS](https://docs.tablepro.app/ios#privacy)。
+数据库/SSH、可选 iCloud 及 SQL Server 的 Microsoft Entra 登录会向相应服务发数据。密码和粘贴的 SSH 密钥在钥匙串；证书和历史在设备。连接加入本地 Spotlight 索引。运行中查询的 Live Activity 可在锁屏显示 SQL，除非开启 Hide Query。另有 Apple 的 Share With App Developers 设置，可通过 App Store Connect 向我们提供崩溃报告及统计。应用本身无崩溃报告器或第三方分析库。参阅 [iOS](https://docs.tablepro.app/ios/security)。
 
 ### Linux {#linux-app}
 
@@ -148,7 +148,7 @@ Amazon SES 发送验证码、邀请、账户通知和订阅邮件。登录、账
 
 从 0.1.0-beta.1 默认开启。在 Preferences > General > Privacy 关闭 Share usage data。事件直接到 PostHog EU：每日使用及连接类型/数量、首次尝试/成功及按类型的首次查询、登录/退出、升级点击、许可证提示展示及 Buy 回答。附安装/账户 ID、版本、架构、界面语言及 SDK 元数据。PostHog 接收 IP 并推算位置。登录前随机 ID，无个人档案；之后账户档案关联使用和购买。退出重置 ID。事件不含主机名、SQL、行或凭据。设备注册另外包含主机名。
 
-关闭停止新发送，已在途请求可能完成。不会清除旧事件或停止账户请求/服务器分析。参阅[保存期限](#retention)、[权利](#rights)及[技术清单](https://docs.tablepro.app/security/privacy#linux-usage-data)。
+关闭停止新发送，已在途请求可能完成。不会清除旧事件或停止账户请求/服务器分析。参阅[保存期限](#retention)、[权利](#rights)及[技术清单](https://docs.tablepro.app/account/usage-data)。
 
 <span id="mac-third-parties"></span>
 
@@ -158,13 +158,13 @@ Amazon SES 发送验证码、邀请、账户通知和订阅邮件。登录、账
 
 ### iCloud 和 Handoff {#icloud}
 
-可选 iCloud Sync 将连接、分组、标签、设置、查询及 SSH 配置存入私人 CloudKit。 在 Mac 上，还会同步表和数据库收藏夹及文件夹，以及凭据配置的名称、用户名和密码模式，不含配置中的密码。Apple 托管，我们无法读取。密码同步单独控制，默认关闭，使用端到端加密 iCloud Keychain。Mac 上也适用于写入同一存储的其他秘密，如 AI 密钥及旧许可证密钥。账户令牌从不同步。Mac 需 Pro 或 Team；iOS 免费。Handoff 在 Apple 设备间传连接 ID 和表名，无表时传连接名/主机，不传凭据。参阅[控制](https://docs.tablepro.app/features/icloud-sync)。
+可选 iCloud Sync 将连接、分组、标签、设置、查询及 SSH 配置存入私人 CloudKit。 在 Mac 上，还会同步表和数据库收藏夹及文件夹，以及凭据配置的名称、用户名和密码模式，不含配置中的密码。Apple 托管，我们无法读取。密码同步单独控制，默认关闭，使用端到端加密 iCloud Keychain。Mac 上也适用于写入同一存储的其他秘密，如 AI 密钥及旧许可证密钥。账户令牌从不同步。Mac 需 Pro 或 Team；iOS 免费。Handoff 在 Apple 设备间传连接 ID 和表名，无表时传连接名/主机，不传凭据。参阅[控制](https://docs.tablepro.app/account/sync)。
 
 ### AI 和外部工具 {#ai-tools}
 
 AI 请求直接发往所选提供方或本地模型，可能包含提示、结构、SQL 和对话。附加网格结果行默认关闭。获准的 AI 查询工具返回的结果也进入对话并发往提供方，不受附加开关限制。GitHub Copilot 从 npm 下载辅助程序，初始开启向 GitHub 发送遥测数据 (Send telemetry to GitHub)。
 
-MCP 默认关闭，禁用时无法启动，包括桥接和配对请求。启用后，已认证客户端可按授权请求数据。AI 客户端可将结果发至自己的服务。外部 MCP 服务器接收已批准的工具参数。参阅 [AI/MCP 控制](https://docs.tablepro.app/security/privacy#ai-providers)。
+MCP 默认关闭，禁用时无法启动，包括桥接和配对请求。启用后，已认证客户端可按授权请求数据。AI 客户端可将结果发至自己的服务。外部 MCP 服务器接收已批准的工具参数。参阅 [AI/MCP 控制](https://docs.tablepro.app/account/privacy#ai)。
 
 ## 网站和浏览器存储 {#website}
 
@@ -178,7 +178,7 @@ Crisp 在网站/门户每页加载，见[支持](#support)。指向或 Tab 到 B
 
 ### 文档网站 {#docs}
 
-Mintlify 托管 docs.tablepro.app。页面、Google Fonts 和 GitHub 星标请求向这些提供方披露 IP/浏览器。文档单独询问分析同意。Allow 前不保存分析 Cookie 或访客 ID。Allow 启用 Google Analytics 和 Mintlify ID。文档页脚 Cookie settings 可撤回并删除它们。主站选择不会跨到此来源。
+Mintlify 托管 docs.tablepro.app，每次请求页面时会收到 IP 和浏览器信息。GitHub 星标数也会向 GitHub 发送同样的信息。我们用欧盟的 PostHog 统计文档访问量。它在文档中不设置 Cookie，也不在您的浏览器中保存 ID。IP 和浏览器信息用于区分同一天内的访问。我们的合法利益是了解哪些页面有人使用。
 
 ### Cookie 和存储 {#cookies}
 
@@ -206,11 +206,11 @@ Cloudflare Web Analytics 不在浏览器保存内容。公开页面不设第一�
 | [OVH]({ovhPrivacy}) | 服务器、服务记录、TablePro Sync 数据和 OSMates 团队 Mac 报告托管 |
 | [Cloudflare]({cloudflarePrivacy}) | DNS/代理、R2/备份、待审核的学校文件、Turnstile、Cloudflare Web Analytics |
 | [Amazon Web Services]({awsPrivacy}) | Amazon SES 邮件、投递及互动；CloudFront 链接、SNS/SQS 事件；KMS 为 OSMates 使用权凭证和激活文件签名 |
-| [PostHog EU]({posthogPrivacy}) | 应用/服务器分析；账户 ID，无姓名/邮箱；直接请求含 IP；服务器事件注明 TablePro 或 OSMates |
+| [PostHog EU]({posthogPrivacy}) | 应用/服务器/文档分析；账户 ID，无姓名/邮箱；直接请求含 IP；服务器事件注明 TablePro 或 OSMates |
 | [{merchant}]({merchantPrivacy}) | 独立 merchant of record；结账、账单及购买；销售 TablePro 和 OSMates |
 | [Crisp]({crispPrivacy}) | 聊天、浏览器/页面及已登录账户身份；门户聊天所属产品 |
-| [Google]({googlePrivacy}) | 网站/文档分析及字体；所选账户登录 |
-| [Mintlify]({mintlifyPrivacy}) | 文档托管和获同意的测量 |
+| [Google]({googlePrivacy}) | 网站分析；所选账户登录 |
+| [Mintlify]({mintlifyPrivacy}) | 文档托管 |
 | [GitHub]({githubPrivacy}) | 下载、更新、插件、星标、公开 issue 和可选登录 |
 | [Apple]({applePrivacy}) | 可选登录；应用/集成所述服务及诊断 |
 | [jsDelivr]({jsdelivrPrivacy}) | 结账脚本请求含 IP/浏览器 |
@@ -246,7 +246,7 @@ OVH 服务器和 Amazon SES 在新加坡（SES 为 `ap-southeast-1`）。为 OSM
 
 ## 选择和权利 {#rights}
 
-使用应用开关、网站/文档 Cookie settings 和退订更改可选处理。撤回同意只向后生效，不影响之前处理的合法性。开关不删旧数据或停止服务器分析。在[门户 Settings]({account})导出或删账户；并非涵盖保留表中所有记录。导出不包含 TablePro Sync 数据，这些数据由您的设备保存。
+使用应用开关、网站 Cookie settings 和退订更改可选处理。撤回同意只向后生效，不影响之前处理的合法性。开关不删旧数据或停止服务器分析。在[门户 Settings]({account})导出或删账户；并非涵盖保留表中所有记录。导出不包含 TablePro Sync 数据，这些数据由您的设备保存。
 
 依居住地，可要求访问、更正、删除、限制、可携带或反对合法利益处理。无需账户：邮件[联系](#controller)。我们可能询问查找记录所需信息，如安装 ID。切勿通过邮件明文发送许可证密钥。我们在一个月内答复。您可向数据保护机关投诉。法律保存义务可能限制删除。
 

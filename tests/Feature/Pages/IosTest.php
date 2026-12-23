@@ -110,7 +110,7 @@ it('keeps every link into /ios landing on an id the page still has', function ()
     }
 
     foreach ($sources as $source) {
-        preg_match_all('~/ios#([a-z0-9-]+)~', File::get((string) $source), $matches, PREG_SET_ORDER);
+        preg_match_all('~(?<!docs\.tablepro\.app)/ios#([a-z0-9-]+)~', File::get((string) $source), $matches, PREG_SET_ORDER);
 
         foreach ($matches as [$link, $anchor]) {
             $anchors++;
@@ -118,7 +118,7 @@ it('keeps every link into /ios landing on an id the page still has', function ()
         }
     }
 
-    expect($anchors)->toBeGreaterThan(80);
+    expect($anchors)->toBeGreaterThan(70);
 });
 
 it('keeps every language on the English ids, slots and links', function (string $locale): void {

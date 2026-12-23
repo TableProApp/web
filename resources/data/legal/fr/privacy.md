@@ -1,10 +1,10 @@
 ---
 title: Politique de confidentialité
 description: Les données recueillies par TablePro, leurs usages, destinataires et durées de conservation, vos choix et droits.
-updatedAt: "2026-12-07"
+updatedAt: "2026-12-23"
 ---
 
-Cette politique couvre TablePro sur Mac, Linux, iPhone et iPad ; tablepro.app ; docs.tablepro.app ; et nos services de compte, achats, assistance et newsletter. L'[inventaire technique](https://docs.tablepro.app/security/privacy) précise champs, destinations et réglages. Le code figure dans le [dépôt public]({github}). Le compte TablePro est aussi le compte d'OSMates : cette politique couvre donc ce qu'OSMates lui envoie et les achats OSMates. La [politique de confidentialité d'OSMates](https://osmates.com/privacy) couvre son app et son site.
+Cette politique couvre TablePro sur Mac, Linux, iPhone et iPad ; tablepro.app ; docs.tablepro.app ; et nos services de compte, achats, assistance et newsletter. L'[inventaire technique](https://docs.tablepro.app/account/privacy) précise champs, destinations et réglages. Le code figure dans le [dépôt public]({github}). Le compte TablePro est aussi le compte d'OSMates : cette politique couvre donc ce qu'OSMates lui envoie et les achats OSMates. La [politique de confidentialité d'OSMates](https://osmates.com/privacy) couvre son app et son site.
 
 ## En bref {#summary}
 
@@ -122,23 +122,23 @@ L'analyse directe et le compte décrits commencent à 0.86.0, y compris 0.86.0-b
 
 Elles sont activées par défaut, sans question avant le premier événement. Désactivez **Partager des données d’utilisation (Share usage data)** dans **Réglages > Général > Confidentialité (Settings > General > Privacy)**. Un démarrage avec le réglage désactivé ne lance pas PostHog. Aucun rapport automatique de plantage n'est envoyé ; son collecteur est désactivé.
 
-Les événements couvrent usage quotidien avec types/nombre de connexions ouvertes, premier essai, première réussite et première requête par type, blocages de fonctions payantes et motifs, clics de mise à niveau, méthode de connexion/déconnexion et demandes d'achat de licence avec réponses. PostHog ajoute contexte d'appareil, écran, réseau, session, app et système. Il reçoit l'IP et déduit une position approximative. Avant connexion, ID aléatoire d'installation sans profil personnel. Après, ID de compte et profil avec versions, architecture, langue et position. La déconnexion crée un nouvel ID. Voir [champs et destinations](https://docs.tablepro.app/security/privacy#usage-data).
+Les événements couvrent usage quotidien avec types/nombre de connexions ouvertes, premier essai, première réussite et première requête par type, blocages de fonctions payantes et motifs, clics de mise à niveau, méthode de connexion/déconnexion et demandes d'achat de licence avec réponses. PostHog ajoute contexte d'appareil, écran, réseau, session, app et système. Il reçoit l'IP et déduit une position approximative. Avant connexion, ID aléatoire d'installation sans profil personnel. Après, ID de compte et profil avec versions, architecture, langue et position. La déconnexion crée un nouvel ID. Voir [champs et destinations](https://docs.tablepro.app/account/usage-data).
 
 #### Mises à jour et plugins {#mac-updates}
 
-Flux de mises à jour et catalogue viennent de GitHub via updates.tablepro.app. Téléchargements et compteurs atteignent aussi GitHub. Les requêtes portent IP et agent utilisateur. Désactivez **Rechercher automatiquement les mises à jour (Automatically check for updates)** dans **Réglages > Général > Mise à jour de logiciels (Settings > General > Software Update)** pour arrêter les vérifications automatiques. Le catalogue n'a pas d'interrupteur. Les [détails](https://docs.tablepro.app/security/privacy#update-checks) incluent l'ancien flux.
+Flux de mises à jour et catalogue viennent de GitHub via updates.tablepro.app. Téléchargements et compteurs atteignent aussi GitHub. Les requêtes portent IP et agent utilisateur. Désactivez **Rechercher automatiquement les mises à jour (Automatically check for updates)** dans **Réglages > Général > Mise à jour de logiciels (Settings > General > Software Update)** pour arrêter les vérifications automatiques. Le catalogue n'a pas d'interrupteur. Les [détails](https://docs.tablepro.app/account/usage-data#older-versions) incluent l'ancien flux.
 
 #### Anciennes versions Mac {#mac-license}
 
 Avant 0.86.0, le même réglage activé commande un rapport au serveur. Il contient ID de machine haché, versions, types/nombre de connexions, état de licence et dates de premier essai/réussite. Les réglages de mise à jour envoyés sont écartés. Le serveur actuel relaie vers PostHog avec le pays Cloudflare, sans IP ni clé, sans profil personnel. L'ID peut relier les appareils du compte. Aucun historique dédié n'est conservé aujourd'hui, mais tâches, journaux, sauvegardes et archive peuvent garder des données. Voir [conservation](#retention).
 
-Les anciennes versions appellent le service de licence après saisie d'une clé seulement. Elles envoient clé, ID, nom du Mac et versions. Les appareils appartiennent au compte ; activation/désactivation sont auditées avec IP et agent utilisateur. L'[inventaire](https://docs.tablepro.app/security/privacy#older-mac-reports) conserve champs et fréquence.
+Les anciennes versions appellent le service de licence après saisie d'une clé seulement. Elles envoient clé, ID, nom du Mac et versions. Les appareils appartiennent au compte ; activation/désactivation sont auditées avec IP et agent utilisateur. L'[inventaire](https://docs.tablepro.app/account/usage-data#older-versions) conserve champs et fréquence.
 
 ### iPhone et iPad {#ios-app}
 
 L'app publiée ne rapporte rien sur l'usage avant **Share Usage Data**, au premier lancement ou dans **Settings > Privacy**. La base est le consentement. Un rapport quotidien passe par le serveur vers PostHog sans IP, avec pays Cloudflare et sans profil personnel. Il contient identifiant Apple haché, plateforme, versions, architecture, langue, types/nombre de connexions et dates de premier essai, réussite et première requête. Il indique toujours aucune licence, sans réglage de mise à jour. Aucun contrôle de compte, licence, mise à jour ou plugin n'est fait.
 
-Bases/SSH, iCloud facultatif et connexion Microsoft Entra pour SQL Server envoient aux services concernés. Mots de passe et clés collées restent dans Keychain ; certificats et historique sur l'appareil. Les connexions entrent dans Spotlight local. Live Activity peut afficher le SQL sur écran verrouillé sauf avec Hide Query. Séparément, Share With App Developers d'Apple peut nous transmettre plantages et statistiques par App Store Connect. L'app n'a ni collecteur de plantage ni bibliothèque d'analyse tierce. Voir [iOS](https://docs.tablepro.app/ios#privacy).
+Bases/SSH, iCloud facultatif et connexion Microsoft Entra pour SQL Server envoient aux services concernés. Mots de passe et clés collées restent dans Keychain ; certificats et historique sur l'appareil. Les connexions entrent dans Spotlight local. Live Activity peut afficher le SQL sur écran verrouillé sauf avec Hide Query. Séparément, Share With App Developers d'Apple peut nous transmettre plantages et statistiques par App Store Connect. L'app n'a ni collecteur de plantage ni bibliothèque d'analyse tierce. Voir [iOS](https://docs.tablepro.app/ios/security).
 
 ### Linux {#linux-app}
 
@@ -148,7 +148,7 @@ Dès 0.1.0-beta.1, se connecter enregistre l'appareil selon [comptes](#account).
 
 Activées par défaut dès 0.1.0-beta.1. Désactivez Share usage data dans Preferences > General > Privacy. Envoi direct à PostHog EU : usage quotidien avec types/nombre de connexions, premier essai/réussite et requête par type, connexions/déconnexions, clics de mise à niveau et affichages de demande de licence/réponses Buy. Sont inclus IDs, versions, architecture, langue et métadonnées SDK. PostHog reçoit IP et position déduite. Avant connexion, ID aléatoire sans profil ; après, profil reliant usage et achats. La déconnexion réinitialise l'ID. Aucun hôte, SQL, ligne ou secret. L'enregistrement d'appareil inclut séparément le nom d'hôte.
 
-Désactiver arrête les nouveaux envois. Une requête en cours peut finir. Les anciens événements restent, tout comme les requêtes de compte et l'analyse serveur. Voir [conservation](#retention), [droits](#rights) et [inventaire](https://docs.tablepro.app/security/privacy#linux-usage-data).
+Désactiver arrête les nouveaux envois. Une requête en cours peut finir. Les anciens événements restent, tout comme les requêtes de compte et l'analyse serveur. Voir [conservation](#retention), [droits](#rights) et [inventaire](https://docs.tablepro.app/account/usage-data).
 
 <span id="mac-third-parties"></span>
 
@@ -158,13 +158,13 @@ Vos bases, SSH et proxies reçoivent directement le trafic demandé. Les service
 
 ### iCloud et Handoff {#icloud}
 
-iCloud Sync facultatif garde connexions, groupes, tags, réglages, requêtes et profils SSH dans votre CloudKit privé. Sur Mac, la synchronisation inclut aussi les favoris et dossiers de tables et bases de données, ainsi que les noms, identifiants et modes de mot de passe des profils de connexion, jamais leur mot de passe. Apple l'héberge ; nous ne pouvons le lire. La synchronisation de mots de passe est séparée et désactivée, via iCloud Keychain chiffré de bout en bout. Sur Mac elle couvre aussi les autres secrets de ce magasin, comme clés IA et anciennes licences. Les jetons de compte ne synchronisent jamais. Mac exige Pro ou Team ; iOS est gratuit. Handoff transmet ID de connexion et table, ou nom/hôte sans table ouverte, entre appareils Apple, sans secrets. Voir [réglages](https://docs.tablepro.app/features/icloud-sync).
+iCloud Sync facultatif garde connexions, groupes, tags, réglages, requêtes et profils SSH dans votre CloudKit privé. Sur Mac, la synchronisation inclut aussi les favoris et dossiers de tables et bases de données, ainsi que les noms, identifiants et modes de mot de passe des profils de connexion, jamais leur mot de passe. Apple l'héberge ; nous ne pouvons le lire. La synchronisation de mots de passe est séparée et désactivée, via iCloud Keychain chiffré de bout en bout. Sur Mac elle couvre aussi les autres secrets de ce magasin, comme clés IA et anciennes licences. Les jetons de compte ne synchronisent jamais. Mac exige Pro ou Team ; iOS est gratuit. Handoff transmet ID de connexion et table, ou nom/hôte sans table ouverte, entre appareils Apple, sans secrets. Voir [réglages](https://docs.tablepro.app/account/sync).
 
 ### IA et outils externes {#ai-tools}
 
 L'IA contacte directement le fournisseur choisi ou modèle local. Instructions, schéma, SQL et conversation peuvent être envoyés. Joindre les lignes de la grille est désactivé par défaut. Les résultats d'un outil de requête autorisé rejoignent aussi la conversation et le fournisseur, indépendamment de ce réglage. GitHub Copilot télécharge un auxiliaire depuis npm et active initialement Envoyer la télémétrie à GitHub (Send telemetry to GitHub).
 
-MCP est désactivé par défaut et ne démarre pas ainsi, même par pont ou jumelage. Activé, les clients authentifiés accèdent selon vos permissions. Un client IA peut transmettre les résultats à son service. Les serveurs MCP externes reçoivent les arguments approuvés. Voir [contrôles IA/MCP](https://docs.tablepro.app/security/privacy#ai-providers).
+MCP est désactivé par défaut et ne démarre pas ainsi, même par pont ou jumelage. Activé, les clients authentifiés accèdent selon vos permissions. Un client IA peut transmettre les résultats à son service. Les serveurs MCP externes reçoivent les arguments approuvés. Voir [contrôles IA/MCP](https://docs.tablepro.app/account/privacy#ai).
 
 ## Sites et stockage du navigateur {#website}
 
@@ -178,7 +178,7 @@ La première visite crée `tablepro:attribution` pour 90 jours : tags/source, 
 
 ### Documentation {#docs}
 
-Mintlify héberge docs.tablepro.app. Requêtes de pages, Google Fonts et étoiles GitHub transmettent IP/navigateur aux fournisseurs. Docs demande un accord distinct. Avant Allow, aucun cookie analytique ni ID visiteur n'y est stocké. Allow active Google Analytics et l'ID Mintlify. Cookie settings au pied des docs retire le choix et les efface. Le choix du site ne passe pas à cette origine.
+Mintlify héberge docs.tablepro.app et reçoit l'IP et les données du navigateur à chaque page. Le nombre d'étoiles transmet les mêmes données à GitHub. PostHog, dans l'UE, compte les visites des docs. Il n'y dépose aucun cookie et ne stocke aucun ID dans votre navigateur. Il utilise l'IP et les données du navigateur pour distinguer les visites d'une même journée. Notre intérêt légitime est de savoir quelles pages servent.
 
 ### Cookies et stockage {#cookies}
 
@@ -206,11 +206,11 @@ Modifiez l'accord analytique avec Cookie settings au pied de page ou ici :
 | [OVH]({ovhPrivacy}) | Serveur, dossiers du service, données TablePro Sync et rapports des Mac des équipes OSMates |
 | [Cloudflare]({cloudflarePrivacy}) | DNS/proxy, R2 et sauvegardes, documents scolaires en attente d'examen, Turnstile, Cloudflare Web Analytics |
 | [Amazon Web Services]({awsPrivacy}) | E-mails Amazon SES, livraison et engagement ; liens CloudFront, événements SNS/SQS ; KMS signe droits et fichiers d'activation d'OSMates |
-| [PostHog EU]({posthogPrivacy}) | Analyse app/serveur ; IDs sans noms/e-mails ; requêtes directes avec IP ; événements serveur indiquant TablePro ou OSMates |
+| [PostHog EU]({posthogPrivacy}) | Analyse app/serveur/docs ; IDs sans noms/e-mails ; requêtes directes avec IP ; événements serveur indiquant TablePro ou OSMates |
 | [{merchant}]({merchantPrivacy}) | Merchant of record indépendant ; paiement, facturation et achats ; vend TablePro et OSMates |
 | [Crisp]({crispPrivacy}) | Chat, navigateur/pages et identité du compte connecté ; produit des chats du portail |
-| [Google]({googlePrivacy}) | Analyse site/docs et polices ; connexion choisie |
-| [Mintlify]({mintlifyPrivacy}) | Hébergement docs et mesure consentie |
+| [Google]({googlePrivacy}) | Analyse site ; connexion choisie |
+| [Mintlify]({mintlifyPrivacy}) | Hébergement docs |
 | [GitHub]({githubPrivacy}) | Téléchargements, mises à jour, plugins, étoiles, tickets publics et connexion facultative |
 | [Apple]({applePrivacy}) | Connexion facultative ; services/diagnostics des sections apps/intégrations |
 | [jsDelivr]({jsdelivrPrivacy}) | Script de paiement avec IP et navigateur |
@@ -246,7 +246,7 @@ Aucune limite n'est fixée là où le tableau le dit. Supprimer le compte n'effa
 
 ## Choix et droits {#rights}
 
-Utilisez les interrupteurs, Cookie settings site/docs et désinscription. Retirer le consentement agit pour l'avenir sans invalider le passé. Les interrupteurs n'effacent rien et n'arrêtent pas l'analyse serveur. Dans [Settings du portail]({account}), exportez ou supprimez le compte ; cela ne couvre pas tous les dossiers conservés. L'export omet les données TablePro Sync, que détiennent vos appareils.
+Utilisez les interrupteurs, Cookie settings du site et désinscription. Retirer le consentement agit pour l'avenir sans invalider le passé. Les interrupteurs n'effacent rien et n'arrêtent pas l'analyse serveur. Dans [Settings du portail]({account}), exportez ou supprimez le compte ; cela ne couvre pas tous les dossiers conservés. L'export omet les données TablePro Sync, que détiennent vos appareils.
 
 Selon votre résidence, demandez accès, correction, effacement, restriction, portabilité ou opposition à l'intérêt légitime. Aucun compte requis : écrivez via [contact](#controller). Nous pouvons demander des détails pour retrouver les dossiers, comme l'ID d'installation. N'envoyez jamais une clé de licence en clair par e-mail. Nous répondons sous un mois. Vous pouvez saisir votre autorité de protection des données. Les obligations légales peuvent limiter l'effacement.
 
