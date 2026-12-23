@@ -95,7 +95,7 @@ After every stable release, announced or not, bring `/roadmap` up to date in
 
 Once the post is live, link it from the version's `<Update>` block in
 `../tablepro-docs/changelog.mdx`: `[Read the announcement](https://tablepro.app/blog/<slug>)` on its
-own line before the first `###`, committed as `docs(changelog): link the <version> announcement`.
+own line above the **All changes** link, committed as `docs(changelog): link the <version> announcement`.
 
 ## Checks on every draft
 
