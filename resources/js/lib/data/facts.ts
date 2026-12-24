@@ -124,7 +124,7 @@ export interface FactsData {
  */
 export const FACTS = data as FactsData;
 
-/** `docsUrl('/features/mcp')` → `https://docs.tablepro.app/features/mcp`. */
+/** `docsUrl('/mac/ai-clients')` → `https://docs.tablepro.app/mac/ai-clients`. */
 export function docsUrl(path = ''): string {
     if (path === '') {
         return FACTS.links.docs;

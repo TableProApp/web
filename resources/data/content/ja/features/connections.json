@@ -10,7 +10,7 @@
     "header": {
         "title": "接続",
         "lead": "接続を保存・整理し、SSH やトンネルで非公開サーバーに接続して、クラウドアカウントでログインできます。",
-        "docs": "/connections",
+        "docs": "/mac/connections",
         "asset": "mac-home-connections"
     },
     "bands": [
@@ -23,7 +23,7 @@
             "notes": [
                 "iPhone と iPad では、接続ごとに一つのタグを付けられます。"
             ],
-            "docs": "/connections"
+            "docs": "/mac/connections"
         },
         {
             "id": "import",
@@ -39,7 +39,7 @@
             "notes": [
                 "Linux は他のアプリからインポートできます。"
             ],
-            "docs": "/switching",
+            "docs": "/mac/switch",
             "asset": "features-connections-import"
         },
         {
@@ -61,7 +61,7 @@
                     "list": "noSsh"
                 }
             ],
-            "docs": "/connections/ssh-tunneling",
+            "docs": "/mac/ssh",
             "asset": "features-connections-network"
         },
         {
@@ -79,7 +79,7 @@
                     "list": "awsIam"
                 }
             ],
-            "docs": "/connections/aws-iam"
+            "docs": "/mac/aws"
         },
         {
             "id": "credentials",
@@ -96,7 +96,7 @@
             "notes": [
                 "Linux はパスワードをシステムのキーリングに保存します。"
             ],
-            "docs": "/connections/credential-profiles"
+            "docs": "/mac/saved-sign-ins"
         }
     ],
     "more": [

@@ -23,7 +23,7 @@ Sửa cell trong grid cũng dùng các control này:
 - Cell ngày giờ sửa bằng date field của hệ thống, có giây, theo đúng time zone của giá trị.
 - Array một chiều sửa dạng list, kéo thả để đổi thứ tự.
 
-Chi tiết ở trang [Inspector](https://docs.tablepro.app/features/data-grid#inspector) trong docs.
+Chi tiết ở trang [Inspector](https://docs.tablepro.app/mac/values) trong docs.
 
 ## Owner và privileges của PostgreSQL {#privileges}
 
@@ -33,7 +33,7 @@ Structure có thêm tab **Privileges** cho bảng PostgreSQL: mỗi grant trên 
 
 Tab này chỉ để xem: chuột phải vào một role như `app_reader`, chọn **Show in Users & Roles** để sửa grant. Users & Roles cũng xem và sửa được `MAINTAIN` trên PostgreSQL 17 trở lên.
 
-Tab DDL viết theo `pg_dump`, có owner, grant, tên constraint, policy và quan hệ kế thừa. Tắt **View > Include Owner and Privileges** nếu muốn bỏ owner và grant khỏi DDL. Chi tiết ở [tab Privileges](https://docs.tablepro.app/features/table-structure#privileges-tab) trong docs.
+Tab DDL viết theo `pg_dump`, có owner, grant, tên constraint, policy và quan hệ kế thừa. Tắt **View > Include Owner and Privileges** nếu muốn bỏ owner và grant khỏi DDL. Chi tiết ở [tab Privileges](https://docs.tablepro.app/mac/change-table#who-can-use-the-table) trong docs.
 
 ## Assistant gợi ý câu hỏi {#assistant}
 
@@ -41,7 +41,7 @@ Mỗi conversation mới của Assistant gợi ý ba câu hỏi dựa trên các
 
 <asset-slot id="blog-tablepro-0-92-3"></asset-slot>
 
-**View > Show Assistant** (`Option-Command-A`) mở pane này, và phần gợi ý cần một provider trong **Settings > AI**. Chi tiết ở trang [AI Assistant](https://docs.tablepro.app/features/ai-assistant#chat) trong docs.
+**View > Show Assistant** (`Option-Command-A`) mở pane này, và phần gợi ý cần một provider trong **Settings > AI**. Chi tiết ở trang [AI Assistant](https://docs.tablepro.app/mac/ai-ask) trong docs.
 
 ## Find trong SQL editor {#find}
 

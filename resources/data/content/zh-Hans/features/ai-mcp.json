@@ -10,7 +10,7 @@
     "header": {
         "title": "AI 助手与 MCP",
         "lead": "用您选择的 AI 服务商询问有关数据库的问题，并让 AI 客户端通过 MCP (Model Context Protocol) 使用已保存的连接。",
-        "docs": "/features/ai-assistant",
+        "docs": "/mac/ai",
         "asset": "mac-home-ai-mcp"
     },
     "bands": [
@@ -27,7 +27,7 @@
             "notes": [
                 "除非在 <ui>设置 > AI</ui> (Settings > AI) 中允许，否则消息不包含结果行。Linux 支持 {aiProvidersLinux}。"
             ],
-            "docs": "/features/ai-assistant"
+            "docs": "/mac/ai"
         },
         {
             "id": "agent-mode",
@@ -35,7 +35,7 @@
             "text": [
                 "默认模式 Ask 读取结构，不执行任何语句。Edit 可运行查询，Agent 还可提出破坏性语句，均受连接的 Safe Mode 约束：Alert 及更严格的级别确认写入，Read-Only 拒绝写入。全窗口 Agent mode 运行期间将连接保持在 Alert 或更严格的级别。"
             ],
-            "docs": "/features/agent-mode",
+            "docs": "/mac/ai-access#what-it-may-do",
             "asset": "features-ai-mcp-agent"
         },
         {
@@ -52,7 +52,7 @@
             "notes": [
                 "在 Linux 上，服务器通过 HTTP 提供 {mcpToolCountLinux} 个工具。"
             ],
-            "docs": "/features/mcp",
+            "docs": "/mac/ai-clients",
             "asset": "features-ai-mcp-mcp"
         }
     ],

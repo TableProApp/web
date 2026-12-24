@@ -10,7 +10,7 @@
     "header": {
         "title": "Pengeditan data",
         "lead": "Filter baris, ikuti kunci asing, dan edit di grid. Tidak ada yang ditulis sebelum Anda menyimpan, dan Anda dapat membaca SQL-nya terlebih dahulu.",
-        "docs": "/features/change-tracking",
+        "docs": "/mac/edit",
         "asset": "mac-home-data-editing"
     },
     "bands": [
@@ -28,7 +28,7 @@
             "notes": [
                 "Filter tersimpan dan aturan sorotan tetap di Mac tempat Anda membuatnya."
             ],
-            "docs": "/features/filtering"
+            "docs": "/mac/filter"
         },
         {
             "id": "edit",
@@ -43,7 +43,7 @@
             "notes": [
                 "Di Linux serta di iPhone dan iPad, baris memerlukan primary key agar dapat diedit. Hasil join, CTE, atau UNION hanya-baca di semua platform."
             ],
-            "docs": "/features/change-tracking",
+            "docs": "/mac/edit",
             "asset": "features-data-editing-edit"
         },
         {
@@ -55,7 +55,7 @@
             "notes": [
                 "Linux menawarkan {linuxSafeModeLevels}. iPhone dan iPad menawarkan {iosSafeModeLevels}."
             ],
-            "docs": "/features/safe-mode",
+            "docs": "/mac/safe-mode",
             "asset": "features-data-editing-safe-mode"
         },
         {
@@ -70,7 +70,7 @@
             "notes": [
                 "Ini bukan cadangan: trigger, perubahan berantai, dan perubahan di luar TablePro tidak diurungkan."
             ],
-            "docs": "/features/change-tracking#restoring-a-save",
+            "docs": "/mac/undo",
             "asset": "features-data-editing-rewind"
         }
     ],

@@ -10,7 +10,7 @@
     "header": {
         "title": "SQL 编辑器",
         "lead": "使用结构感知的自动补全编写 SQL，保存常用查询，并查看数据库如何执行它们。",
-        "docs": "/features/sql-editor",
+        "docs": "/mac/query",
         "asset": "mac-home-querying"
     },
     "bands": [
@@ -27,7 +27,7 @@
             "notes": [
                 "在 iPhone 和 iPad 上，Query 标签页可运行 SQL，但不提供自动补全。"
             ],
-            "docs": "/features/sql-editor"
+            "docs": "/mac/query"
         },
         {
             "id": "history",
@@ -39,7 +39,7 @@
             "notes": [
                 "Linux 提供历史和已保存查询。iPhone 和 iPad 保留最近 {historyEntriesIos} 条查询。"
             ],
-            "docs": "/features/query-history",
+            "docs": "/mac/history",
             "asset": "features-querying-history"
         },
         {
@@ -65,7 +65,7 @@
                     "list": "explainCost"
                 }
             ],
-            "docs": "/features/explain-visualization",
+            "docs": "/mac/explain",
             "asset": "features-querying-explain"
         },
         {
@@ -77,7 +77,7 @@
             "paid": [
                 "query-insights"
             ],
-            "docs": "/features/query-insights",
+            "docs": "/mac/insights",
             "asset": "features-querying-insights"
         },
         {
@@ -93,7 +93,7 @@
             "paid": [
                 "result-charts"
             ],
-            "docs": "/features/data-grid#chart-mode",
+            "docs": "/mac/charts",
             "asset": "features-querying-charts"
         }
     ],

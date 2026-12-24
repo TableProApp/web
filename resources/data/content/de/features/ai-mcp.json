@@ -10,7 +10,7 @@
     "header": {
         "title": "KI-Assistent und MCP",
         "lead": "Stelle Fragen zu deiner Datenbank mit dem KI-Anbieter deiner Wahl und lass KI-Clients über MCP (Model Context Protocol) mit gespeicherten Verbindungen arbeiten.",
-        "docs": "/features/ai-assistant",
+        "docs": "/mac/ai",
         "asset": "mac-home-ai-mcp"
     },
     "bands": [
@@ -27,7 +27,7 @@
             "notes": [
                 "Ergebniszeilen bleiben aus Nachrichten draußen, außer du erlaubst sie unter <ui>Settings > AI</ui>. Linux unterstützt {aiProvidersLinux}."
             ],
-            "docs": "/features/ai-assistant"
+            "docs": "/mac/ai"
         },
         {
             "id": "agent-mode",
@@ -35,7 +35,7 @@
             "text": [
                 "Ask, der Standard, liest das Schema und führt nichts aus. Edit führt Abfragen aus, und Agent kann auch destruktive Anweisungen vorschlagen, jeweils unter dem Safe Mode der Verbindung: Alert und strengere Stufen bestätigen Schreibvorgänge, Read-Only verweigert sie. Agent mode im ganzen Fenster hält die Verbindung auf Alert oder strenger, solange er arbeitet."
             ],
-            "docs": "/features/agent-mode",
+            "docs": "/mac/ai-access#what-it-may-do",
             "asset": "features-ai-mcp-agent"
         },
         {
@@ -52,7 +52,7 @@
             "notes": [
                 "Unter Linux bietet der Server {mcpToolCountLinux} Werkzeuge über HTTP."
             ],
-            "docs": "/features/mcp",
+            "docs": "/mac/ai-clients",
             "asset": "features-ai-mcp-mcp"
         }
     ],

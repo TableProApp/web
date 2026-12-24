@@ -10,7 +10,7 @@
     "header": {
         "title": "資料編輯",
         "lead": "篩選列、跟隨外部索引鍵，並在表格中編輯。儲存前不會寫入任何內容，也可以先查看 SQL。",
-        "docs": "/features/change-tracking",
+        "docs": "/mac/edit",
         "asset": "mac-home-data-editing"
     },
     "bands": [
@@ -28,7 +28,7 @@
             "notes": [
                 "已儲存的篩選和醒目提示規則保留在建立它們的 Mac 上。"
             ],
-            "docs": "/features/filtering"
+            "docs": "/mac/filter"
         },
         {
             "id": "edit",
@@ -43,7 +43,7 @@
             "notes": [
                 "在 Linux 以及 iPhone 與 iPad 上，列需要主索引鍵才能編輯。JOIN、CTE 或 UNION 的結果在所有平台上皆為唯讀。"
             ],
-            "docs": "/features/change-tracking",
+            "docs": "/mac/edit",
             "asset": "features-data-editing-edit"
         },
         {
@@ -55,7 +55,7 @@
             "notes": [
                 "Linux 提供 {linuxSafeModeLevels}。iPhone 與 iPad 提供 {iosSafeModeLevels}。"
             ],
-            "docs": "/features/safe-mode",
+            "docs": "/mac/safe-mode",
             "asset": "features-data-editing-safe-mode"
         },
         {
@@ -70,7 +70,7 @@
             "notes": [
                 "它不是備份：觸發程序、串聯操作和在 TablePro 外部所做的變更不會被復原。"
             ],
-            "docs": "/features/change-tracking#restoring-a-save",
+            "docs": "/mac/undo",
             "asset": "features-data-editing-rewind"
         }
     ],

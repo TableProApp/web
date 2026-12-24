@@ -10,7 +10,7 @@
     "header": {
         "title": "Daten bearbeiten",
         "lead": "Filtere Zeilen, folge Fremdschlüsseln und bearbeite Werte im Raster. Nichts wird geschrieben, bevor du speicherst, und du kannst das SQL vorher lesen.",
-        "docs": "/features/change-tracking",
+        "docs": "/mac/edit",
         "asset": "mac-home-data-editing"
     },
     "bands": [
@@ -28,7 +28,7 @@
             "notes": [
                 "Gespeicherte Filter und Hervorhebungsregeln bleiben auf dem Mac, auf dem du sie angelegt hast."
             ],
-            "docs": "/features/filtering"
+            "docs": "/mac/filter"
         },
         {
             "id": "edit",
@@ -43,7 +43,7 @@
             "notes": [
                 "Unter Linux sowie auf iPhone und iPad braucht eine Zeile einen Primärschlüssel, um bearbeitet zu werden. Das Ergebnis eines Joins, einer CTE oder einer UNION ist überall schreibgeschützt."
             ],
-            "docs": "/features/change-tracking",
+            "docs": "/mac/edit",
             "asset": "features-data-editing-edit"
         },
         {
@@ -55,7 +55,7 @@
             "notes": [
                 "Linux bietet {linuxSafeModeLevels}. iPhone und iPad bieten {iosSafeModeLevels}."
             ],
-            "docs": "/features/safe-mode",
+            "docs": "/mac/safe-mode",
             "asset": "features-data-editing-safe-mode"
         },
         {
@@ -70,7 +70,7 @@
             "notes": [
                 "Es ist kein Backup: Trigger, Kaskaden und Änderungen außerhalb von TablePro werden nicht rückgängig gemacht."
             ],
-            "docs": "/features/change-tracking#restoring-a-save",
+            "docs": "/mac/undo",
             "asset": "features-data-editing-rewind"
         }
     ],

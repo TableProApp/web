@@ -118,4 +118,4 @@ Tunnel do TablePro mở không cần thêm gì: token được ký cho **Máy ch
 - **Could not determine an AWS region**: hostname không phải endpoint RDS chuẩn. Hãy điền **AWS Region**.
 - **AWS SSO Sign-In Required**: phiên đã lưu hết hạn. Đồng ý với lời nhắc, hoặc chạy `aws sso login --profile <name>`.
 
-Xem [AWS IAM Authentication](https://docs.tablepro.app/connections/aws-iam) và [SSL/TLS](https://docs.tablepro.app/connections/ssl) cho tùy chọn và lỗi. Tổng quan: [PostgreSQL](/vi/postgresql-client), [MySQL](/vi/mysql-client) và [đăng nhập cloud](/vi/features/connections#cloud-auth).
+Xem [AWS IAM Authentication](https://docs.tablepro.app/mac/aws) và [SSL/TLS](https://docs.tablepro.app/mac/encryption) cho tùy chọn và lỗi. Tổng quan: [PostgreSQL](/vi/postgresql-client), [MySQL](/vi/mysql-client) và [đăng nhập cloud](/vi/features/connections#cloud-auth).

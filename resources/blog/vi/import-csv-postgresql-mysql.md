@@ -103,4 +103,4 @@ Trường nằm trong dấu ngoặc kép giữ nguyên dấu phẩy và xuống 
 - **Chữ có dấu hoặc chữ Nhật bị lỗi font**: file không dùng encoding đã chọn. Đặt **Encoding** đúng với encoding file được lưu, ví dụ Windows-1252 hoặc Shift JIS.
 - **Cột ngày hoặc cột số từ chối một số dòng**: cơ sở dữ liệu không đọc được giá trị theo kiểu đó. Hãy import vào một cột text, hoặc vào table mới, rồi chuyển đổi bằng SQL sau.
 
-Xem [Import & Export](https://docs.tablepro.app/features/import-export) cho tùy chọn JSON/Excel, và [Data Files](https://docs.tablepro.app/features/data-files) cho sửa file. Tổng quan: [import](/vi/features/import-export#import), [PostgreSQL](/vi/postgresql-client) và [MySQL](/vi/mysql-client).
+Xem [Import & Export](https://docs.tablepro.app/mac/import) cho tùy chọn JSON/Excel, và [Data Files](https://docs.tablepro.app/mac/data-files) cho sửa file. Tổng quan: [import](/vi/features/import-export#import), [PostgreSQL](/vi/postgresql-client) và [MySQL](/vi/mysql-client).

@@ -10,7 +10,7 @@
     "header": {
         "title": "结构与数据库比较",
         "lead": "查看表之间的关系，对照 SQL 更改表结构，并在同步前比较两个数据库。",
-        "docs": "/features/table-structure",
+        "docs": "/mac/change-table",
         "asset": "mac-home-schema"
     },
     "bands": [
@@ -33,7 +33,7 @@
                     "list": "schemaPartial"
                 }
             ],
-            "docs": "/features/table-structure"
+            "docs": "/mac/change-table"
         },
         {
             "id": "er-diagram",
@@ -41,7 +41,7 @@
             "text": [
                 "<ui>查看 ER 图</ui> (View ER Diagram) 用乌鸦脚表示法绘制表及其外键。可导出为 PNG 或 SQL，或复制为图片。它只用于查看，不是设计器：更改请在 Structure 标签页进行。"
             ],
-            "docs": "/features/er-diagram",
+            "docs": "/mac/er-diagram",
             "asset": "features-schema-er-diagram"
         },
         {
@@ -56,7 +56,7 @@
             "notes": [
                 "仅在相同引擎的数据库之间生成结构脚本，MySQL 与 MariaDB 视为同一引擎。"
             ],
-            "docs": "/features/compare-sync",
+            "docs": "/mac/compare",
             "asset": "features-schema-compare-sync"
         },
         {
@@ -65,7 +65,7 @@
             "text": [
                 "检查 DDL、行数和类型转换后，Copy To 将表及其数据移到另一个数据库，也可跨引擎。转换可能丢失约束：MariaDB <code>ENUM</code> 会变为 PostgreSQL <code>VARCHAR</code>。Duplicate Database 和 Transfer To 同样免费。"
             ],
-            "docs": "/features/copy-objects",
+            "docs": "/mac/copy",
             "asset": "features-schema-copy"
         },
         {
@@ -88,7 +88,7 @@
                     "list": "usersRoles"
                 }
             ],
-            "docs": "/features/server-dashboard",
+            "docs": "/mac/dashboard",
             "asset": "features-schema-dashboard"
         }
     ],

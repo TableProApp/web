@@ -44,7 +44,7 @@ Keys and their order are fixed. Both languages have the **same keys in the same 
   "stronger": { "intro": "", "items": [ { "text": "…", "cite": ["platforms"], "feature": null, "href": null } ] },
   "differs":  { "intro": "", "items": [ … ] },
   "limits":   { "intro": "", "items": [ … ] },
-  "switching": { "intro": "…", "steps": ["…"], "after": ["…"], "docs": "/switching" },
+  "switching": { "intro": "…", "steps": ["…"], "after": ["…"], "docs": "/mac/switch" },
   "faq": [ { "id": "kebab-id", "question": "…", "answer": "…", "href": null } ],
   "notes": { "<noteId>": "…" }
 }

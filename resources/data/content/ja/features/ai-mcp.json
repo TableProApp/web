@@ -10,7 +10,7 @@
     "header": {
         "title": "AI アシスタントと MCP",
         "lead": "選んだ AI プロバイダーでデータベースについて質問でき、MCP (Model Context Protocol) を介して AI クライアントが保存済み接続を使えます。",
-        "docs": "/features/ai-assistant",
+        "docs": "/mac/ai",
         "asset": "mac-home-ai-mcp"
     },
     "bands": [
@@ -27,7 +27,7 @@
             "notes": [
                 "結果の行は <ui>Settings > AI</ui> で許可しない限りメッセージに含めません。Linux は {aiProvidersLinux} に対応します。"
             ],
-            "docs": "/features/ai-assistant"
+            "docs": "/mac/ai"
         },
         {
             "id": "agent-mode",
@@ -35,7 +35,7 @@
             "text": [
                 "既定の Ask はスキーマを読み、何も実行しません。Edit はクエリを実行し、Agent は破壊的な文も提案できます。どちらも接続の Safe Mode に従い、Alert 以上のレベルは書き込みを確認し、Read-Only は拒否します。全画面の Agent mode は、動作中は接続を Alert 以上に保ちます。"
             ],
-            "docs": "/features/agent-mode",
+            "docs": "/mac/ai-access#what-it-may-do",
             "asset": "features-ai-mcp-agent"
         },
         {
@@ -52,7 +52,7 @@
             "notes": [
                 "Linux のサーバーは HTTP で {mcpToolCountLinux} 個のツールを提供します。"
             ],
-            "docs": "/features/mcp",
+            "docs": "/mac/ai-clients",
             "asset": "features-ai-mcp-mcp"
         }
     ],

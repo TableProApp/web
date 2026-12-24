@@ -10,7 +10,7 @@
     "header": {
         "title": "Connection",
         "lead": "Lưu và sắp xếp connection, kết nối tới server riêng qua SSH và tunnel, và đăng nhập bằng tài khoản cloud của bạn.",
-        "docs": "/connections",
+        "docs": "/mac/connections",
         "asset": "mac-home-connections"
     },
     "bands": [
@@ -23,7 +23,7 @@
             "notes": [
                 "Trên iPhone và iPad, mỗi connection có một tag."
             ],
-            "docs": "/connections"
+            "docs": "/mac/connections"
         },
         {
             "id": "import",
@@ -39,7 +39,7 @@
             "notes": [
                 "Linux import được từ ứng dụng khác."
             ],
-            "docs": "/switching",
+            "docs": "/mac/switch",
             "asset": "features-connections-import"
         },
         {
@@ -61,7 +61,7 @@
                     "list": "noSsh"
                 }
             ],
-            "docs": "/connections/ssh-tunneling",
+            "docs": "/mac/ssh",
             "asset": "features-connections-network"
         },
         {
@@ -79,7 +79,7 @@
                     "list": "awsIam"
                 }
             ],
-            "docs": "/connections/aws-iam"
+            "docs": "/mac/aws"
         },
         {
             "id": "credentials",
@@ -96,7 +96,7 @@
             "notes": [
                 "Linux lưu mật khẩu trong keyring của hệ thống."
             ],
-            "docs": "/connections/credential-profiles"
+            "docs": "/mac/saved-sign-ins"
         }
     ],
     "more": [

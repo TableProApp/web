@@ -10,7 +10,7 @@
     "header": {
         "title": "綱要與資料庫比較",
         "lead": "查看資料表之間的關聯，對照 SQL 變更結構，並在同步前比較兩個資料庫。",
-        "docs": "/features/table-structure",
+        "docs": "/mac/change-table",
         "asset": "mac-home-schema"
     },
     "bands": [
@@ -33,7 +33,7 @@
                     "list": "schemaPartial"
                 }
             ],
-            "docs": "/features/table-structure"
+            "docs": "/mac/change-table"
         },
         {
             "id": "er-diagram",
@@ -41,7 +41,7 @@
             "text": [
                 "<ui>檢視 ER 圖</ui> (View ER Diagram) 以鳥腳表示法繪製資料表及其外部索引鍵。可匯出為 PNG 或 SQL，或複製為圖片。它只用於檢視，不是設計工具：變更請在 Structure 分頁進行。"
             ],
-            "docs": "/features/er-diagram",
+            "docs": "/mac/er-diagram",
             "asset": "features-schema-er-diagram"
         },
         {
@@ -56,7 +56,7 @@
             "notes": [
                 "結構腳本僅在相同引擎的資料庫之間產生，MySQL 與 MariaDB 視為同一引擎。"
             ],
-            "docs": "/features/compare-sync",
+            "docs": "/mac/compare",
             "asset": "features-schema-compare-sync"
         },
         {
@@ -65,7 +65,7 @@
             "text": [
                 "檢查 DDL、列數和型別轉換後，Copy To 會將資料表及其資料移至另一個資料庫，也可跨引擎。轉換可能遺失條件約束：MariaDB <code>ENUM</code> 會變為 PostgreSQL <code>VARCHAR</code>。Duplicate Database 和 Transfer To 同樣免費。"
             ],
-            "docs": "/features/copy-objects",
+            "docs": "/mac/copy",
             "asset": "features-schema-copy"
         },
         {
@@ -88,7 +88,7 @@
                     "list": "usersRoles"
                 }
             ],
-            "docs": "/features/server-dashboard",
+            "docs": "/mac/dashboard",
             "asset": "features-schema-dashboard"
         }
     ],

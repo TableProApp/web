@@ -31,7 +31,7 @@ Top-level keys, in this order: `seo`, `og`, `header`, `bands`, `more`.
   "header": {
     "title": "SQL editor",
     "lead": "…",                                    // one sentence, about 20 words
-    "docs": "/features/sql-editor",                 // docs.tablepro.app path
+    "docs": "/mac/query",                 // docs.tablepro.app path
     "asset": "mac-home-querying"                    // the hero window
   },
   "bands": [
@@ -43,7 +43,7 @@ Top-level keys, in this order: `seo`, `og`, `header`, `bands`, `more`.
       "paid": ["query-insights"],                   // paid-features.json ids; shows the plan pill
       "notes": ["…"],                               // a platform difference or a limit that changes a decision
       "engines": [{ "label": "Plans as a diagram:", "list": "explainDiagram" }],
-      "docs": "/features/explain-visualization",
+      "docs": "/mac/explain",
       "links": [{ "label": "…", "href": "/…" }],
       "asset": "features-querying-explain"          // a window-whole slot
     }

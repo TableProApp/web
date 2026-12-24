@@ -369,7 +369,7 @@ export default function CompareIndex({ content, products, freeNotes, titles, che
                             </LocaleLink>
                         </li>
                         <li>
-                            <TextLink href={docsUrl('/switching')} kind="standalone" external hrefLang="en">
+                            <TextLink href={docsUrl('/mac/switch')} kind="standalone" external hrefLang="en">
                                 {content.switching.docs}
                                 {docsInEnglish && ` ${m.common.englishOnly}`}
                             </TextLink>

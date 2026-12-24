@@ -10,7 +10,7 @@
     "header": {
         "title": "스키마 및 데이터베이스 비교",
         "lead": "테이블 관계를 확인하고, SQL을 보면서 구조를 바꾸고, 동기화 전에 두 데이터베이스를 비교하세요.",
-        "docs": "/features/table-structure",
+        "docs": "/mac/change-table",
         "asset": "mac-home-schema"
     },
     "bands": [
@@ -33,7 +33,7 @@
                     "list": "schemaPartial"
                 }
             ],
-            "docs": "/features/table-structure"
+            "docs": "/mac/change-table"
         },
         {
             "id": "er-diagram",
@@ -41,7 +41,7 @@
             "text": [
                 "<ui>ER 다이어그램 보기</ui> (View ER Diagram)은 테이블과 외래 키를 까마귀발 표기법으로 그립니다. PNG나 SQL로 내보내거나 이미지로 복사하세요. 설계 도구가 아닌 보기 전용이며 변경은 Structure 탭에서 합니다."
             ],
-            "docs": "/features/er-diagram",
+            "docs": "/mac/er-diagram",
             "asset": "features-schema-er-diagram"
         },
         {
@@ -56,7 +56,7 @@
             "notes": [
                 "구조 스크립트는 같은 엔진의 데이터베이스 사이에서만 작성하며 MySQL과 MariaDB는 같은 엔진으로 간주합니다."
             ],
-            "docs": "/features/compare-sync",
+            "docs": "/mac/compare",
             "asset": "features-schema-compare-sync"
         },
         {
@@ -65,7 +65,7 @@
             "text": [
                 "Copy To는 DDL, 행 수, 타입 변환을 검토한 뒤 테이블과 데이터를 다른 데이터베이스로 옮기며 엔진 간에도 가능합니다. 변환 시 제약 조건이 사라질 수 있습니다. 예를 들어 MariaDB <code>ENUM</code>은 PostgreSQL <code>VARCHAR</code>가 됩니다. Duplicate Database와 Transfer To도 무료입니다."
             ],
-            "docs": "/features/copy-objects",
+            "docs": "/mac/copy",
             "asset": "features-schema-copy"
         },
         {
@@ -88,7 +88,7 @@
                     "list": "usersRoles"
                 }
             ],
-            "docs": "/features/server-dashboard",
+            "docs": "/mac/dashboard",
             "asset": "features-schema-dashboard"
         }
     ],

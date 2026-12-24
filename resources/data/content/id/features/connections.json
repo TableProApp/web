@@ -10,7 +10,7 @@
     "header": {
         "title": "Koneksi",
         "lead": "Simpan dan atur koneksi, jangkau server pribadi melalui SSH dan tunnel, serta masuk dengan akun cloud Anda.",
-        "docs": "/connections",
+        "docs": "/mac/connections",
         "asset": "mac-home-connections"
     },
     "bands": [
@@ -23,7 +23,7 @@
             "notes": [
                 "iPhone dan iPad memberi satu tag per koneksi."
             ],
-            "docs": "/connections"
+            "docs": "/mac/connections"
         },
         {
             "id": "import",
@@ -39,7 +39,7 @@
             "notes": [
                 "Linux mengimpor dari aplikasi lain."
             ],
-            "docs": "/switching",
+            "docs": "/mac/switch",
             "asset": "features-connections-import"
         },
         {
@@ -61,7 +61,7 @@
                     "list": "noSsh"
                 }
             ],
-            "docs": "/connections/ssh-tunneling",
+            "docs": "/mac/ssh",
             "asset": "features-connections-network"
         },
         {
@@ -79,7 +79,7 @@
                     "list": "awsIam"
                 }
             ],
-            "docs": "/connections/aws-iam"
+            "docs": "/mac/aws"
         },
         {
             "id": "credentials",
@@ -96,7 +96,7 @@
             "notes": [
                 "Linux menyimpan kata sandi di keyring sistem."
             ],
-            "docs": "/connections/credential-profiles"
+            "docs": "/mac/saved-sign-ins"
         }
     ],
     "more": [

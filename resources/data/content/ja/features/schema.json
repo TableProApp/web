@@ -10,7 +10,7 @@
     "header": {
         "title": "スキーマとデータベース比較",
         "lead": "テーブル同士の関係を確認し、SQL を見ながら構造を変更して、同期する前に二つのデータベースを比較できます。",
-        "docs": "/features/table-structure",
+        "docs": "/mac/change-table",
         "asset": "mac-home-schema"
     },
     "bands": [
@@ -33,7 +33,7 @@
                     "list": "schemaPartial"
                 }
             ],
-            "docs": "/features/table-structure"
+            "docs": "/mac/change-table"
         },
         {
             "id": "er-diagram",
@@ -41,7 +41,7 @@
             "text": [
                 "<ui>View ER Diagram</ui> は、テーブルと外部キーをクロウズフット記法で描きます。PNG や SQL で出力するか、画像としてコピーできます。表示用であり、設計ツールではありません。変更は Structure タブで行います。"
             ],
-            "docs": "/features/er-diagram",
+            "docs": "/mac/er-diagram",
             "asset": "features-schema-er-diagram"
         },
         {
@@ -56,7 +56,7 @@
             "notes": [
                 "構造スクリプトを生成するのは、同じエンジンのデータベース間だけです。MySQL と MariaDB は同じものとして扱います。"
             ],
-            "docs": "/features/compare-sync",
+            "docs": "/mac/compare",
             "asset": "features-schema-compare-sync"
         },
         {
@@ -65,7 +65,7 @@
             "text": [
                 "Copy To は、DDL、行数、型変換を確認したあと、テーブルとデータを別のデータベースに移します。エンジンをまたいでも使えます。変換で制約が失われる場合があります。MariaDB の <code>ENUM</code> は PostgreSQL の <code>VARCHAR</code> になります。Duplicate Database と Transfer To も無料です。"
             ],
-            "docs": "/features/copy-objects",
+            "docs": "/mac/copy",
             "asset": "features-schema-copy"
         },
         {
@@ -88,7 +88,7 @@
                     "list": "usersRoles"
                 }
             ],
-            "docs": "/features/server-dashboard",
+            "docs": "/mac/dashboard",
             "asset": "features-schema-dashboard"
         }
     ],

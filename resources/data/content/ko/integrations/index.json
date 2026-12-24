@@ -81,7 +81,7 @@
                 },
                 "mcp": {
                     "label": "MCP 서버",
-                    "docs": "/features/mcp"
+                    "docs": "/mac/ai-clients"
                 },
                 "pairing": {
                     "label": "페어링",
@@ -93,15 +93,15 @@
                 },
                 "database-url": {
                     "label": "데이터베이스 URL",
-                    "docs": "/connections/urls"
+                    "docs": "/databases/connection-urls"
                 },
                 "cli": {
                     "label": "tablepro 명령",
-                    "docs": "/integrations/terminal"
+                    "docs": "/mac/command-line"
                 },
                 "shortcuts": {
                     "label": "단축어 동작",
-                    "docs": "/integrations/ios-shortcuts"
+                    "docs": "/mac/apple-shortcuts"
                 }
             },
             "safeMode": "Safe Mode 수준을 낮춤",

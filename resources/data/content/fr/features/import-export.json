@@ -10,7 +10,7 @@
     "header": {
         "title": "Importez et exportez",
         "lead": "Importez des fichiers dans des tables, exportez tables et résultats, et ouvrez des fichiers CSV, JSON ou Excel sans base de données.",
-        "docs": "/features/import-export",
+        "docs": "/mac/export",
         "asset": "mac-home-import-export"
     },
     "bands": [
@@ -23,7 +23,7 @@
             "notes": [
                 "Un export SQL place DROP TABLE IF EXISTS avant chaque table, sauf si vous désactivez cette option."
             ],
-            "docs": "/features/import-export"
+            "docs": "/mac/export"
         },
         {
             "id": "import",
@@ -43,7 +43,7 @@
                     "list": "noImport"
                 }
             ],
-            "docs": "/features/import-export",
+            "docs": "/mac/import",
             "asset": "features-import-export-import"
         },
         {
@@ -56,7 +56,7 @@
             "text": [
                 "Ouvrez du texte délimité, du JSON et du JSON Lines en tables, sans connexion. Filtrez, remplacez du texte, supprimez les lignes en double et lisez les statistiques de chaque colonne, puis enregistrez dans le format d’origine ou importez dans une table. Les fichiers Excel et compressés s’ouvrent en lecture seule."
             ],
-            "docs": "/features/data-files",
+            "docs": "/mac/data-files",
             "asset": "features-import-export-data-files"
         },
         {
@@ -74,7 +74,7 @@
                     "list": "backupEngines"
                 }
             ],
-            "docs": "/features/backup-restore",
+            "docs": "/mac/backup",
             "asset": "features-import-export-backup"
         }
     ],

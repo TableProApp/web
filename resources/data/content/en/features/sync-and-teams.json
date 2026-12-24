@@ -10,7 +10,7 @@
     "header": {
         "title": "Sync and sharing",
         "lead": "Sync connections through iCloud or TablePro Sync, share them as files, or publish connections and queries to your team.",
-        "docs": "/features/icloud-sync",
+        "docs": "/account/sync",
         "asset": "diagram-icloud-sync"
     },
     "bands": [
@@ -26,7 +26,7 @@
             "notes": [
                 "Free on iPhone and iPad, for connections, groups and tags. Query history, Data Rewind, password sources and tunnel commands never sync through iCloud."
             ],
-            "docs": "/features/icloud-sync"
+            "docs": "/account/sync"
         },
         {
             "id": "tablepro-sync",
@@ -42,7 +42,7 @@
                 "The server still sees how many items of each kind you have, roughly how large they are and when they change.",
                 "On iPhone and iPad, sync stays with iCloud."
             ],
-            "docs": "/features/sync"
+            "docs": "/account/sync"
         },
         {
             "id": "share",
@@ -56,7 +56,7 @@
             "notes": [
                 "Encrypted Export is free on iPhone and iPad."
             ],
-            "docs": "/features/connection-sharing#export"
+            "docs": "/account/share-connections#send-a-file"
         },
         {
             "id": "team",
@@ -81,7 +81,7 @@
                     "href": "/privacy#library"
                 }
             ],
-            "docs": "/features/connection-sharing#team-catalog",
+            "docs": "/account/team#share-a-connection",
             "asset": "features-sync-and-teams-team"
         }
     ],
@@ -95,7 +95,7 @@
             "paid": [
                 "linked-folders"
             ],
-            "docs": "/features/connection-sharing#linked-folders"
+            "docs": "/account/share-connections#share-a-folder"
         },
         {
             "id": "handoff",
@@ -106,7 +106,7 @@
             "paid": [
                 "icloud-sync"
             ],
-            "docs": "/features/handoff"
+            "docs": "/account/sync#continue-on-another-device"
         },
         {
             "id": "seats",

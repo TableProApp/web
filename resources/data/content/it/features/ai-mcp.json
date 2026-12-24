@@ -10,7 +10,7 @@
     "header": {
         "title": "Assistente IA e MCP",
         "lead": "Fai domande sul tuo database con il provider IA che scegli, e lascia che i client IA lavorino con le connessioni salvate tramite MCP (Model Context Protocol).",
-        "docs": "/features/ai-assistant",
+        "docs": "/mac/ai",
         "asset": "mac-home-ai-mcp"
     },
     "bands": [
@@ -27,7 +27,7 @@
             "notes": [
                 "Le righe dei risultati restano fuori dai messaggi, a meno che tu non le consenta in <ui>Settings > AI</ui>. Linux supporta {aiProvidersLinux}."
             ],
-            "docs": "/features/ai-assistant"
+            "docs": "/mac/ai"
         },
         {
             "id": "agent-mode",
@@ -35,7 +35,7 @@
             "text": [
                 "Ask, la modalità predefinita, legge lo schema e non esegue nulla. Edit esegue query, e Agent può anche proporre istruzioni distruttive, nel rispetto del Safe Mode della connessione: Alert e i livelli più restrittivi confermano le scritture, Read-Only le rifiuta. Agent mode a finestra intera mantiene la connessione ad Alert o a un livello più restrittivo mentre lavora."
             ],
-            "docs": "/features/agent-mode",
+            "docs": "/mac/ai-access#what-it-may-do",
             "asset": "features-ai-mcp-agent"
         },
         {
@@ -52,7 +52,7 @@
             "notes": [
                 "Su Linux il server offre {mcpToolCountLinux} strumenti, via HTTP."
             ],
-            "docs": "/features/mcp",
+            "docs": "/mac/ai-clients",
             "asset": "features-ai-mcp-mcp"
         }
     ],

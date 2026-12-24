@@ -21,7 +21,7 @@ Press `Cmd+F` in any data grid to open the find bar, or `Cmd+Option+F` to open i
 
 Find reads the rows already loaded, and the counter says so: `3 of 12 on this page` means more rows exist. When none of the loaded rows match, **Search All Rows** turns the term into a filter that runs at the database. A Data File window always searches the whole file.
 
-**Replace All** changes every match as one step, so one `Cmd+Z` puts them all back. With a regular expression, `$1` inserts the first capture group. Replacements wait for **Save Changes** like any other edit. [Find in the loaded rows](https://docs.tablepro.app/features/data-grid#find-in-the-loaded-rows) has the details.
+**Replace All** changes every match as one step, so one `Cmd+Z` puts them all back. With a regular expression, `$1` inserts the first capture group. Replacements wait for **Save Changes** like any other edit. [Find in the loaded rows](https://docs.tablepro.app/mac/browse#find-a-row) has the details.
 
 ## Sorting and frozen columns
 
@@ -81,4 +81,4 @@ TablePro checks for updates on its own, or choose **TablePro > Check for Updates
 - Table Health for bloated tables, unused indexes and missing keys on PostgreSQL and MySQL
 - Routine Debugger for PL/pgSQL and Oracle PL/SQL, and Live Messages for PostgreSQL, Redis and Kafka. Turn them on in **Settings > Extensions**, the new name of **Settings > Plugins**
 
-To try it, turn on **Get beta updates** in **Settings > General** and choose **TablePro > Check for Updates…**. To leave, set **Update channel** back to **Stable** there. The beta stays until 0.85.0 replaces it, and [Beta updates](https://docs.tablepro.app/beta-updates) covers going back sooner. Report what breaks in a [GitHub issue](https://github.com/TableProApp/TablePro/issues).
+To try it, turn on **Get beta updates** in **Settings > General** and choose **TablePro > Check for Updates…**. To leave, set **Update channel** back to **Stable** there. The beta stays until 0.85.0 replaces it, and [Beta updates](https://docs.tablepro.app/mac/update) covers going back sooner. Report what breaks in a [GitHub issue](https://github.com/TableProApp/TablePro/issues).

@@ -104,4 +104,4 @@ In TablePro, put that path in **Socket Path** under **Forward To** on the **Netw
 - **The tunnel connects and the database refuses the login**: the SSH credentials and the database credentials are separate. Check that one set did not end up in the other's fields.
 - **SSH itself fails**: run `ssh -v deploy@bastion.example.com` in Terminal with the same host, user and key. If that fails too, the problem is on the server.
 
-See [SSH Tunneling](https://docs.tablepro.app/connections/ssh-tunneling) for error messages and the [PostgreSQL overview](/postgresql-client) for database features. [Network connections](/features/connections#network) also covers SOCKS proxies and `kubectl port-forward`.
+See [SSH Tunneling](https://docs.tablepro.app/mac/ssh) for error messages and the [PostgreSQL overview](/postgresql-client) for database features. [Network connections](/features/connections#network) also covers SOCKS proxies and `kubectl port-forward`.

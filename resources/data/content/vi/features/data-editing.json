@@ -10,7 +10,7 @@
     "header": {
         "title": "Sửa dữ liệu",
         "lead": "Lọc dòng, đi theo khóa ngoại và sửa ngay trong data grid. Không có gì được ghi cho tới khi bạn lưu, và bạn có thể đọc câu lệnh SQL trước.",
-        "docs": "/features/change-tracking",
+        "docs": "/mac/edit",
         "asset": "mac-home-data-editing"
     },
     "bands": [
@@ -28,7 +28,7 @@
             "notes": [
                 "Bộ lọc đã lưu và highlight rule chỉ nằm trên máy Mac nơi bạn tạo chúng."
             ],
-            "docs": "/features/filtering"
+            "docs": "/mac/filter"
         },
         {
             "id": "edit",
@@ -43,7 +43,7 @@
             "notes": [
                 "Trên Linux, iPhone và iPad, dòng phải có khóa chính mới sửa được. Kết quả có JOIN, CTE hoặc UNION chỉ đọc trên mọi nền tảng."
             ],
-            "docs": "/features/change-tracking",
+            "docs": "/mac/edit",
             "asset": "features-data-editing-edit"
         },
         {
@@ -55,7 +55,7 @@
             "notes": [
                 "Linux có các mức {linuxSafeModeLevels}. iPhone và iPad có các mức {iosSafeModeLevels}."
             ],
-            "docs": "/features/safe-mode",
+            "docs": "/mac/safe-mode",
             "asset": "features-data-editing-safe-mode"
         },
         {
@@ -70,7 +70,7 @@
             "notes": [
                 "Data Rewind không phải bản sao lưu: trigger, cascade và thay đổi từ bên ngoài TablePro không được hoàn tác."
             ],
-            "docs": "/features/change-tracking#restoring-a-save",
+            "docs": "/mac/undo",
             "asset": "features-data-editing-rewind"
         }
     ],

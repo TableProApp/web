@@ -10,7 +10,7 @@
     "header": {
         "title": "データ編集",
         "lead": "行をフィルターし、外部キーをたどり、グリッドで編集できます。保存するまで何も書き込まず、先に SQL を確認できます。",
-        "docs": "/features/change-tracking",
+        "docs": "/mac/edit",
         "asset": "mac-home-data-editing"
     },
     "bands": [
@@ -28,7 +28,7 @@
             "notes": [
                 "保存済みフィルターとハイライトルールは、作成した Mac に残ります。"
             ],
-            "docs": "/features/filtering"
+            "docs": "/mac/filter"
         },
         {
             "id": "edit",
@@ -43,7 +43,7 @@
             "notes": [
                 "Linux と iPhone・iPad では、行の編集に主キーが必要です。JOIN、CTE、UNION の結果はどの環境でも読み取り専用です。"
             ],
-            "docs": "/features/change-tracking",
+            "docs": "/mac/edit",
             "asset": "features-data-editing-edit"
         },
         {
@@ -55,7 +55,7 @@
             "notes": [
                 "Linux は {linuxSafeModeLevels} を提供します。iPhone と iPad は {iosSafeModeLevels} を提供します。"
             ],
-            "docs": "/features/safe-mode",
+            "docs": "/mac/safe-mode",
             "asset": "features-data-editing-safe-mode"
         },
         {
@@ -70,7 +70,7 @@
             "notes": [
                 "バックアップではありません。トリガー、カスケード、TablePro 外での変更は元に戻りません。"
             ],
-            "docs": "/features/change-tracking#restoring-a-save",
+            "docs": "/mac/undo",
             "asset": "features-data-editing-rewind"
         }
     ],

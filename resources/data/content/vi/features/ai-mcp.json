@@ -10,7 +10,7 @@
     "header": {
         "title": "Trợ lý AI và MCP",
         "lead": "Hỏi về cơ sở dữ liệu của bạn với nhà cung cấp AI bạn chọn, và cho AI client làm việc với connection đã lưu qua MCP (Model Context Protocol).",
-        "docs": "/features/ai-assistant",
+        "docs": "/mac/ai",
         "asset": "mac-home-ai-mcp"
     },
     "bands": [
@@ -27,7 +27,7 @@
             "notes": [
                 "Dòng kết quả không được đưa vào tin nhắn trừ khi bạn cho phép trong <ui>Cài đặt > AI</ui> (Settings > AI). Linux hỗ trợ {aiProvidersLinux}."
             ],
-            "docs": "/features/ai-assistant"
+            "docs": "/mac/ai"
         },
         {
             "id": "agent-mode",
@@ -35,7 +35,7 @@
             "text": [
                 "Ask, chế độ mặc định, đọc schema và không chạy gì. Edit chạy query, và Agent còn có thể đề xuất câu lệnh phá hủy dữ liệu, trong phạm vi Safe Mode của connection: Alert và các mức chặt hơn hỏi xác nhận trước khi ghi, Read-Only từ chối ghi. Agent mode toàn cửa sổ giữ connection ở mức Alert hoặc chặt hơn trong lúc làm việc."
             ],
-            "docs": "/features/agent-mode",
+            "docs": "/mac/ai-access#what-it-may-do",
             "asset": "features-ai-mcp-agent"
         },
         {
@@ -52,7 +52,7 @@
             "notes": [
                 "Trên Linux, server cung cấp {mcpToolCountLinux} tool, qua HTTP."
             ],
-            "docs": "/features/mcp",
+            "docs": "/mac/ai-clients",
             "asset": "features-ai-mcp-mcp"
         }
     ],

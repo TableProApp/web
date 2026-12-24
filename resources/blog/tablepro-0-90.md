@@ -33,7 +33,7 @@ The strip on the leading edge of the window lists each connection once, with its
 
 Narrow the strip below 160 points, at the medium sidebar icon size, and it shows tiles only, one per database, with a connection's tiles closer together than the next connection's. The **+** button under the strip offers **Open Connection…**, **New Connection…** and **Welcome to TablePro**. **View > Focus > Focus Connections** (`Control-Option-Command-0`) moves the keyboard to the strip.
 
-Dragging a connection's row moves it with all its databases, and dragging a row out of the window opens it in a window of its own. The strip shows once a second connection or database is open, and **View > Hide Connections** (`Command-Option-0`) hides it. [Connections strip](https://docs.tablepro.app/features/workspace-rail) in the docs covers the rest.
+Dragging a connection's row moves it with all its databases, and dragging a row out of the window opens it in a window of its own. The strip shows once a second connection or database is open, and **View > Hide Connections** (`Command-Option-0`) hides it. [Connections strip](https://docs.tablepro.app/mac/tabs) in the docs covers the rest.
 
 ## Connection windows no longer join window tabs {#window-tabs}
 

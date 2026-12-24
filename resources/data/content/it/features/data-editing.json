@@ -10,7 +10,7 @@
     "header": {
         "title": "Modifica dei dati",
         "lead": "Filtra le righe, segui le chiavi esterne e modifica nella griglia. Nulla viene scritto finché non salvi, e puoi leggere prima l’SQL.",
-        "docs": "/features/change-tracking",
+        "docs": "/mac/edit",
         "asset": "mac-home-data-editing"
     },
     "bands": [
@@ -28,7 +28,7 @@
             "notes": [
                 "I filtri salvati e le regole di evidenziazione restano sul Mac dove li hai creati."
             ],
-            "docs": "/features/filtering"
+            "docs": "/mac/filter"
         },
         {
             "id": "edit",
@@ -43,7 +43,7 @@
             "notes": [
                 "Su Linux e su iPhone e iPad, per modificare una riga serve una chiave primaria. Il risultato di un join, una CTE o una UNION è in sola lettura ovunque."
             ],
-            "docs": "/features/change-tracking",
+            "docs": "/mac/edit",
             "asset": "features-data-editing-edit"
         },
         {
@@ -55,7 +55,7 @@
             "notes": [
                 "Linux offre {linuxSafeModeLevels}. iPhone e iPad offrono {iosSafeModeLevels}."
             ],
-            "docs": "/features/safe-mode",
+            "docs": "/mac/safe-mode",
             "asset": "features-data-editing-safe-mode"
         },
         {
@@ -70,7 +70,7 @@
             "notes": [
                 "Non è un backup: trigger, modifiche a cascata e modifiche fatte fuori da TablePro non vengono annullati."
             ],
-            "docs": "/features/change-tracking#restoring-a-save",
+            "docs": "/mac/undo",
             "asset": "features-data-editing-rewind"
         }
     ],

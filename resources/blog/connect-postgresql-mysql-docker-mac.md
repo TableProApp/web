@@ -98,6 +98,6 @@ Two notes on a row tell you it may not connect:
 - **Password authentication failed** on PostgreSQL, or **Access denied** on MySQL, with the password from your `docker run` line: `POSTGRES_PASSWORD` and `MYSQL_ROOT_PASSWORD` apply only when the data directory is first created. A container started on an existing volume keeps the password that volume was created with.
 - **You connect, but to the wrong server**: another PostgreSQL or MySQL on your Mac holds the port. Publish the container on a different one.
 
-See the [PostgreSQL](https://docs.tablepro.app/databases/postgresql) and [MySQL](https://docs.tablepro.app/databases/mysql) docs for connection fields. [Open Project Folder](https://docs.tablepro.app/features/project-folder-import) lists supported config files. The [PostgreSQL](/postgresql-client), [MySQL](/mysql-client) and [project import](/features/connections#project-folder) pages summarize TablePro’s features.
+See the [PostgreSQL](https://docs.tablepro.app/databases/postgresql) and [MySQL](https://docs.tablepro.app/databases/mysql) docs for connection fields. [Open Project Folder](https://docs.tablepro.app/mac/project-folder) lists supported config files. The [PostgreSQL](/postgresql-client), [MySQL](/mysql-client) and [project import](/features/connections#project-folder) pages summarize TablePro’s features.
 
 To load data next, see [CSV import](/blog/import-csv-postgresql-mysql).

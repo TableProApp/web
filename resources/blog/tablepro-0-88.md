@@ -23,7 +23,7 @@ Before a result goes, the **Columns** list sets each column to **Keep**, **Mask*
 
 Sharing needs a TablePro account with a verified email, under **Settings > Account**. Free gives you 5 live links of the first 1,000 rows, expiring after 1, 7 or 30 days. Pro and Team raise that to 1,000 links of 10,000 rows, with passwords and links that never expire.
 
-**Open in TablePro** on a link's page puts the SQL in a new query tab without running it. No connection details travel with a link. [Shared Links](https://docs.tablepro.app/features/shared-links) covers the rest.
+**Open in TablePro** on a link's page puts the SQL in a new query tab without running it. No connection details travel with a link. [Shared Links](https://docs.tablepro.app/account/share-results) covers the rest.
 
 ## Export and import on iPhone and iPad
 
@@ -31,7 +31,7 @@ TablePro for iPhone and iPad 1.2, on the App Store since November 23, exports a 
 
 <asset-slot id="blog-tablepro-0-88-2"></asset-slot>
 
-**Import Rows…** reads a CSV, TSV, JSON or XLSX file into a table, new or existing, and can update rows whose key already exists. **Run SQL File…** runs a `.sql` or `.sql.gz` file. [Export and import](https://docs.tablepro.app/ios/index#export-and-import) has the details.
+**Import Rows…** reads a CSV, TSV, JSON or XLSX file into a table, new or existing, and can update rows whose key already exists. **Run SQL File…** runs a `.sql` or `.sql.gz` file. [Export and import](https://docs.tablepro.app/ios/export) has the details.
 
 ## A tab bar like the system's
 
