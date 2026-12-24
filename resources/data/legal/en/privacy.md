@@ -141,7 +141,7 @@ The app sends no usage data. Signing in registers the computer as described unde
 
 When you use AI, the app fetches a list of AI models from updates.tablepro.app. Version 0.1.0 also asks that address for an update file when it starts and once a day. These requests carry your IP address.
 
-The app and its updates come from the Microsoft Store, under [Microsoft's privacy statement](https://privacy.microsoft.com/privacystatement). Microsoft gives us, as the publisher, reports on installs, with country, age group and gender where it has them, and the campaign code of the link that led to our Store page; on use, such as active devices, sessions and uninstalls; and on crashes, with the device model and Windows build, and sometimes a stack trace or diagnostic file. Your device's privacy settings can limit crash data.
+The app and its updates come from the Microsoft Store, under [Microsoft's privacy statement](https://privacy.microsoft.com/privacystatement). Microsoft gives us, as the publisher, reports on installs, with country, age group and gender where it has them, and the campaign code of the link that led to our Store page; on use, such as active devices, sessions and uninstalls; and on crashes, with the device model and Windows build, and sometimes a stack trace or diagnostic file. Your device's privacy settings can limit crash data. Reading these reports serves our legitimate interest in understanding use and fixing problems. Microsoft decides how long it keeps them.
 
 ### iPhone and iPad {#ios-app}
 
@@ -222,6 +222,7 @@ Change analytics consent with Cookie settings in the footer or here:
 | [Mintlify]({mintlifyPrivacy}) | Docs hosting |
 | [GitHub]({githubPrivacy}) | Downloads, updates, plugins, docs star count, public issues and optional account sign-in |
 | [Apple]({applePrivacy}) | Optional account sign-in; Apple services and diagnostics described under apps/integrations |
+| [Microsoft](https://privacy.microsoft.com/privacystatement) | Microsoft Store installs, updates, usage reports and diagnostics described under apps |
 | [jsDelivr]({jsdelivrPrivacy}) | Checkout script requests with IP and browser details |
 
 Members of a team receive shared content and the account details their role permits. Chosen integrations receive the data you direct to them. We do not sell personal data or share it for advertising. Other disclosure occurs only where law requires it. Providers' own privacy policies also apply to their services.

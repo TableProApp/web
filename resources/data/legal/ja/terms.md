@@ -140,7 +140,7 @@ TablePro™、TablePro のロゴ、TablePro のアプリアイコンは {publish
 
 ## 完全合意 {#entire-agreement}
 
-この規約は、プライバシーポリシー、返金ポリシーとともに、サービスとライセンスに関するお客様と TablePro の完全な合意を構成し、従前の合意に優先します。アプリケーションは AGPLv3 でお客様にライセンスされます。購入には {merchant} の購入者向け規約も適用され、App Store の利用には Apple の規約が適用されます。
+この規約は、プライバシーポリシー、返金ポリシーとともに、サービスとライセンスに関するお客様と TablePro の完全な合意を構成し、従前の合意に優先します。アプリケーションは AGPLv3 でお客様にライセンスされます。購入には {merchant} の購入者向け規約も適用され、App Store の利用には Apple の規約が、Microsoft Store の利用には Microsoft の規約が適用されます。
 
 ## お問い合わせ {#contact}
 

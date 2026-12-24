@@ -140,7 +140,7 @@ If a court of competent jurisdiction finds any provision of these terms invalid 
 
 ## Entire agreement {#entire-agreement}
 
-These terms, together with the privacy policy and the refund policy, are the entire agreement between you and TablePro about the Services and Licenses, and replace any earlier agreement. The Application is licensed to you under the AGPLv3. Your purchase is also governed by {merchant}'s buyer terms, and your use of the App Store by Apple's terms.
+These terms, together with the privacy policy and the refund policy, are the entire agreement between you and TablePro about the Services and Licenses, and replace any earlier agreement. The Application is licensed to you under the AGPLv3. Your purchase is also governed by {merchant}'s buyer terms, and your use of the App Store by Apple's terms and of the Microsoft Store by Microsoft's terms.
 
 ## Contact {#contact}
 

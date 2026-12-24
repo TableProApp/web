@@ -141,7 +141,7 @@ Amazon SES가 코드, 초대, 알림과 뉴스레터를 보냅니다. 로그인,
 
 AI를 사용하면 앱이 updates.tablepro.app에서 AI 모델 목록을 가져옵니다. 버전 0.1.0은 시작할 때와 하루에 한 번 같은 주소에 업데이트 파일도 요청합니다. 이 요청에는 IP 주소가 포함됩니다.
 
-앱과 업데이트는 Microsoft Store에서 제공되며 [Microsoft 개인정보처리방침](https://privacy.microsoft.com/privacystatement)이 적용됩니다. Microsoft는 게시자인 개발자에게 다음 보고서를 제공합니다. 설치에 관해서는 Microsoft가 알고 있는 경우 국가, 연령대, 성별과 Store 페이지로 이어진 링크의 캠페인 코드, 사용에 관해서는 활성 기기, 세션, 제거 등, 충돌에 관해서는 기기 모델과 Windows 빌드, 때로는 스택 추적이나 진단 파일입니다. 기기의 개인정보 설정에 따라 충돌 데이터가 제한될 수 있습니다.
+앱과 업데이트는 Microsoft Store에서 제공되며 [Microsoft 개인정보처리방침](https://privacy.microsoft.com/privacystatement)이 적용됩니다. Microsoft는 게시자인 개발자에게 다음 보고서를 제공합니다. 설치에 관해서는 Microsoft가 알고 있는 경우 국가, 연령대, 성별과 Store 페이지로 이어진 링크의 캠페인 코드, 사용에 관해서는 활성 기기, 세션, 제거 등, 충돌에 관해서는 기기 모델과 Windows 빌드, 때로는 스택 추적이나 진단 파일입니다. 기기의 개인정보 설정에 따라 충돌 데이터가 제한될 수 있습니다. 이 보고서는 사용 파악과 문제 수정이라는 정당한 이익에 근거하여 열람합니다. 보고서의 보관 기간은 Microsoft가 정합니다.
 
 ### iPhone과 iPad {#ios-app}
 
@@ -222,6 +222,7 @@ Cloudflare Web Analytics는 브라우저에 저장하지 않습니다. 공개 �
 | [Mintlify]({mintlifyPrivacy}) | 문서 호스팅 |
 | [GitHub]({githubPrivacy}) | 다운로드, 업데이트, 플러그인, 별 수, 공개 이슈, 선택 로그인 |
 | [Apple]({applePrivacy}) | 선택 로그인, 앱/통합의 서비스와 진단 |
+| [Microsoft](https://privacy.microsoft.com/privacystatement) | 앱 항목에 설명된 Microsoft Store의 설치, 업데이트, 사용 보고서와 진단 |
 | [jsDelivr]({jsdelivrPrivacy}) | IP/브라우저가 있는 결제 스크립트 요청 |
 
 팀원은 역할에 따른 내용과 계정 정보를 받습니다. 통합은 지정한 데이터를 받습니다. 개인 데이터를 팔거나 광고 목적으로 공유하지 않습니다. 다른 공개는 법적 요구가 있을 때만 합니다. 제공자의 자체 방침도 적용됩니다.

@@ -141,7 +141,7 @@ Aplikasi tidak mengirim data penggunaan. Masuk mendaftarkan komputer menurut [ak
 
 Saat Anda memakai AI, aplikasi mengambil daftar model AI dari updates.tablepro.app. Versi 0.1.0 juga meminta file pembaruan dari alamat itu saat dimulai dan sekali sehari. Permintaan ini membawa alamat IP Anda.
 
-Aplikasi dan pembaruannya berasal dari Microsoft Store, menurut [pernyataan privasi Microsoft](https://privacy.microsoft.com/privacystatement). Microsoft memberi kami, sebagai penerbit, laporan tentang pemasangan, dengan negara, kelompok usia dan gender bila tersedia, dan kode kampanye dari tautan yang mengarah ke halaman Store kami; tentang penggunaan, seperti perangkat aktif, sesi dan pencopotan; dan tentang crash, dengan model perangkat dan build Windows, dan kadang stack trace atau file diagnostik. Pengaturan privasi perangkat Anda dapat membatasi data crash.
+Aplikasi dan pembaruannya berasal dari Microsoft Store, menurut [pernyataan privasi Microsoft](https://privacy.microsoft.com/privacystatement). Microsoft memberi kami, sebagai penerbit, laporan tentang pemasangan, dengan negara, kelompok usia dan gender bila tersedia, dan kode kampanye dari tautan yang mengarah ke halaman Store kami; tentang penggunaan, seperti perangkat aktif, sesi dan pencopotan; dan tentang crash, dengan model perangkat dan build Windows, dan kadang stack trace atau file diagnostik. Pengaturan privasi perangkat Anda dapat membatasi data crash. Kami membaca laporan ini berdasarkan kepentingan sah kami untuk memahami penggunaan dan memperbaiki masalah. Microsoft menentukan berapa lama laporan itu disimpan.
 
 ### iPhone dan iPad {#ios-app}
 
@@ -222,6 +222,7 @@ Ubah persetujuan dengan Cookie settings di footer atau di sini:
 | [Mintlify]({mintlifyPrivacy}) | Hosting docs |
 | [GitHub]({githubPrivacy}) | Unduhan, pembaruan, plugin, bintang, issue publik dan masuk opsional |
 | [Apple]({applePrivacy}) | Masuk opsional; layanan/diagnostik pada aplikasi/integrasi |
+| [Microsoft](https://privacy.microsoft.com/privacystatement) | Pemasangan, pembaruan, laporan penggunaan dan diagnostik Microsoft Store pada aplikasi |
 | [jsDelivr]({jsdelivrPrivacy}) | Skrip checkout dengan IP/browser |
 
 Anggota menerima konten/detail sesuai peran. Integrasi menerima data yang Anda arahkan. Kami tidak menjual data atau membagikannya untuk iklan. Pengungkapan lain hanya jika hukum mewajibkan. Kebijakan penyedia juga berlaku.

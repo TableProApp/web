@@ -157,7 +157,9 @@ it('covers the Windows app in the privacy policy and the terms', function (strin
 
     expect($privacy)->toContain('### Windows {#windows-app}')
         ->toMatch('/^\\| Windows \\|/m')
-        ->and(preg_match_all('/Mac[^\\n]{0,40}Windows[^\\n]{0,40}Linux/u', $terms))->toBeGreaterThanOrEqual(6);
+        ->toContain('| [Microsoft](https://privacy.microsoft.com/privacystatement) |')
+        ->and(preg_match_all('/Mac[^\\n]{0,40}Windows[^\\n]{0,40}Linux/u', $terms))->toBeGreaterThanOrEqual(6)
+        ->and($terms)->toContain('Microsoft Store');
 })->with('locales');
 
 // The sections these anchors named became questions of one FAQ; sites and posts still link them.

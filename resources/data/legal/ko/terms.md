@@ -140,7 +140,7 @@ TablePro™, TablePro 로고 및 TablePro 앱 아이콘은 {publisherName}의 �
 
 ## 완전한 합의 {#entire-agreement}
 
-이 약관은 개인정보 처리방침 및 환불 정책과 함께 서비스와 라이선스에 관한 귀하와 TablePro 사이의 완전한 합의를 구성하며 이전의 모든 합의를 대체합니다. 애플리케이션은 AGPLv3에 따라 귀하에게 라이선스됩니다. 구매에는 {merchant}의 구매자 약관도 적용되며, App Store 이용에는 Apple의 약관이 적용됩니다.
+이 약관은 개인정보 처리방침 및 환불 정책과 함께 서비스와 라이선스에 관한 귀하와 TablePro 사이의 완전한 합의를 구성하며 이전의 모든 합의를 대체합니다. 애플리케이션은 AGPLv3에 따라 귀하에게 라이선스됩니다. 구매에는 {merchant}의 구매자 약관도 적용되며, App Store 이용에는 Apple의 약관이, Microsoft Store 이용에는 Microsoft의 약관이 적용됩니다.
 
 ## 문의 {#contact}
 

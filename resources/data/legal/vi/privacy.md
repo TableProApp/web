@@ -141,7 +141,7 @@ Bản cũ chỉ gọi dịch vụ license sau khi bạn nhập key. Kiểm tra g
 
 Khi bạn dùng AI, ứng dụng tải danh sách model AI từ updates.tablepro.app. Phiên bản 0.1.0 còn hỏi địa chỉ đó về file cập nhật khi khởi động và mỗi ngày một lần. Các yêu cầu này mang theo địa chỉ IP của bạn.
 
-Ứng dụng và các bản cập nhật đến từ Microsoft Store, theo [tuyên bố về quyền riêng tư của Microsoft](https://privacy.microsoft.com/privacystatement). Microsoft cung cấp cho chúng tôi, với tư cách nhà phát hành, báo cáo về lượt cài đặt, kèm quốc gia, nhóm tuổi và giới tính nếu Microsoft có, và mã chiến dịch của liên kết dẫn đến trang Store của chúng tôi; về việc sử dụng, như số thiết bị hoạt động, số phiên và lượt gỡ cài đặt; và về crash, kèm kiểu thiết bị và bản build Windows, đôi khi có stack trace hoặc file chẩn đoán. Cài đặt quyền riêng tư trên thiết bị của bạn có thể hạn chế dữ liệu crash.
+Ứng dụng và các bản cập nhật đến từ Microsoft Store, theo [tuyên bố về quyền riêng tư của Microsoft](https://privacy.microsoft.com/privacystatement). Microsoft cung cấp cho chúng tôi, với tư cách nhà phát hành, báo cáo về lượt cài đặt, kèm quốc gia, nhóm tuổi và giới tính nếu Microsoft có, và mã chiến dịch của liên kết dẫn đến trang Store của chúng tôi; về việc sử dụng, như số thiết bị hoạt động, số phiên và lượt gỡ cài đặt; và về crash, kèm kiểu thiết bị và bản build Windows, đôi khi có stack trace hoặc file chẩn đoán. Cài đặt quyền riêng tư trên thiết bị của bạn có thể hạn chế dữ liệu crash. Việc chúng tôi đọc các báo cáo này dựa trên lợi ích chính đáng là hiểu cách sử dụng và sửa lỗi. Microsoft quyết định thời gian lưu các báo cáo đó.
 
 ### iPhone và iPad {#ios-app}
 
@@ -222,6 +222,7 @@ Cloudflare Web Analytics không lưu gì trong trình duyệt. Trang công khai 
 | [Mintlify]({mintlifyPrivacy}) | Lưu trữ docs |
 | [GitHub]({githubPrivacy}) | Tải về, cập nhật, plugin, sao docs, issue công khai và đăng nhập tùy chọn |
 | [Apple]({applePrivacy}) | Đăng nhập tùy chọn; dịch vụ Apple và chẩn đoán tại mục ứng dụng/tích hợp |
+| [Microsoft](https://privacy.microsoft.com/privacystatement) | Cài đặt, cập nhật, báo cáo sử dụng và chẩn đoán của Microsoft Store tại mục ứng dụng |
 | [jsDelivr]({jsdelivrPrivacy}) | Yêu cầu script checkout kèm IP và thông tin trình duyệt |
 
 Thành viên nhóm nhận nội dung chung và thông tin tài khoản theo vai trò. Tích hợp bạn chọn nhận dữ liệu bạn gửi. Chúng tôi không bán dữ liệu cá nhân hay chia sẻ cho quảng cáo. Tiết lộ khác chỉ khi pháp luật yêu cầu. Chính sách riêng của nhà cung cấp cũng áp dụng cho dịch vụ của họ.

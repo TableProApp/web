@@ -140,7 +140,7 @@ Jika pengadilan yang berwenang menyatakan suatu ketentuan tidak sah atau tidak d
 
 ## Keseluruhan perjanjian {#entire-agreement}
 
-Ketentuan ini, bersama kebijakan privasi dan kebijakan pengembalian dana, merupakan keseluruhan perjanjian antara Anda dan TablePro mengenai Layanan serta Lisensi dan menggantikan perjanjian sebelumnya. Aplikasi dilisensikan kepada Anda di bawah AGPLv3. Pembelian juga diatur oleh ketentuan pembeli {merchant}, dan penggunaan App Store oleh ketentuan Apple.
+Ketentuan ini, bersama kebijakan privasi dan kebijakan pengembalian dana, merupakan keseluruhan perjanjian antara Anda dan TablePro mengenai Layanan serta Lisensi dan menggantikan perjanjian sebelumnya. Aplikasi dilisensikan kepada Anda di bawah AGPLv3. Pembelian juga diatur oleh ketentuan pembeli {merchant}, dan penggunaan App Store oleh ketentuan Apple dan penggunaan Microsoft Store oleh ketentuan Microsoft.
 
 ## Kontak {#contact}
 

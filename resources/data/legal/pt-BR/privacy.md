@@ -141,7 +141,7 @@ O app não envia dados de uso. O login registra o computador conforme [contas](#
 
 Quando você usa IA, o app busca uma lista de modelos de IA em updates.tablepro.app. A versão 0.1.0 também pede a esse endereço um arquivo de atualização ao iniciar e uma vez por dia. Essas solicitações levam seu endereço IP.
 
-O app e suas atualizações vêm da Microsoft Store, conforme a [declaração de privacidade da Microsoft](https://privacy.microsoft.com/privacystatement). A Microsoft nos dá, como editores, relatórios sobre instalações, com país, faixa etária e gênero quando os tem, e o código de campanha do link que levou à nossa página na Store; sobre o uso, como dispositivos ativos, sessões e desinstalações; e sobre falhas, com o modelo do dispositivo e a compilação do Windows, e às vezes um rastreamento de pilha ou um arquivo de diagnóstico. As configurações de privacidade do seu dispositivo podem limitar os dados de falhas.
+O app e suas atualizações vêm da Microsoft Store, conforme a [declaração de privacidade da Microsoft](https://privacy.microsoft.com/privacystatement). A Microsoft nos dá, como editores, relatórios sobre instalações, com país, faixa etária e gênero quando os tem, e o código de campanha do link que levou à nossa página na Store; sobre o uso, como dispositivos ativos, sessões e desinstalações; e sobre falhas, com o modelo do dispositivo e a compilação do Windows, e às vezes um rastreamento de pilha ou um arquivo de diagnóstico. As configurações de privacidade do seu dispositivo podem limitar os dados de falhas. Lemos esses relatórios com base em nosso interesse legítimo de entender o uso e corrigir problemas. A Microsoft decide por quanto tempo os mantém.
 
 ### iPhone e iPad {#ios-app}
 
@@ -222,6 +222,7 @@ Mude o consentimento com Cookie settings no rodapé ou aqui:
 | [Mintlify]({mintlifyPrivacy}) | Hospedagem docs |
 | [GitHub]({githubPrivacy}) | Downloads, atualizações, plugins, estrelas, issues públicas e login opcional |
 | [Apple]({applePrivacy}) | Login opcional; serviços/diagnósticos em apps/integrações |
+| [Microsoft](https://privacy.microsoft.com/privacystatement) | Instalações, atualizações, relatórios de uso e diagnósticos da Microsoft Store descritos em apps |
 | [jsDelivr]({jsdelivrPrivacy}) | Script checkout com IP/navegador |
 
 Membros recebem conteúdo e dados conforme a função. Integrações recebem o que você envia. Não vendemos dados nem compartilhamos para publicidade. Outras divulgações só por exigência legal. Políticas próprias dos provedores também valem.

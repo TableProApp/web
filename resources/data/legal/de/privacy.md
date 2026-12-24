@@ -141,7 +141,7 @@ Die App sendet keine Nutzungsdaten. Die Anmeldung registriert den Computer laut 
 
 Wenn du KI nutzt, ruft die App eine Liste von KI-Modellen von updates.tablepro.app ab. Version 0.1.0 fragt dort außerdem beim Start und einmal täglich nach einer Update-Datei. Diese Anfragen enthalten deine IP-Adresse.
 
-Die App und ihre Updates kommen aus dem Microsoft Store, nach [Microsofts Datenschutzerklärung](https://privacy.microsoft.com/privacystatement). Microsoft gibt uns als Herausgeber Berichte über Installationen, mit Land, Altersgruppe und Geschlecht, soweit vorhanden, und dem Kampagnencode des Links, der zu unserer Store-Seite führte; über die Nutzung, etwa aktive Geräte, Sitzungen und Deinstallationen; und über Abstürze, mit Gerätemodell und Windows-Build und manchmal einem Stacktrace oder einer Diagnosedatei. Die Datenschutzeinstellungen deines Geräts können Absturzdaten einschränken.
+Die App und ihre Updates kommen aus dem Microsoft Store, nach [Microsofts Datenschutzerklärung](https://privacy.microsoft.com/privacystatement). Microsoft gibt uns als Herausgeber Berichte über Installationen, mit Land, Altersgruppe und Geschlecht, soweit vorhanden, und dem Kampagnencode des Links, der zu unserer Store-Seite führte; über die Nutzung, etwa aktive Geräte, Sitzungen und Deinstallationen; und über Abstürze, mit Gerätemodell und Windows-Build und manchmal einem Stacktrace oder einer Diagnosedatei. Die Datenschutzeinstellungen deines Geräts können Absturzdaten einschränken. Wir lesen diese Berichte aus unserem berechtigten Interesse, Nutzung zu verstehen und Fehler zu beheben. Wie lange Microsoft sie aufbewahrt, entscheidet Microsoft.
 
 ### iPhone und iPad {#ios-app}
 
@@ -222,6 +222,7 @@ Cloudflare Web Analytics speichert nichts im Browser. Öffentliche Seiten setzen
 | [Mintlify]({mintlifyPrivacy}) | Docshosting |
 | [GitHub]({githubPrivacy}) | Downloads, Updates, Plugins, Sterne, öffentliche Issues, optionale Anmeldung |
 | [Apple]({applePrivacy}) | Optionale Anmeldung; Dienste/Diagnosen laut Apps/Integrationen |
+| [Microsoft](https://privacy.microsoft.com/privacystatement) | Installationen, Updates, Nutzungsberichte und Diagnosen des Microsoft Store laut Apps |
 | [jsDelivr]({jsdelivrPrivacy}) | Checkoutskript mit IP/Browser |
 
 Teammitglieder erhalten Inhalte und Kontodetails nach Rolle. Integrationen erhalten, was du ihnen sendest. Wir verkaufen keine Daten und teilen sie nicht für Werbung. Andere Offenlegung nur bei gesetzlicher Pflicht. Anbieterregeln gelten ebenfalls.
