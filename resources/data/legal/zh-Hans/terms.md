@@ -140,7 +140,7 @@ TablePro™、TablePro 徽标和 TablePro 应用图标是 {publisherName} 的商
 
 ## 完整协议 {#entire-agreement}
 
-本条款与隐私政策及退款政策共同构成您与 TablePro 就服务和许可证达成的完整协议，并取代任何先前协议。应用依据 AGPLv3 授权给您。您的购买亦适用 {merchant} 的购买者条款，您对 App Store 的使用则适用 Apple 的条款。
+本条款与隐私政策及退款政策共同构成您与 TablePro 就服务和许可证达成的完整协议，并取代任何先前协议。应用依据 AGPLv3 授权给您。您的购买亦适用 {merchant} 的购买者条款，您对 App Store 的使用适用 Apple 的条款，对 Microsoft Store 的使用适用 Microsoft 的条款。
 
 ## 联系方式 {#contact}
 

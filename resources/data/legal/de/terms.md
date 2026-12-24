@@ -140,7 +140,7 @@ Erklärt ein zuständiges Gericht eine Bestimmung dieser Bedingungen für ungül
 
 ## Gesamte Vereinbarung {#entire-agreement}
 
-Diese Bedingungen bilden zusammen mit der Datenschutzerklärung und der Erstattungsrichtlinie die gesamte Vereinbarung zwischen dir und TablePro über die Dienste und Lizenzen und ersetzen frühere Vereinbarungen. Die Anwendung ist dir unter der AGPLv3 lizenziert. Dein Kauf unterliegt außerdem den Käuferbedingungen von {merchant}; deine Nutzung des App Store unterliegt den Bedingungen von Apple.
+Diese Bedingungen bilden zusammen mit der Datenschutzerklärung und der Erstattungsrichtlinie die gesamte Vereinbarung zwischen dir und TablePro über die Dienste und Lizenzen und ersetzen frühere Vereinbarungen. Die Anwendung ist dir unter der AGPLv3 lizenziert. Dein Kauf unterliegt außerdem den Käuferbedingungen von {merchant}; deine Nutzung des App Store unterliegt den Bedingungen von Apple, die des Microsoft Store den Bedingungen von Microsoft.
 
 ## Kontakt {#contact}
 

@@ -141,7 +141,7 @@ L'app n'envoie aucune donnée d'utilisation. Se connecter enregistre l'ordinateu
 
 Lorsque vous utilisez l'IA, l'app récupère une liste de modèles d'IA depuis updates.tablepro.app. La version 0.1.0 demande aussi à cette adresse un fichier de mise à jour au démarrage et une fois par jour. Ces requêtes transmettent votre adresse IP.
 
-L'app et ses mises à jour proviennent du Microsoft Store, selon la [déclaration de confidentialité de Microsoft](https://privacy.microsoft.com/privacystatement). Microsoft nous fournit, en tant qu'éditeur, des rapports sur les installations, avec le pays, la tranche d'âge et le genre lorsqu'il les connaît, et le code de campagne du lien menant à notre page du Store ; sur l'utilisation, comme les appareils actifs, les sessions et les désinstallations ; et sur les plantages, avec le modèle de l'appareil et la version de build de Windows, et parfois une trace de pile ou un fichier de diagnostic. Les réglages de confidentialité de votre appareil peuvent limiter les données de plantage.
+L'app et ses mises à jour proviennent du Microsoft Store, selon la [déclaration de confidentialité de Microsoft](https://privacy.microsoft.com/privacystatement). Microsoft nous fournit, en tant qu'éditeur, des rapports sur les installations, avec le pays, la tranche d'âge et le genre lorsqu'il les connaît, et le code de campagne du lien menant à notre page du Store ; sur l'utilisation, comme les appareils actifs, les sessions et les désinstallations ; et sur les plantages, avec le modèle de l'appareil et la version de build de Windows, et parfois une trace de pile ou un fichier de diagnostic. Les réglages de confidentialité de votre appareil peuvent limiter les données de plantage. Nous lisons ces rapports au titre de notre intérêt légitime à comprendre l'usage et à corriger les problèmes. Microsoft décide de leur durée de conservation.
 
 ### iPhone et iPad {#ios-app}
 
@@ -222,6 +222,7 @@ Modifiez l'accord analytique avec Cookie settings au pied de page ou ici :
 | [Mintlify]({mintlifyPrivacy}) | Hébergement docs |
 | [GitHub]({githubPrivacy}) | Téléchargements, mises à jour, plugins, étoiles, tickets publics et connexion facultative |
 | [Apple]({applePrivacy}) | Connexion facultative ; services/diagnostics des sections apps/intégrations |
+| [Microsoft](https://privacy.microsoft.com/privacystatement) | Installations, mises à jour, rapports d'utilisation et diagnostics du Microsoft Store décrits dans la section apps |
 | [jsDelivr]({jsdelivrPrivacy}) | Script de paiement avec IP et navigateur |
 
 Les membres reçoivent contenu et informations selon leur rôle. Les intégrations reçoivent ce que vous leur adressez. Nous ne vendons pas les données et ne les partageons pas pour la publicité. Toute autre divulgation exige une obligation légale. Les politiques des fournisseurs s'appliquent aussi.

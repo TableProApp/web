@@ -140,7 +140,7 @@ Se un tribunale competente ritiene una disposizione di questi termini invalida o
 
 ## Accordo completo {#entire-agreement}
 
-Questi termini, insieme all’informativa sulla privacy e alla politica di rimborso, costituiscono l’intero accordo tra te e TablePro sui Servizi e sulle Licenze e sostituiscono gli accordi precedenti. L’Applicazione ti è concessa in licenza con la AGPLv3. L’acquisto è regolato anche dai termini di {merchant} per gli acquirenti e l’uso di App Store dai termini di Apple.
+Questi termini, insieme all’informativa sulla privacy e alla politica di rimborso, costituiscono l’intero accordo tra te e TablePro sui Servizi e sulle Licenze e sostituiscono gli accordi precedenti. L’Applicazione ti è concessa in licenza con la AGPLv3. L’acquisto è regolato anche dai termini di {merchant} per gli acquirenti e l’uso di App Store dai termini di Apple e quello del Microsoft Store dai termini di Microsoft.
 
 ## Contatti {#contact}
 

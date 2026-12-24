@@ -140,7 +140,7 @@ Si un tribunal competente determina que alguna disposición de estas condiciones
 
 ## Acuerdo completo {#entire-agreement}
 
-Estas condiciones, junto con la política de privacidad y la política de reembolso, constituyen el acuerdo completo entre tú y TablePro sobre los Servicios y las Licencias y sustituyen cualquier acuerdo anterior. La Aplicación se te licencia bajo la AGPLv3. Tu compra también se rige por las condiciones para compradores de {merchant}, y tu uso del App Store, por las condiciones de Apple.
+Estas condiciones, junto con la política de privacidad y la política de reembolso, constituyen el acuerdo completo entre tú y TablePro sobre los Servicios y las Licencias y sustituyen cualquier acuerdo anterior. La Aplicación se te licencia bajo la AGPLv3. Tu compra también se rige por las condiciones para compradores de {merchant}, y tu uso del App Store, por las condiciones de Apple, y el de Microsoft Store, por las de Microsoft.
 
 ## Contacto {#contact}
 

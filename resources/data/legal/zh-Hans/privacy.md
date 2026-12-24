@@ -141,7 +141,7 @@ Amazon SES 发送验证码、邀请、账户通知和订阅邮件。登录、账
 
 使用 AI 时，应用从 updates.tablepro.app 获取 AI 模型列表。0.1.0 版还会在启动时以及每天一次向该地址请求更新文件。这些请求带有您的 IP 地址。
 
-应用及其更新来自 Microsoft Store，适用 [Microsoft 隐私声明](https://privacy.microsoft.com/privacystatement)。Microsoft 向作为发布者的我们提供以下报告：安装情况，包括其掌握的国家/地区、年龄段和性别，以及引向我们 Store 页面的链接的推广代码；使用情况，例如活跃设备、会话和卸载；崩溃情况，包括设备型号和 Windows 内部版本，有时还有堆栈跟踪或诊断文件。您设备的隐私设置可能会限制崩溃数据。
+应用及其更新来自 Microsoft Store，适用 [Microsoft 隐私声明](https://privacy.microsoft.com/privacystatement)。Microsoft 向作为发布者的我们提供以下报告：安装情况，包括其掌握的国家/地区、年龄段和性别，以及引向我们 Store 页面的链接的推广代码；使用情况，例如活跃设备、会话和卸载；崩溃情况，包括设备型号和 Windows 内部版本，有时还有堆栈跟踪或诊断文件。您设备的隐私设置可能会限制崩溃数据。我们查阅这些报告是基于了解使用和修复问题的合法利益。报告的保留时间由 Microsoft 决定。
 
 ### iPhone 和 iPad {#ios-app}
 
@@ -222,6 +222,7 @@ Cloudflare Web Analytics 不在浏览器保存内容。公开页面不设第一�
 | [Mintlify]({mintlifyPrivacy}) | 文档托管 |
 | [GitHub]({githubPrivacy}) | 下载、更新、插件、星标、公开 issue 和可选登录 |
 | [Apple]({applePrivacy}) | 可选登录；应用/集成所述服务及诊断 |
+| [Microsoft](https://privacy.microsoft.com/privacystatement) | 应用部分所述的 Microsoft Store 安装、更新、使用报告及诊断 |
 | [jsDelivr]({jsdelivrPrivacy}) | 结账脚本请求含 IP/浏览器 |
 
 团队成员按角色接收共享内容及账户详情。集成接收您指定发送的数据。我们不出售个人数据或为广告共享。其他披露仅在法律要求时进行。提供方自己的政策也适用。

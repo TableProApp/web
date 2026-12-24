@@ -141,7 +141,7 @@ L'app non invia dati di utilizzo. L'accesso registra il computer secondo [accoun
 
 Quando usi l'IA, l'app scarica un elenco di modelli di IA da updates.tablepro.app. La versione 0.1.0 chiede inoltre a quell'indirizzo un file di aggiornamento all'avvio e una volta al giorno. Queste richieste portano il tuo indirizzo IP.
 
-L'app e i suoi aggiornamenti arrivano dal Microsoft Store, secondo l'[informativa sulla privacy di Microsoft](https://privacy.microsoft.com/privacystatement). Microsoft ci fornisce, come editore, rapporti sulle installazioni, con paese, fascia d'età e genere quando li ha, e il codice campagna del link che ha portato alla nostra pagina dello Store; sull'uso, come dispositivi attivi, sessioni e disinstallazioni; e sugli arresti anomali, con il modello del dispositivo e la build di Windows, e a volte una traccia dello stack o un file di diagnostica. Le impostazioni di privacy del tuo dispositivo possono limitare i dati sugli arresti anomali.
+L'app e i suoi aggiornamenti arrivano dal Microsoft Store, secondo l'[informativa sulla privacy di Microsoft](https://privacy.microsoft.com/privacystatement). Microsoft ci fornisce, come editore, rapporti sulle installazioni, con paese, fascia d'età e genere quando li ha, e il codice campagna del link che ha portato alla nostra pagina dello Store; sull'uso, come dispositivi attivi, sessioni e disinstallazioni; e sugli arresti anomali, con il modello del dispositivo e la build di Windows, e a volte una traccia dello stack o un file di diagnostica. Le impostazioni di privacy del tuo dispositivo possono limitare i dati sugli arresti anomali. Leggiamo questi rapporti per il nostro legittimo interesse a capire l'uso e correggere problemi. Microsoft decide per quanto tempo conservarli.
 
 ### iPhone e iPad {#ios-app}
 
@@ -222,6 +222,7 @@ Modifica il consenso con Cookie settings nel piè di pagina o qui:
 | [Mintlify]({mintlifyPrivacy}) | Hosting docs |
 | [GitHub]({githubPrivacy}) | Download, aggiornamenti, plugin, stelle, issue pubbliche e accesso facoltativo |
 | [Apple]({applePrivacy}) | Accesso facoltativo; servizi e diagnostica nelle sezioni app/integrazioni |
+| [Microsoft](https://privacy.microsoft.com/privacystatement) | Installazioni, aggiornamenti, rapporti d'uso e diagnostica del Microsoft Store nella sezione app |
 | [jsDelivr]({jsdelivrPrivacy}) | Script checkout con IP/browser |
 
 I membri ricevono contenuti e dettagli secondo il ruolo. Le integrazioni ricevono i dati diretti loro. Non vendiamo dati o li condividiamo per pubblicità. Altre divulgazioni solo se obbligatorie per legge. Si applicano anche le politiche dei fornitori.

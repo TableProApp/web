@@ -141,7 +141,7 @@ La aplicación no envía datos de uso. Acceder registra el ordenador según [cue
 
 Cuando usas la IA, la aplicación descarga una lista de modelos de IA desde updates.tablepro.app. La versión 0.1.0 también pide a esa dirección un archivo de actualización al iniciarse y una vez al día. Estas solicitudes llevan tu dirección IP.
 
-La aplicación y sus actualizaciones llegan desde Microsoft Store, según la [declaración de privacidad de Microsoft](https://privacy.microsoft.com/privacystatement). Microsoft nos da, como editores, informes sobre instalaciones, con país, grupo de edad y género cuando los tiene, y el código de campaña del enlace que llevó a nuestra página de la Store; sobre el uso, como dispositivos activos, sesiones y desinstalaciones; y sobre fallos, con el modelo del dispositivo y la compilación de Windows, y a veces un seguimiento de la pila o un archivo de diagnóstico. La configuración de privacidad de tu dispositivo puede limitar los datos de fallos.
+La aplicación y sus actualizaciones llegan desde Microsoft Store, según la [declaración de privacidad de Microsoft](https://privacy.microsoft.com/privacystatement). Microsoft nos da, como editores, informes sobre instalaciones, con país, grupo de edad y género cuando los tiene, y el código de campaña del enlace que llevó a nuestra página de la Store; sobre el uso, como dispositivos activos, sesiones y desinstalaciones; y sobre fallos, con el modelo del dispositivo y la compilación de Windows, y a veces un seguimiento de la pila o un archivo de diagnóstico. La configuración de privacidad de tu dispositivo puede limitar los datos de fallos. Leemos estos informes por nuestro interés legítimo en conocer el uso y corregir problemas. Microsoft decide cuánto tiempo los conserva.
 
 ### iPhone y iPad {#ios-app}
 
@@ -222,6 +222,7 @@ Cambia el consentimiento con Cookie settings en el pie o aquí:
 | [Mintlify]({mintlifyPrivacy}) | Alojamiento docs |
 | [GitHub]({githubPrivacy}) | Descargas, actualizaciones, plugins, estrellas, incidencias públicas y acceso opcional |
 | [Apple]({applePrivacy}) | Acceso opcional; servicios y diagnósticos descritos en aplicaciones/integraciones |
+| [Microsoft](https://privacy.microsoft.com/privacystatement) | Instalaciones, actualizaciones, informes de uso y diagnósticos de Microsoft Store descritos en aplicaciones |
 | [jsDelivr]({jsdelivrPrivacy}) | Script de pago con IP y navegador |
 
 Los miembros reciben contenido y datos según su rol. Las integraciones reciben lo que les diriges. No vendemos datos ni los compartimos para publicidad. Otras revelaciones solo se hacen por exigencia legal. También rigen las políticas de los proveedores.

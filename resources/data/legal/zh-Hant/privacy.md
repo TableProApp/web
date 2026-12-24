@@ -141,7 +141,7 @@ App 不傳送使用資料。登入按[帳戶](#account)所述註冊電腦，標�
 
 使用 AI 時，App 從 updates.tablepro.app 取得 AI 模型清單。0.1.0 版還會在啟動時以及每天一次向該位址請求更新檔案。這些請求帶有您的 IP 位址。
 
-App 及其更新來自 Microsoft Store，適用 [Microsoft 隱私權聲明](https://privacy.microsoft.com/privacystatement)。Microsoft 向身為發行者的我們提供以下報告：安裝情況，包括其掌握的國家/地區、年齡層和性別，以及引向我們 Store 頁面的連結的推廣代碼；使用情況，例如活躍裝置、工作階段和解除安裝；當機情況，包括裝置型號和 Windows 組建，有時還有堆疊追蹤或診斷檔案。您裝置的隱私權設定可能會限制當機資料。
+App 及其更新來自 Microsoft Store，適用 [Microsoft 隱私權聲明](https://privacy.microsoft.com/privacystatement)。Microsoft 向身為發行者的我們提供以下報告：安裝情況，包括其掌握的國家/地區、年齡層和性別，以及引向我們 Store 頁面的連結的推廣代碼；使用情況，例如活躍裝置、工作階段和解除安裝；當機情況，包括裝置型號和 Windows 組建，有時還有堆疊追蹤或診斷檔案。您裝置的隱私權設定可能會限制當機資料。我們查閱這些報告是基於瞭解使用和修復問題的合法利益。報告的保留時間由 Microsoft 決定。
 
 ### iPhone 和 iPad {#ios-app}
 
@@ -222,6 +222,7 @@ Cloudflare Web Analytics 不在瀏覽器儲存內容。公開頁面不設第一�
 | [Mintlify]({mintlifyPrivacy}) | 文件託管 |
 | [GitHub]({githubPrivacy}) | 下載、更新、外掛、星標、公開 issue 和可選登入 |
 | [Apple]({applePrivacy}) | 可選登入；App/整合所述服務及診斷 |
+| [Microsoft](https://privacy.microsoft.com/privacystatement) | App 部分所述的 Microsoft Store 安裝、更新、使用報告及診斷 |
 | [jsDelivr]({jsdelivrPrivacy}) | 結賬指令碼請求含 IP/瀏覽器 |
 
 團隊成員按角色接收共享內容及帳戶詳情。整合接收您指定傳送的資料。我們不出售個人資料或為廣告共享。其他披露僅在法律要求時進行。提供方自己的政策也適用。

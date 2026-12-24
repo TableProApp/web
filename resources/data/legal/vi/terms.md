@@ -140,7 +140,7 @@ Nếu một tòa án có thẩm quyền xác định bất kỳ điều khoản 
 
 ## Toàn bộ thỏa thuận {#entire-agreement}
 
-Các điều khoản này, cùng với chính sách quyền riêng tư và chính sách hoàn tiền, là toàn bộ thỏa thuận giữa bạn và TablePro về Dịch vụ và License, và thay thế mọi thỏa thuận trước đó. Ứng dụng được cấp phép cho bạn theo giấy phép AGPLv3. Giao dịch mua của bạn còn được điều chỉnh bởi điều khoản dành cho người mua của {merchant}, và việc bạn sử dụng App Store được điều chỉnh bởi điều khoản của Apple.
+Các điều khoản này, cùng với chính sách quyền riêng tư và chính sách hoàn tiền, là toàn bộ thỏa thuận giữa bạn và TablePro về Dịch vụ và License, và thay thế mọi thỏa thuận trước đó. Ứng dụng được cấp phép cho bạn theo giấy phép AGPLv3. Giao dịch mua của bạn còn được điều chỉnh bởi điều khoản dành cho người mua của {merchant}, và việc bạn sử dụng App Store được điều chỉnh bởi điều khoản của Apple, còn việc sử dụng Microsoft Store bởi điều khoản của Microsoft.
 
 ## Liên hệ {#contact}
 

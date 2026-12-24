@@ -141,7 +141,7 @@ Amazon SES がコード、招待、通知、ニュースレターを送ります
 
 AI を使うと、アプリは updates.tablepro.app から AI モデルの一覧を取得します。バージョン 0.1.0 は起動時と 1 日 1 回、同じアドレスに更新ファイルも問い合わせます。これらのリクエストには IP アドレスが含まれます。
 
-アプリと更新は Microsoft Store から届き、[Microsoft のプライバシーに関する声明](https://privacy.microsoft.com/privacystatement)が適用されます。Microsoft は発行元である開発者に次の報告を提供します。インストールについては、Microsoft が把握している場合の国、年齢層、性別と、Store の掲載ページへ導いたリンクのキャンペーンコード。利用については、アクティブな端末、セッション、アンインストールなど。クラッシュについては、端末の機種と Windows のビルド、場合によりスタックトレースや診断ファイル。端末のプライバシー設定により、クラッシュのデータが制限されることがあります。
+アプリと更新は Microsoft Store から届き、[Microsoft のプライバシーに関する声明](https://privacy.microsoft.com/privacystatement)が適用されます。Microsoft は発行元である開発者に次の報告を提供します。インストールについては、Microsoft が把握している場合の国、年齢層、性別と、Store の掲載ページへ導いたリンクのキャンペーンコード。利用については、アクティブな端末、セッション、アンインストールなど。クラッシュについては、端末の機種と Windows のビルド、場合によりスタックトレースや診断ファイル。端末のプライバシー設定により、クラッシュのデータが制限されることがあります。これらの報告は、利用の理解と問題の修正という正当な利益に基づいて閲覧します。報告の保存期間は Microsoft が決めます。
 
 ### iPhone と iPad {#ios-app}
 
@@ -222,6 +222,7 @@ Cloudflare Web Analytics はブラウザーに保存しません。公開ペー�
 | [Mintlify]({mintlifyPrivacy}) | Docs ホスト |
 | [GitHub]({githubPrivacy}) | ダウンロード、更新、プラグイン、スター、公開 issue、任意ログイン |
 | [Apple]({applePrivacy}) | 任意ログイン、アプリ/連携のサービスと診断 |
+| [Microsoft](https://privacy.microsoft.com/privacystatement) | アプリの項に記載した Microsoft Store のインストール、更新、利用報告、診断 |
 | [jsDelivr]({jsdelivrPrivacy}) | IP/ブラウザー付き決済スクリプト |
 
 メンバーは役割に従って内容と情報を受けます。連携には指定したデータを渡します。個人データの販売や広告向け共有はしません。その他の開示は法律が要求する場合だけです。提供者の方針も適用されます。

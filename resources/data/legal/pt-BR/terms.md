@@ -140,7 +140,7 @@ Se um tribunal competente considerar qualquer disposição destes termos inváli
 
 ## Acordo integral {#entire-agreement}
 
-Estes termos, junto com a política de privacidade e a política de reembolso, constituem o acordo integral entre você e TablePro sobre os Serviços e as Licenças e substituem qualquer acordo anterior. O Aplicativo é licenciado a você sob a AGPLv3. Sua compra também é regida pelos termos de {merchant} para compradores, e seu uso da App Store pelos termos da Apple.
+Estes termos, junto com a política de privacidade e a política de reembolso, constituem o acordo integral entre você e TablePro sobre os Serviços e as Licenças e substituem qualquer acordo anterior. O Aplicativo é licenciado a você sob a AGPLv3. Sua compra também é regida pelos termos de {merchant} para compradores, e seu uso da App Store pelos termos da Apple e o da Microsoft Store pelos termos da Microsoft.
 
 ## Contato {#contact}
 

@@ -140,7 +140,7 @@ Si un tribunal compétent juge une disposition de ces conditions invalide ou ina
 
 ## Intégralité de l’accord {#entire-agreement}
 
-Ces conditions, avec la politique de confidentialité et la politique de remboursement, constituent l’intégralité de l’accord entre vous et TablePro concernant les Services et les Licences et remplacent tout accord antérieur. L’Application vous est concédée sous licence AGPLv3. Votre achat est également régi par les conditions d’achat de {merchant}, et votre utilisation de l’App Store par les conditions d’Apple.
+Ces conditions, avec la politique de confidentialité et la politique de remboursement, constituent l’intégralité de l’accord entre vous et TablePro concernant les Services et les Licences et remplacent tout accord antérieur. L’Application vous est concédée sous licence AGPLv3. Votre achat est également régi par les conditions d’achat de {merchant}, et votre utilisation de l’App Store par les conditions d’Apple, et celle du Microsoft Store par les conditions de Microsoft.
 
 ## Contact {#contact}
 
