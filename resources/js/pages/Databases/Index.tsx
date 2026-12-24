@@ -101,7 +101,7 @@ export default function DatabasesIndex({ content, groups, engines, taglines, ios
                         ))}
                     </div>
                     <p className="mt-3">
-                        <TextLink href={`${FACTS.links.docs.replace(/\/+$/, '')}/features/plugins`} kind="standalone" external hrefLang="en">
+                        <TextLink href={`${FACTS.links.docs.replace(/\/+$/, '')}/databases/drivers`} kind="standalone" external hrefLang="en">
                             {locale === 'en' ? more.drivers.docs : `${more.drivers.docs} ${m.common.englishOnly}`}
                         </TextLink>
                     </p>
