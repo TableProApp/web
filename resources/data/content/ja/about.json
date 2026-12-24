@@ -10,14 +10,14 @@
     "breadcrumb": "TablePro について",
     "header": {
         "title": "オープンに開発するデータベースクライアント。",
-        "lead": "TablePro チームが Mac、Linux、iPhone・iPad 向けの TablePro を開発しています。ライセンスとスポンサーの支援が開発資金になります。"
+        "lead": "TablePro チームが Mac、Windows、Linux、iPhone・iPad 向けの TablePro を開発しています。ライセンスとスポンサーの支援が開発資金になります。"
     },
     "principles": {
         "title": "原則",
         "items": [
-            { "id": "native", "name": "ネイティブ", "text": "プラットフォームごとに 1 つのアプリを、それぞれのツールキットで作っています。Apple デバイスでは Swift で AppKit と SwiftUI を、Linux では Rust で GTK 4 を使います。" },
+            { "id": "native", "name": "ネイティブ", "text": "プラットフォームごとに 1 つのアプリを、それぞれのツールキットで作っています。Apple デバイスでは Swift で AppKit と SwiftUI を、Windows では C# で WinUI 3 を、Linux では Rust で GTK 4 を使います。" },
             { "id": "open", "name": "オープン", "text": "有料機能を含むすべてのコードを、AGPLv3 で GitHub に公開しています。" },
-            { "id": "private", "name": "プライバシー", "text": "パスワードはシステムのキーチェーンに保存されます。Apple デバイスではキーチェーン、Linux では Secret Service のキーリングです。" },
+            { "id": "private", "name": "プライバシー", "text": "パスワードはシステムのキーチェーンに保存されます。Apple デバイスではキーチェーン、Windows では資格情報マネージャー、Linux では Secret Service のキーリングです。" },
             { "id": "independent", "name": "独立", "text": "TablePro はライセンスとスポンサーの支援で開発されています。投資家はおらず、データの販売もしません。" }
         ]
     },

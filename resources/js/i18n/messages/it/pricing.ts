@@ -36,8 +36,8 @@ export default {
             "name": "Pro",
             "description": "Le funzionalità a pagamento, per una persona.",
             "activation": {
-                "one": "Una persona, {count} computer, Mac o Linux.",
-                "other": "Una persona, fino a {count} computer, Mac o Linux."
+                "one": "Una persona, {count} computer, Mac, Windows o Linux.",
+                "other": "Una persona, fino a {count} computer, Mac, Windows o Linux."
             },
             "includesTitle": "Tutto il piano Gratuito, più",
             "cta": "Acquista Pro"
@@ -46,8 +46,8 @@ export default {
             "name": "Team",
             "description": "Pro per tutti, e connessioni condivise.",
             "activation": {
-                "one": "Una persona per posto, {count} computer, Mac o Linux.",
-                "other": "Una persona per posto, fino a {count} computer, Mac o Linux."
+                "one": "Una persona per posto, {count} computer, Mac, Windows o Linux.",
+                "other": "Una persona per posto, fino a {count} computer, Mac, Windows o Linux."
             },
             "includesTitle": "Tutto il piano Pro, più",
             "cta": "Acquista Team",
@@ -124,12 +124,12 @@ export default {
         "macs": "Computer",
         "macsFree": "Nessuna licenza",
         "macsStarter": {
-            "one": "{count}, Mac o Linux",
-            "other": "Fino a {count}, Mac o Linux"
+            "one": "{count}, Mac, Windows o Linux",
+            "other": "Fino a {count}, Mac, Windows o Linux"
         },
         "macsTeam": {
-            "one": "{count} per posto, Mac o Linux",
-            "other": "Fino a {count} per posto, Mac o Linux"
+            "one": "{count} per posto, Mac, Windows o Linux",
+            "other": "Fino a {count} per posto, Mac, Windows o Linux"
         },
         "everythingElse": "Tutto il resto dell’app",
         "everythingElseDetail": "Ogni motore supportato, l’editor SQL, l’assistente IA, il server MCP e Safe Mode",

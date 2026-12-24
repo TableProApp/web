@@ -31,7 +31,7 @@
             "nav": "認証情報",
             "title": "パスワードはシステムのキーチェーンに保存されます",
             "text": [
-                "Mac アプリは、パスワード、鍵のパスフレーズ、AI プロバイダーのキー、ログイン情報を macOS のキーチェーンに保存します。iPhone と iPad もキーチェーンを使い、Linux では GNOME Keyring や KWallet などの Secret Service キーリングを使います。",
+                "Mac アプリは、パスワード、鍵のパスフレーズ、AI プロバイダーのキー、ログイン情報を macOS のキーチェーンに保存します。iPhone と iPad もキーチェーンを使い、Windows では資格情報マネージャー、Linux では GNOME Keyring や KWallet などの Secret Service キーリングを使います。",
                 "iCloud Sync はオンにするまで無効です。パスワードは、Mac の <ui>Passwords</ui> または iPhone と iPad の <ui>Sync Passwords</ui> もオンにした場合だけ、iCloud キーチェーンで同期します。",
                 "Mac では、TablePro Sync と Team Library はパスワードを必ずエンドツーエンドで暗号化して送ります。鍵を持つのは、承認したデバイスと確認済みのチームメンバーです。"
             ],

@@ -23,7 +23,7 @@ use function Pest\Laravel\withoutVite;
 
 // The ids tablepro-cloud stores votes under. Renaming one orphans its votes, so a change here is a change there too.
 const ROADMAP_ITEMS = [
-    'now' => ['mac-speed', 'sync', 'windows'],
+    'now' => ['mac-speed', 'sync'],
     'next' => ['team-everywhere', 'ios-app', 'data-insights', 'notebooks-and-jobs'],
     'later' => ['sql-navigation', 'object-dependencies', 'schema-version-control', 'server-logs', 'query-monitor', 'edit-without-primary-key', 'linux-windows-parity', 'android-app', 'new-engines'],
 ];
@@ -67,11 +67,9 @@ it('gives each item in Now a status, limits platforms to the ones that differ, a
     expect($items->map(fn(array $item): ?string => $item['status'])->filter()->all())->toBe([
         'mac-speed' => 'in-progress',
         'sync' => 'in-progress',
-        'windows' => 'in-progress',
     ])
         ->and($items->map(fn(array $item): array => $item['platforms'])->filter()->all())->toBe([
             'mac-speed' => ['mac'],
-            'windows' => ['windows'],
             'ios-app' => ['ios'],
             'linux-windows-parity' => ['linux', 'windows'],
             'android-app' => ['android'],

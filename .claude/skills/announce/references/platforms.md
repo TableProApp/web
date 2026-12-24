@@ -1,6 +1,6 @@
 # Platforms
 
-Platforms are always listed Mac, Windows (once it ships), Linux, then iPhone and iPad.
+Platforms are always listed Mac, Windows, Linux, then iPhone and iPad.
 
 ## Mac
 
@@ -58,4 +58,18 @@ Platforms are always listed Mac, Windows (once it ships), Linux, then iPhone and
 
 ## Windows
 
-Not shipped. When it ships, add its section here before its first post.
+- **Version and tag**: a Microsoft Store build is `X.Y.Z`. The Store is the only channel, so there is
+  no `windows-v` tag or GitHub release to link; the post links the Store listing in
+  `platforms.json`. The post's `release` is "TablePro for Windows X.Y", its slug
+  `tablepro-for-windows-X-Y`.
+- **Changelog**: `../TablePro/windows/CHANGELOG.md`; until a release assembles a section, the
+  fragments in `windows/changelog.d/` at the commit the Store build came from.
+- **Is it live**: `release:check`, the Microsoft Store rows. Certification takes about three
+  business days, so update `windows.release` in `platforms.json` once the new version is live, never
+  when it is submitted.
+- **Release build**: the Store install, never a Debug build.
+- **Requirements**: Windows 10 version 1809 or later, x64 and Arm64. The app is in English only.
+- **What Windows lacks**: read its engines and features in `../tablepro-docs/windows/` before
+  writing a Mac sentence on it. It has no Oracle and no CockroachDB, and SAP HANA is browse only.
+- **Update path**: "The Microsoft Store updates it, or update it on TablePro's page in
+  the Store."

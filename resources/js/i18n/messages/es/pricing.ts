@@ -36,8 +36,8 @@ export default {
             "name": "Pro",
             "description": "Las funciones de pago, para una persona.",
             "activation": {
-                "one": "Una persona, {count} ordenador, Mac o Linux.",
-                "other": "Una persona, hasta {count} ordenadores, Mac o Linux."
+                "one": "Una persona, {count} ordenador, Mac, Windows o Linux.",
+                "other": "Una persona, hasta {count} ordenadores, Mac, Windows o Linux."
             },
             "includesTitle": "Todo lo del plan Gratis, más",
             "cta": "Comprar Pro"
@@ -46,8 +46,8 @@ export default {
             "name": "Team",
             "description": "Pro para todos, y conexiones compartidas.",
             "activation": {
-                "one": "Una persona por puesto, en {count} ordenador, Mac o Linux.",
-                "other": "Una persona por puesto, en hasta {count} ordenadores, Mac o Linux."
+                "one": "Una persona por puesto, en {count} ordenador, Mac, Windows o Linux.",
+                "other": "Una persona por puesto, en hasta {count} ordenadores, Mac, Windows o Linux."
             },
             "includesTitle": "Todo lo de Pro, más",
             "cta": "Comprar Team",
@@ -124,12 +124,12 @@ export default {
         "macs": "Ordenadores",
         "macsFree": "Sin licencia",
         "macsStarter": {
-            "one": "{count}, Mac o Linux",
-            "other": "Hasta {count}, Mac o Linux"
+            "one": "{count}, Mac, Windows o Linux",
+            "other": "Hasta {count}, Mac, Windows o Linux"
         },
         "macsTeam": {
-            "one": "{count} por puesto, Mac o Linux",
-            "other": "Hasta {count} por puesto, Mac o Linux"
+            "one": "{count} por puesto, Mac, Windows o Linux",
+            "other": "Hasta {count} por puesto, Mac, Windows o Linux"
         },
         "everythingElse": "Todo lo demás en la app",
         "everythingElseDetail": "Todos los motores compatibles, el editor SQL, el asistente de IA, el servidor MCP y Safe Mode",

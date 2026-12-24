@@ -137,3 +137,48 @@ it('reports a Linux channel that has moved past platforms.json', function (): vo
 
     $this->artisan('release:check')->expectsOutputToContain('DRIFT')->assertFailed();
 });
+
+function releasedWindowsFixture(string $version = '0.1.0'): array
+{
+    $windows = collect(json_decode(File::get(resource_path('data/platforms.json')), true)['platforms'])->firstWhere('id', 'windows');
+
+    return ['windows' => [...$windows, 'release' => ['version' => $version, 'build' => null, 'publishedAt' => '2026-12-23']]];
+}
+
+function fakeMicrosoftStore(string $package = 'TablePro.TablePro_0.1.0.0_neutral_~_ebgpsz0c828dc', int $minimum = 2814750931222528): void
+{
+    Http::fake(['displaycatalog.mp.microsoft.com/v7.0/products?bigIds=9NP29CB9L13X*' => Http::response(['Products' => [['DisplaySkuAvailabilities' => [['Sku' => ['Properties' => ['Packages' => [[
+        'PackageFullName' => $package,
+        'PlatformDependencies' => [['PlatformName' => 'Windows.Desktop', 'MinVersion' => $minimum]],
+    ]]]]]]]]])]);
+    fakeReleaseChannels();
+}
+
+it('checks the Windows version and minimum system against the Microsoft Store', function (): void {
+    bindReleaseFixturePlatforms(releasedWindowsFixture());
+    fakeMicrosoftStore();
+
+    $this->artisan('release:check')
+        ->expectsOutputToContain('Microsoft Store')
+        ->expectsOutputToContain('10.0.17763')
+        ->doesntExpectOutputToContain('DRIFT')
+        ->assertSuccessful();
+});
+
+it('reports a Microsoft Store that serves something else', function (string $package, int $minimum): void {
+    bindReleaseFixturePlatforms(releasedWindowsFixture());
+    fakeMicrosoftStore($package, $minimum);
+
+    $this->artisan('release:check')->expectsOutputToContain('DRIFT')->assertFailed();
+})->with([
+    'a newer version' => ['TablePro.TablePro_0.1.1.0_neutral_~_ebgpsz0c828dc', 2814750931222528],
+    'a later minimum Windows' => ['TablePro.TablePro_0.1.0.0_neutral_~_ebgpsz0c828dc', 2814751477596160],
+]);
+
+it('fails when the Microsoft Store catalog cannot be read', function (): void {
+    bindReleaseFixturePlatforms(releasedWindowsFixture());
+    Http::fake(['displaycatalog.mp.microsoft.com/*' => Http::response(['Products' => []])]);
+    fakeReleaseChannels();
+
+    $this->artisan('release:check')->expectsOutputToContain('UNREADABLE')->assertFailed();
+});

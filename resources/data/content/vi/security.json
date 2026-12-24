@@ -31,7 +31,7 @@
             "nav": "Thông tin đăng nhập",
             "title": "Mật khẩu nằm trong keychain của hệ thống",
             "text": [
-                "Ứng dụng cho Mac lưu mật khẩu, passphrase của key, API key của nhà cung cấp AI và phiên đăng nhập của bạn trong Keychain của macOS. iPhone và iPad cũng dùng Keychain, còn Linux dùng keyring của Secret Service như GNOME Keyring hoặc KWallet.",
+                "Ứng dụng cho Mac lưu mật khẩu, passphrase của key, API key của nhà cung cấp AI và phiên đăng nhập của bạn trong Keychain của macOS. iPhone và iPad cũng dùng Keychain, Windows dùng Credential Manager, còn Linux dùng keyring của Secret Service như GNOME Keyring hoặc KWallet.",
                 "iCloud Sync tắt cho tới khi bạn bật, và mật khẩu chỉ đồng bộ qua iCloud Keychain nếu bạn bật thêm <ui>Mật khẩu</ui> (Passwords) trên Mac hoặc <ui>Đồng bộ mật khẩu</ui> (Sync Passwords) trên iPhone và iPad.",
                 "Trên Mac, TablePro Sync và Team Library chỉ gửi mật khẩu ở dạng mã hóa đầu cuối, bằng key mà các thiết bị bạn đã duyệt và các thành viên đã được xác nhận đang giữ."
             ],

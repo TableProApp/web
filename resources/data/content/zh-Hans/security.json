@@ -31,7 +31,7 @@
             "nav": "凭据",
             "title": "密码保存在系统钥匙串中",
             "text": [
-                "Mac App 将密码、密钥口令、AI 提供商密钥和您的登录状态保存在 macOS 钥匙串中。iPhone 和 iPad 同样使用钥匙串，Linux 则使用 GNOME Keyring 或 KWallet 等 Secret Service 密钥环。",
+                "Mac App 将密码、密钥口令、AI 提供商密钥和您的登录状态保存在 macOS 钥匙串中。iPhone 和 iPad 同样使用钥匙串，Windows 使用凭据管理器，Linux 则使用 GNOME Keyring 或 KWallet 等 Secret Service 密钥环。",
                 "iCloud Sync 在您开启前保持关闭；只有同时开启 Mac 上的<ui>密码</ui>（Passwords）或 iPhone 和 iPad 上的<ui>同步密码</ui>（Sync Passwords），密码才会通过 iCloud 钥匙串同步。",
                 "在 Mac 上，TablePro Sync 和 Team Library 只发送端到端加密后的密码，密钥由您批准的设备和已确认的队友持有。"
             ],

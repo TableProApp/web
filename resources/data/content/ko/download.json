@@ -1,7 +1,7 @@
 {
     "seo": {
         "title": "TablePro 다운로드",
-        "description": "Mac용 TablePro를 다운로드하거나 Homebrew로 설치하세요. Linux 앱은 Ubuntu, Fedora, Flatpak으로, iPhone 및 iPad 앱은 App Store에서 받을 수 있습니다."
+        "description": "Mac용 TablePro를 다운로드하세요. Windows 앱은 Microsoft Store에서, Linux 앱은 Ubuntu, Fedora, Flatpak으로, iPhone 및 iPad 앱은 App Store에서 받을 수 있습니다."
     },
     "og": {
         "kicker": "다운로드",
@@ -15,6 +15,7 @@
         "released": "{date} 출시.",
         "universal": "유니버설 앱. {requirement} 필요.",
         "requires": "{requirement} 필요.",
+        "windows": "Microsoft Store에서 무료로 제공됩니다. {requirement} 필요.",
         "linux": "{distributions}에서 실행됩니다.",
         "free": "무료. {requirement} 필요.",
         "other": "TablePro는 {platforms}에서 실행됩니다."
@@ -31,6 +32,9 @@
     "mac": {
         "text": "{requirement} 필요, {architectures} 지원. TablePro는 자동으로 업데이트됩니다.",
         "homebrew": "Homebrew"
+    },
+    "windows": {
+        "text": "{requirement} 필요, {architectures} 지원. Microsoft Store에서 설치하며, 업데이트도 Microsoft Store가 처리합니다."
     },
     "linux": {
         "distribution": "{name} {versions}",

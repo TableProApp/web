@@ -67,6 +67,15 @@ export interface LinuxProp {
     release: { version: string; shortVersion: string; publishedOn: string | null; releaseUrl: string; releasesUrl: string } | null;
 }
 
+// `storeUrl` is the Microsoft Store listing, the only place the Windows app installs from.
+export interface WindowsProp {
+    deviceNames: string[];
+    requirements: Requirements | null;
+    architectures: string[];
+    storeUrl: string | null;
+    release: { version: string; shortVersion: string; publishedOn: string | null } | null;
+}
+
 // What a page outside /download says about Linux: `PlatformCatalog::linuxSummary`, null until Linux is released.
 export type LinuxSummary = Pick<LinuxProp, 'deviceNames' | 'channel' | 'distributions'>;
 
@@ -77,13 +86,14 @@ export interface LinksProp {
 }
 
 // What the head script in app.blade.php calls the reader's machine; a Mac carries no class.
-export type DeviceKey = 'mac' | 'linux' | 'ios' | 'other';
+export type DeviceKey = 'mac' | 'windows' | 'linux' | 'ios' | 'other';
 
 export interface DownloadPageProps {
     content: DownloadContent;
     release: ReleaseProp;
     mac: MacProp;
     ios: IosProp | null;
+    windows: WindowsProp | null;
     linux: LinuxProp | null;
     // Platform ids with nothing to install.
     unreleased: string[];

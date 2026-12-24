@@ -1,7 +1,7 @@
 {
     "seo": {
         "title": "Unduh TablePro",
-        "description": "Unduh TablePro untuk Mac atau instal dengan Homebrew. Instal aplikasi Linux di Ubuntu, Fedora, atau Flatpak, dan aplikasi iPhone dan iPad dari App Store."
+        "description": "Unduh TablePro untuk Mac, atau untuk Windows dari Microsoft Store. Instal aplikasi Linux di Ubuntu, Fedora, atau Flatpak, dan aplikasi iPhone dan iPad."
     },
     "og": {
         "kicker": "Unduh",
@@ -15,6 +15,7 @@
         "released": "Dirilis {date}.",
         "universal": "Aplikasi universal. Memerlukan {requirement}.",
         "requires": "Memerlukan {requirement}.",
+        "windows": "Gratis, dari Microsoft Store. Memerlukan {requirement}.",
         "linux": "Berjalan di {distributions}.",
         "free": "Gratis. Memerlukan {requirement}.",
         "other": "TablePro berjalan di {platforms}."
@@ -31,6 +32,9 @@
     "mac": {
         "text": "Memerlukan {requirement}, di {architectures}. TablePro memperbarui dirinya sendiri.",
         "homebrew": "Homebrew"
+    },
+    "windows": {
+        "text": "Memerlukan {requirement}, di {architectures}. Aplikasi diinstal dari Microsoft Store, yang juga memperbaruinya."
     },
     "linux": {
         "distribution": "{name} {versions}",

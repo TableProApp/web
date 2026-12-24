@@ -116,6 +116,12 @@ it('gives a released platform everything a page needs and an unreleased one noth
             continue;
         }
 
+        if ($platform['id'] === 'windows') {
+            expect($platform)->toHaveKeys(['deviceNames', 'page', 'requirements', 'architectures', 'destinations', 'release', 'appLanguages']);
+
+            continue;
+        }
+
         expect($platform)->toHaveKeys(['deviceNames', 'page', 'requirements', 'destinations', 'release', 'appLanguages'])
             ->and($platform['requirements']['minVersion'])->toMatch('/^\d+\.\d+$/')
             ->and($platform['release']['publishedAt'] <= now()->toDateString())->toBeTrue("{$platform['id']} is released in the future")
@@ -187,6 +193,21 @@ it('installs Linux from a repository on its channel, or from a release file of a
         expect($asset['template'])->toContain('{version}')->toContain('{arch}')
             ->and(array_keys($asset['arch']))->toBe($linux['architectures']);
     }
+});
+
+it('installs Windows from the Microsoft Store and nowhere else', function (): void {
+    $windows = platformsEntry('windows');
+
+    expect($windows['status'])->toBe('released')
+        ->and($windows['architectures'])->toBe(['x64', 'Arm64'])
+        // Windows 10 1809, the package's MinVersion 10.0.17763.0.
+        ->and($windows['requirements'])->toBe(['systems' => ['Windows'], 'minVersion' => '10.0.17763', 'displayVersion' => '10', 'releaseName' => '1809'])
+        ->and($windows['destinations'])->toHaveCount(1)
+        ->and($windows['destinations'][0]['kind'])->toBe('microsoft-store')
+        ->and($windows['destinations'][0]['productId'])->toMatch('/^9[A-Z0-9]{11}$/')
+        ->and($windows['destinations'][0]['url'])->toBe("https://apps.microsoft.com/detail/{$windows['destinations'][0]['productId']}")
+        ->and($windows['release']['version'])->toMatch('/^\d+\.\d+\.\d+$/')
+        ->and($windows['release']['publishedAt'] <= now()->toDateString())->toBeTrue('Windows is released in the future');
 });
 
 it('lists the platforms desktop first: Mac, Windows, Linux, then iPhone and iPad', function (): void {

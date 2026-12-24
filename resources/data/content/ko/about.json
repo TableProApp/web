@@ -10,14 +10,14 @@
     "breadcrumb": "소개",
     "header": {
         "title": "공개적으로 개발하는 데이터베이스 클라이언트.",
-        "lead": "TablePro 팀이 Mac, Linux, iPhone 및 iPad용 TablePro를 만듭니다. 라이선스와 후원이 개발을 지원합니다."
+        "lead": "TablePro 팀이 Mac, Windows, Linux, iPhone 및 iPad용 TablePro를 만듭니다. 라이선스와 후원이 개발을 지원합니다."
     },
     "principles": {
         "title": "원칙",
         "items": [
-            { "id": "native", "name": "네이티브", "text": "플랫폼마다 앱을 하나씩, 각 플랫폼의 툴킷으로 만듭니다. Apple 기기에서는 Swift로 AppKit과 SwiftUI를, Linux에서는 Rust로 GTK 4를 씁니다." },
+            { "id": "native", "name": "네이티브", "text": "플랫폼마다 앱을 하나씩, 각 플랫폼의 툴킷으로 만듭니다. Apple 기기에서는 Swift로 AppKit과 SwiftUI를, Windows에서는 C#으로 WinUI 3를, Linux에서는 Rust로 GTK 4를 씁니다." },
             { "id": "open", "name": "공개", "text": "유료 기능을 포함한 모든 코드가 AGPLv3로 GitHub에 공개되어 있습니다." },
-            { "id": "private", "name": "프라이버시", "text": "비밀번호는 시스템 키체인에 보관됩니다. Apple 기기에서는 키체인, Linux에서는 Secret Service 키링입니다." },
+            { "id": "private", "name": "프라이버시", "text": "비밀번호는 시스템 키체인에 보관됩니다. Apple 기기에서는 키체인, Windows에서는 자격 증명 관리자, Linux에서는 Secret Service 키링입니다." },
             { "id": "independent", "name": "독립", "text": "TablePro는 라이선스와 후원으로 운영됩니다. 투자자가 없으며 데이터를 판매하지 않습니다." }
         ]
     },

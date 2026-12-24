@@ -31,7 +31,7 @@
             "nav": "憑證",
             "title": "密碼保存在系統鑰匙圈中",
             "text": [
-                "Mac App 將密碼、金鑰的通關密語、AI 供應商金鑰和您的登入狀態儲存在 macOS 鑰匙圈中。iPhone 與 iPad 同樣使用鑰匙圈，Linux 則使用 GNOME Keyring 或 KWallet 等 Secret Service 金鑰圈。",
+                "Mac App 將密碼、金鑰的通關密語、AI 供應商金鑰和您的登入狀態儲存在 macOS 鑰匙圈中。iPhone 與 iPad 同樣使用鑰匙圈，Windows 使用認證管理員，Linux 則使用 GNOME Keyring 或 KWallet 等 Secret Service 金鑰圈。",
                 "iCloud Sync 在您開啟前保持關閉；只有同時開啟 Mac 上的<ui>密碼</ui>（Passwords）或 iPhone 與 iPad 上的<ui>同步密碼</ui>（Sync Passwords），密碼才會透過 iCloud 鑰匙圈同步。",
                 "在 Mac 上，TablePro Sync 和 Team Library 只傳送端對端加密後的密碼，金鑰由您核准的裝置和已確認的隊友持有。"
             ],

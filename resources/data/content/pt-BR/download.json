@@ -1,7 +1,7 @@
 {
     "seo": {
         "title": "Baixar TablePro",
-        "description": "Baixe TablePro para Mac ou instale-o com Homebrew. Instale o app para Linux no Ubuntu, Fedora ou via Flatpak, e o app para iPhone e iPad pelo App Store."
+        "description": "Baixe TablePro para Mac, ou para Windows na Microsoft Store. Instale o app para Linux no Ubuntu, Fedora ou via Flatpak, e o app para iPhone e iPad."
     },
     "og": {
         "kicker": "Download",
@@ -15,6 +15,7 @@
         "released": "Lançada em {date}.",
         "universal": "App universal. Requer {requirement}.",
         "requires": "Requer {requirement}.",
+        "windows": "Grátis, na Microsoft Store. Requer {requirement}.",
         "linux": "Funciona em {distributions}.",
         "free": "Grátis. Requer {requirement}.",
         "other": "TablePro funciona em {platforms}."
@@ -31,6 +32,9 @@
     "mac": {
         "text": "Requer {requirement}, em {architectures}. TablePro se atualiza sozinho.",
         "homebrew": "Homebrew"
+    },
+    "windows": {
+        "text": "Requer {requirement}, em {architectures}. A instalação é feita pela Microsoft Store, que mantém o app atualizado."
     },
     "linux": {
         "distribution": "{name} {versions}",

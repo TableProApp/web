@@ -191,29 +191,28 @@ it('names every app language platforms.json lists, in every locale', function (s
     }
 })->with('locales');
 
-it('sends the FAQ\'s Linux answer to the Linux downloads', function (string $locale): void {
+// One link per answer, and /download leads with the reader's own machine.
+it('sends the FAQ\'s Windows and Linux answer to the download page, and names the Microsoft Store', function (string $locale): void {
     $answer = collect(data_get(staticPageData("content/{$locale}/faq.json"), 'groups.*.items.*'))->firstWhere('id', 'windows-linux')['answer'] ?? null;
-    $links = (string) file_get_contents(resource_path('js/components/faq/content-links.tsx'));
 
-    expect(implode(' ', (array) $answer))->toContain('<downloadLinux>')
-        ->and($links)->toContain("downloadLinux: '/download#linux'");
+    expect(implode(' ', (array) $answer))->toContain('<download>', 'Microsoft Store', '{windowsRequirement}', '{linuxDistributions}');
 })->with('locales');
 
-it('server-renders the FAQ\'s Linux link to a section that exists', function (string $locale): void {
+it('server-renders the FAQ\'s Windows and Linux answer with its link and requirement', function (string $locale): void {
     $faq = HTMLDocument::createFromString(ssrHtml(LocalizedUrl::path('/faq', $locale)), LIBXML_NOERROR);
-    $download = HTMLDocument::createFromString(ssrHtml(LocalizedUrl::path('/download', $locale)), LIBXML_NOERROR);
     $answer = $faq->getElementById('windows-linux');
 
-    expect($answer->querySelector('a[href="' . LocalizedUrl::path('/download', $locale) . '#linux"]'))->not->toBeNull()
-        ->and($download->getElementById('linux'))->not->toBeNull();
+    expect($answer->querySelector('a[href="' . LocalizedUrl::path('/download', $locale) . '"]'))->not->toBeNull()
+        ->and($answer->textContent)->toContain('Windows 10');
 })->with(['en', 'vi'])->group('ssr');
 
-it('asks the FAQ’s platform questions Mac first, then Linux, then iPhone and iPad, and names the Linux app’s languages', function (string $locale): void {
+it('asks the FAQ’s platform questions Mac first, then Windows and Linux, then iPhone and iPad, and names each desktop app’s languages', function (string $locale): void {
     $platforms = collect(data_get(staticPageData("content/{$locale}/faq.json"), 'groups'))->firstWhere('id', 'platforms')['items'];
     $languages = implode(' ', (array) collect($platforms)->firstWhere('id', 'languages')['answer']);
 
     expect(array_slice(array_column($platforms, 'id'), 0, 3))->toBe(['mac-requirements', 'windows-linux', 'iphone-ipad'])
-        ->and(strpos($languages, '{macLanguages}'))->toBeLessThan(strpos($languages, '{linuxLanguages}'))
+        ->and(strpos($languages, '{macLanguages}'))->toBeLessThan(strpos($languages, '{windowsLanguages}'))
+        ->and(strpos($languages, '{windowsLanguages}'))->toBeLessThan(strpos($languages, '{linuxLanguages}'))
         ->and(strpos($languages, '{linuxLanguages}'))->toBeLessThan(strpos($languages, '{iosLanguages}'));
 })->with('locales');
 

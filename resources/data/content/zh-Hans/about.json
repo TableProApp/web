@@ -10,14 +10,14 @@
     "breadcrumb": "关于",
     "header": {
         "title": "公开开发的数据库客户端。",
-        "lead": "TablePro 团队为 Mac、Linux、iPhone 和 iPad 开发 TablePro。许可证收入和赞助支持开发。"
+        "lead": "TablePro 团队为 Mac、Windows、Linux、iPhone 和 iPad 开发 TablePro。许可证收入和赞助支持开发。"
     },
     "principles": {
         "title": "原则",
         "items": [
-            { "id": "native", "name": "原生", "text": "每个平台一款应用，各用该平台自己的工具包：Apple 设备上用 Swift 搭配 AppKit 和 SwiftUI，Linux 上用 Rust 搭配 GTK 4。" },
+            { "id": "native", "name": "原生", "text": "每个平台一款应用，各用该平台自己的工具包：Apple 设备上用 Swift 搭配 AppKit 和 SwiftUI，Windows 上用 C# 搭配 WinUI 3，Linux 上用 Rust 搭配 GTK 4。" },
             { "id": "open", "name": "开放", "text": "包括付费功能在内，全部代码都以 AGPLv3 发布在 GitHub 上。" },
-            { "id": "private", "name": "隐私", "text": "密码保存在系统的钥匙串中：Apple 设备上是钥匙串，Linux 上是 Secret Service 密钥环。" },
+            { "id": "private", "name": "隐私", "text": "密码保存在系统的钥匙串中：Apple 设备上是钥匙串，Windows 上是凭据管理器，Linux 上是 Secret Service 密钥环。" },
             { "id": "independent", "name": "独立", "text": "TablePro 的资金来自许可证和赞助。TablePro 没有投资者，也不出售数据。" }
         ]
     },

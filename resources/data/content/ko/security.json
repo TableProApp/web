@@ -31,7 +31,7 @@
             "nav": "자격 증명",
             "title": "비밀번호는 시스템 키체인에 보관됩니다",
             "text": [
-                "Mac 앱은 비밀번호, 키 암호 문구, AI 제공업체 키, 로그인 정보를 macOS 키체인에 보관합니다. iPhone 및 iPad도 키체인을 쓰고, Linux는 GNOME Keyring이나 KWallet 같은 Secret Service 키링을 씁니다.",
+                "Mac 앱은 비밀번호, 키 암호 문구, AI 제공업체 키, 로그인 정보를 macOS 키체인에 보관합니다. iPhone 및 iPad도 키체인을 쓰고, Windows는 자격 증명 관리자를, Linux는 GNOME Keyring이나 KWallet 같은 Secret Service 키링을 씁니다.",
                 "iCloud Sync는 켜기 전까지 꺼져 있으며, 비밀번호는 Mac의 <ui>암호</ui> (Passwords) 또는 iPhone 및 iPad의 <ui>암호 동기화</ui> (Sync Passwords)도 켠 경우에만 iCloud 키체인으로 동기화됩니다.",
                 "Mac에서 TablePro Sync와 Team Library는 비밀번호를 종단 간 암호화한 상태로만 보내며, 키는 승인한 기기와 확인된 팀원이 가지고 있습니다."
             ],

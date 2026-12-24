@@ -36,7 +36,7 @@
                         "native"
                     ],
                     "question": "Apa itu TablePro?",
-                    "answer": "Klien database native dan open source untuk Mac dan Linux, dengan aplikasi untuk iPhone dan iPad, dibuat tanpa Electron atau JDBC. TablePro menjalankan kueri, mengedit data, dan bekerja dengan skema: <features>lihat semua fitur</features>."
+                    "answer": "Klien database native dan open source untuk Mac, Windows, dan Linux, dengan aplikasi untuk iPhone dan iPad, dibuat tanpa Electron atau JDBC. TablePro menjalankan kueri, mengedit data, dan bekerja dengan skema: <features>lihat semua fitur</features>."
                 },
                 {
                     "id": "open-source",
@@ -109,7 +109,7 @@
                 {
                     "id": "windows-linux",
                     "question": "Apakah ada versi Windows atau Linux?",
-                    "answer": "Untuk Linux, ya: <downloadLinux>TablePro untuk Linux</downloadLinux> berjalan di {linuxDistributions}, dan di distribusi lain melalui Flatpak, dengan engine dan fitur tersendiri. Tidak ada versi Windows, dan belum ada tanggal rilisnya."
+                    "answer": "Ya, keduanya ada di <download>halaman unduhan</download>: TablePro untuk Windows diinstal dari Microsoft Store dan berjalan di {windowsRequirement}, sedangkan TablePro untuk Linux berjalan di {linuxDistributions} dan, melalui Flatpak, di distribusi lain. Masing-masing punya engine dan fitur tersendiri."
                 },
                 {
                     "id": "iphone-ipad",
@@ -119,7 +119,7 @@
                 {
                     "id": "languages",
                     "question": "Dalam bahasa apa aplikasi tersedia?",
-                    "answer": "Aplikasi Mac tersedia dalam {macLanguages}, meskipun beberapa layar masih menampilkan bahasa Inggris, aplikasi Linux dalam {linuxLanguages}, dan aplikasi iPhone dan iPad dalam {iosLanguages}. Situs web tersedia dalam lebih banyak bahasa, dan <docs>dokumentasi</docs> dalam bahasa Inggris."
+                    "answer": "Aplikasi Mac tersedia dalam {macLanguages}, meskipun beberapa layar masih menampilkan bahasa Inggris, aplikasi Windows dalam {windowsLanguages}, aplikasi Linux dalam {linuxLanguages}, dan aplikasi iPhone dan iPad dalam {iosLanguages}. Situs web tersedia dalam lebih banyak bahasa, dan <docs>dokumentasi</docs> dalam bahasa Inggris."
                 }
             ]
         },
@@ -133,7 +133,7 @@
                 {
                     "id": "supported-databases",
                     "question": "Database apa yang dapat dihubungkan?",
-                    "answer": "Aplikasi Mac terhubung ke {featuredEngines} dan lainnya, sedangkan aplikasi Linux serta iPhone dan iPad ke kumpulan engine masing-masing. <databases>Database yang didukung</databases> mencantumkan kemampuan setiap engine."
+                    "answer": "Aplikasi Mac terhubung ke {featuredEngines} dan lainnya, sedangkan aplikasi Windows, Linux, serta iPhone dan iPad ke kumpulan engine masing-masing. <databases>Database yang didukung</databases> mencantumkan kemampuan setiap engine."
                 },
                 {
                     "id": "drivers",
@@ -167,7 +167,7 @@
                 {
                     "id": "passwords",
                     "question": "Di mana kata sandi disimpan?",
-                    "answer": "Di Rantai Kunci pada Mac, iPhone, dan iPad, di keyring desktop pada Linux, dan dengan TablePro Sync atau Team Library juga di server, terenkripsi end-to-end: <securityCredentials>lihat cara kredensial disimpan</securityCredentials>."
+                    "answer": "Di Rantai Kunci pada Mac, iPhone, dan iPad, di Credential Manager pada Windows, di keyring desktop pada Linux, dan dengan TablePro Sync atau Team Library juga di server, terenkripsi end-to-end: <securityCredentials>lihat cara kredensial disimpan</securityCredentials>."
                 },
                 {
                     "id": "ai-data",

@@ -10,14 +10,14 @@
     "breadcrumb": "Informazioni",
     "header": {
         "title": "Un client database sviluppato alla luce del sole.",
-        "lead": "Il team di TablePro sviluppa TablePro per Mac, Linux, iPhone e iPad. Licenze e sponsor lo finanziano."
+        "lead": "Il team di TablePro sviluppa TablePro per Mac, Windows, Linux, iPhone e iPad. Licenze e sponsor lo finanziano."
     },
     "principles": {
         "title": "Principi",
         "items": [
-            { "id": "native", "name": "Nativo", "text": "Un’app per ogni piattaforma, ognuna con il proprio toolkit: Swift con AppKit e SwiftUI sui dispositivi Apple, Rust con GTK 4 su Linux." },
+            { "id": "native", "name": "Nativo", "text": "Un’app per ogni piattaforma, ognuna con il proprio toolkit: Swift con AppKit e SwiftUI sui dispositivi Apple, C# con WinUI 3 su Windows, Rust con GTK 4 su Linux." },
             { "id": "open", "name": "Aperto", "text": "Tutto il codice è su GitHub sotto licenza AGPLv3, comprese le funzionalità a pagamento." },
-            { "id": "private", "name": "Privato", "text": "Le password restano nel portachiavi del tuo sistema: il Portachiavi sui dispositivi Apple, un portachiavi Secret Service su Linux." },
+            { "id": "private", "name": "Privato", "text": "Le password restano nel portachiavi del tuo sistema: il Portachiavi sui dispositivi Apple, Gestione credenziali su Windows, un portachiavi Secret Service su Linux." },
             { "id": "independent", "name": "Indipendente", "text": "Le licenze a pagamento e gli sponsor finanziano TablePro. Il progetto non ha investitori e non vende dati." }
         ]
     },

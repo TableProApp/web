@@ -12,7 +12,7 @@ interface Device {
 }
 
 // Back to front, each standing on the stage's bottom edge at about its real size next to the others; on a phone the
-// Linux laptop stands higher, behind. Windows takes its place between the Mac and Linux when it ships.
+// Linux laptop stands higher, behind. Windows takes its place between the Mac and Linux once it has a capture.
 const DEVICES: Device[] = [
     {
         id: 'home-hero-linux',
