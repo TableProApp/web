@@ -10,7 +10,7 @@
     "header": {
         "title": "インポートとエクスポート",
         "lead": "ファイルをテーブルにインポートし、テーブルや結果をエクスポートできます。CSV、JSON、Excel はデータベースなしで開けます。",
-        "docs": "/features/import-export",
+        "docs": "/mac/export",
         "asset": "mac-home-import-export"
     },
     "bands": [
@@ -23,7 +23,7 @@
             "notes": [
                 "SQL エクスポートは、オフにしない限り各テーブルの前に DROP TABLE IF EXISTS を入れます。"
             ],
-            "docs": "/features/import-export"
+            "docs": "/mac/export"
         },
         {
             "id": "import",
@@ -43,7 +43,7 @@
                     "list": "noImport"
                 }
             ],
-            "docs": "/features/import-export",
+            "docs": "/mac/import",
             "asset": "features-import-export-import"
         },
         {
@@ -56,7 +56,7 @@
             "text": [
                 "区切りテキスト、JSON、JSON Lines を接続なしでテーブルとして開けます。フィルター、テキスト置換、重複行の削除、各列の統計の確認ができ、元の形式で保存するか、テーブルにインポートできます。Excel と圧縮ファイルは読み取り専用で開きます。"
             ],
-            "docs": "/features/data-files",
+            "docs": "/mac/data-files",
             "asset": "features-import-export-data-files"
         },
         {
@@ -74,7 +74,7 @@
                     "list": "backupEngines"
                 }
             ],
-            "docs": "/features/backup-restore",
+            "docs": "/mac/backup",
             "asset": "features-import-export-backup"
         }
     ],

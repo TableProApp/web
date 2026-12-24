@@ -104,7 +104,7 @@ Then, in this order:
    from the app source at the release tag, not from the docs (`references/fact-checks.md` §5).
 4. **Numbers and limits**: the measured before and after (`references/numbers.md`), what it costs,
    where it does not apply, what a free user gets when the feature is paid.
-5. **A docs link** on a few words that say where it goes: `[Connections strip](https://docs.tablepro.app/features/workspace-rail) in the docs`.
+5. **A docs link** on a few words that say where it goes: `[Connections strip](https://docs.tablepro.app/mac/tabs) in the docs`.
 
 ### By kind of change
 

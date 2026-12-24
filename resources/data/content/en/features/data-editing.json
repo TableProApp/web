@@ -10,7 +10,7 @@
     "header": {
         "title": "Data editing",
         "lead": "Filter rows, follow foreign keys and edit in the grid. Nothing is written until you save, and you can read the SQL first.",
-        "docs": "/features/change-tracking",
+        "docs": "/mac/edit",
         "asset": "mac-home-data-editing"
     },
     "bands": [
@@ -28,7 +28,7 @@
             "notes": [
                 "Saved filters and highlight rules stay on the Mac where you made them."
             ],
-            "docs": "/features/filtering"
+            "docs": "/mac/filter"
         },
         {
             "id": "edit",
@@ -43,7 +43,7 @@
             "notes": [
                 "On Linux and on iPhone and iPad, a row needs a primary key to be edited. A join, CTE or UNION result is read-only everywhere."
             ],
-            "docs": "/features/change-tracking",
+            "docs": "/mac/edit",
             "asset": "features-data-editing-edit"
         },
         {
@@ -55,7 +55,7 @@
             "notes": [
                 "Linux offers {linuxSafeModeLevels}. iPhone and iPad offer {iosSafeModeLevels}."
             ],
-            "docs": "/features/safe-mode",
+            "docs": "/mac/safe-mode",
             "asset": "features-data-editing-safe-mode"
         },
         {
@@ -70,7 +70,7 @@
             "notes": [
                 "It is not a backup: triggers, cascades and changes made outside TablePro are not undone."
             ],
-            "docs": "/features/change-tracking#restoring-a-save",
+            "docs": "/mac/undo",
             "asset": "features-data-editing-rewind"
         }
     ],

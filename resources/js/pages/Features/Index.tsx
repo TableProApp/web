@@ -100,7 +100,7 @@ export default function FeatureIndex({ content, areas, facts }: FeatureHubProps)
             <SEOHead title={content.seo.title} description={content.seo.description} jsonLd={jsonLd} />
 
             <AreaNav current="/features" />
-            <FeatureHero title={content.header.title} lead={content.header.lead} docs="/features/overview" docsLabel={labels.docs} />
+            <FeatureHero title={content.header.title} lead={content.header.lead} docs="/" docsLabel={labels.docs} />
 
             {areas.map((area) => (
                 <AreaBand key={area.slug} area={area} label={label(area.slug)} summary={summaries.get(area.slug) ?? ''} values={values} labels={labels} />

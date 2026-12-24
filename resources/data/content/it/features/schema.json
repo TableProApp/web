@@ -10,7 +10,7 @@
     "header": {
         "title": "Confronto di schemi e database",
         "lead": "Guarda come sono collegate le tabelle, modificane la struttura con l’SQL davanti a te e confronta due database prima di sincronizzarli.",
-        "docs": "/features/table-structure",
+        "docs": "/mac/change-table",
         "asset": "mac-home-schema"
     },
     "bands": [
@@ -33,7 +33,7 @@
                     "list": "schemaPartial"
                 }
             ],
-            "docs": "/features/table-structure"
+            "docs": "/mac/change-table"
         },
         {
             "id": "er-diagram",
@@ -41,7 +41,7 @@
             "text": [
                 "<ui>View ER Diagram</ui> disegna le tabelle e le loro chiavi esterne con la notazione a zampa di gallina. Esportalo come PNG o SQL, o copialo come immagine. È una vista, non uno strumento di progettazione: le modifiche si fanno nella scheda Structure."
             ],
-            "docs": "/features/er-diagram",
+            "docs": "/mac/er-diagram",
             "asset": "features-schema-er-diagram"
         },
         {
@@ -56,7 +56,7 @@
             "notes": [
                 "Uno script di struttura viene generato solo tra database dello stesso motore, considerando MySQL e MariaDB come uno solo."
             ],
-            "docs": "/features/compare-sync",
+            "docs": "/mac/compare",
             "asset": "features-schema-compare-sync"
         },
         {
@@ -65,7 +65,7 @@
             "text": [
                 "Copy To sposta tabelle e dati in un altro database, anche tra motori diversi, dopo che hai controllato il DDL, il conteggio delle righe e le conversioni dei tipi. Una conversione può perdere un vincolo: un <code>ENUM</code> di MariaDB diventa un <code>VARCHAR</code> di PostgreSQL. Anche Duplicate Database e Transfer To sono gratuiti."
             ],
-            "docs": "/features/copy-objects",
+            "docs": "/mac/copy",
             "asset": "features-schema-copy"
         },
         {
@@ -88,7 +88,7 @@
                     "list": "usersRoles"
                 }
             ],
-            "docs": "/features/server-dashboard",
+            "docs": "/mac/dashboard",
             "asset": "features-schema-dashboard"
         }
     ],

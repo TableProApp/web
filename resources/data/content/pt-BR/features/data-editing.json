@@ -10,7 +10,7 @@
     "header": {
         "title": "Edição de dados",
         "lead": "Filtre linhas, siga chaves estrangeiras e edite na grade. Nada é gravado até você salvar, e você pode ler o SQL antes.",
-        "docs": "/features/change-tracking",
+        "docs": "/mac/edit",
         "asset": "mac-home-data-editing"
     },
     "bands": [
@@ -28,7 +28,7 @@
             "notes": [
                 "Filtros salvos e regras de destaque ficam no Mac onde você os criou."
             ],
-            "docs": "/features/filtering"
+            "docs": "/mac/filter"
         },
         {
             "id": "edit",
@@ -43,7 +43,7 @@
             "notes": [
                 "No Linux e no iPhone e iPad, uma linha precisa de chave primária para ser editada. O resultado de um join, CTE ou UNION é somente leitura em todas as plataformas."
             ],
-            "docs": "/features/change-tracking",
+            "docs": "/mac/edit",
             "asset": "features-data-editing-edit"
         },
         {
@@ -55,7 +55,7 @@
             "notes": [
                 "O Linux oferece {linuxSafeModeLevels}. O iPhone e o iPad oferecem {iosSafeModeLevels}."
             ],
-            "docs": "/features/safe-mode",
+            "docs": "/mac/safe-mode",
             "asset": "features-data-editing-safe-mode"
         },
         {
@@ -70,7 +70,7 @@
             "notes": [
                 "Não é um backup: triggers, cascatas e mudanças feitas fora do TablePro não são desfeitas."
             ],
-            "docs": "/features/change-tracking#restoring-a-save",
+            "docs": "/mac/undo",
             "asset": "features-data-editing-rewind"
         }
     ],

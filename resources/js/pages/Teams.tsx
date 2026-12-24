@@ -124,7 +124,7 @@ export default function Teams({ content, organizationProfiles }: TeamsProps) {
                         {content.header.pricing}
                     </a>
                 }
-                docs="/features/team"
+                docs="/account/team"
                 docsLabel={content.header.docs}
             >
                 {shown('features-sync-and-teams-team') !== null ? (

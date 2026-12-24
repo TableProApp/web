@@ -118,4 +118,4 @@ A tunnel TablePro opens needs nothing more: the token is signed for the **Host**
 - **Could not determine an AWS region**: the hostname is not a standard RDS endpoint. Fill in **AWS Region**.
 - **AWS SSO Sign-In Required**: the cached session expired. Accept the prompt, or run `aws sso login --profile <name>`.
 
-See [AWS IAM Authentication](https://docs.tablepro.app/connections/aws-iam) and [SSL/TLS](https://docs.tablepro.app/connections/ssl) for all options and errors. Feature overviews: [PostgreSQL](/postgresql-client), [MySQL](/mysql-client) and [cloud sign-in](/features/connections#cloud-auth).
+See [AWS IAM Authentication](https://docs.tablepro.app/mac/aws) and [SSL/TLS](https://docs.tablepro.app/mac/encryption) for all options and errors. Feature overviews: [PostgreSQL](/postgresql-client), [MySQL](/mysql-client) and [cloud sign-in](/features/connections#cloud-auth).

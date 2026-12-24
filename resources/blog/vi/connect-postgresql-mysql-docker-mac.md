@@ -98,6 +98,6 @@ Hai ghi chú trên một dòng cho biết nó có thể không kết nối đư�
 - **Password authentication failed** trên PostgreSQL, hoặc **Access denied** trên MySQL, dù bạn dùng đúng mật khẩu trong lệnh `docker run`: `POSTGRES_PASSWORD` và `MYSQL_ROOT_PASSWORD` chỉ có tác dụng khi thư mục dữ liệu được tạo lần đầu. Container khởi động trên một volume có sẵn vẫn giữ mật khẩu từ lúc volume đó được tạo.
 - **Kết nối được, nhưng vào nhầm server**: một PostgreSQL hoặc MySQL khác trên máy Mac đang giữ port. Hãy publish container ra một port khác.
 
-Xem tài liệu [PostgreSQL](https://docs.tablepro.app/databases/postgresql) và [MySQL](https://docs.tablepro.app/databases/mysql) cho trường connection. [Open Project Folder](https://docs.tablepro.app/features/project-folder-import) liệt kê file cấu hình được hỗ trợ. Trang [PostgreSQL](/vi/postgresql-client), [MySQL](/vi/mysql-client) và [import dự án](/vi/features/connections#project-folder) tóm tắt tính năng TablePro.
+Xem tài liệu [PostgreSQL](https://docs.tablepro.app/databases/postgresql) và [MySQL](https://docs.tablepro.app/databases/mysql) cho trường connection. [Open Project Folder](https://docs.tablepro.app/mac/project-folder) liệt kê file cấu hình được hỗ trợ. Trang [PostgreSQL](/vi/postgresql-client), [MySQL](/vi/mysql-client) và [import dự án](/vi/features/connections#project-folder) tóm tắt tính năng TablePro.
 
 Để nạp dữ liệu tiếp, xem [import CSV](/vi/blog/import-csv-postgresql-mysql).

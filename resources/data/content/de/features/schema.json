@@ -10,7 +10,7 @@
     "header": {
         "title": "Schema- und Datenbankvergleich",
         "lead": "Sieh, wie Tabellen zusammenhängen, ändere ihre Struktur mit dem SQL vor Augen und vergleiche zwei Datenbanken, bevor du sie synchronisierst.",
-        "docs": "/features/table-structure",
+        "docs": "/mac/change-table",
         "asset": "mac-home-schema"
     },
     "bands": [
@@ -33,7 +33,7 @@
                     "list": "schemaPartial"
                 }
             ],
-            "docs": "/features/table-structure"
+            "docs": "/mac/change-table"
         },
         {
             "id": "er-diagram",
@@ -41,7 +41,7 @@
             "text": [
                 "<ui>View ER Diagram</ui> zeichnet Tabellen und ihre Fremdschlüssel in Krähenfußnotation. Exportiere es als PNG oder SQL oder kopiere es als Bild. Es ist eine Ansicht, kein Designer: Änderungen machst du im Structure-Tab."
             ],
-            "docs": "/features/er-diagram",
+            "docs": "/mac/er-diagram",
             "asset": "features-schema-er-diagram"
         },
         {
@@ -56,7 +56,7 @@
             "notes": [
                 "Ein Strukturskript entsteht nur zwischen Datenbanken derselben Engine; MySQL und MariaDB zählen als eine."
             ],
-            "docs": "/features/compare-sync",
+            "docs": "/mac/compare",
             "asset": "features-schema-compare-sync"
         },
         {
@@ -65,7 +65,7 @@
             "text": [
                 "Copy To überträgt Tabellen und ihre Daten in eine andere Datenbank, auch zwischen Engines, nachdem du DDL, Zeilenzahlen und Typkonvertierungen geprüft hast. Eine Konvertierung kann eine Bedingung verlieren: Aus MariaDB <code>ENUM</code> wird PostgreSQL <code>VARCHAR</code>. Duplicate Database und Transfer To sind ebenfalls kostenlos."
             ],
-            "docs": "/features/copy-objects",
+            "docs": "/mac/copy",
             "asset": "features-schema-copy"
         },
         {
@@ -88,7 +88,7 @@
                     "list": "usersRoles"
                 }
             ],
-            "docs": "/features/server-dashboard",
+            "docs": "/mac/dashboard",
             "asset": "features-schema-dashboard"
         }
     ],

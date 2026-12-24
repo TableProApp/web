@@ -105,4 +105,4 @@ Trong TablePro, điền đường dẫn đó vào **Đường dẫn socket** (So
 - **Tunnel kết nối được nhưng cơ sở dữ liệu từ chối đăng nhập**: thông tin đăng nhập SSH và thông tin đăng nhập cơ sở dữ liệu là hai bộ riêng. Kiểm tra xem bạn có điền nhầm bộ này vào ô của bộ kia không.
 - **Chính SSH bị lỗi**: chạy `ssh -v deploy@bastion.example.com` trong Terminal với cùng host, user và key. Nếu lệnh đó cũng lỗi thì vấn đề nằm ở phía server.
 
-Xem [SSH Tunneling](https://docs.tablepro.app/connections/ssh-tunneling) cho thông báo lỗi và [tổng quan PostgreSQL](/vi/postgresql-client) cho tính năng cơ sở dữ liệu. [Kết nối mạng](/vi/features/connections#network) còn hướng dẫn SOCKS proxy và `kubectl port-forward`.
+Xem [SSH Tunneling](https://docs.tablepro.app/mac/ssh) cho thông báo lỗi và [tổng quan PostgreSQL](/vi/postgresql-client) cho tính năng cơ sở dữ liệu. [Kết nối mạng](/vi/features/connections#network) còn hướng dẫn SOCKS proxy và `kubectl port-forward`.

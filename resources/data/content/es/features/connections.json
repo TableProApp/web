@@ -10,7 +10,7 @@
     "header": {
         "title": "Conexiones",
         "lead": "Guarda y organiza conexiones, accede a servidores privados por SSH y túneles, e inicia sesión con tu cuenta en la nube.",
-        "docs": "/connections",
+        "docs": "/mac/connections",
         "asset": "mac-home-connections"
     },
     "bands": [
@@ -23,7 +23,7 @@
             "notes": [
                 "En iPhone y iPad, una conexión lleva una sola etiqueta."
             ],
-            "docs": "/connections"
+            "docs": "/mac/connections"
         },
         {
             "id": "import",
@@ -39,7 +39,7 @@
             "notes": [
                 "Linux importa desde otras apps."
             ],
-            "docs": "/switching",
+            "docs": "/mac/switch",
             "asset": "features-connections-import"
         },
         {
@@ -61,7 +61,7 @@
                     "list": "noSsh"
                 }
             ],
-            "docs": "/connections/ssh-tunneling",
+            "docs": "/mac/ssh",
             "asset": "features-connections-network"
         },
         {
@@ -79,7 +79,7 @@
                     "list": "awsIam"
                 }
             ],
-            "docs": "/connections/aws-iam"
+            "docs": "/mac/aws"
         },
         {
             "id": "credentials",
@@ -96,7 +96,7 @@
             "notes": [
                 "Linux guarda las contraseñas en el llavero del sistema."
             ],
-            "docs": "/connections/credential-profiles"
+            "docs": "/mac/saved-sign-ins"
         }
     ],
     "more": [

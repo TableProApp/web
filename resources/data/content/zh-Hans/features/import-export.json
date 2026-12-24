@@ -10,7 +10,7 @@
     "header": {
         "title": "导入和导出",
         "lead": "将文件导入表，导出表和结果，无需数据库即可打开 CSV、JSON 或 Excel 文件。",
-        "docs": "/features/import-export",
+        "docs": "/mac/export",
         "asset": "mac-home-import-export"
     },
     "bands": [
@@ -23,7 +23,7 @@
             "notes": [
                 "除非关闭该选项，SQL 导出会在每个表前加入 DROP TABLE IF EXISTS。"
             ],
-            "docs": "/features/import-export"
+            "docs": "/mac/export"
         },
         {
             "id": "import",
@@ -43,7 +43,7 @@
                     "list": "noImport"
                 }
             ],
-            "docs": "/features/import-export",
+            "docs": "/mac/import",
             "asset": "features-import-export-import"
         },
         {
@@ -56,7 +56,7 @@
             "text": [
                 "无需连接，即可将分隔文本、JSON 和 JSON Lines 作为表打开。可筛选、替换文本、删除重复行并查看各列统计，然后以原始格式保存或导入表中。Excel 和压缩文件以只读方式打开。"
             ],
-            "docs": "/features/data-files",
+            "docs": "/mac/data-files",
             "asset": "features-import-export-data-files"
         },
         {
@@ -74,7 +74,7 @@
                     "list": "backupEngines"
                 }
             ],
-            "docs": "/features/backup-restore",
+            "docs": "/mac/backup",
             "asset": "features-import-export-backup"
         }
     ],

@@ -10,7 +10,7 @@
     "header": {
         "title": "匯入與匯出",
         "lead": "將檔案匯入資料表，匯出資料表和結果，並且無需資料庫即可開啟 CSV、JSON 或 Excel。",
-        "docs": "/features/import-export",
+        "docs": "/mac/export",
         "asset": "mac-home-import-export"
     },
     "bands": [
@@ -23,7 +23,7 @@
             "notes": [
                 "SQL 匯出會在每個資料表前加入 DROP TABLE IF EXISTS，除非您將其關閉。"
             ],
-            "docs": "/features/import-export"
+            "docs": "/mac/export"
         },
         {
             "id": "import",
@@ -43,7 +43,7 @@
                     "list": "noImport"
                 }
             ],
-            "docs": "/features/import-export",
+            "docs": "/mac/import",
             "asset": "features-import-export-import"
         },
         {
@@ -56,7 +56,7 @@
             "text": [
                 "無需連線，即可將分隔文字、JSON 和 JSON Lines 作為資料表開啟。篩選、取代文字、刪除重複列並查看各欄位統計，再以原始格式儲存或匯入資料表。Excel 和壓縮檔案以唯讀方式開啟。"
             ],
-            "docs": "/features/data-files",
+            "docs": "/mac/data-files",
             "asset": "features-import-export-data-files"
         },
         {
@@ -74,7 +74,7 @@
                     "list": "backupEngines"
                 }
             ],
-            "docs": "/features/backup-restore",
+            "docs": "/mac/backup",
             "asset": "features-import-export-backup"
         }
     ],

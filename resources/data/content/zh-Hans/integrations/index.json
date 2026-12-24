@@ -81,7 +81,7 @@
                 },
                 "mcp": {
                     "label": "MCP 服务器",
-                    "docs": "/features/mcp"
+                    "docs": "/mac/ai-clients"
                 },
                 "pairing": {
                     "label": "配对",
@@ -93,15 +93,15 @@
                 },
                 "database-url": {
                     "label": "数据库 URL",
-                    "docs": "/connections/urls"
+                    "docs": "/databases/connection-urls"
                 },
                 "cli": {
                     "label": "tablepro 命令",
-                    "docs": "/integrations/terminal"
+                    "docs": "/mac/command-line"
                 },
                 "shortcuts": {
                     "label": "快捷指令操作",
-                    "docs": "/integrations/ios-shortcuts"
+                    "docs": "/mac/apple-shortcuts"
                 }
             },
             "safeMode": "降低 Safe Mode 级别",

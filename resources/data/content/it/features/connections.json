@@ -10,7 +10,7 @@
     "header": {
         "title": "Connessioni",
         "lead": "Salva e organizza le connessioni, raggiungi i server privati tramite SSH e tunnel e accedi con il tuo account cloud.",
-        "docs": "/connections",
+        "docs": "/mac/connections",
         "asset": "mac-home-connections"
     },
     "bands": [
@@ -23,7 +23,7 @@
             "notes": [
                 "Su iPhone e iPad una connessione ha un solo tag."
             ],
-            "docs": "/connections"
+            "docs": "/mac/connections"
         },
         {
             "id": "import",
@@ -39,7 +39,7 @@
             "notes": [
                 "Linux importa da altre app."
             ],
-            "docs": "/switching",
+            "docs": "/mac/switch",
             "asset": "features-connections-import"
         },
         {
@@ -61,7 +61,7 @@
                     "list": "noSsh"
                 }
             ],
-            "docs": "/connections/ssh-tunneling",
+            "docs": "/mac/ssh",
             "asset": "features-connections-network"
         },
         {
@@ -79,7 +79,7 @@
                     "list": "awsIam"
                 }
             ],
-            "docs": "/connections/aws-iam"
+            "docs": "/mac/aws"
         },
         {
             "id": "credentials",
@@ -96,7 +96,7 @@
             "notes": [
                 "Linux conserva le password nel portachiavi di sistema."
             ],
-            "docs": "/connections/credential-profiles"
+            "docs": "/mac/saved-sign-ins"
         }
     ],
     "more": [

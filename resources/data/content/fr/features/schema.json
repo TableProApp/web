@@ -10,7 +10,7 @@
     "header": {
         "title": "Schémas et comparaison de bases",
         "lead": "Voyez comment les tables sont liées, modifiez leur structure avec le SQL sous les yeux, et comparez deux bases avant de les synchroniser.",
-        "docs": "/features/table-structure",
+        "docs": "/mac/change-table",
         "asset": "mac-home-schema"
     },
     "bands": [
@@ -33,7 +33,7 @@
                     "list": "schemaPartial"
                 }
             ],
-            "docs": "/features/table-structure"
+            "docs": "/mac/change-table"
         },
         {
             "id": "er-diagram",
@@ -41,7 +41,7 @@
             "text": [
                 "<ui>Afficher le diagramme entité-relation</ui> (View ER Diagram) dessine les tables et leurs clés étrangères en notation patte de corbeau. Exportez-le en PNG ou SQL, ou copiez-le en image. C’est une vue, pas un outil de conception : les modifications se font dans l’onglet Structure."
             ],
-            "docs": "/features/er-diagram",
+            "docs": "/mac/er-diagram",
             "asset": "features-schema-er-diagram"
         },
         {
@@ -56,7 +56,7 @@
             "notes": [
                 "Un script de structure n’est généré qu’entre bases du même moteur, MySQL et MariaDB comptant comme un seul."
             ],
-            "docs": "/features/compare-sync",
+            "docs": "/mac/compare",
             "asset": "features-schema-compare-sync"
         },
         {
@@ -65,7 +65,7 @@
             "text": [
                 "Copy To transfère des tables et leurs données vers une autre base, y compris entre moteurs, une fois que vous avez vérifié le DDL, les nombres de lignes et les conversions de types. Une conversion peut perdre une contrainte : un <code>ENUM</code> MariaDB devient un <code>VARCHAR</code> PostgreSQL. Duplicate Database et Transfer To sont aussi gratuits."
             ],
-            "docs": "/features/copy-objects",
+            "docs": "/mac/copy",
             "asset": "features-schema-copy"
         },
         {
@@ -88,7 +88,7 @@
                     "list": "usersRoles"
                 }
             ],
-            "docs": "/features/server-dashboard",
+            "docs": "/mac/dashboard",
             "asset": "features-schema-dashboard"
         }
     ],

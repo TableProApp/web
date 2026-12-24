@@ -24,7 +24,7 @@ The same controls edit cells in the grid:
 - Date and time cells edit in the system date field, with seconds, in the value's own time zone.
 - A one-dimensional array edits as a list you reorder by dragging.
 
-[Inspector](https://docs.tablepro.app/features/data-grid#inspector) in the docs.
+[Inspector](https://docs.tablepro.app/mac/values) in the docs.
 
 ## PostgreSQL owner and privileges {#privileges}
 
@@ -34,7 +34,7 @@ Structure has a **Privileges** tab for a PostgreSQL table: every grant on it, on
 
 The tab is read-only: right-click a role such as `app_reader` and choose **Show in Users & Roles** to edit its grants. Users & Roles also shows and edits `MAINTAIN` on PostgreSQL 17 and later.
 
-The DDL tab follows `pg_dump`, with the owner, grants, constraint names, policies and inheritance. Turn off **View > Include Owner and Privileges** to leave the owner and grants out. [Privileges tab](https://docs.tablepro.app/features/table-structure#privileges-tab) in the docs.
+The DDL tab follows `pg_dump`, with the owner, grants, constraint names, policies and inheritance. Turn off **View > Include Owner and Privileges** to leave the owner and grants out. [Privileges tab](https://docs.tablepro.app/mac/change-table#who-can-use-the-table) in the docs.
 
 ## Assistant suggestions {#assistant}
 
@@ -42,7 +42,7 @@ A new Assistant conversation suggests three questions built from the connection'
 
 <asset-slot id="blog-tablepro-0-92-3"></asset-slot>
 
-**View > Show Assistant** (`Option-Command-A`) opens the pane, and the suggestions need a provider in **Settings > AI**. [AI Assistant](https://docs.tablepro.app/features/ai-assistant#chat) in the docs.
+**View > Show Assistant** (`Option-Command-A`) opens the pane, and the suggestions need a provider in **Settings > AI**. [AI Assistant](https://docs.tablepro.app/mac/ai-ask) in the docs.
 
 ## Find in the SQL editor {#find}
 

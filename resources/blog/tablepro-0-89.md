@@ -21,7 +21,7 @@ TablePro Sync is a second way to sync, beside iCloud, through your TablePro acco
 
 Your Mac seals each item before it leaves, and only the devices you approve open it. The server stores ciphertext under ids that name nothing, so it never sees a host, a password, a setting's value or a query you ran. It does see the number of items of each kind, their sizes, your devices and the time of each sync.
 
-Setup lives in **Settings > Account > End-to-End Encryption**, which makes your keys and a recovery key, and approves a new device when it shows the same five words as one you already trust. **Settings > Sync** moves your data between iCloud and TablePro Sync in either direction. TablePro Sync needs a paid plan, and it opens offline, showing **Waiting to Retry** until it reconnects. [TablePro Sync](https://docs.tablepro.app/features/sync) has the rest.
+Setup lives in **Settings > Account > End-to-End Encryption**, which makes your keys and a recovery key, and approves a new device when it shows the same five words as one you already trust. **Settings > Sync** moves your data between iCloud and TablePro Sync in either direction. TablePro Sync needs a paid plan, and it opens offline, showing **Waiting to Retry** until it reconnects. [TablePro Sync](https://docs.tablepro.app/account/sync) has the rest.
 
 ## Settings and the connection editor
 
@@ -35,13 +35,13 @@ The connection editor is its own window too, with a sidebar of sections instead 
 
 Team Library connections now carry their passwords, encrypted for the team, so a teammate connects without typing them. The password stays in memory and is never written to disk. A team's owner, admins and editors publish and edit a connection and push the change, and everyone else reads it. When two of you change the same item, TablePro shows only the fields you both touched, with **Review**.
 
-A Team Library connection is not sealed the way your own data is. The server reads its host, user and SQL, and only its passwords are encrypted, with the team's key. [Team Library](https://docs.tablepro.app/features/team) covers the roles and the keys.
+A Team Library connection is not sealed the way your own data is. The server reads its host, user and SQL, and only its passwords are encrypted, with the team's key. [Team Library](https://docs.tablepro.app/account/team) covers the roles and the keys.
 
 <asset-slot id="blog-tablepro-0-89-3"></asset-slot>
 
 ## Company server
 
-Your organization can sign in to its own TablePro server instead of tablepro.app. Choose **Use a Company Server** in the sign-in window and enter its address, or set it with a configuration profile for a managed Mac. On a company server your account data stays on the organization's server, and the Mac drops billing, plans and shared links. **Settings > Account** shows the server, its license and its seats. [Company server](https://docs.tablepro.app/features/company-server) has the setup.
+Your organization can sign in to its own TablePro server instead of tablepro.app. Choose **Use a Company Server** in the sign-in window and enter its address, or set it with a configuration profile for a managed Mac. On a company server your account data stays on the organization's server, and the Mac drops billing, plans and shared links. **Settings > Account** shows the server, its license and its seats. [Company server](https://docs.tablepro.app/account/company-server) has the setup.
 
 <asset-slot id="blog-tablepro-0-89-4"></asset-slot>
 

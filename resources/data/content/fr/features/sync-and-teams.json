@@ -10,7 +10,7 @@
     "header": {
         "title": "Synchronisation et partage",
         "lead": "Synchronisez les connexions via iCloud ou TablePro Sync, partagez-les sous forme de fichiers, ou publiez connexions et requêtes pour votre équipe.",
-        "docs": "/features/icloud-sync",
+        "docs": "/account/sync",
         "asset": "diagram-icloud-sync"
     },
     "bands": [
@@ -26,7 +26,7 @@
             "notes": [
                 "Gratuit sur iPhone et iPad, pour les connexions, groupes et tags. L’historique des requêtes, Data Rewind, les sources de mot de passe et les commandes de tunnel ne se synchronisent jamais via iCloud."
             ],
-            "docs": "/features/icloud-sync"
+            "docs": "/account/sync"
         },
         {
             "id": "tablepro-sync",
@@ -42,7 +42,7 @@
                 "Le serveur voit toujours combien d’éléments de chaque type vous avez, leur taille approximative et quand ils changent.",
                 "Sur iPhone et iPad, la synchronisation reste sur iCloud."
             ],
-            "docs": "/features/sync"
+            "docs": "/account/sync"
         },
         {
             "id": "share",
@@ -56,7 +56,7 @@
             "notes": [
                 "Encrypted Export est gratuit sur iPhone et iPad."
             ],
-            "docs": "/features/connection-sharing#export"
+            "docs": "/account/share-connections#send-a-file"
         },
         {
             "id": "team",
@@ -81,7 +81,7 @@
                     "href": "/privacy#library"
                 }
             ],
-            "docs": "/features/connection-sharing#team-catalog",
+            "docs": "/account/team#share-a-connection",
             "asset": "features-sync-and-teams-team"
         }
     ],
@@ -95,7 +95,7 @@
             "paid": [
                 "linked-folders"
             ],
-            "docs": "/features/connection-sharing#linked-folders"
+            "docs": "/account/share-connections#share-a-folder"
         },
         {
             "id": "handoff",
@@ -106,7 +106,7 @@
             "paid": [
                 "icloud-sync"
             ],
-            "docs": "/features/handoff"
+            "docs": "/account/sync#continue-on-another-device"
         },
         {
             "id": "seats",

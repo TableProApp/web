@@ -103,4 +103,4 @@ That is also the route for a compressed `.csv.gz`, which **Import Data…** does
 - **Accented or Japanese text arrives garbled**: the file is not in the encoding that was picked. Set **Encoding** to the one it was saved in, such as Windows-1252 or Shift JIS.
 - **A date or number column rejects rows**: the database could not read the value as that type. Import into a text column, or into a new table, and convert with SQL afterwards.
 
-See [Import & Export](https://docs.tablepro.app/features/import-export) for JSON and Excel options, and [Data Files](https://docs.tablepro.app/features/data-files) for file editing. Feature overviews: [import](/features/import-export#import), [PostgreSQL](/postgresql-client) and [MySQL](/mysql-client).
+See [Import & Export](https://docs.tablepro.app/mac/import) for JSON and Excel options, and [Data Files](https://docs.tablepro.app/mac/data-files) for file editing. Feature overviews: [import](/features/import-export#import), [PostgreSQL](/postgresql-client) and [MySQL](/mysql-client).

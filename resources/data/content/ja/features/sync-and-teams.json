@@ -10,7 +10,7 @@
     "header": {
         "title": "同期と共有",
         "lead": "iCloud か TablePro Sync で接続を同期し、ファイルとして共有するか、チームに接続とクエリを公開できます。",
-        "docs": "/features/icloud-sync",
+        "docs": "/account/sync",
         "asset": "diagram-icloud-sync"
     },
     "bands": [
@@ -26,7 +26,7 @@
             "notes": [
                 "iPhone と iPad では無料で、接続、グループ、タグを同期します。クエリ履歴、Data Rewind、パスワード取得元、トンネルコマンドは iCloud では同期しません。"
             ],
-            "docs": "/features/icloud-sync"
+            "docs": "/account/sync"
         },
         {
             "id": "tablepro-sync",
@@ -42,7 +42,7 @@
                 "それでもサーバーには、種類ごとの項目数、おおよそのサイズ、変更された日時は見えます。",
                 "iPhone と iPad では、引き続き iCloud で同期します。"
             ],
-            "docs": "/features/sync"
+            "docs": "/account/sync"
         },
         {
             "id": "share",
@@ -56,7 +56,7 @@
             "notes": [
                 "iPhone と iPad では Encrypted Export は無料です。"
             ],
-            "docs": "/features/connection-sharing#export"
+            "docs": "/account/share-connections#send-a-file"
         },
         {
             "id": "team",
@@ -81,7 +81,7 @@
                     "href": "/privacy#library"
                 }
             ],
-            "docs": "/features/connection-sharing#team-catalog",
+            "docs": "/account/team#share-a-connection",
             "asset": "features-sync-and-teams-team"
         }
     ],
@@ -95,7 +95,7 @@
             "paid": [
                 "linked-folders"
             ],
-            "docs": "/features/connection-sharing#linked-folders"
+            "docs": "/account/share-connections#share-a-folder"
         },
         {
             "id": "handoff",
@@ -106,7 +106,7 @@
             "paid": [
                 "icloud-sync"
             ],
-            "docs": "/features/handoff"
+            "docs": "/account/sync#continue-on-another-device"
         },
         {
             "id": "seats",

@@ -10,7 +10,7 @@
     "header": {
         "title": "Asisten AI dan MCP",
         "lead": "Tanyakan tentang database Anda dengan penyedia AI pilihan Anda, dan biarkan klien AI bekerja dengan koneksi tersimpan melalui MCP (Model Context Protocol).",
-        "docs": "/features/ai-assistant",
+        "docs": "/mac/ai",
         "asset": "mac-home-ai-mcp"
     },
     "bands": [
@@ -27,7 +27,7 @@
             "notes": [
                 "Baris hasil tidak disertakan dalam pesan kecuali Anda mengizinkannya di <ui>Settings > AI</ui>. Linux mendukung {aiProvidersLinux}."
             ],
-            "docs": "/features/ai-assistant"
+            "docs": "/mac/ai"
         },
         {
             "id": "agent-mode",
@@ -35,7 +35,7 @@
             "text": [
                 "Ask, mode default, membaca skema dan tidak menjalankan apa pun. Edit menjalankan kueri, dan Agent juga dapat mengusulkan pernyataan destruktif, di bawah Safe Mode koneksi: Alert dan level yang lebih ketat mengonfirmasi penulisan, Read-Only menolaknya. Agent mode jendela penuh menjaga koneksi pada Alert atau lebih ketat selama bekerja."
             ],
-            "docs": "/features/agent-mode",
+            "docs": "/mac/ai-access#what-it-may-do",
             "asset": "features-ai-mcp-agent"
         },
         {
@@ -52,7 +52,7 @@
             "notes": [
                 "Di Linux, server menyediakan {mcpToolCountLinux} alat, melalui HTTP."
             ],
-            "docs": "/features/mcp",
+            "docs": "/mac/ai-clients",
             "asset": "features-ai-mcp-mcp"
         }
     ],

@@ -10,7 +10,7 @@
     "header": {
         "title": "Impor dan ekspor",
         "lead": "Impor file ke tabel, ekspor tabel dan hasil, serta buka CSV, JSON, atau Excel tanpa database.",
-        "docs": "/features/import-export",
+        "docs": "/mac/export",
         "asset": "mac-home-import-export"
     },
     "bands": [
@@ -23,7 +23,7 @@
             "notes": [
                 "Ekspor SQL menyertakan DROP TABLE IF EXISTS sebelum setiap tabel kecuali Anda menonaktifkannya."
             ],
-            "docs": "/features/import-export"
+            "docs": "/mac/export"
         },
         {
             "id": "import",
@@ -43,7 +43,7 @@
                     "list": "noImport"
                 }
             ],
-            "docs": "/features/import-export",
+            "docs": "/mac/import",
             "asset": "features-import-export-import"
         },
         {
@@ -56,7 +56,7 @@
             "text": [
                 "Buka teks berpembatas, JSON, dan JSON Lines sebagai tabel, tanpa koneksi. Filter, ganti teks, hapus baris duplikat, dan baca statistik setiap kolom, lalu simpan dalam format asli atau impor ke tabel. File Excel dan file terkompresi terbuka hanya-baca."
             ],
-            "docs": "/features/data-files",
+            "docs": "/mac/data-files",
             "asset": "features-import-export-data-files"
         },
         {
@@ -74,7 +74,7 @@
                     "list": "backupEngines"
                 }
             ],
-            "docs": "/features/backup-restore",
+            "docs": "/mac/backup",
             "asset": "features-import-export-backup"
         }
     ],

@@ -10,7 +10,7 @@
     "header": {
         "title": "Sinkronisasi dan berbagi",
         "lead": "Sinkronkan koneksi melalui iCloud atau TablePro Sync, bagikan sebagai file, atau publikasikan koneksi dan kueri ke tim Anda.",
-        "docs": "/features/icloud-sync",
+        "docs": "/account/sync",
         "asset": "diagram-icloud-sync"
     },
     "bands": [
@@ -26,7 +26,7 @@
             "notes": [
                 "Gratis di iPhone dan iPad, untuk koneksi, grup, dan tag. Riwayat kueri, Data Rewind, sumber kata sandi, dan perintah tunnel tidak pernah disinkronkan lewat iCloud."
             ],
-            "docs": "/features/icloud-sync"
+            "docs": "/account/sync"
         },
         {
             "id": "tablepro-sync",
@@ -42,7 +42,7 @@
                 "Server tetap melihat berapa banyak item dari tiap jenis yang Anda miliki, perkiraan ukurannya, dan kapan item itu berubah.",
                 "Di iPhone dan iPad, sinkronisasi tetap lewat iCloud."
             ],
-            "docs": "/features/sync"
+            "docs": "/account/sync"
         },
         {
             "id": "share",
@@ -56,7 +56,7 @@
             "notes": [
                 "Encrypted Export gratis di iPhone dan iPad."
             ],
-            "docs": "/features/connection-sharing#export"
+            "docs": "/account/share-connections#send-a-file"
         },
         {
             "id": "team",
@@ -81,7 +81,7 @@
                     "href": "/privacy#library"
                 }
             ],
-            "docs": "/features/connection-sharing#team-catalog",
+            "docs": "/account/team#share-a-connection",
             "asset": "features-sync-and-teams-team"
         }
     ],
@@ -95,7 +95,7 @@
             "paid": [
                 "linked-folders"
             ],
-            "docs": "/features/connection-sharing#linked-folders"
+            "docs": "/account/share-connections#share-a-folder"
         },
         {
             "id": "handoff",
@@ -106,7 +106,7 @@
             "paid": [
                 "icloud-sync"
             ],
-            "docs": "/features/handoff"
+            "docs": "/account/sync#continue-on-another-device"
         },
         {
             "id": "seats",

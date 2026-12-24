@@ -10,7 +10,7 @@
     "header": {
         "title": "동기화 및 공유",
         "lead": "iCloud나 TablePro Sync로 연결을 동기화하거나, 파일로 공유하거나, 팀에 연결과 쿼리를 게시하세요.",
-        "docs": "/features/icloud-sync",
+        "docs": "/account/sync",
         "asset": "diagram-icloud-sync"
     },
     "bands": [
@@ -26,7 +26,7 @@
             "notes": [
                 "iPhone과 iPad에서는 연결, 그룹, 태그 동기화가 무료입니다. 쿼리 기록, Data Rewind, 암호 소스, 터널 명령은 iCloud로 동기화되지 않습니다."
             ],
-            "docs": "/features/icloud-sync"
+            "docs": "/account/sync"
         },
         {
             "id": "tablepro-sync",
@@ -42,7 +42,7 @@
                 "서버는 여전히 종류별 항목 수, 대략적인 크기, 변경 시점을 볼 수 있습니다.",
                 "iPhone과 iPad에서는 계속 iCloud로 동기화합니다."
             ],
-            "docs": "/features/sync"
+            "docs": "/account/sync"
         },
         {
             "id": "share",
@@ -56,7 +56,7 @@
             "notes": [
                 "iPhone과 iPad에서는 Encrypted Export가 무료입니다."
             ],
-            "docs": "/features/connection-sharing#export"
+            "docs": "/account/share-connections#send-a-file"
         },
         {
             "id": "team",
@@ -81,7 +81,7 @@
                     "href": "/privacy#library"
                 }
             ],
-            "docs": "/features/connection-sharing#team-catalog",
+            "docs": "/account/team#share-a-connection",
             "asset": "features-sync-and-teams-team"
         }
     ],
@@ -95,7 +95,7 @@
             "paid": [
                 "linked-folders"
             ],
-            "docs": "/features/connection-sharing#linked-folders"
+            "docs": "/account/share-connections#share-a-folder"
         },
         {
             "id": "handoff",
@@ -106,7 +106,7 @@
             "paid": [
                 "icloud-sync"
             ],
-            "docs": "/features/handoff"
+            "docs": "/account/sync#continue-on-another-device"
         },
         {
             "id": "seats",

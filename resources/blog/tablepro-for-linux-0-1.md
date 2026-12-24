@@ -26,7 +26,7 @@ Each connection has a Safe Mode level: **Off**, **Confirm Writes** or **Read-Onl
 
 The ER diagram draws a schema's tables and foreign keys, and exports to PNG or SVG.
 
-The docs cover [connecting](https://docs.tablepro.app/linux/connect), the [data grid](https://docs.tablepro.app/linux/data-grid) and the [SQL editor](https://docs.tablepro.app/linux/sql-editor).
+The docs cover [connecting](https://docs.tablepro.app/linux/connections), the [data grid](https://docs.tablepro.app/linux/browse) and the [SQL editor](https://docs.tablepro.app/linux/query).
 
 ## Terminal tabs in the Flatpak
 
