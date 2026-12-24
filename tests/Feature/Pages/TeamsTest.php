@@ -35,7 +35,7 @@ it('opens on the price and the docs, and keeps every id it had', function (strin
     $top = $document->getElementById('top');
 
     expect($top->querySelector('a[href="#price"]'))->not->toBeNull()
-        ->and($top->querySelector('a[href="' . teamsData('facts.json')['links']['docs'] . '/features/team"]'))->not->toBeNull()
+        ->and($top->querySelector('a[href="' . teamsData('facts.json')['links']['docs'] . '/account/team"]'))->not->toBeNull()
         ->and($document->querySelector('main')->textContent)->not->toMatch('/\{[A-Za-z]+\}/')
         ->and((string) $document->querySelector('#enterprise a[href^="mailto:"]')?->getAttribute('href'))->toContain('?subject=');
 
