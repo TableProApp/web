@@ -10,14 +10,14 @@
     "breadcrumb": "關於",
     "header": {
         "title": "公開開發的資料庫用戶端。",
-        "lead": "TablePro 團隊為 Mac、Linux、iPhone 與 iPad 開發 TablePro。授權收入和贊助支持開發。"
+        "lead": "TablePro 團隊為 Mac、Windows、Linux、iPhone 與 iPad 開發 TablePro。授權收入和贊助支持開發。"
     },
     "principles": {
         "title": "原則",
         "items": [
-            { "id": "native", "name": "原生", "text": "每個平台一款 App，各用該平台自己的工具套件：Apple 裝置上用 Swift 搭配 AppKit 與 SwiftUI，Linux 上用 Rust 搭配 GTK 4。" },
+            { "id": "native", "name": "原生", "text": "每個平台一款 App，各用該平台自己的工具套件：Apple 裝置上用 Swift 搭配 AppKit 與 SwiftUI，Windows 上用 C# 搭配 WinUI 3，Linux 上用 Rust 搭配 GTK 4。" },
             { "id": "open", "name": "開放", "text": "包括付費功能在內，全部程式碼都以 AGPLv3 發佈在 GitHub 上。" },
-            { "id": "private", "name": "隱私", "text": "密碼儲存在系統的鑰匙圈中：Apple 裝置上是鑰匙圈，Linux 上是 Secret Service 金鑰圈。" },
+            { "id": "private", "name": "隱私", "text": "密碼儲存在系統的鑰匙圈中：Apple 裝置上是鑰匙圈，Windows 上是認證管理員，Linux 上是 Secret Service 金鑰圈。" },
             { "id": "independent", "name": "獨立", "text": "TablePro 的資金來自授權與贊助。TablePro 沒有投資者，也不出售資料。" }
         ]
     },

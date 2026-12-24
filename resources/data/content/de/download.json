@@ -1,7 +1,7 @@
 {
     "seo": {
         "title": "TablePro herunterladen",
-        "description": "Lade TablePro für den Mac herunter oder nutze Homebrew. Die Linux-App gibt es für Ubuntu, Fedora oder per Flatpak, die iPhone- und iPad-App im App Store."
+        "description": "Lade TablePro für den Mac herunter, für Windows aus dem Microsoft Store. Die Linux-App gibt es für Ubuntu, Fedora und Flatpak, die iPhone-App im App Store."
     },
     "og": {
         "kicker": "Download",
@@ -15,6 +15,7 @@
         "released": "Veröffentlicht am {date}.",
         "universal": "Universal-App. Erfordert {requirement}.",
         "requires": "Erfordert {requirement}.",
+        "windows": "Kostenlos im Microsoft Store. Erfordert {requirement}.",
         "linux": "Für {distributions}.",
         "free": "Kostenlos. Erfordert {requirement}.",
         "other": "TablePro läuft auf {platforms}."
@@ -31,6 +32,9 @@
     "mac": {
         "text": "Erfordert {requirement}, auf {architectures}. TablePro aktualisiert sich selbst.",
         "homebrew": "Homebrew"
+    },
+    "windows": {
+        "text": "Erfordert {requirement}, auf {architectures}. Die Installation läuft über den Microsoft Store, der die App aktuell hält."
     },
     "linux": {
         "distribution": "{name} {versions}",

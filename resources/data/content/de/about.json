@@ -10,14 +10,14 @@
     "breadcrumb": "Über TablePro",
     "header": {
         "title": "Ein offen entwickelter Datenbankclient.",
-        "lead": "Das TablePro-Team entwickelt TablePro für Mac, Linux, iPhone und iPad. Lizenzen und Sponsoren finanzieren es."
+        "lead": "Das TablePro-Team entwickelt TablePro für Mac, Windows, Linux, iPhone und iPad. Lizenzen und Sponsoren finanzieren es."
     },
     "principles": {
         "title": "Grundsätze",
         "items": [
-            { "id": "native", "name": "Nativ", "text": "Eine App pro Plattform, jede mit ihrem eigenen Toolkit: Swift mit AppKit und SwiftUI auf Apple-Geräten, Rust mit GTK 4 unter Linux." },
+            { "id": "native", "name": "Nativ", "text": "Eine App pro Plattform, jede mit ihrem eigenen Toolkit: Swift mit AppKit und SwiftUI auf Apple-Geräten, C# mit WinUI 3 unter Windows, Rust mit GTK 4 unter Linux." },
             { "id": "open", "name": "Offen", "text": "Der gesamte Code steht unter der AGPLv3 auf GitHub, einschließlich der Bezahlfunktionen." },
-            { "id": "private", "name": "Privat", "text": "Passwörter bleiben im Schlüsselbund deines Systems: auf Apple-Geräten im Schlüsselbund, unter Linux in einem Secret-Service-Schlüsselbund." },
+            { "id": "private", "name": "Privat", "text": "Passwörter bleiben im Schlüsselbund deines Systems: auf Apple-Geräten im Schlüsselbund, unter Windows in der Anmeldeinformationsverwaltung, unter Linux in einem Secret-Service-Schlüsselbund." },
             { "id": "independent", "name": "Unabhängig", "text": "Bezahlte Lizenzen und Sponsoren finanzieren TablePro. Es hat keine Investoren und verkauft keine Daten." }
         ]
     },

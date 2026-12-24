@@ -13,11 +13,13 @@ use Illuminate\Support\Facades\App;
 use Inertia\Inertia;
 use Inertia\Response;
 
-// Every URL and fact the page shows arrives as a prop from the data files and the release services. Linux is sent only
-// once platforms.json says it is released, the same way an unreleased iPhone app sends null.
+// Every URL and fact the page shows arrives as a prop from the data files and the release services. Linux and Windows are
+// sent only once platforms.json says they are released, the same way an unreleased iPhone app sends null.
 class DownloadController extends Controller
 {
     private const LINUX_METHODS = ['ppa', 'copr', 'flatpak'];
+
+    private const STORE_CAMPAIGN = 'site_download';
 
     public function __invoke(
         ContentRepository $content,
@@ -37,6 +39,7 @@ class DownloadController extends Controller
                 'homebrewCommand' => $this->string($platforms->destination('mac', 'homebrew')['command'] ?? null),
             ],
             'ios' => $this->ios($platforms, $facts, $locale),
+            'windows' => $platforms->isReleased('windows') ? $this->windows($platforms, $locale) : null,
             'linux' => $platforms->isReleased('linux') ? $this->linux($platforms, $linuxReleases->latest(), $locale) : null,
             'unreleased' => $platforms->unreleased(),
             'links' => $this->links($facts),
@@ -100,6 +103,32 @@ class DownloadController extends Controller
                 'publishedOn' => $this->date($release->publishedAt, $locale),
                 'releaseUrl' => $release->releaseUrl,
                 'releasesUrl' => $release->releasesUrl,
+            ],
+        ];
+    }
+
+    // The release is platforms.json's record: the Microsoft Store has no release feed to read one from.
+    /**
+     * @return array{deviceNames: list<string>, requirements: array{systems: list<string>, minVersion: string, displayVersion: string, releaseName: string|null}|null, architectures: list<string>, storeUrl: string|null, release: array{version: string, shortVersion: string, publishedOn: string|null}|null}
+     */
+    private function windows(PlatformCatalog $platforms, string $locale): array
+    {
+        $platform = $platforms->find('windows') ?? [];
+        $summary = $platforms->summary('windows');
+        $storeUrl = $this->url($platforms->destination('windows', 'microsoft-store')['url'] ?? null);
+        $release = is_array($platform['release'] ?? null) ? $platform['release'] : [];
+        $version = $this->string($release['version'] ?? null);
+
+        return [
+            'deviceNames' => $summary['deviceNames'] ?? [],
+            'requirements' => $summary['requirements'] ?? null,
+            'architectures' => $this->strings($platform['architectures'] ?? []),
+            // Partner Center reports the campaign, so installs that began on this page can be told apart.
+            'storeUrl' => $storeUrl === null ? null : "{$storeUrl}?cid=" . self::STORE_CAMPAIGN,
+            'release' => $version === null ? null : [
+                'version' => $version,
+                'shortVersion' => $this->shortVersion($version) ?? $version,
+                'publishedOn' => $this->date($release['publishedAt'] ?? null, $locale),
             ],
         ];
     }

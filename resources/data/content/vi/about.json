@@ -10,14 +10,14 @@
     "breadcrumb": "Giới thiệu",
     "header": {
         "title": "Một database client được phát triển công khai.",
-        "lead": "Đội ngũ TablePro phát triển TablePro cho Mac, Linux, iPhone và iPad. License và nhà tài trợ là nguồn kinh phí phát triển."
+        "lead": "Đội ngũ TablePro phát triển TablePro cho Mac, Windows, Linux, iPhone và iPad. License và nhà tài trợ là nguồn kinh phí phát triển."
     },
     "principles": {
         "title": "Nguyên tắc",
         "items": [
-            { "id": "native", "name": "Native", "text": "Mỗi nền tảng có một ứng dụng riêng, viết bằng toolkit của chính nền tảng đó: Swift với AppKit và SwiftUI trên thiết bị Apple, Rust với GTK 4 trên Linux." },
+            { "id": "native", "name": "Native", "text": "Mỗi nền tảng có một ứng dụng riêng, viết bằng toolkit của chính nền tảng đó: Swift với AppKit và SwiftUI trên thiết bị Apple, C# với WinUI 3 trên Windows, Rust với GTK 4 trên Linux." },
             { "id": "open", "name": "Mã nguồn mở", "text": "Toàn bộ mã nguồn nằm trên GitHub theo giấy phép AGPLv3, kể cả các tính năng trả phí." },
-            { "id": "private", "name": "Riêng tư", "text": "Mật khẩu nằm trong keychain của hệ thống: Keychain trên thiết bị Apple, keyring của Secret Service trên Linux." },
+            { "id": "private", "name": "Riêng tư", "text": "Mật khẩu nằm trong keychain của hệ thống: Keychain trên thiết bị Apple, Credential Manager trên Windows, keyring của Secret Service trên Linux." },
             { "id": "independent", "name": "Độc lập", "text": "Tiền bán license và tiền tài trợ là nguồn kinh phí của TablePro. TablePro không có nhà đầu tư và không bán dữ liệu." }
         ]
     },

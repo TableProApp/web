@@ -30,7 +30,6 @@ const INTERNAL: Record<string, string> = {
     databases: '/databases',
     compare: '/compare',
     download: '/download',
-    downloadLinux: '/download#linux',
     databasesLinux: '/databases#linux',
     ios: '/ios',
     iosLimits: '/ios#limits',

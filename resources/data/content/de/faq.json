@@ -36,7 +36,7 @@
                         "native"
                     ],
                     "question": "Was ist TablePro?",
-                    "answer": "Ein nativer Open-Source-Datenbankclient für Mac und Linux, mit einer App für iPhone und iPad, gebaut ohne Electron oder JDBC. Er führt Abfragen aus, bearbeitet Daten und arbeitet mit Schemas: <features>alle Funktionen ansehen</features>."
+                    "answer": "Ein nativer Open-Source-Datenbankclient für Mac, Windows und Linux, mit einer App für iPhone und iPad, gebaut ohne Electron oder JDBC. Er führt Abfragen aus, bearbeitet Daten und arbeitet mit Schemas: <features>alle Funktionen ansehen</features>."
                 },
                 {
                     "id": "open-source",
@@ -109,7 +109,7 @@
                 {
                     "id": "windows-linux",
                     "question": "Gibt es eine Version für Windows oder Linux?",
-                    "answer": "Für Linux ja: <downloadLinux>TablePro für Linux</downloadLinux> läuft unter {linuxDistributions} und über Flatpak auf anderen Distributionen, mit eigenen Engines und Funktionen. Eine Windows-Version gibt es nicht, und auch keinen Erscheinungstermin dafür."
+                    "answer": "Ja, beide findest du auf der <download>Downloadseite</download>: TablePro für Windows kommt aus dem Microsoft Store und läuft unter {windowsRequirement}, und TablePro für Linux läuft unter {linuxDistributions} und über Flatpak auf anderen Distributionen. Beide haben eigene Engines und Funktionen."
                 },
                 {
                     "id": "iphone-ipad",
@@ -119,7 +119,7 @@
                 {
                     "id": "languages",
                     "question": "In welchen Sprachen gibt es die Apps?",
-                    "answer": "Die Mac-App unterstützt {macLanguages}, wobei manche Ansichten noch Englisch zeigen, die Linux-App {linuxLanguages} und die App für iPhone und iPad {iosLanguages}. Die Website gibt es in mehr Sprachen, und die <docs>Dokumentation</docs> ist auf Englisch."
+                    "answer": "Die Mac-App unterstützt {macLanguages}, wobei manche Ansichten noch Englisch zeigen, die Windows-App {windowsLanguages}, die Linux-App {linuxLanguages} und die App für iPhone und iPad {iosLanguages}. Die Website gibt es in mehr Sprachen, und die <docs>Dokumentation</docs> ist auf Englisch."
                 }
             ]
         },
@@ -133,7 +133,7 @@
                 {
                     "id": "supported-databases",
                     "question": "Mit welchen Datenbanken kann ich mich verbinden?",
-                    "answer": "Die Mac-App verbindet sich mit {featuredEngines} und weiteren, die Apps für Linux sowie für iPhone und iPad mit jeweils eigenen. <databases>Unterstützte Datenbanken</databases> listet die Funktionen jeder Engine auf."
+                    "answer": "Die Mac-App verbindet sich mit {featuredEngines} und weiteren, die Apps für Windows, für Linux sowie für iPhone und iPad mit jeweils eigenen. <databases>Unterstützte Datenbanken</databases> listet die Funktionen jeder Engine auf."
                 },
                 {
                     "id": "drivers",
@@ -167,7 +167,7 @@
                 {
                     "id": "passwords",
                     "question": "Wo werden meine Passwörter gespeichert?",
-                    "answer": "Im Schlüsselbund auf Mac, iPhone und iPad, unter Linux im Schlüsselbund der Desktopumgebung und mit TablePro Sync oder Team Library auch auf dem Server, Ende-zu-Ende-verschlüsselt: <securityCredentials>ansehen, wie Zugangsdaten aufbewahrt werden</securityCredentials>."
+                    "answer": "Im Schlüsselbund auf Mac, iPhone und iPad, unter Windows in der Anmeldeinformationsverwaltung, unter Linux im Schlüsselbund der Desktopumgebung und mit TablePro Sync oder Team Library auch auf dem Server, Ende-zu-Ende-verschlüsselt: <securityCredentials>ansehen, wie Zugangsdaten aufbewahrt werden</securityCredentials>."
                 },
                 {
                     "id": "ai-data",

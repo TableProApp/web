@@ -36,8 +36,8 @@ export default {
             "name": "Pro",
             "description": "付費功能，供一人使用。",
             "activation": {
-                "one": "1 人，{count} 台 Mac 或 Linux 電腦。",
-                "other": "1 人，最多 {count} 台 Mac 或 Linux 電腦。"
+                "one": "1 人，{count} 台 Mac、Windows 或 Linux 電腦。",
+                "other": "1 人，最多 {count} 台 Mac、Windows 或 Linux 電腦。"
             },
             "includesTitle": "免費版的所有功能，另加",
             "cta": "購買 Pro"
@@ -46,8 +46,8 @@ export default {
             "name": "Team",
             "description": "人人都有 Pro，另加共用連線。",
             "activation": {
-                "one": "每個席位 1 人，{count} 台 Mac 或 Linux 電腦。",
-                "other": "每個席位 1 人，最多 {count} 台 Mac 或 Linux 電腦。"
+                "one": "每個席位 1 人，{count} 台 Mac、Windows 或 Linux 電腦。",
+                "other": "每個席位 1 人，最多 {count} 台 Mac、Windows 或 Linux 電腦。"
             },
             "includesTitle": "Pro 的所有功能，另加",
             "cta": "購買 Team",
@@ -124,12 +124,12 @@ export default {
         "macs": "電腦台數",
         "macsFree": "無需授權",
         "macsStarter": {
-            "one": "{count} 台（Mac 或 Linux）",
-            "other": "最多 {count} 台（Mac 或 Linux）"
+            "one": "{count} 台（Mac、Windows 或 Linux）",
+            "other": "最多 {count} 台（Mac、Windows 或 Linux）"
         },
         "macsTeam": {
-            "one": "每席位 {count} 台（Mac 或 Linux）",
-            "other": "每席位最多 {count} 台（Mac 或 Linux）"
+            "one": "每席位 {count} 台（Mac、Windows 或 Linux）",
+            "other": "每席位最多 {count} 台（Mac、Windows 或 Linux）"
         },
         "everythingElse": "App 中的其他所有功能",
         "everythingElseDetail": "所有支援的引擎、SQL 編輯器、AI 助理、MCP 伺服器與 Safe Mode",

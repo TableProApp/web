@@ -36,7 +36,7 @@
                         "native"
                     ],
                     "question": "TablePro는 무엇인가요?",
-                    "answer": "Electron이나 JDBC 없이 만든 Mac 및 Linux용 네이티브 오픈 소스 데이터베이스 클라이언트이며, iPhone 및 iPad 앱도 있습니다. 쿼리를 실행하고 데이터를 편집하며 스키마를 다룹니다. <features>전체 기능</features>을 확인하세요."
+                    "answer": "Electron이나 JDBC 없이 만든 Mac, Windows 및 Linux용 네이티브 오픈 소스 데이터베이스 클라이언트이며, iPhone 및 iPad 앱도 있습니다. 쿼리를 실행하고 데이터를 편집하며 스키마를 다룹니다. <features>전체 기능</features>을 확인하세요."
                 },
                 {
                     "id": "open-source",
@@ -109,7 +109,7 @@
                 {
                     "id": "windows-linux",
                     "question": "Windows 또는 Linux 버전이 있나요?",
-                    "answer": "Linux 버전은 있습니다. <downloadLinux>Linux용 TablePro</downloadLinux>는 {linuxDistributions}에서, 다른 배포판에서는 Flatpak으로 실행되며, 엔진과 기능 구성이 따로 있습니다. Windows 버전은 없으며 출시 일정도 없습니다."
+                    "answer": "둘 다 <download>다운로드 페이지</download>에 있으며, Windows용 TablePro는 Microsoft Store에서 설치하고 {windowsRequirement}에서 실행됩니다. Linux용 TablePro는 {linuxDistributions}에서, 다른 배포판에서는 Flatpak으로 실행되며, 각각 엔진과 기능 구성이 따로 있습니다."
                 },
                 {
                     "id": "iphone-ipad",
@@ -119,7 +119,7 @@
                 {
                     "id": "languages",
                     "question": "앱은 어떤 언어로 제공되나요?",
-                    "answer": "Mac 앱은 {macLanguages}를 지원하지만 일부 화면에는 아직 영어가 남아 있고, Linux 앱은 {linuxLanguages}, iPhone 및 iPad 앱은 {iosLanguages}를 지원합니다. 웹사이트는 더 많은 언어로 제공되며, <docs>문서</docs>는 영어로 제공됩니다."
+                    "answer": "Mac 앱은 {macLanguages}를 지원하지만 일부 화면에는 아직 영어가 남아 있고, Windows 앱은 {windowsLanguages}, Linux 앱은 {linuxLanguages}, iPhone 및 iPad 앱은 {iosLanguages}를 지원합니다. 웹사이트는 더 많은 언어로 제공되며, <docs>문서</docs>는 영어로 제공됩니다."
                 }
             ]
         },
@@ -133,7 +133,7 @@
                 {
                     "id": "supported-databases",
                     "question": "어떤 데이터베이스에 연결할 수 있나요?",
-                    "answer": "Mac 앱은 {featuredEngines} 등에 연결하며, Linux 앱과 iPhone 및 iPad 앱은 각자 지원하는 엔진이 있습니다. <databases>지원 데이터베이스</databases>에서 엔진별 기능을 확인하세요."
+                    "answer": "Mac 앱은 {featuredEngines} 등에 연결하며, Windows 앱, Linux 앱과 iPhone 및 iPad 앱은 각자 지원하는 엔진이 있습니다. <databases>지원 데이터베이스</databases>에서 엔진별 기능을 확인하세요."
                 },
                 {
                     "id": "drivers",
@@ -167,7 +167,7 @@
                 {
                     "id": "passwords",
                     "question": "비밀번호는 어디에 저장되나요?",
-                    "answer": "Mac, iPhone, iPad에서는 키체인에, Linux에서는 데스크톱 키링에 저장되며, TablePro Sync나 Team Library를 쓰면 종단 간 암호화된 상태로 서버에도 저장됩니다. <securityCredentials>자격 증명 보관 방식</securityCredentials>을 확인하세요."
+                    "answer": "Mac, iPhone, iPad에서는 키체인에, Windows에서는 자격 증명 관리자에, Linux에서는 데스크톱 키링에 저장되며, TablePro Sync나 Team Library를 쓰면 종단 간 암호화된 상태로 서버에도 저장됩니다. <securityCredentials>자격 증명 보관 방식</securityCredentials>을 확인하세요."
                 },
                 {
                     "id": "ai-data",

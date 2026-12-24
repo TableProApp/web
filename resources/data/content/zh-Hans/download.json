@@ -1,7 +1,7 @@
 {
     "seo": {
         "title": "下载 TablePro",
-        "description": "下载 Mac 版 TablePro，也可通过 Homebrew 安装。Linux 版可通过 Ubuntu、Fedora 或 Flatpak 安装，iPhone 和 iPad App 在 App Store 提供。"
+        "description": "下载 Mac 版 TablePro，Windows 版在 Microsoft Store 提供。Linux 版可通过 Ubuntu、Fedora 或 Flatpak 安装，iPhone 和 iPad App 在 App Store 提供。"
     },
     "og": {
         "kicker": "下载",
@@ -15,6 +15,7 @@
         "released": "发布于 {date}。",
         "universal": "通用 App。需要 {requirement}。",
         "requires": "需要 {requirement}。",
+        "windows": "在 Microsoft Store 免费提供。需要 {requirement}。",
         "linux": "运行于 {distributions}。",
         "free": "免费。需要 {requirement}。",
         "other": "TablePro 可在 {platforms} 上运行。"
@@ -31,6 +32,9 @@
     "mac": {
         "text": "需要 {requirement}，支持 {architectures}。TablePro 会自动更新。",
         "homebrew": "Homebrew"
+    },
+    "windows": {
+        "text": "需要 {requirement}，支持 {architectures}。从 Microsoft Store 安装，并由 Microsoft Store 保持更新。"
     },
     "linux": {
         "distribution": "{name} {versions}",

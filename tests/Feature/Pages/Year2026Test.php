@@ -34,13 +34,20 @@ it('renders the year in review from local data, asking GitHub for nothing', func
     Http::assertNotSent(fn(Request $request): bool => str_contains($request->url(), 'github'));
 });
 
-it('reads platform statuses from platforms.json, so Windows is not shipping', function (): void {
-    $expected = collect(year2026Data('platforms.json')['platforms'])->firstWhere('id', 'windows')['status'];
+it('reads platform statuses from platforms.json and lists the released ones by date, before the roadmap', function (): void {
+    $statuses = collect(year2026Data('platforms.json')['platforms'])->pluck('status', 'id');
+    $rows = null;
 
-    get('/2026')->assertOk()->assertInertia(fn(AssertableInertia $page) => $page
-        ->where('platforms', fn($rows): bool => collect($rows)->firstWhere('id', 'windows')['status'] === $expected));
+    get('/2026')->assertOk()->assertInertia(function (AssertableInertia $page) use (&$rows): void {
+        $rows = collect($page->toArray()['props']['platforms']);
+    });
 
-    expect($expected)->not->toBe('released');
+    $released = $rows->where('status', 'released');
+
+    expect($released->pluck('status', 'id')->all())->toBe($released->mapWithKeys(fn(array $row): array => [$row['id'] => $statuses[$row['id']]])->all())
+        ->and($rows->pluck('id')->all())->toBe(['mac', 'ios', 'linux', 'windows', 'android'])
+        ->and($released->pluck('date')->all())->toBe($released->pluck('date')->sort()->values()->all())
+        ->and($rows->firstWhere('id', 'windows')['date'])->toBe('2026-12-23');
 });
 
 it('is indexed', function (): void {

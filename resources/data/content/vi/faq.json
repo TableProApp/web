@@ -36,7 +36,7 @@
                         "native"
                     ],
                     "question": "TablePro là gì?",
-                    "answer": "Một database client native, mã nguồn mở cho Mac và Linux, có thêm ứng dụng cho iPhone và iPad, không dùng Electron hay JDBC. TablePro chạy query, sửa dữ liệu và làm việc với schema: <features>xem tất cả tính năng</features>."
+                    "answer": "Một database client native, mã nguồn mở cho Mac, Windows và Linux, có thêm ứng dụng cho iPhone và iPad, không dùng Electron hay JDBC. TablePro chạy query, sửa dữ liệu và làm việc với schema: <features>xem tất cả tính năng</features>."
                 },
                 {
                     "id": "open-source",
@@ -109,7 +109,7 @@
                 {
                     "id": "windows-linux",
                     "question": "Có phiên bản cho Windows hoặc Linux không?",
-                    "answer": "Linux thì có: <downloadLinux>TablePro cho Linux</downloadLinux> chạy trên {linuxDistributions}, và trên các bản phân phối khác qua Flatpak, với bộ engine và tính năng riêng. Không có phiên bản cho Windows, và cũng chưa có ngày phát hành."
+                    "answer": "Có, cả hai đều ở <download>trang tải về</download>: TablePro cho Windows cài từ Microsoft Store và chạy trên {windowsRequirement}, còn TablePro cho Linux chạy trên {linuxDistributions} và, qua Flatpak, trên các bản phân phối khác. Mỗi bản có bộ engine và tính năng riêng."
                 },
                 {
                     "id": "iphone-ipad",
@@ -119,7 +119,7 @@
                 {
                     "id": "languages",
                     "question": "Ứng dụng có những ngôn ngữ nào?",
-                    "answer": "Ứng dụng cho Mac hỗ trợ {macLanguages}, dù một số màn hình vẫn hiện tiếng Anh; ứng dụng cho Linux hỗ trợ {linuxLanguages}, còn ứng dụng cho iPhone và iPad hỗ trợ {iosLanguages}. Website có nhiều ngôn ngữ hơn, còn <docs>tài liệu</docs> bằng tiếng Anh."
+                    "answer": "Ứng dụng cho Mac hỗ trợ {macLanguages}, dù một số màn hình vẫn hiện tiếng Anh; ứng dụng cho Windows hỗ trợ {windowsLanguages}; ứng dụng cho Linux hỗ trợ {linuxLanguages}, còn ứng dụng cho iPhone và iPad hỗ trợ {iosLanguages}. Website có nhiều ngôn ngữ hơn, còn <docs>tài liệu</docs> bằng tiếng Anh."
                 }
             ]
         },
@@ -133,7 +133,7 @@
                 {
                     "id": "supported-databases",
                     "question": "Tôi kết nối được tới những cơ sở dữ liệu nào?",
-                    "answer": "Ứng dụng cho Mac kết nối tới {featuredEngines} và nhiều engine khác, còn ứng dụng cho Linux và cho iPhone, iPad có bộ engine riêng. Trang <databases>cơ sở dữ liệu được hỗ trợ</databases> liệt kê khả năng của từng engine."
+                    "answer": "Ứng dụng cho Mac kết nối tới {featuredEngines} và nhiều engine khác, còn ứng dụng cho Windows, cho Linux và cho iPhone, iPad có bộ engine riêng. Trang <databases>cơ sở dữ liệu được hỗ trợ</databases> liệt kê khả năng của từng engine."
                 },
                 {
                     "id": "drivers",
@@ -167,7 +167,7 @@
                 {
                     "id": "passwords",
                     "question": "Mật khẩu của tôi được lưu ở đâu?",
-                    "answer": "Trong Keychain trên Mac, iPhone và iPad, trong keyring của desktop trên Linux, và khi dùng TablePro Sync hoặc Team Library thì cả trên server, ở dạng mã hóa đầu cuối: <securityCredentials>xem cách lưu thông tin đăng nhập</securityCredentials>."
+                    "answer": "Trong Keychain trên Mac, iPhone và iPad, trong Credential Manager trên Windows, trong keyring của desktop trên Linux, và khi dùng TablePro Sync hoặc Team Library thì cả trên server, ở dạng mã hóa đầu cuối: <securityCredentials>xem cách lưu thông tin đăng nhập</securityCredentials>."
                 },
                 {
                     "id": "ai-data",

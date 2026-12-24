@@ -26,7 +26,7 @@ it('stays short and never ties a seat to one platform', function (): void {
     $words = str_word_count(strip_tags(implode(' ', Arr::flatten(json_decode($copy, true)))));
 
     // "Each Mac gets every Pro feature" read as "not on Linux" (owner, 2026-11-08).
-    expect($copy)->not->toMatch('/\bMacs?\b(?! or Linux)/')
+    expect($copy)->not->toMatch('/\bMacs?\b(?!, Windows or Linux)/')
         ->and($words)->toBeLessThanOrEqual(530);
 });
 

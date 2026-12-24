@@ -2,9 +2,9 @@
  * resources/data/platforms.json, typed: where TablePro runs, what each build
  * needs, and where to get it.
  *
- * Only a `released` platform carries requirements, destinations and a
- * release. Linux and Windows are listed with their status and nothing else,
- * so no component can render a requirement, a button or a date for them.
+ * A `released` platform carries requirements, destinations and a release.
+ * Linux carried its record before it shipped, so pages could be built
+ * against it; `status` alone decides whether a platform shows.
  * Every phrase around these values (the "or later" sentence, "Apple silicon",
  * "Mac app") is a `platforms` catalog entry; this module joins them.
  *
@@ -25,6 +25,9 @@ export type MacArchitecture = 'arm64' | 'x86_64';
 export type LinuxArchitecture = 'x86_64' | 'arm64';
 
 export type LinuxChannel = 'beta' | 'stable';
+
+// Microsoft's spellings, shown as they are: "x64 or Arm64".
+export type WindowsArchitecture = 'x64' | 'Arm64';
 
 export interface Requirements {
     // Apple's system names, never translated: `["iOS", "iPadOS"]`.
@@ -50,6 +53,7 @@ export type Destination =
     | { kind: 'homebrew'; command: string; url: string }
     | { kind: 'releases'; url: string }
     | { kind: 'app-store'; url: string; appId: string }
+    | { kind: 'microsoft-store'; url: string; productId: string }
     | { kind: 'ppa'; channel: LinuxChannel; repository: string; commands: string[]; update: string }
     | { kind: 'copr'; channel: LinuxChannel; repository: string; commands: string[]; update: string }
     | { kind: 'flatpak'; channel: LinuxChannel; appId: string; branch: string; url: string; commands: string[]; update: string }
@@ -126,18 +130,19 @@ export interface LinuxPlatform extends Omit<ReleasedPlatformBase, 'status'> {
     architectures: LinuxArchitecture[];
 }
 
-export interface UnreleasedPlatform {
+export interface WindowsPlatform extends ReleasedPlatformBase {
     id: 'windows';
-    status: 'prototype' | 'none';
+    requirements: Requirements;
+    architectures: WindowsArchitecture[];
 }
 
 export type ApplePlatform = MacPlatform | IosPlatform;
 
 export type ReleasedLinuxPlatform = LinuxPlatform & { status: 'released' };
 
-export type ReleasedPlatform = ApplePlatform | ReleasedLinuxPlatform;
+export type ReleasedPlatform = ApplePlatform | WindowsPlatform | ReleasedLinuxPlatform;
 
-export type Platform = ApplePlatform | LinuxPlatform | UnreleasedPlatform;
+export type Platform = ApplePlatform | WindowsPlatform | LinuxPlatform;
 
 export interface PlatformsData {
     verifiedAt: string;
@@ -173,6 +178,10 @@ export function iosPlatform(): IosPlatform {
 // Linux's record whether or not it has shipped; ask `isReleased` before showing it.
 export function linuxPlatform(): LinuxPlatform {
     return find('linux') as LinuxPlatform;
+}
+
+export function windowsPlatform(): WindowsPlatform {
+    return find('windows') as WindowsPlatform;
 }
 
 function find(id: PlatformId): Platform {

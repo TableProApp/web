@@ -22,9 +22,9 @@ class Year2026Controller extends Controller
     public const PAGE = 'year-2026';
 
     /**
-     * Platforms in milestone order, with the status the site already tracks.
+     * Platforms in release order, then the one on the roadmap, with the status the site already tracks.
      */
-    private const PLATFORM_ORDER = ['mac', 'ios', 'windows', 'linux', 'android'];
+    private const PLATFORM_ORDER = ['mac', 'ios', 'linux', 'windows', 'android'];
 
     public function __invoke(ContentRepository $content): Response
     {

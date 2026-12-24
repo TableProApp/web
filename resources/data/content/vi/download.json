@@ -1,7 +1,7 @@
 {
     "seo": {
         "title": "Tải TablePro",
-        "description": "Tải TablePro cho Mac hoặc cài bằng Homebrew. Bản cho Linux cài trên Ubuntu, Fedora hoặc qua Flatpak; ứng dụng iPhone và iPad có trên App Store."
+        "description": "Tải TablePro cho Mac, hoặc cho Windows từ Microsoft Store. Bản cho Linux cài trên Ubuntu, Fedora hoặc qua Flatpak; ứng dụng iPhone và iPad có trên App Store."
     },
     "og": {
         "kicker": "Tải về",
@@ -15,6 +15,7 @@
         "released": "Phát hành ngày {date}.",
         "universal": "Ứng dụng Universal. Yêu cầu {requirement}.",
         "requires": "Yêu cầu {requirement}.",
+        "windows": "Miễn phí, từ Microsoft Store. Yêu cầu {requirement}.",
         "linux": "Chạy trên {distributions}.",
         "free": "Miễn phí. Yêu cầu {requirement}.",
         "other": "TablePro chạy trên {platforms}."
@@ -31,6 +32,9 @@
     "mac": {
         "text": "Yêu cầu {requirement}, chạy trên {architectures}. TablePro tự cập nhật.",
         "homebrew": "Homebrew"
+    },
+    "windows": {
+        "text": "Yêu cầu {requirement}, chạy trên {architectures}. Ứng dụng cài từ Microsoft Store và được Microsoft Store cập nhật."
     },
     "linux": {
         "distribution": "{name} {versions}",

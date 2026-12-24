@@ -10,14 +10,14 @@
     "breadcrumb": "À propos",
     "header": {
         "title": "Un client de bases de données développé au grand jour.",
-        "lead": "L’équipe TablePro développe TablePro pour Mac, Linux, iPhone et iPad. Les licences et les sponsors le financent."
+        "lead": "L’équipe TablePro développe TablePro pour Mac, Windows, Linux, iPhone et iPad. Les licences et les sponsors le financent."
     },
     "principles": {
         "title": "Principes",
         "items": [
-            { "id": "native", "name": "Natif", "text": "Une app par plateforme, chacune avec son propre toolkit : Swift avec AppKit et SwiftUI sur les appareils Apple, Rust avec GTK 4 sur Linux." },
+            { "id": "native", "name": "Natif", "text": "Une app par plateforme, chacune avec son propre toolkit : Swift avec AppKit et SwiftUI sur les appareils Apple, C# avec WinUI 3 sur Windows, Rust avec GTK 4 sur Linux." },
             { "id": "open", "name": "Ouvert", "text": "Tout le code est sur GitHub sous AGPLv3, fonctionnalités payantes comprises." },
-            { "id": "private", "name": "Confidentiel", "text": "Les mots de passe restent dans le trousseau de votre système : le Trousseau sur les appareils Apple, un trousseau Secret Service sur Linux." },
+            { "id": "private", "name": "Confidentiel", "text": "Les mots de passe restent dans le trousseau de votre système : le Trousseau sur les appareils Apple, le Gestionnaire d’identification sur Windows, un trousseau Secret Service sur Linux." },
             { "id": "independent", "name": "Indépendant", "text": "Les licences payantes et les sponsors financent TablePro. Le projet n’a aucun investisseur et ne vend aucune donnée." }
         ]
     },

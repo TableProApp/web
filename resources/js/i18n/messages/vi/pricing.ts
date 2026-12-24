@@ -30,7 +30,7 @@ export default {
             name: 'Pro',
             description: 'Các tính năng trả phí, cho một người.',
             activation: {
-                other: 'Một người, tối đa {count} máy tính, Mac hoặc Linux.',
+                other: 'Một người, tối đa {count} máy tính, Mac, Windows hoặc Linux.',
             },
             includesTitle: 'Mọi thứ trong gói Miễn phí, cộng thêm',
             cta: 'Mua gói Pro',
@@ -39,7 +39,7 @@ export default {
             name: 'Team',
             description: 'Pro cho mọi người, cùng connection dùng chung.',
             activation: {
-                other: 'Một người mỗi seat, tối đa {count} máy tính, Mac hoặc Linux.',
+                other: 'Một người mỗi seat, tối đa {count} máy tính, Mac, Windows hoặc Linux.',
             },
             includesTitle: 'Mọi thứ trong gói Pro, cộng thêm',
             cta: 'Mua gói Team',
@@ -107,8 +107,8 @@ export default {
         },
         macs: 'Số máy tính',
         macsFree: 'Không cần license',
-        macsStarter: { other: 'Tối đa {count}, Mac hoặc Linux' },
-        macsTeam: { other: 'Tối đa {count} mỗi seat, Mac hoặc Linux' },
+        macsStarter: { other: 'Tối đa {count}, Mac, Windows hoặc Linux' },
+        macsTeam: { other: 'Tối đa {count} mỗi seat, Mac, Windows hoặc Linux' },
         everythingElse: 'Mọi phần còn lại của ứng dụng',
         everythingElseDetail: 'Mọi engine được hỗ trợ, SQL editor, trợ lý AI, MCP server và Safe Mode',
         iphoneNote: 'Ứng dụng cho iPhone và iPad không có tính năng trả phí. Trên iPhone và iPad, iCloud Sync miễn phí; muốn đồng bộ với máy Mac thì máy Mac cần gói Pro hoặc Team.',

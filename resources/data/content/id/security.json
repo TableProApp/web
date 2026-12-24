@@ -31,7 +31,7 @@
             "nav": "Kredensial",
             "title": "Kata sandi tetap di rantai kunci sistem Anda",
             "text": [
-                "Aplikasi Mac menyimpan kata sandi, frasa sandi key, key penyedia AI, dan sesi masuk Anda di Rantai Kunci macOS. iPhone dan iPad juga memakai Rantai Kunci, dan Linux memakai keyring Secret Service seperti GNOME Keyring atau KWallet.",
+                "Aplikasi Mac menyimpan kata sandi, frasa sandi key, key penyedia AI, dan sesi masuk Anda di Rantai Kunci macOS. iPhone dan iPad juga memakai Rantai Kunci, Windows memakai Credential Manager, dan Linux memakai keyring Secret Service seperti GNOME Keyring atau KWallet.",
                 "iCloud Sync nonaktif hingga Anda mengaktifkannya, dan kata sandi hanya disinkronkan melalui Rantai Kunci iCloud jika Anda juga mengaktifkan <ui>Passwords</ui> di Mac atau <ui>Sync Passwords</ui> di iPhone dan iPad.",
                 "Di Mac, TablePro Sync dan Team Library hanya mengirim kata sandi dalam keadaan terenkripsi end-to-end, dengan kunci yang dipegang perangkat yang Anda setujui dan rekan tim yang sudah dikonfirmasi."
             ],

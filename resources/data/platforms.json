@@ -55,7 +55,39 @@
         },
         {
             "id": "windows",
-            "status": "none"
+            "status": "released",
+            "deviceNames": [
+                "Windows"
+            ],
+            "page": null,
+            "requirements": {
+                "systems": [
+                    "Windows"
+                ],
+                "minVersion": "10.0.17763",
+                "displayVersion": "10",
+                "releaseName": "1809"
+            },
+            "architectures": [
+                "x64",
+                "Arm64"
+            ],
+            "destinations": [
+                {
+                    "kind": "microsoft-store",
+                    "url": "https://apps.microsoft.com/detail/9NP29CB9L13X",
+                    "productId": "9NP29CB9L13X"
+                }
+            ],
+            "release": {
+                "version": "0.1.0",
+                "build": null,
+                "publishedAt": "2026-12-23"
+            },
+            "appLanguages": [
+                "en"
+            ],
+            "evidence": "the Microsoft Store listing 9NP29CB9L13X and its displaycatalog record (package 0.1.0.0, x64 and Arm64, MinVersion 10.0.17763, en-US), read 2026-12-24"
         },
         {
             "id": "linux",

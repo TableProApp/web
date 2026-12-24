@@ -36,8 +36,8 @@ export default {
             "name": "Pro",
             "description": "Die Bezahlfunktionen, für eine Person.",
             "activation": {
-                "one": "Eine Person, {count} Computer, Mac oder Linux.",
-                "other": "Eine Person, bis zu {count} Computer, Mac oder Linux."
+                "one": "Eine Person, {count} Computer, Mac, Windows oder Linux.",
+                "other": "Eine Person, bis zu {count} Computer, Mac, Windows oder Linux."
             },
             "includesTitle": "Alles aus Kostenlos, plus",
             "cta": "Pro kaufen"
@@ -46,8 +46,8 @@ export default {
             "name": "Team",
             "description": "Pro für alle, dazu geteilte Verbindungen.",
             "activation": {
-                "one": "Eine Person pro Arbeitsplatz, {count} Computer, Mac oder Linux.",
-                "other": "Eine Person pro Arbeitsplatz, bis zu {count} Computer, Mac oder Linux."
+                "one": "Eine Person pro Arbeitsplatz, {count} Computer, Mac, Windows oder Linux.",
+                "other": "Eine Person pro Arbeitsplatz, bis zu {count} Computer, Mac, Windows oder Linux."
             },
             "includesTitle": "Alles aus Pro, plus",
             "cta": "Team kaufen",
@@ -124,12 +124,12 @@ export default {
         "macs": "Computer",
         "macsFree": "Keine Lizenz",
         "macsStarter": {
-            "one": "{count}, Mac oder Linux",
-            "other": "Bis zu {count}, Mac oder Linux"
+            "one": "{count}, Mac, Windows oder Linux",
+            "other": "Bis zu {count}, Mac, Windows oder Linux"
         },
         "macsTeam": {
-            "one": "{count} pro Arbeitsplatz, Mac oder Linux",
-            "other": "Bis zu {count} pro Arbeitsplatz, Mac oder Linux"
+            "one": "{count} pro Arbeitsplatz, Mac, Windows oder Linux",
+            "other": "Bis zu {count} pro Arbeitsplatz, Mac, Windows oder Linux"
         },
         "everythingElse": "Alles andere in der App",
         "everythingElseDetail": "Alle unterstützten Datenbanksysteme, SQL-Editor, KI-Assistent, MCP-Server und Safe Mode",

@@ -29,13 +29,15 @@ use Illuminate\Support\Facades\Http;
  * - the iTunes lookup in the `us` storefront against `ios.release.version`,
  *   `ios.requirements.minVersion` and `ios.price.amount`;
  * - the iTunes lookup in each storefront `ios.storefrontExclusions` names,
- *   where the app is expected to be missing.
+ *   where the app is expected to be missing;
+ * - the Microsoft Store catalog against `windows.release.version` and
+ *   `windows.requirements.minVersion`.
  *
  * It prints one row per comparison and exits non-zero when any differs or any
  * source cannot be read, because an unchecked fact is not a checked one.
  */
 #[Signature('release:check')]
-#[Description('Compare GitHub, the Sparkle appcast, Homebrew, the App Store and, once Linux ships, its PPA, COPR and Flatpak repository with resources/data/platforms.json.')]
+#[Description('Compare GitHub, the Sparkle appcast, Homebrew, the App Store, the Microsoft Store and, once Linux ships, its PPA, COPR and Flatpak repository with resources/data/platforms.json.')]
 class ReleaseCheckCommand extends Command
 {
     private const TIMEOUT_SECONDS = 10;
@@ -102,6 +104,10 @@ class ReleaseCheckCommand extends Command
             $this->checkLinux($platforms, $linuxReleases);
         }
 
+        if ($platforms->isReleased('windows')) {
+            $this->checkWindows($platforms);
+        }
+
         $this->table(['Channel', 'Field', 'platforms.json', 'Live', 'Result'], $this->rows);
 
         $failures = array_filter($this->rows, fn(array $row): bool => in_array($row[4], [self::DRIFT, self::UNREADABLE], true));
@@ -141,6 +147,49 @@ class ReleaseCheckCommand extends Command
 
         $flatpak = $platforms->destination('linux', 'flatpak');
         $this->compare('Flatpak repository', 'flatpakref reachable', 'yes', is_array($flatpak) ? $this->reachable((string) $flatpak['url']) : null);
+    }
+
+    private function checkWindows(PlatformCatalog $platforms): void
+    {
+        $windows = $platforms->find('windows') ?? [];
+        $productId = $this->string($platforms->destination('windows', 'microsoft-store')['productId'] ?? null);
+        $package = $productId !== null ? $this->storePackage($productId) : null;
+
+        $this->compare('Microsoft Store', 'version', $this->string($windows['release']['version'] ?? null), $package['version'] ?? null);
+        $this->compare('Microsoft Store', 'minimum Windows', $this->string($windows['requirements']['minVersion'] ?? null), $package['minimum'] ?? null);
+    }
+
+    /**
+     * The package the Microsoft Store serves. Its full name carries the version (`TablePro.TablePro_0.1.0.0_neutral_~_…`,
+     * whose fourth part the Store reserves), and the minimum Windows is one 64-bit number of four 16-bit parts.
+     *
+     * @return array{version: string, minimum: string|null}|null
+     */
+    private function storePackage(string $productId): ?array
+    {
+        try {
+            $response = Http::timeout(self::TIMEOUT_SECONDS)->get('https://displaycatalog.mp.microsoft.com/v7.0/products', [
+                'bigIds' => $productId,
+                'market' => 'US',
+                'languages' => 'en-US',
+                'MS-CV' => 'release-check.1',
+            ]);
+        } catch (\Throwable) {
+            return null;
+        }
+
+        $package = $response->ok() ? $response->json('Products.0.DisplaySkuAvailabilities.0.Sku.Properties.Packages.0') : null;
+
+        if (! is_array($package) || ! is_string($package['PackageFullName'] ?? null) || preg_match('/^[^_]+_(\d+\.\d+\.\d+)\.\d+_/', $package['PackageFullName'], $matches) !== 1) {
+            return null;
+        }
+
+        $minimum = $package['PlatformDependencies'][0]['MinVersion'] ?? null;
+
+        return [
+            'version' => $matches[1],
+            'minimum' => is_int($minimum) ? implode('.', [$minimum >> 48, ($minimum >> 32) & 0xFFFF, ($minimum >> 16) & 0xFFFF]) : null,
+        ];
     }
 
     // `ppa:tablepro/tablepro-beta` publishes `0.1.0~beta.1-0ppa1~26.04`; the upstream part is the release.

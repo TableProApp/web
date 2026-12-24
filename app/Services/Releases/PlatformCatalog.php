@@ -109,7 +109,7 @@ class PlatformCatalog
     }
 
     /**
-     * A platform's destination of one kind (`dmg`, `homebrew`, `releases`, `app-store`), or null.
+     * A platform's first destination of one kind (`dmg`, `homebrew`, `releases`, `app-store`, `microsoft-store`), or null.
      *
      * @return array<string, mixed>|null
      */
