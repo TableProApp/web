@@ -1,15 +1,100 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-10-10T15:54:18Z",
-  "commit": "fffab9aff14cc7398b1c1f884fbc79ac66be962f",
-  "release": "v1.20261010.4",
-  "contentSha256": "552642680fabb82251d0068c449c079569ca16dd6f8689a5687f22c6c7b2a432",
+  "generatedAt": "2026-12-24T11:19:40Z",
+  "commit": "91b5d5cc66fd9c2e42b52d97cc728274b518dc86",
+  "release": "v1.20261224.5",
+  "contentSha256": "085fbba42e25a556a37129a1489aa90af8f00adff26710515a694b68fb0672e6",
   "integrations": [
+    {
+      "slug": "agent-skill",
+      "name": "Agent Skill",
+      "summary": "Add and list saved TablePro connections from an AI coding agent, with no form to fill in.",
+      "description": "A skill in the SKILL.md format for Claude Code and other agents that load skills. Ask the agent to add a database, and it reads the SSH details from your SSH config, builds a tablepro://import link and opens it. TablePro shows its review sheet, and nothing is saved until you confirm it.\n\nIt lists saved connections over AppleScript to avoid a duplicate name, and reads the new entry back afterwards. For the database password, it runs a command over SSH, with sudo, that reads the value from a file on your server and copies it to your clipboard without printing it, so you can paste it into the connection editor. If Universal Clipboard is on, the password can reach your other devices. Every connection it adds asks before a write or is read only. It runs no query.\n\nInstall it by cloning the repository into your agent's skills folder. Needs macOS.",
+      "tier": "community",
+      "status": {
+        "state": "active"
+      },
+      "publisher": {
+        "name": "Hargun Singh Rana",
+        "github": "hargunrana",
+        "githubId": 81432834
+      },
+      "source": {
+        "type": "github",
+        "repo": "hargunrana/agent-skill-for-tablepro",
+        "repoId": 1507543377,
+        "url": "https://github.com/hargunrana/agent-skill-for-tablepro"
+      },
+      "license": "MIT",
+      "install": {
+        "type": "github-release",
+        "url": "https://github.com/hargunrana/agent-skill-for-tablepro/releases/latest"
+      },
+      "host": {
+        "name": "Claude Code",
+        "url": "https://claude.com/product/claude-code"
+      },
+      "minTableProVersion": {
+        "macos": "0.91.1"
+      },
+      "platforms": [
+        "macos"
+      ],
+      "categories": [
+        "ai-clients"
+      ],
+      "surfaces": [
+        "url-scheme",
+        "applescript"
+      ],
+      "disclosures": {
+        "reads": [
+          "connections"
+        ],
+        "writes": [],
+        "accessNote": "AppleScript lists only connections whose External Clients level is not Blocked. An import link saves nothing until you confirm its review sheet.",
+        "lowersSafeMode": false,
+        "network": "internet",
+        "networkNote": "The agent sends what it reads, such as connection names, hosts and ports, to its model provider. The password is never printed, so it is not sent.",
+        "account": false,
+        "payment": "free"
+      },
+      "links": {
+        "homepage": "https://github.com/hargunrana/agent-skill-for-tablepro",
+        "issues": "https://github.com/hargunrana/agent-skill-for-tablepro/issues"
+      },
+      "icon": {
+        "512": {
+          "file": "agent-skill-icon-512-3fa9305acdde.png",
+          "width": 512,
+          "height": 512,
+          "sha256": "3fa9305acdde36ef7ff8c21d85f747b754cda87973d3b4ed44abe80cf617535f"
+        },
+        "128": {
+          "file": "agent-skill-icon-128-ceb4b84201c5.png",
+          "width": 128,
+          "height": 128,
+          "sha256": "ceb4b84201c577d52be70f3b67bde8b99cbf03352b6ff5bba2e5fb34ca7b6912"
+        }
+      },
+      "keywords": [
+        "skill",
+        "agent",
+        "claude",
+        "connections",
+        "ssh"
+      ],
+      "addedAt": "2026-12-22",
+      "lastVerifiedAt": "2026-12-22",
+      "summarySha256": "4cf3eaab68e2b2d6df608aba7aaeee02fad102f9b035c6ca63968dc0a52df8a7",
+      "closedSource": false,
+      "screenshots": []
+    },
     {
       "slug": "claude-code",
       "name": "Claude Code",
       "summary": "Connect Claude Code to your databases through the MCP server built into TablePro.",
-      "description": "Claude Code runs the bundled tablepro-mcp bridge as a local MCP server. Setup is one claude mcp add command.",
+      "description": "On a Mac, Claude Code runs the bundled tablepro-mcp bridge as a local MCP server. On Linux, it connects to TablePro's MCP server over HTTP on 127.0.0.1 with an access token. Setup is one claude mcp add command.",
       "tier": "official",
       "status": {
         "state": "active"
@@ -24,24 +109,26 @@
         "type": "github",
         "repo": "TableProApp/TablePro",
         "repoId": 1117891044,
-        "path": "TablePro/Core/MCP",
-        "url": "https://github.com/TableProApp/TablePro/tree/HEAD/TablePro/Core/MCP"
+        "path": "apple/TablePro/Core/MCP",
+        "url": "https://github.com/TableProApp/TablePro/tree/HEAD/apple/TablePro/Core/MCP"
       },
       "license": "AGPL-3.0-only",
       "install": {
         "type": "built-in",
-        "docs": "https://docs.tablepro.app/integrations/mcp-clients#claude-code",
-        "url": "https://docs.tablepro.app/integrations/mcp-clients#claude-code"
+        "docs": "https://docs.tablepro.app/mac/ai-clients#connect-an-app",
+        "url": "https://docs.tablepro.app/mac/ai-clients#connect-an-app"
       },
       "host": {
         "name": "Claude Code",
         "url": "https://claude.com/product/claude-code"
       },
       "minTableProVersion": {
-        "macos": "0.37.0"
+        "macos": "0.37.0",
+        "linux": "0.1.0-beta.1"
       },
       "platforms": [
-        "macos"
+        "macos",
+        "linux"
       ],
       "categories": [
         "ai-clients",
@@ -60,7 +147,7 @@
           "data",
           "schema"
         ],
-        "accessNote": "Uses the Read & Write token of the bundled bridge. Each connection's External Clients level and Safe Mode still apply.",
+        "accessNote": "On a Mac it uses the Read & Write token of the bundled bridge, on Linux the access token from the MCP page of Preferences. Each connection's External Clients level and Safe Mode still apply.",
         "lowersSafeMode": false,
         "network": "internet",
         "networkNote": "Claude Code sends tool results, such as connection names, schemas and rows, to its model provider.",
@@ -68,22 +155,22 @@
         "payment": "free"
       },
       "links": {
-        "homepage": "https://docs.tablepro.app/integrations/mcp-clients#claude-code",
+        "homepage": "https://docs.tablepro.app/mac/ai-clients#connect-an-app",
         "docs": "https://docs.tablepro.app/developers/mcp-tools",
         "issues": "https://github.com/TableProApp/TablePro/issues"
       },
       "icon": {
         "512": {
-          "file": "claude-code-icon-512-167a3fc0cdf5.png",
+          "file": "claude-code-icon-512-f11d925044d9.png",
           "width": 512,
           "height": 512,
-          "sha256": "167a3fc0cdf58d80f908b53158ecff1c4e8f46ca8fc797461cb88236ea3ddfaf"
+          "sha256": "f11d925044d964af422f920987291591fac6bff1a7486b3fb8cb8606f58ed6d5"
         },
         "128": {
-          "file": "claude-code-icon-128-ef26f09ef678.png",
+          "file": "claude-code-icon-128-6fb0212d74f9.png",
           "width": 128,
           "height": 128,
-          "sha256": "ef26f09ef6786ee5e06947b76f6ca40ea2b64c76ccf241c187b1c99877710d45"
+          "sha256": "6fb0212d74f9d828f2130f70f16dbf7e6e782e7a53b2d24114c0bbe97b4e2223"
         }
       },
       "keywords": [
@@ -94,7 +181,7 @@
         "ai"
       ],
       "addedAt": "2026-10-10",
-      "lastVerifiedAt": "2026-10-10",
+      "lastVerifiedAt": "2026-11-08",
       "summarySha256": "e50b52a1e380694c21f48aa9430e7d042821133904d5544f93246c40fea75b1c",
       "closedSource": false,
       "screenshots": []
@@ -118,14 +205,14 @@
         "type": "github",
         "repo": "TableProApp/TablePro",
         "repoId": 1117891044,
-        "path": "TablePro/Core/MCP",
-        "url": "https://github.com/TableProApp/TablePro/tree/HEAD/TablePro/Core/MCP"
+        "path": "apple/TablePro/Core/MCP",
+        "url": "https://github.com/TableProApp/TablePro/tree/HEAD/apple/TablePro/Core/MCP"
       },
       "license": "AGPL-3.0-only",
       "install": {
         "type": "built-in",
-        "docs": "https://docs.tablepro.app/integrations/mcp-clients#clients-that-take-the-json-above",
-        "url": "https://docs.tablepro.app/integrations/mcp-clients#clients-that-take-the-json-above"
+        "docs": "https://docs.tablepro.app/mac/ai-clients#connect-an-app",
+        "url": "https://docs.tablepro.app/mac/ai-clients#connect-an-app"
       },
       "host": {
         "name": "Claude Desktop",
@@ -161,22 +248,22 @@
         "payment": "free"
       },
       "links": {
-        "homepage": "https://docs.tablepro.app/integrations/mcp-clients#clients-that-take-the-json-above",
+        "homepage": "https://docs.tablepro.app/mac/ai-clients#connect-an-app",
         "docs": "https://docs.tablepro.app/developers/mcp-tools",
         "issues": "https://github.com/TableProApp/TablePro/issues"
       },
       "icon": {
         "512": {
-          "file": "claude-desktop-icon-512-167a3fc0cdf5.png",
+          "file": "claude-desktop-icon-512-f11d925044d9.png",
           "width": 512,
           "height": 512,
-          "sha256": "167a3fc0cdf58d80f908b53158ecff1c4e8f46ca8fc797461cb88236ea3ddfaf"
+          "sha256": "f11d925044d964af422f920987291591fac6bff1a7486b3fb8cb8606f58ed6d5"
         },
         "128": {
-          "file": "claude-desktop-icon-128-ef26f09ef678.png",
+          "file": "claude-desktop-icon-128-6fb0212d74f9.png",
           "width": 128,
           "height": 128,
-          "sha256": "ef26f09ef6786ee5e06947b76f6ca40ea2b64c76ccf241c187b1c99877710d45"
+          "sha256": "6fb0212d74f9d828f2130f70f16dbf7e6e782e7a53b2d24114c0bbe97b4e2223"
         }
       },
       "keywords": [
@@ -210,14 +297,14 @@
         "type": "github",
         "repo": "TableProApp/TablePro",
         "repoId": 1117891044,
-        "path": "TablePro/Core/Services/Infrastructure",
-        "url": "https://github.com/TableProApp/TablePro/tree/HEAD/TablePro/Core/Services/Infrastructure"
+        "path": "apple/TablePro/Core/App",
+        "url": "https://github.com/TableProApp/TablePro/tree/HEAD/apple/TablePro/Core/App"
       },
       "license": "AGPL-3.0-only",
       "install": {
         "type": "built-in",
-        "docs": "https://docs.tablepro.app/integrations/terminal",
-        "url": "https://docs.tablepro.app/integrations/terminal"
+        "docs": "https://docs.tablepro.app/mac/command-line",
+        "url": "https://docs.tablepro.app/mac/command-line"
       },
       "minTableProVersion": {
         "macos": "0.57.0"
@@ -241,8 +328,8 @@
         "payment": "free"
       },
       "links": {
-        "homepage": "https://docs.tablepro.app/integrations/terminal",
-        "docs": "https://docs.tablepro.app/connections/urls",
+        "homepage": "https://docs.tablepro.app/mac/command-line",
+        "docs": "https://docs.tablepro.app/databases/connection-urls",
         "issues": "https://github.com/TableProApp/TablePro/issues"
       },
       "icon": {
@@ -290,14 +377,14 @@
         "type": "github",
         "repo": "TableProApp/TablePro",
         "repoId": 1117891044,
-        "path": "TablePro/Core/MCP",
-        "url": "https://github.com/TableProApp/TablePro/tree/HEAD/TablePro/Core/MCP"
+        "path": "apple/TablePro/Core/MCP",
+        "url": "https://github.com/TableProApp/TablePro/tree/HEAD/apple/TablePro/Core/MCP"
       },
       "license": "AGPL-3.0-only",
       "install": {
         "type": "built-in",
-        "docs": "https://docs.tablepro.app/integrations/mcp-clients#clients-that-take-the-json-above",
-        "url": "https://docs.tablepro.app/integrations/mcp-clients#clients-that-take-the-json-above"
+        "docs": "https://docs.tablepro.app/mac/ai-clients#connect-an-app",
+        "url": "https://docs.tablepro.app/mac/ai-clients#connect-an-app"
       },
       "host": {
         "name": "Cursor",
@@ -334,22 +421,22 @@
         "payment": "free"
       },
       "links": {
-        "homepage": "https://docs.tablepro.app/integrations/mcp-clients#clients-that-take-the-json-above",
+        "homepage": "https://docs.tablepro.app/mac/ai-clients#connect-an-app",
         "docs": "https://docs.tablepro.app/developers/mcp-tools",
         "issues": "https://github.com/TableProApp/TablePro/issues"
       },
       "icon": {
         "512": {
-          "file": "cursor-icon-512-167a3fc0cdf5.png",
+          "file": "cursor-icon-512-0db6fb577003.png",
           "width": 512,
           "height": 512,
-          "sha256": "167a3fc0cdf58d80f908b53158ecff1c4e8f46ca8fc797461cb88236ea3ddfaf"
+          "sha256": "0db6fb57700328cc5aa493b111605caf3478384751692c95edd706041a80fa92"
         },
         "128": {
-          "file": "cursor-icon-128-ef26f09ef678.png",
+          "file": "cursor-icon-128-b36ea91b760a.png",
           "width": 128,
           "height": 128,
-          "sha256": "ef26f09ef6786ee5e06947b76f6ca40ea2b64c76ccf241c187b1c99877710d45"
+          "sha256": "b36ea91b760a9c8ac503d177ce2a0fcb4ff21dc42e2e5b1429c6cce91b2fa2e3"
         }
       },
       "keywords": [
@@ -476,14 +563,14 @@
         "type": "github",
         "repo": "TableProApp/TablePro",
         "repoId": 1117891044,
-        "path": "TableProMobile/TableProMobile/Intents",
-        "url": "https://github.com/TableProApp/TablePro/tree/HEAD/TableProMobile/TableProMobile/Intents"
+        "path": "apple/TableProMobile/TableProMobile/Intents",
+        "url": "https://github.com/TableProApp/TablePro/tree/HEAD/apple/TableProMobile/TableProMobile/Intents"
       },
       "license": "AGPL-3.0-only",
       "install": {
         "type": "built-in",
-        "docs": "https://docs.tablepro.app/integrations/ios-shortcuts",
-        "url": "https://docs.tablepro.app/integrations/ios-shortcuts"
+        "docs": "https://docs.tablepro.app/mac/apple-shortcuts",
+        "url": "https://docs.tablepro.app/mac/apple-shortcuts"
       },
       "host": {
         "name": "Shortcuts",
@@ -517,7 +604,7 @@
         "payment": "free"
       },
       "links": {
-        "homepage": "https://docs.tablepro.app/integrations/ios-shortcuts",
+        "homepage": "https://docs.tablepro.app/mac/apple-shortcuts",
         "issues": "https://github.com/TableProApp/TablePro/issues"
       },
       "icon": {
@@ -551,7 +638,7 @@
       "slug": "zed",
       "name": "Zed",
       "summary": "Connect Zed's agent to your databases through the MCP server built into TablePro.",
-      "description": "Zed runs the bundled tablepro-mcp bridge as a local MCP server. Setup is one entry under context_servers in Zed's settings file.",
+      "description": "On a Mac, Zed runs the bundled tablepro-mcp bridge as a local MCP server. On Linux, it connects to TablePro's MCP server over HTTP on 127.0.0.1 with an access token. Setup is one entry under context_servers in Zed's settings file.",
       "tier": "official",
       "status": {
         "state": "active"
@@ -566,24 +653,26 @@
         "type": "github",
         "repo": "TableProApp/TablePro",
         "repoId": 1117891044,
-        "path": "TablePro/Core/MCP",
-        "url": "https://github.com/TableProApp/TablePro/tree/HEAD/TablePro/Core/MCP"
+        "path": "apple/TablePro/Core/MCP",
+        "url": "https://github.com/TableProApp/TablePro/tree/HEAD/apple/TablePro/Core/MCP"
       },
       "license": "AGPL-3.0-only",
       "install": {
         "type": "built-in",
-        "docs": "https://docs.tablepro.app/integrations/mcp-clients#zed",
-        "url": "https://docs.tablepro.app/integrations/mcp-clients#zed"
+        "docs": "https://docs.tablepro.app/mac/ai-clients#connect-an-app",
+        "url": "https://docs.tablepro.app/mac/ai-clients#connect-an-app"
       },
       "host": {
         "name": "Zed",
         "url": "https://zed.dev"
       },
       "minTableProVersion": {
-        "macos": "0.37.0"
+        "macos": "0.37.0",
+        "linux": "0.1.0-beta.1"
       },
       "platforms": [
-        "macos"
+        "macos",
+        "linux"
       ],
       "categories": [
         "ai-clients",
@@ -602,7 +691,7 @@
           "data",
           "schema"
         ],
-        "accessNote": "Uses the Read & Write token of the bundled bridge. Each connection's External Clients level and Safe Mode still apply.",
+        "accessNote": "On a Mac it uses the Read & Write token of the bundled bridge, on Linux the access token from the MCP page of Preferences. Each connection's External Clients level and Safe Mode still apply.",
         "lowersSafeMode": false,
         "network": "internet",
         "networkNote": "Zed sends tool results, such as connection names, schemas and rows, to its model provider.",
@@ -610,22 +699,22 @@
         "payment": "free"
       },
       "links": {
-        "homepage": "https://docs.tablepro.app/integrations/mcp-clients#zed",
+        "homepage": "https://docs.tablepro.app/mac/ai-clients#connect-an-app",
         "docs": "https://docs.tablepro.app/developers/mcp-tools",
         "issues": "https://github.com/TableProApp/TablePro/issues"
       },
       "icon": {
         "512": {
-          "file": "zed-icon-512-167a3fc0cdf5.png",
+          "file": "zed-icon-512-82900c0b6d56.png",
           "width": 512,
           "height": 512,
-          "sha256": "167a3fc0cdf58d80f908b53158ecff1c4e8f46ca8fc797461cb88236ea3ddfaf"
+          "sha256": "82900c0b6d56530ad87aa06b2592c253ff6679459ea016fd2c914127d2fcd9ca"
         },
         "128": {
-          "file": "zed-icon-128-ef26f09ef678.png",
+          "file": "zed-icon-128-a5b1f763e8c4.png",
           "width": 128,
           "height": 128,
-          "sha256": "ef26f09ef6786ee5e06947b76f6ca40ea2b64c76ccf241c187b1c99877710d45"
+          "sha256": "a5b1f763e8c4a3aa13489ff6e651987a5c39ce1988f0d603dd2b646c7b402eef"
         }
       },
       "keywords": [
@@ -635,7 +724,7 @@
         "ai"
       ],
       "addedAt": "2026-10-10",
-      "lastVerifiedAt": "2026-10-10",
+      "lastVerifiedAt": "2026-11-08",
       "summarySha256": "4d0b96a6d76f1366b2094fcc1d06199f971c6ef4490070bd4a21256c0dbfc247",
       "closedSource": false,
       "screenshots": []
