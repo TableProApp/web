@@ -1,17 +1,17 @@
 ---
 title: Ketentuan layanan
 description: Ketentuan untuk situs web, portal akun, server lisensi, dan Team Library TablePro, serta pembelian lisensi Pro atau Team.
-updatedAt: "2026-12-01"
+updatedAt: "2026-12-24"
 ---
 
-Ketentuan ini mengatur situs web tablepro.app, portal akun, server lisensi kami, Team Library, serta Lisensi dan Kunci Lisensi berbayar yang dijelaskan di bawah. Dengan memakainya, atau dengan membeli atau mengaktifkan Lisensi, Anda menyetujui ketentuan ini. TablePro untuk Mac, TablePro untuk Linux, serta TablePro untuk iPhone dan iPad dilisensikan hanya di bawah AGPLv3: Anda tidak perlu menyetujui ketentuan ini untuk mengunduh, menginstal, atau menjalankannya. Akun Anda di portal akun, yaitu Akun TablePro, juga akun Anda untuk OSMates. Untuk OSMates, ketentuan ini mencakup akun tersebut; [ketentuan OSMates](https://osmates.com/terms) mengatur aplikasi, paket, dan pembeliannya.
+Ketentuan ini mengatur situs web tablepro.app, portal akun, server lisensi kami, Team Library, serta Lisensi dan Kunci Lisensi berbayar yang dijelaskan di bawah. Dengan memakainya, atau dengan membeli atau mengaktifkan Lisensi, Anda menyetujui ketentuan ini. TablePro untuk Mac, TablePro untuk Windows, TablePro untuk Linux, serta TablePro untuk iPhone dan iPad dilisensikan hanya di bawah AGPLv3: Anda tidak perlu menyetujui ketentuan ini untuk mengunduh, menginstal, atau menjalankannya. Akun Anda di portal akun, yaitu Akun TablePro, juga akun Anda untuk OSMates. Untuk OSMates, ketentuan ini mencakup akun tersebut; [ketentuan OSMates](https://osmates.com/terms) mengatur aplikasi, paket, dan pembeliannya.
 
 ## Definisi {#definitions}
 
 - **"TablePro", "kami", dan "milik kami"** berarti {publisherName}, pengembang perorangan di {publisherCountry}, yang menerbitkan TablePro.
-- **"Aplikasi"** berarti TablePro untuk Mac, TablePro untuk Linux, serta TablePro untuk iPhone dan iPad, termasuk pembaruan dan plugin.
+- **"Aplikasi"** berarti TablePro untuk Mac, TablePro untuk Windows, TablePro untuk Linux, serta TablePro untuk iPhone dan iPad, termasuk pembaruan dan plugin.
 - **"Situs Web"** berarti tablepro.app, docs.tablepro.app, dan domain lain yang kami operasikan.
-- **"Layanan"** berarti Situs Web, portal akun, dan server yang dihubungi aplikasi Mac dan aplikasi Linux untuk pemeriksaan lisensi dan Team Library.
+- **"Layanan"** berarti Situs Web, portal akun, dan server yang dihubungi aplikasi Mac, aplikasi Windows, dan aplikasi Linux untuk pemeriksaan lisensi dan Team Library.
 - **"Lisensi"** berarti paket Pro atau Team berbayar, dan **"Kunci Lisensi"** adalah kredensial yang dipakai versi aplikasi Mac sebelum Akun TablePro untuk mengaktifkan Lisensi.
 - **"Akun TablePro"** berarti akun Anda di portal akun. Akun ini juga akun Anda untuk OSMates, aplikasi di osmates.com yang juga kami terbitkan.
 - **"Anda"** berarti orang atau organisasi yang memakai Layanan atau memegang Lisensi.
@@ -22,7 +22,7 @@ Kode sumber Aplikasi, termasuk kode fitur berbayar, diterbitkan di bawah [GNU Af
 
 AGPL tidak memberikan syarat untuk menjalankan TablePro di perusahaan sebesar apa pun. Syaratnya berlaku saat Anda memberikan salinan kepada pihak lain, dimodifikasi atau tidak, serta saat Anda memodifikasi TablePro dan mengizinkan pihak lain memakai versi modifikasi melalui jaringan. Tidak ada dalam ketentuan ini yang membatasi hak yang diberikan AGPLv3 kepada Anda.
 
-Aplikasi Mac dan aplikasi Linux gratis diunduh dan digunakan tanpa pendaftaran. Lisensi menambahkan fitur opsional. Aplikasi iPhone dan iPad gratis, tanpa pembelian dalam aplikasi.
+Aplikasi Mac, aplikasi Windows, dan aplikasi Linux gratis diunduh dan digunakan tanpa pendaftaran. Lisensi menambahkan fitur opsional. Aplikasi iPhone dan iPad gratis, tanpa pembelian dalam aplikasi.
 
 ## Merek dagang {#trademarks}
 
@@ -38,10 +38,10 @@ Pengembalian dana dijelaskan dalam [kebijakan pengembalian dana](/id/refund-poli
 
 ## Penggunaan lisensi {#license}
 
-Lisensi memberikan hak non-eksklusif dan tidak dapat dipindahtangankan untuk menggunakan fitur berbayar Aplikasi pada komputer yang masuk ke Akun TablePro Anda atau, pada versi aplikasi Mac sebelum Akun TablePro, yang diaktifkan dengan Kunci Lisensinya, hingga jumlah dan selama periode paket Anda. Komputer yang masuk ke akun Anda di TablePro untuk Linux juga dihitung dalam jumlah tersebut:
+Lisensi memberikan hak non-eksklusif dan tidak dapat dipindahtangankan untuk menggunakan fitur berbayar Aplikasi pada komputer yang masuk ke Akun TablePro Anda atau, pada versi aplikasi Mac sebelum Akun TablePro, yang diaktifkan dengan Kunci Lisensinya, hingga jumlah dan selama periode paket Anda. Komputer yang masuk ke akun Anda di TablePro untuk Windows atau Linux juga dihitung dalam jumlah tersebut:
 
-- Lisensi **Pro** untuk satu orang, di maksimal {deviceLimit} komputer, Mac atau Linux.
-- Lisensi **Team** dihargai per seat, dengan setidaknya {teamMinSeats} seat. Setiap seat untuk satu orang, di maksimal {deviceLimit} komputer, Mac atau Linux. Pemilik dan admin tim mengundang anggota tim, yang bergabung melalui tautan undangan yang dikirim lewat email. Tim juga dapat memiliki paket OSMates, yang seat-nya terpisah.
+- Lisensi **Pro** untuk satu orang, di maksimal {deviceLimit} komputer, Mac, Windows, atau Linux.
+- Lisensi **Team** dihargai per seat, dengan setidaknya {teamMinSeats} seat. Setiap seat untuk satu orang, di maksimal {deviceLimit} komputer, Mac, Windows, atau Linux. Pemilik dan admin tim mengundang anggota tim, yang bergabung melalui tautan undangan yang dikirim lewat email. Tim juga dapat memiliki paket OSMates, yang seat-nya terpisah.
 
 Batas {deviceLimit} komputer berlaku per akun, untuk semua Lisensi yang dipakainya. Mac yang masuk ke OSMates dihitung dalam batas OSMates sendiri, bukan batas ini. Anda tidak boleh membagikan akun Anda atau Kunci Lisensi di luar orang dan komputer yang dicakup paket, atau mensublisensikan, menjual, menyewakan, maupun memindahtangankan Lisensi atau Kunci Lisensi tanpa izin tertulis kami.
 

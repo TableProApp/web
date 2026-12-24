@@ -1,16 +1,16 @@
 ---
 title: Kebijakan privasi
 description: Data yang dikumpulkan TablePro, tujuan, penerima, masa penyimpanan, pilihan dan hak Anda.
-updatedAt: "2026-12-23"
+updatedAt: "2026-12-24"
 ---
 
-Kebijakan ini mencakup TablePro untuk Mac, Linux, iPhone dan iPad; tablepro.app; docs.tablepro.app; serta layanan akun, pembelian, dukungan dan newsletter. [Inventaris teknis](https://docs.tablepro.app/account/privacy) memuat kolom, tujuan jaringan dan kontrol. Kode ada di [repositori publik]({github}). Akun TablePro juga merupakan akun untuk OSMates, jadi kebijakan ini mencakup apa yang dikirim OSMates ke akun itu dan pembelian OSMates. [Kebijakan privasi OSMates](https://osmates.com/privacy) mencakup aplikasi dan situsnya.
+Kebijakan ini mencakup TablePro untuk Mac, Windows, Linux, iPhone dan iPad; tablepro.app; docs.tablepro.app; serta layanan akun, pembelian, dukungan dan newsletter. [Inventaris teknis](https://docs.tablepro.app/account/privacy) memuat kolom, tujuan jaringan dan kontrol. Kode ada di [repositori publik]({github}). Akun TablePro juga merupakan akun untuk OSMates, jadi kebijakan ini mencakup apa yang dikirim OSMates ke akun itu dan pembelian OSMates. [Kebijakan privasi OSMates](https://osmates.com/privacy) mencakup aplikasi dan situsnya.
 
 ## Ringkasan {#summary}
 
 Kueri dan hasil biasa berjalan antara perangkat dan database Anda. Data penggunaan tidak memuat SQL, baris atau kredensial. Konten yang Anda pilih untuk disinkronkan dengan TablePro Sync atau diterbitkan ke Team Library berbeda: konten itu disimpan di server kami, atau di server organisasi Anda bila Anda memakainya. Konten TablePro Sync dikirim ke sana terenkripsi end-to-end, dan kami tidak dapat membacanya; kami tetap melihat metadata, seperti berapa banyak item dari tiap jenis yang Anda sinkronkan, perkiraan ukurannya dan kapan item itu berubah. Konten Team Library tetap dapat kami baca, kecuali kata sandinya, yang dikirim terenkripsi end-to-end. Konten yang Anda kirim ke dukungan atau bagikan ke AI dan alat eksternal diterima oleh pihak tersebut.
 
-Data penggunaan Mac dan Linux aktif secara bawaan, dengan sakelar untuk mematikannya. Aplikasi iPhone/iPad yang dirilis hanya mengirim setelah persetujuan. Analitik langsung dapat dikaitkan dengan akun dan pembelian. Mematikannya tidak menghentikan permintaan akun atau analitik server.
+Data penggunaan Mac dan Linux aktif secara bawaan, dengan sakelar untuk mematikannya. Aplikasi Windows tidak mengirimnya. Aplikasi iPhone/iPad yang dirilis hanya mengirim setelah persetujuan. Analitik langsung dapat dikaitkan dengan akun dan pembelian. Mematikannya tidak menghentikan permintaan akun atau analitik server.
 
 Situs mengukur kunjungan dan memuat Crisp di setiap halaman. Cookie Google Analytics memerlukan pilihan Anda. Newsletter mengukur pembukaan dan klik. Menghapus akun menyisakan beberapa catatan, termasuk di PostHog dan Crisp. Baca [penyimpanan](#retention) dan [hak](#rights). [Pengendali](#controller) menangani permintaan meski tanpa akun.
 
@@ -32,7 +32,7 @@ Untuk EEA dan Inggris, dasar hukum disebut per tujuan: kontrak (Pasal 6(1)(b)), 
 
 ### Akun dan perangkat {#account}
 
-Penggunaan lokal gratis tidak memerlukan akun. Layanan akun memerlukan email. Kami menyimpan nama, bahasa, metode masuk, lisensi, pesanan, perangkat, peran dan seat tim. Pendaftaran perangkat Mac/Linux mengirim ID mesin, nama, platform dan versi aplikasi/sistem. Nama perangkat bisa memuat nama Anda. Ini terpisah dari data penggunaan. Tujuan dan dasarnya ialah menyediakan akun dan paket berdasarkan kontrak.
+Penggunaan lokal gratis tidak memerlukan akun. Layanan akun memerlukan email. Kami menyimpan nama, bahasa, metode masuk, lisensi, pesanan, perangkat, peran dan seat tim. Pendaftaran perangkat Mac/Windows/Linux mengirim ID mesin, nama, platform dan versi aplikasi/sistem. Nama perangkat bisa memuat nama Anda. Ini terpisah dari data penggunaan. Tujuan dan dasarnya ialah menyediakan akun dan paket berdasarkan kontrak.
 
 Masuk menggunakan tautan/kode email, passkey, Apple, GitHub atau Google. Catatan passkey memuat kunci publik, nama, status sinkronisasi dan tanggal penggunaan. Penyedia identitas memberikan ID dan email terverifikasi; Apple juga dapat memberikan nama. Token Apple dienkripsi dan dicabut saat dilepas atau akun dihapus. Perubahan akun dicatat dengan IP dan user agent. Kepentingan sahnya ialah mengamankan akun dan menyelidiki penyalahgunaan.
 
@@ -72,11 +72,11 @@ File menunggu di bucket Cloudflare R2 tersendiri, yang tidak di-backup, sampai k
 
 Pengundang memberikan email, peran dan seat. Pemilik/admin melihat nama/email, undangan dan perubahan tim termasuk alamat undangan, tetapi bukan IP atau browser audit. Anggota melihat tim, paket, jumlah seat dan peran sendiri. Catatan digunakan untuk layanan tim berdasarkan kontrak.
 
-Di Mac, menerbitkan ke Team Library mengirim pengaturan koneksi dan kueri tersimpan ke server untuk anggota berizin. Isinya host, port, database, nama pengguna, SSH/SSL, perintah awal, Tunnel Command dan AI. Kueri memuat nama, SQL, kata kunci dan folder. Kami dapat membacanya. Kata sandi koneksi, kata sandi SSH dan rahasia TOTP dikirim terenkripsi end-to-end dengan kunci tim, yang sampai ke anggota setelah pemilik atau admin mengonfirmasi anggota itu; kami menyimpannya sebagai ciphertext. Semua itu hanya dikirim selama tim menyinkronkan kata sandi, dan mematikannya menghapus kata sandi tim yang tersimpan dari server kami. Frasa sandi kunci tetap di Mac. Rahasia yang diketik dalam SQL atau teks bebas lain tidak dihapus dan tetap dapat dibaca. Pustaka menunjukkan pengubah terakhir. Anggota juga melihat kapan kunci anggota lain berubah dan siapa mengonfirmasi siapa. Keluar dari tim tidak menghapus kontennya. Lihat [waktu penghapusan](#retention). Team Catalog menulis file ke folder bersama pilihan Anda.
+Di Mac dan Windows, menerbitkan ke Team Library mengirim pengaturan koneksi dan kueri tersimpan ke server untuk anggota berizin. Isinya host, port, database, nama pengguna, SSH/SSL, perintah awal, Tunnel Command dan AI. Kueri memuat nama, SQL, kata kunci dan folder. Kami dapat membacanya. Kata sandi koneksi, kata sandi SSH dan rahasia TOTP dikirim terenkripsi end-to-end dengan kunci tim, yang sampai ke anggota setelah pemilik atau admin mengonfirmasi anggota itu; kami menyimpannya sebagai ciphertext. Semua itu hanya dikirim selama tim menyinkronkan kata sandi, dan mematikannya menghapus kata sandi tim yang tersimpan dari server kami. Frasa sandi kunci tetap di komputer Anda. Rahasia yang diketik dalam SQL atau teks bebas lain tidak dihapus dan tetap dapat dibaca. Pustaka menunjukkan pengubah terakhir. Anggota juga melihat kapan kunci anggota lain berubah dan siapa mengonfirmasi siapa. Keluar dari tim tidak menghapus kontennya. Lihat [waktu penghapusan](#retention). Team Catalog menulis file ke folder bersama pilihan Anda.
 
 ### TablePro Sync {#sync}
 
-TablePro Sync mati sampai Anda memilihnya di aplikasi Mac, dan memerlukan Pro, seat Team atau seat di server organisasi Anda. TablePro Sync mengirim apa yang Anda sinkronkan ke server kami, atau ke server organisasi Anda bila Anda masuk ke server itu. Organisasi itu menjalankan servernya dan menentukan berapa lama data disimpan di sana; bagian ini membahas server kami.
+TablePro Sync mati sampai Anda memilihnya di aplikasi Mac atau Windows, dan memerlukan Pro, seat Team atau seat di server organisasi Anda. TablePro Sync mengirim apa yang Anda sinkronkan ke server kami, atau ke server organisasi Anda bila Anda masuk ke server itu. Organisasi itu menjalankan servernya dan menentukan berapa lama data disimpan di sana; bagian ini membahas server kami.
 
 TablePro Sync menyinkronkan koneksi, grup dan tag, proyek, profil SSH dan profil kredensial, kueri tersimpan beserta foldernya, favorit, folder tabel, pengaturan dan riwayat kueri. Koneksi yang Anda tandai Local only tetap di perangkat. Kata sandi ikut disinkronkan kecuali Anda mematikannya: kata sandi koneksi, SSH dan profil kredensial, frasa sandi kunci dan rahasia TOTP.
 
@@ -105,6 +105,7 @@ Pesan, lampiran dan diagnostik diterima kami dan layanan pilihan Anda. Isinya da
 | Aplikasi dan versi | Data penggunaan | Kontrol |
 | --- | --- | --- |
 | Mac 0.86.0, mulai 0.86.0-beta.1 | Langsung ke PostHog; aktif | Settings > General > Privacy |
+| Windows | Tidak dikirim oleh aplikasi | Tidak perlu |
 | Linux mulai 0.1.0-beta.1 | Langsung ke PostHog; aktif | Preferences > General > Privacy |
 | iPhone/iPad yang dirilis | Laporan lewat server; mati sampai disetujui | Settings > Privacy |
 
@@ -133,6 +134,14 @@ Feed pembaruan/katalog berasal dari GitHub melalui updates.tablepro.app. Unduhan
 Sebelum 0.86.0, sakelar aktif yang sama mengontrol laporan ke server. Isinya ID mesin hash, detail sistem/aplikasi, jenis/jumlah koneksi, status lisensi dan tanggal percobaan/keberhasilan pertama. Pengaturan pembaruan yang dikirim dibuang. Server kini meneruskan ke PostHog dengan negara Cloudflare, tanpa IP/kunci atau profil orang. ID dapat menghubungkan perangkat akun. Tidak ada riwayat heartbeat khusus sekarang, tetapi job, log, backup dan arsip lama bisa menyimpan data. Lihat [penyimpanan](#retention).
 
 Versi lama menghubungi lisensi hanya setelah kunci dimasukkan. Pemeriksaan mengirim kunci, ID, nama Mac dan versi. Perangkat milik akun; aktivasi/deaktivasi diaudit dengan IP/user agent. [Inventaris](https://docs.tablepro.app/account/usage-data#older-versions) memuat kolom dan jadwal.
+
+### Windows {#windows-app}
+
+Aplikasi tidak mengirim data penggunaan. Masuk mendaftarkan komputer menurut [akun](#account), dengan ID yang diturunkan dari ID mesin Windows, tidak pernah ID itu sendiri. Kata sandi dan sesi masuk Anda tetap di Windows Credential Manager. Setelah crash, aplikasi menyimpan laporan di komputer Anda dan menawarkan untuk menampilkannya. Aplikasi tidak pernah mengirim laporan itu.
+
+Saat Anda memakai AI, aplikasi mengambil daftar model AI dari updates.tablepro.app. Versi 0.1.0 juga meminta file pembaruan dari alamat itu saat dimulai dan sekali sehari. Permintaan ini membawa alamat IP Anda.
+
+Aplikasi dan pembaruannya berasal dari Microsoft Store, menurut [pernyataan privasi Microsoft](https://privacy.microsoft.com/privacystatement). Microsoft memberi kami, sebagai penerbit, laporan tentang pemasangan, dengan negara, kelompok usia dan gender bila tersedia, dan kode kampanye dari tautan yang mengarah ke halaman Store kami; tentang penggunaan, seperti perangkat aktif, sesi dan pencopotan; dan tentang crash, dengan model perangkat dan build Windows, dan kadang stack trace atau file diagnostik. Pengaturan privasi perangkat Anda dapat membatasi data crash.
 
 ### iPhone dan iPad {#ios-app}
 

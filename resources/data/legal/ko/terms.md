@@ -1,17 +1,17 @@
 ---
 title: 이용약관
 description: TablePro 웹사이트, 계정 포털, 라이선스 서버, Team Library 이용과 Pro 또는 Team 라이선스 구매에 관한 약관입니다.
-updatedAt: "2026-12-01"
+updatedAt: "2026-12-24"
 ---
 
-이 약관은 tablepro.app 웹사이트, 계정 포털, 운영자의 라이선스 서버, Team Library 및 아래에 설명된 유료 라이선스와 라이선스 키에 적용됩니다. 이를 이용하거나 라이선스를 구매 또는 활성화하면 이 약관에 동의한 것으로 간주됩니다. Mac용 TablePro, Linux용 TablePro, iPhone 및 iPad용 TablePro는 AGPLv3로만 라이선스되며, 다운로드, 설치 또는 실행하는 데 이 약관에 동의할 필요가 없습니다. 계정 포털에 있는 귀하의 계정인 TablePro 계정은 OSMates의 계정이기도 합니다. OSMates의 경우 이 약관은 그 계정에 적용되며, OSMates의 앱, 플랜, 구매에는 [OSMates 약관](https://osmates.com/terms)이 적용됩니다.
+이 약관은 tablepro.app 웹사이트, 계정 포털, 운영자의 라이선스 서버, Team Library 및 아래에 설명된 유료 라이선스와 라이선스 키에 적용됩니다. 이를 이용하거나 라이선스를 구매 또는 활성화하면 이 약관에 동의한 것으로 간주됩니다. Mac용 TablePro, Windows용 TablePro, Linux용 TablePro, iPhone 및 iPad용 TablePro는 AGPLv3로만 라이선스되며, 다운로드, 설치 또는 실행하는 데 이 약관에 동의할 필요가 없습니다. 계정 포털에 있는 귀하의 계정인 TablePro 계정은 OSMates의 계정이기도 합니다. OSMates의 경우 이 약관은 그 계정에 적용되며, OSMates의 앱, 플랜, 구매에는 [OSMates 약관](https://osmates.com/terms)이 적용됩니다.
 
 ## 정의 {#definitions}
 
 - "**TablePro**" 및 "**운영자**"는 TablePro를 배포하는 {publisherCountry}의 개인 개발자 {publisherName}입니다.
-- "**애플리케이션**"은 업데이트와 플러그인을 포함한 Mac용 TablePro, Linux용 TablePro 및 iPhone과 iPad용 TablePro를 뜻합니다.
+- "**애플리케이션**"은 업데이트와 플러그인을 포함한 Mac용 TablePro, Windows용 TablePro, Linux용 TablePro 및 iPhone과 iPad용 TablePro를 뜻합니다.
 - "**웹사이트**"는 tablepro.app, docs.tablepro.app 및 운영자가 관리하는 다른 도메인을 뜻합니다.
-- "**서비스**"는 웹사이트, 계정 포털 및 Mac 앱과 Linux 앱이 라이선스 확인과 Team Library를 위해 통신하는 서버를 뜻합니다.
+- "**서비스**"는 웹사이트, 계정 포털 및 Mac 앱, Windows 앱, Linux 앱이 라이선스 확인과 Team Library를 위해 통신하는 서버를 뜻합니다.
 - "**라이선스**"는 유료 Pro 또는 Team 플랜을 뜻하며, "**라이선스 키**"는 TablePro 계정을 지원하기 전 버전의 Mac 앱이 라이선스를 활성화하는 데 쓰는 인증 정보를 뜻합니다.
 - "**TablePro 계정**"은 계정 포털에 있는 귀하의 계정을 뜻합니다. 운영자가 함께 배포하는 osmates.com의 앱 OSMates의 계정이기도 합니다.
 - "**귀하**"는 서비스를 이용하거나 라이선스를 보유한 개인이나 조직을 뜻합니다.
@@ -22,7 +22,7 @@ updatedAt: "2026-12-01"
 
 AGPL은 회사 규모와 관계없이 TablePro 실행에 조건을 부과하지 않습니다. 조건은 수정 여부와 관계없이 다른 사람에게 사본을 제공하거나, TablePro를 수정하고 그 수정본을 다른 사람이 네트워크를 통해 사용하게 하는 경우에 적용됩니다. 이 약관의 어떤 내용도 AGPLv3가 귀하에게 부여하는 권리를 제한하지 않습니다.
 
-Mac 앱과 Linux 앱은 등록 없이 무료로 다운로드하고 사용할 수 있습니다. 라이선스는 선택 기능을 추가합니다. iPhone 및 iPad 앱은 무료이며 앱 내 구입이 없습니다.
+Mac 앱, Windows 앱, Linux 앱은 등록 없이 무료로 다운로드하고 사용할 수 있습니다. 라이선스는 선택 기능을 추가합니다. iPhone 및 iPad 앱은 무료이며 앱 내 구입이 없습니다.
 
 ## 상표 {#trademarks}
 
@@ -38,10 +38,10 @@ TablePro™, TablePro 로고 및 TablePro 앱 아이콘은 {publisherName}의 �
 
 ## 라이선스 사용 {#license}
 
-라이선스는 플랜에서 정한 대수와 기간 내에서 TablePro 계정에 로그인한 컴퓨터 또는 TablePro 계정을 지원하기 전 버전의 Mac 앱에서 해당 라이선스 키로 활성화한 Mac에서 애플리케이션의 유료 기능을 사용할 수 있는 비독점적이며 양도 불가능한 권리를 부여합니다. Linux용 TablePro에서 계정에 로그인한 컴퓨터도 이 대수에 포함됩니다.
+라이선스는 플랜에서 정한 대수와 기간 내에서 TablePro 계정에 로그인한 컴퓨터 또는 TablePro 계정을 지원하기 전 버전의 Mac 앱에서 해당 라이선스 키로 활성화한 Mac에서 애플리케이션의 유료 기능을 사용할 수 있는 비독점적이며 양도 불가능한 권리를 부여합니다. Windows용 또는 Linux용 TablePro에서 계정에 로그인한 컴퓨터도 이 대수에 포함됩니다.
 
-- **Pro** 라이선스는 한 사람이 최대 {deviceLimit}대의 컴퓨터(Mac 또는 Linux)에서 사용할 수 있습니다.
-- **Team** 라이선스는 좌석당 요금이며 최소 {teamMinSeats}좌석입니다. 좌석 하나는 한 사람이 최대 {deviceLimit}대의 컴퓨터(Mac 또는 Linux)에서 사용합니다. 팀 소유자와 관리자가 팀원을 초대하고 팀원은 이메일로 받은 초대 링크로 참여합니다. 팀은 OSMates 플랜도 보유할 수 있으며 그 좌석은 별도입니다.
+- **Pro** 라이선스는 한 사람이 최대 {deviceLimit}대의 컴퓨터(Mac, Windows 또는 Linux)에서 사용할 수 있습니다.
+- **Team** 라이선스는 좌석당 요금이며 최소 {teamMinSeats}좌석입니다. 좌석 하나는 한 사람이 최대 {deviceLimit}대의 컴퓨터(Mac, Windows 또는 Linux)에서 사용합니다. 팀 소유자와 관리자가 팀원을 초대하고 팀원은 이메일로 받은 초대 링크로 참여합니다. 팀은 OSMates 플랜도 보유할 수 있으며 그 좌석은 별도입니다.
 
 {deviceLimit}대 제한은 계정이 사용하는 모든 라이선스를 합쳐 계정 단위로 적용됩니다. OSMates에 로그인한 Mac은 이 제한이 아니라 OSMates 자체 제한에 포함됩니다. 운영자의 서면 허가 없이 플랜에 포함된 사람과 컴퓨터를 넘어 계정이나 라이선스 키를 공유하거나, 라이선스나 라이선스 키를 재사용 허가, 판매, 대여 또는 다른 방식으로 양도할 수 없습니다.
 

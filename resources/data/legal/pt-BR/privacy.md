@@ -1,16 +1,16 @@
 ---
 title: Política de privacidade
 description: Dados coletados pelo TablePro, finalidades, destinatários, retenção, escolhas e direitos.
-updatedAt: "2026-12-23"
+updatedAt: "2026-12-24"
 ---
 
-Esta política cobre TablePro para Mac, Linux, iPhone e iPad; tablepro.app; docs.tablepro.app; e serviços de conta, compras, suporte e newsletter. O [inventário técnico](https://docs.tablepro.app/account/privacy) lista campos, destinos e controles. O código está no [repositório público]({github}). A conta TablePro também é a conta do OSMates, então esta política cobre o que o OSMates envia a ela e as compras do OSMates. A [política de privacidade do OSMates](https://osmates.com/privacy) cobre o app e o site dele.
+Esta política cobre TablePro para Mac, Windows, Linux, iPhone e iPad; tablepro.app; docs.tablepro.app; e serviços de conta, compras, suporte e newsletter. O [inventário técnico](https://docs.tablepro.app/account/privacy) lista campos, destinos e controles. O código está no [repositório público]({github}). A conta TablePro também é a conta do OSMates, então esta política cobre o que o OSMates envia a ela e as compras do OSMates. A [política de privacidade do OSMates](https://osmates.com/privacy) cobre o app e o site dele.
 
 ## Resumo {#summary}
 
 Consultas e resultados comuns passam entre seu dispositivo e seu banco de dados. Dados de uso não contêm SQL, linhas ou credenciais. Conteúdo que você escolhe sincronizar com o TablePro Sync ou publicar na Team Library é diferente: é armazenado no nosso servidor, ou no da sua organização, se você usar um. O conteúdo do TablePro Sync vai para lá com criptografia ponta a ponta, e não podemos lê-lo; ainda vemos metadados, como quantos itens de cada tipo você sincroniza, o tamanho aproximado deles e quando mudam. O conteúdo da Team Library continua legível para nós, exceto as senhas, que vão com criptografia ponta a ponta. Conteúdo enviado ao suporte ou compartilhado com IA e ferramentas externas chega a esses destinatários.
 
-Dados de uso vêm ativados no Mac e Linux, com opção de desativar. O app publicado para iPhone e iPad só envia após consentimento. A análise direta pode se ligar à conta e às compras. Desativar não interrompe solicitações da conta ou análises do servidor.
+Dados de uso vêm ativados no Mac e Linux, com opção de desativar. O app para Windows não envia nenhum. O app publicado para iPhone e iPad só envia após consentimento. A análise direta pode se ligar à conta e às compras. Desativar não interrompe solicitações da conta ou análises do servidor.
 
 O site mede visitas e carrega Crisp em todas as páginas. Cookies do Google Analytics dependem da sua escolha. Newsletters medem aberturas e cliques. Excluir a conta deixa alguns registros, inclusive no PostHog e Crisp. Leia [retenção](#retention) e [direitos](#rights). O [controlador](#controller) atende solicitações mesmo sem conta.
 
@@ -32,7 +32,7 @@ Para EEE e Reino Unido, cada finalidade indica a base legal: contrato (artigo 6(
 
 ### Contas e dispositivos {#account}
 
-O uso local gratuito dispensa conta. Serviços de conta precisam do seu e-mail. Guardamos nome, idioma, métodos de acesso, licenças, pedidos, dispositivos, funções e assentos de equipe. O registro Mac/Linux envia ID da máquina, nome, plataforma e versões do app/sistema. O nome do dispositivo pode conter seu nome. Isso é separado dos dados de uso. Finalidade e base são fornecer conta e plano por contrato.
+O uso local gratuito dispensa conta. Serviços de conta precisam do seu e-mail. Guardamos nome, idioma, métodos de acesso, licenças, pedidos, dispositivos, funções e assentos de equipe. O registro Mac/Windows/Linux envia ID da máquina, nome, plataforma e versões do app/sistema. O nome do dispositivo pode conter seu nome. Isso é separado dos dados de uso. Finalidade e base são fornecer conta e plano por contrato.
 
 O acesso usa links e códigos por e-mail, passkeys, Apple, GitHub ou Google. Passkeys incluem chave pública, nome, estado de sincronização e datas de uso. Provedores de identidade fornecem ID e e-mail verificado; Apple pode fornecer nome. Seu token é criptografado e revogado ao desvincular Apple ou excluir conta. Mudanças são registradas com IP e user agent. O interesse legítimo é proteger contas e investigar abusos.
 
@@ -72,11 +72,11 @@ O arquivo aguarda em um bucket próprio do Cloudflare R2, sem backup, até decid
 
 Quem convida fornece e-mail, função e assento. Proprietários e administradores veem nomes/e-mails, convites e mudanças, incluindo endereços convidados, mas não IPs ou navegadores do log. Membros veem equipe, plano, assentos e própria função. Usamos os registros para cumprir o serviço contratado.
 
-No Mac, publicar na Team Library envia configurações de conexão e consultas salvas ao servidor para membros autorizados. Inclui host, porta, banco, usuário, SSH/SSL, comandos iniciais, Tunnel Command e IA. Consultas incluem nomes, SQL, palavras-chave e pastas. Podemos ler esses dados. A senha da conexão, a senha SSH e o segredo TOTP vão com criptografia ponta a ponta usando a chave da equipe, que chega a um membro quando um proprietário ou administrador o confirma; nós os guardamos como texto criptografado. Eles só vão enquanto a equipe sincroniza senhas, e desativar isso remove do nosso servidor as senhas guardadas da equipe. Frases secretas de chaves ficam no Mac. Segredos escritos em SQL ou texto livre não são removidos e continuam legíveis. A biblioteca mostra o último autor. Os membros também veem quando as chaves de outro membro mudaram e quem confirmou quem. Sair da equipe não apaga o conteúdo. Veja [prazos de exclusão](#retention). Team Catalog grava arquivos na pasta compartilhada escolhida.
+No Mac e no Windows, publicar na Team Library envia configurações de conexão e consultas salvas ao servidor para membros autorizados. Inclui host, porta, banco, usuário, SSH/SSL, comandos iniciais, Tunnel Command e IA. Consultas incluem nomes, SQL, palavras-chave e pastas. Podemos ler esses dados. A senha da conexão, a senha SSH e o segredo TOTP vão com criptografia ponta a ponta usando a chave da equipe, que chega a um membro quando um proprietário ou administrador o confirma; nós os guardamos como texto criptografado. Eles só vão enquanto a equipe sincroniza senhas, e desativar isso remove do nosso servidor as senhas guardadas da equipe. Frases secretas de chaves ficam no seu computador. Segredos escritos em SQL ou texto livre não são removidos e continuam legíveis. A biblioteca mostra o último autor. Os membros também veem quando as chaves de outro membro mudaram e quem confirmou quem. Sair da equipe não apaga o conteúdo. Veja [prazos de exclusão](#retention). Team Catalog grava arquivos na pasta compartilhada escolhida.
 
 ### TablePro Sync {#sync}
 
-O TablePro Sync fica desativado até você escolhê-lo no app para Mac e exige Pro, um assento Team ou um assento no servidor da sua organização. Ele envia o que você sincroniza ao nosso servidor, ou ao servidor da sua organização, se você fez login em um. Essa organização opera o próprio servidor e decide por quanto tempo os dados ficam lá; esta seção cobre o nosso.
+O TablePro Sync fica desativado até você escolhê-lo no app para Mac ou Windows e exige Pro, um assento Team ou um assento no servidor da sua organização. Ele envia o que você sincroniza ao nosso servidor, ou ao servidor da sua organização, se você fez login em um. Essa organização opera o próprio servidor e decide por quanto tempo os dados ficam lá; esta seção cobre o nosso.
 
 Ele sincroniza conexões, grupos e tags, projetos, perfis SSH e de credenciais, consultas salvas e suas pastas, favoritos, pastas de tabelas, configurações e histórico de consultas. Conexões que você marca como Local only ficam no dispositivo. Senhas sincronizam a menos que você desative isso: senhas de conexão, SSH e perfis de credenciais, frases secretas de chaves e segredos TOTP.
 
@@ -105,6 +105,7 @@ Mensagens, anexos e diagnósticos chegam a nós e ao serviço escolhido. Podem c
 | App e versão | Dados de uso | Controle |
 | --- | --- | --- |
 | Mac 0.86.0, desde 0.86.0-beta.1 | Direto ao PostHog; ativado | Settings > General > Privacy |
+| Windows | Nenhum enviado pelo app | Não é necessário |
 | Linux desde 0.1.0-beta.1 | Direto ao PostHog; ativado | Preferences > General > Privacy |
 | iPhone/iPad publicados | Relatório pelo servidor; desativado até consentir | Settings > Privacy |
 
@@ -133,6 +134,14 @@ Feed e catálogo vêm do GitHub por updates.tablepro.app. Downloads e contagens 
 Antes de 0.86.0, a mesma opção ativada controla relatório ao servidor. Contém ID da máquina com hash, dados app/sistema, tipos/quantidade de conexões, licença e datas de primeira tentativa/sucesso. Configurações de atualização enviadas são descartadas. O servidor atual repassa ao PostHog com país Cloudflare, sem IP/chave e sem perfil. O ID pode ligar dispositivos da conta. Não há histórico dedicado agora, mas jobs, logs, backups e arquivo antigo podem manter dados. Veja [retenção](#retention).
 
 Versões antigas só contatam licença após inserir chave. Enviam chave, ID, nome Mac e versões. Dispositivos pertencem à conta; ativação/desativação são auditadas com IP/user agent. O [inventário](https://docs.tablepro.app/account/usage-data#older-versions) mantém campos e frequência.
+
+### Windows {#windows-app}
+
+O app não envia dados de uso. O login registra o computador conforme [contas](#account), com um identificador derivado do ID de máquina do Windows, nunca o próprio ID. As senhas e o seu login ficam no Gerenciador de Credenciais do Windows. Depois de uma falha, o app salva um relatório no seu computador e oferece mostrá-lo. Ele nunca envia o relatório.
+
+Quando você usa IA, o app busca uma lista de modelos de IA em updates.tablepro.app. A versão 0.1.0 também pede a esse endereço um arquivo de atualização ao iniciar e uma vez por dia. Essas solicitações levam seu endereço IP.
+
+O app e suas atualizações vêm da Microsoft Store, conforme a [declaração de privacidade da Microsoft](https://privacy.microsoft.com/privacystatement). A Microsoft nos dá, como editores, relatórios sobre instalações, com país, faixa etária e gênero quando os tem, e o código de campanha do link que levou à nossa página na Store; sobre o uso, como dispositivos ativos, sessões e desinstalações; e sobre falhas, com o modelo do dispositivo e a compilação do Windows, e às vezes um rastreamento de pilha ou um arquivo de diagnóstico. As configurações de privacidade do seu dispositivo podem limitar os dados de falhas.
 
 ### iPhone e iPad {#ios-app}
 

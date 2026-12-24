@@ -1,16 +1,16 @@
 ---
 title: Chính sách quyền riêng tư
 description: Dữ liệu TablePro thu thập, mục đích, bên nhận, thời gian lưu giữ và quyền lựa chọn của bạn.
-updatedAt: "2026-12-23"
+updatedAt: "2026-12-24"
 ---
 
-Chính sách này áp dụng cho TablePro trên Mac, Linux, iPhone và iPad; tablepro.app; docs.tablepro.app; cùng dịch vụ tài khoản, mua hàng, hỗ trợ và newsletter. [Danh mục kỹ thuật](https://docs.tablepro.app/account/privacy) liệt kê trường dữ liệu, endpoint và cách kiểm soát. Mã nguồn ứng dụng nằm trong [repository công khai]({github}). Tài khoản TablePro cũng là tài khoản cho OSMates, nên chính sách này bao gồm những gì OSMates gửi tới tài khoản và việc mua OSMates. [Chính sách quyền riêng tư của OSMates](https://osmates.com/privacy) áp dụng cho ứng dụng và website của OSMates.
+Chính sách này áp dụng cho TablePro trên Mac, Windows, Linux, iPhone và iPad; tablepro.app; docs.tablepro.app; cùng dịch vụ tài khoản, mua hàng, hỗ trợ và newsletter. [Danh mục kỹ thuật](https://docs.tablepro.app/account/privacy) liệt kê trường dữ liệu, endpoint và cách kiểm soát. Mã nguồn ứng dụng nằm trong [repository công khai]({github}). Tài khoản TablePro cũng là tài khoản cho OSMates, nên chính sách này bao gồm những gì OSMates gửi tới tài khoản và việc mua OSMates. [Chính sách quyền riêng tư của OSMates](https://osmates.com/privacy) áp dụng cho ứng dụng và website của OSMates.
 
 ## Tóm tắt {#summary}
 
 Query và kết quả thông thường đi giữa thiết bị và database của bạn. Dữ liệu sử dụng không chứa SQL, hàng dữ liệu hay thông tin xác thực. Nội dung bạn chủ động sync qua TablePro Sync hoặc đăng lên Team Library thì khác: nội dung đó được lưu trên máy chủ của chúng tôi, hoặc máy chủ của tổ chức bạn nếu bạn dùng máy chủ đó. Nội dung của TablePro Sync được gửi lên đó ở dạng mã hóa đầu cuối, và chúng tôi không đọc được; chúng tôi vẫn thấy metadata, như bạn sync bao nhiêu mục mỗi loại, kích thước gần đúng của chúng và khi nào chúng thay đổi. Nội dung của Team Library vẫn đọc được với chúng tôi, trừ mật khẩu, vốn được gửi ở dạng mã hóa đầu cuối. Nội dung bạn gửi hỗ trợ hoặc chia sẻ với AI và công cụ ngoài sẽ đến những bên nhận đó.
 
-Dữ liệu sử dụng trên Mac và Linux được bật mặc định, có công tắc tắt. Ứng dụng iPhone và iPad đã phát hành chỉ gửi báo cáo sau khi bạn đồng ý. Analytics gửi trực tiếp từ ứng dụng có thể liên kết với tài khoản và giao dịch. Tắt công tắc không dừng lưu lượng tài khoản hay analytics từ máy chủ.
+Dữ liệu sử dụng trên Mac và Linux được bật mặc định, có công tắc tắt. Ứng dụng Windows không gửi dữ liệu sử dụng. Ứng dụng iPhone và iPad đã phát hành chỉ gửi báo cáo sau khi bạn đồng ý. Analytics gửi trực tiếp từ ứng dụng có thể liên kết với tài khoản và giao dịch. Tắt công tắc không dừng lưu lượng tài khoản hay analytics từ máy chủ.
 
 Website dùng analytics và tải Crisp trên mọi trang. Cookie Google Analytics cần lựa chọn của bạn. Newsletter đo lượt mở và nhấp. Xóa tài khoản vẫn để lại một số bản ghi, gồm dữ liệu tại PostHog và Crisp. Đọc [thời gian lưu giữ](#retention) và [quyền của bạn](#rights) trước khi chọn. [Bên kiểm soát](#controller) tiếp nhận yêu cầu quyền riêng tư, kể cả khi bạn không có tài khoản.
 
@@ -32,7 +32,7 @@ Với EEA và Anh, cơ sở pháp lý được nêu theo mục đích: hợp đ�
 
 ### Tài khoản và thiết bị {#account}
 
-Việc dùng miễn phí trên máy không yêu cầu tài khoản. Dịch vụ tài khoản cần email của bạn. Chúng tôi lưu tên, ngôn ngữ, phương thức đăng nhập, license, đơn hàng, thiết bị, vai trò và seat trong nhóm. Đăng ký thiết bị Mac và Linux gửi mã máy, tên thiết bị, nền tảng và phiên bản ứng dụng/hệ điều hành. Tên thiết bị có thể chứa tên bạn. Đây là luồng riêng với dữ liệu sử dụng. Mục đích và cơ sở là cung cấp tài khoản và gói theo hợp đồng.
+Việc dùng miễn phí trên máy không yêu cầu tài khoản. Dịch vụ tài khoản cần email của bạn. Chúng tôi lưu tên, ngôn ngữ, phương thức đăng nhập, license, đơn hàng, thiết bị, vai trò và seat trong nhóm. Đăng ký thiết bị Mac, Windows và Linux gửi mã máy, tên thiết bị, nền tảng và phiên bản ứng dụng/hệ điều hành. Tên thiết bị có thể chứa tên bạn. Đây là luồng riêng với dữ liệu sử dụng. Mục đích và cơ sở là cung cấp tài khoản và gói theo hợp đồng.
 
 Đăng nhập dùng link và mã qua email, passkey, hoặc Apple, GitHub hay Google. Bản ghi passkey gồm khóa công khai, tên, trạng thái sync và ngày dùng. Nhà cung cấp danh tính gửi ID và email đã xác minh; Apple có thể gửi thêm tên. Token Apple được mã hóa và thu hồi khi bạn bỏ liên kết hoặc xóa tài khoản. Chúng tôi ghi thay đổi tài khoản kèm IP và user agent. Lợi ích chính đáng là bảo vệ tài khoản và điều tra lạm dụng.
 
@@ -72,11 +72,11 @@ File chờ trong một bucket Cloudflare R2 riêng, không được backup, cho 
 
 Người mời cung cấp email, vai trò và lựa chọn seat. Chủ sở hữu và admin thấy tên/email thành viên, lời mời và thay đổi trong nhóm, gồm địa chỉ được mời, nhưng không thấy IP hay trình duyệt trong audit log. Thành viên thấy nhóm, gói, số seat và vai trò của mình. Chúng tôi dùng các bản ghi để cung cấp dịch vụ nhóm theo hợp đồng.
 
-Trên Mac, đăng lên Team Library gửi cài đặt connection và query đã lưu đến máy chủ cho thành viên có quyền. Cài đặt gồm host, port, database, username, tùy chọn SSH/SSL, lệnh khởi động, Tunnel Command và AI. Query gồm tên, SQL, từ khóa và thư mục. Chúng tôi đọc được các thông tin này. Mật khẩu connection, mật khẩu SSH và bí mật TOTP được gửi ở dạng mã hóa đầu cuối bằng key của nhóm; key này đến với một thành viên khi chủ sở hữu hoặc admin xác nhận thành viên đó. Chúng tôi lưu chúng dưới dạng ciphertext. Chúng chỉ được gửi khi nhóm đang bật sync mật khẩu, và tắt tùy chọn đó sẽ xóa các mật khẩu đã lưu của nhóm khỏi máy chủ của chúng tôi. Passphrase của key vẫn nằm trên Mac. Bí mật gõ vào SQL hay văn bản tự do khác không được loại bỏ và vẫn đọc được. Thư viện hiển thị người sửa cuối. Thành viên cũng thấy key của thành viên khác thay đổi khi nào và ai đã xác nhận ai. Rời nhóm không tự xóa nội dung chung. Xem [thời điểm xóa](#retention). Team Catalog ghi file vào thư mục chia sẻ bạn chọn.
+Trên Mac và Windows, đăng lên Team Library gửi cài đặt connection và query đã lưu đến máy chủ cho thành viên có quyền. Cài đặt gồm host, port, database, username, tùy chọn SSH/SSL, lệnh khởi động, Tunnel Command và AI. Query gồm tên, SQL, từ khóa và thư mục. Chúng tôi đọc được các thông tin này. Mật khẩu connection, mật khẩu SSH và bí mật TOTP được gửi ở dạng mã hóa đầu cuối bằng key của nhóm; key này đến với một thành viên khi chủ sở hữu hoặc admin xác nhận thành viên đó. Chúng tôi lưu chúng dưới dạng ciphertext. Chúng chỉ được gửi khi nhóm đang bật sync mật khẩu, và tắt tùy chọn đó sẽ xóa các mật khẩu đã lưu của nhóm khỏi máy chủ của chúng tôi. Passphrase của key vẫn nằm trên máy tính của bạn. Bí mật gõ vào SQL hay văn bản tự do khác không được loại bỏ và vẫn đọc được. Thư viện hiển thị người sửa cuối. Thành viên cũng thấy key của thành viên khác thay đổi khi nào và ai đã xác nhận ai. Rời nhóm không tự xóa nội dung chung. Xem [thời điểm xóa](#retention). Team Catalog ghi file vào thư mục chia sẻ bạn chọn.
 
 ### TablePro Sync {#sync}
 
-TablePro Sync tắt cho đến khi bạn chọn bật trong ứng dụng Mac, và cần Pro, một seat Team hoặc một seat trên máy chủ của tổ chức bạn. Nó gửi những gì bạn sync đến máy chủ của chúng tôi, hoặc đến máy chủ của tổ chức bạn nếu bạn đã đăng nhập vào máy chủ đó. Tổ chức đó vận hành máy chủ của mình và quyết định dữ liệu được giữ ở đó bao lâu; mục này nói về máy chủ của chúng tôi.
+TablePro Sync tắt cho đến khi bạn chọn bật trong ứng dụng Mac hoặc Windows, và cần Pro, một seat Team hoặc một seat trên máy chủ của tổ chức bạn. Nó gửi những gì bạn sync đến máy chủ của chúng tôi, hoặc đến máy chủ của tổ chức bạn nếu bạn đã đăng nhập vào máy chủ đó. Tổ chức đó vận hành máy chủ của mình và quyết định dữ liệu được giữ ở đó bao lâu; mục này nói về máy chủ của chúng tôi.
 
 Nó sync connection, nhóm và tag, project, SSH profile và credential profile, query đã lưu cùng thư mục của chúng, mục yêu thích, thư mục bảng, cài đặt và lịch sử query. Connection bạn đánh dấu Local only nằm lại trên thiết bị. Mật khẩu được sync trừ khi bạn tắt tùy chọn này: mật khẩu connection, SSH và credential profile, passphrase của key và bí mật TOTP.
 
@@ -105,6 +105,7 @@ Tin nhắn, file đính kèm và chẩn đoán bạn gửi đến chúng tôi v�
 | Ứng dụng và phiên bản | Dữ liệu sử dụng | Kiểm soát |
 | --- | --- | --- |
 | Mac 0.86.0, từ 0.86.0-beta.1 | Trực tiếp đến PostHog; bật mặc định | Cài đặt > Cài đặt chung > Quyền riêng tư (Settings > General > Privacy) |
+| Windows | Ứng dụng không gửi | Không cần |
 | Linux từ 0.1.0-beta.1 | Trực tiếp đến PostHog; bật mặc định | Preferences > General > Privacy |
 | iPhone và iPad đã phát hành | Báo cáo qua máy chủ; tắt đến khi đồng ý | Cài đặt > Quyền riêng tư (Settings > Privacy) |
 
@@ -133,6 +134,14 @@ Sự kiện gồm dùng hằng ngày với loại/số connection mở, lần th
 Trước 0.86.0, dữ liệu sử dụng là báo cáo gửi máy chủ dưới cùng công tắc bật mặc định. Báo cáo chứa mã máy đã băm, thông tin hệ thống/ứng dụng, loại/số connection mở, trạng thái license và ngày thử/thành công đầu tiên. Cài đặt cập nhật được gửi nhưng máy chủ bỏ đi. Máy chủ hiện tại chuyển sang PostHog kèm quốc gia từ Cloudflare, không kèm IP hay license key, không tạo hồ sơ cá nhân. Mã máy có thể nối với thiết bị tài khoản. Hiện không giữ lịch sử heartbeat riêng, nhưng job, log, backup và bản lưu cũ có thể giữ dữ liệu. Xem [lưu giữ](#retention).
 
 Bản cũ chỉ gọi dịch vụ license sau khi bạn nhập key. Kiểm tra gửi key, mã máy, tên Mac và phiên bản ứng dụng/OS. Thiết bị thuộc tài khoản; kích hoạt và hủy kích hoạt được ghi audit kèm IP/user agent. [Danh mục kỹ thuật](https://docs.tablepro.app/account/usage-data#older-versions) giữ trường dữ liệu và thời điểm.
+
+### Windows {#windows-app}
+
+Ứng dụng không gửi dữ liệu sử dụng. Đăng nhập đăng ký máy tính theo mục [tài khoản](#account), với mã được suy ra từ ID máy của Windows, không bao giờ là chính ID đó. Mật khẩu và phiên đăng nhập của bạn nằm trong Windows Credential Manager. Sau khi crash, ứng dụng lưu báo cáo trên máy tính của bạn và đề nghị mở cho bạn xem. Ứng dụng không bao giờ gửi báo cáo này.
+
+Khi bạn dùng AI, ứng dụng tải danh sách model AI từ updates.tablepro.app. Phiên bản 0.1.0 còn hỏi địa chỉ đó về file cập nhật khi khởi động và mỗi ngày một lần. Các yêu cầu này mang theo địa chỉ IP của bạn.
+
+Ứng dụng và các bản cập nhật đến từ Microsoft Store, theo [tuyên bố về quyền riêng tư của Microsoft](https://privacy.microsoft.com/privacystatement). Microsoft cung cấp cho chúng tôi, với tư cách nhà phát hành, báo cáo về lượt cài đặt, kèm quốc gia, nhóm tuổi và giới tính nếu Microsoft có, và mã chiến dịch của liên kết dẫn đến trang Store của chúng tôi; về việc sử dụng, như số thiết bị hoạt động, số phiên và lượt gỡ cài đặt; và về crash, kèm kiểu thiết bị và bản build Windows, đôi khi có stack trace hoặc file chẩn đoán. Cài đặt quyền riêng tư trên thiết bị của bạn có thể hạn chế dữ liệu crash.
 
 ### iPhone và iPad {#ios-app}
 

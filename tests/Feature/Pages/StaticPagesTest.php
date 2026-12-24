@@ -150,6 +150,16 @@ it('says what a one-time license includes on Pricing, and grants it in the terms
         ->and($updates[1] ?? '')->toContain('](#license)');
 })->with('locales');
 
+// A released app the documents leave out has no stated data practice and no license terms.
+it('covers the Windows app in the privacy policy and the terms', function (string $locale): void {
+    $privacy = (string) file_get_contents(resource_path("data/legal/{$locale}/privacy.md"));
+    $terms = (string) file_get_contents(resource_path("data/legal/{$locale}/terms.md"));
+
+    expect($privacy)->toContain('### Windows {#windows-app}')
+        ->toMatch('/^\\| Windows \\|/m')
+        ->and(preg_match_all('/Mac[^\\n]{0,40}Windows[^\\n]{0,40}Linux/u', $terms))->toBeGreaterThanOrEqual(6);
+})->with('locales');
+
 // The sections these anchors named became questions of one FAQ; sites and posts still link them.
 it('keeps every pricing anchor other pages link to, and states each cycle\'s price', function (string $locale): void {
     // A running sale prints its own prices in the plans.

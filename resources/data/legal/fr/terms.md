@@ -1,17 +1,17 @@
 ---
 title: Conditions d’utilisation
 description: Conditions du site web, du portail de comptes, du serveur de licences et de Team Library de TablePro, et d’achat d’une licence Pro ou Team.
-updatedAt: "2026-12-01"
+updatedAt: "2026-12-24"
 ---
 
-Ces conditions régissent le site web tablepro.app, le portail de comptes, notre serveur de licences, Team Library ainsi que les Licences et Clés de licence payantes décrites ci-dessous. En les utilisant, ou en achetant ou activant une Licence, vous acceptez ces conditions. TablePro pour Mac, TablePro pour Linux et TablePro pour iPhone et iPad sont distribués sous la seule licence AGPLv3 : vous n’avez pas besoin d’accepter ces conditions pour les télécharger, les installer ou les exécuter. Votre compte dans le portail de comptes, le Compte TablePro, est aussi votre compte OSMates. Pour OSMates, ces conditions couvrent ce compte ; les [conditions d’OSMates](https://osmates.com/terms) régissent son application, ses offres et ses achats.
+Ces conditions régissent le site web tablepro.app, le portail de comptes, notre serveur de licences, Team Library ainsi que les Licences et Clés de licence payantes décrites ci-dessous. En les utilisant, ou en achetant ou activant une Licence, vous acceptez ces conditions. TablePro pour Mac, TablePro pour Windows, TablePro pour Linux et TablePro pour iPhone et iPad sont distribués sous la seule licence AGPLv3 : vous n’avez pas besoin d’accepter ces conditions pour les télécharger, les installer ou les exécuter. Votre compte dans le portail de comptes, le Compte TablePro, est aussi votre compte OSMates. Pour OSMates, ces conditions couvrent ce compte ; les [conditions d’OSMates](https://osmates.com/terms) régissent son application, ses offres et ses achats.
 
 ## Définitions {#definitions}
 
 - **« TablePro », « nous » et « notre »** désignent {publisherName}, développeur indépendant installé au {publisherCountry}, qui publie TablePro.
-- **« Application »** désigne TablePro pour Mac, TablePro pour Linux et TablePro pour iPhone et iPad, y compris leurs mises à jour et plugins.
+- **« Application »** désigne TablePro pour Mac, TablePro pour Windows, TablePro pour Linux et TablePro pour iPhone et iPad, y compris leurs mises à jour et plugins.
 - **« Site web »** désigne tablepro.app, docs.tablepro.app et les autres domaines que nous exploitons.
-- **« Services »** désigne le Site web, le portail de comptes et le serveur que les applications Mac et Linux contactent pour les vérifications de licence et Team Library.
+- **« Services »** désigne le Site web, le portail de comptes et le serveur que les applications Mac, Windows et Linux contactent pour les vérifications de licence et Team Library.
 - **« Licence »** désigne une offre payante Pro ou Team, et **« Clé de licence »** l’identifiant avec lequel les versions de l’application Mac antérieures au Compte TablePro activent une Licence.
 - **« Compte TablePro »** désigne votre compte dans le portail de comptes. C’est aussi votre compte OSMates, l’application d’osmates.com que nous publions également.
 - **« Vous »** désigne la personne ou l’organisation utilisant les Services ou titulaire d’une Licence.
@@ -22,7 +22,7 @@ Le code source de l’Application, y compris le code des fonctionnalités payant
 
 L’AGPL n’impose aucune condition pour exécuter TablePro dans une entreprise de toute taille. Ses conditions s’appliquent lorsque vous fournissez des copies à d’autres personnes, modifiées ou non, et lorsque vous modifiez TablePro et permettez à d’autres d’utiliser votre version modifiée via un réseau. Aucune disposition de ces conditions ne limite les droits que l’AGPLv3 vous accorde.
 
-Les applications Mac et Linux se téléchargent et s’utilisent gratuitement, sans inscription. Une Licence ajoute des fonctionnalités facultatives. L’application iPhone et iPad est gratuite, sans achats intégrés.
+Les applications Mac, Windows et Linux se téléchargent et s’utilisent gratuitement, sans inscription. Une Licence ajoute des fonctionnalités facultatives. L’application iPhone et iPad est gratuite, sans achats intégrés.
 
 ## Marques {#trademarks}
 
@@ -38,10 +38,10 @@ Les remboursements sont décrits dans la [politique de remboursement](/fr/refund
 
 ## Utiliser une licence {#license}
 
-Une Licence vous accorde un droit non exclusif et non transférable d’utiliser les fonctionnalités payantes de l’Application sur les ordinateurs connectés à votre Compte TablePro ou, dans les versions de l’application Mac antérieures au Compte TablePro, activés avec sa Clé de licence, dans la limite du nombre et de la période prévus par votre offre. Un ordinateur connecté à votre compte dans TablePro pour Linux compte aussi dans ce nombre :
+Une Licence vous accorde un droit non exclusif et non transférable d’utiliser les fonctionnalités payantes de l’Application sur les ordinateurs connectés à votre Compte TablePro ou, dans les versions de l’application Mac antérieures au Compte TablePro, activés avec sa Clé de licence, dans la limite du nombre et de la période prévus par votre offre. Un ordinateur connecté à votre compte dans TablePro pour Windows ou Linux compte aussi dans ce nombre :
 
-- Une Licence **Pro** est destinée à une personne, sur un maximum de {deviceLimit} ordinateurs, Mac ou Linux.
-- Une Licence **Team** est facturée par poste, avec au minimum {teamMinSeats} postes. Chaque poste est destiné à une personne, sur un maximum de {deviceLimit} ordinateurs, Mac ou Linux. Le propriétaire et les administrateurs de l’équipe invitent ses membres, qui la rejoignent via un lien d’invitation reçu par e-mail. Une équipe peut aussi détenir des offres OSMates, dont les postes sont distincts.
+- Une Licence **Pro** est destinée à une personne, sur un maximum de {deviceLimit} ordinateurs, Mac, Windows ou Linux.
+- Une Licence **Team** est facturée par poste, avec au minimum {teamMinSeats} postes. Chaque poste est destiné à une personne, sur un maximum de {deviceLimit} ordinateurs, Mac, Windows ou Linux. Le propriétaire et les administrateurs de l’équipe invitent ses membres, qui la rejoignent via un lien d’invitation reçu par e-mail. Une équipe peut aussi détenir des offres OSMates, dont les postes sont distincts.
 
 La limite de {deviceLimit} ordinateurs s’applique par compte, pour l’ensemble des Licences qu’il utilise. Les Mac connectés à OSMates comptent pour la limite propre d’OSMates, pas pour celle-ci. Vous ne pouvez pas partager votre compte ou une Clé de licence au-delà des personnes et des ordinateurs couverts par votre offre, ni sous-licencier, vendre, louer ou transférer autrement une Licence ou une Clé de licence sans notre autorisation écrite.
 

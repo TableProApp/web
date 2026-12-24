@@ -1,17 +1,17 @@
 ---
 title: Terms of service
 description: The terms for TablePro's website, account portal, license server and Team Library, and for buying a Pro or Team license.
-updatedAt: "2026-12-01"
+updatedAt: "2026-12-24"
 ---
 
-These terms govern the website at tablepro.app, the account portal, our license server, the Team Library, and the paid Licenses and License Keys described below. By using them, or by buying or activating a License, you agree to these terms. TablePro for Mac, TablePro for Linux, and TablePro for iPhone and iPad are licensed under the AGPLv3 alone: you do not need to accept these terms to download, install or run them. Your account in the account portal, the TablePro Account, is also your account for OSMates. For OSMates, these terms cover that account; [OSMates' terms](https://osmates.com/terms) govern its app, plans and purchases.
+These terms govern the website at tablepro.app, the account portal, our license server, the Team Library, and the paid Licenses and License Keys described below. By using them, or by buying or activating a License, you agree to these terms. TablePro for Mac, TablePro for Windows, TablePro for Linux, and TablePro for iPhone and iPad are licensed under the AGPLv3 alone: you do not need to accept these terms to download, install or run them. Your account in the account portal, the TablePro Account, is also your account for OSMates. For OSMates, these terms cover that account; [OSMates' terms](https://osmates.com/terms) govern its app, plans and purchases.
 
 ## Definitions {#definitions}
 
 - **"TablePro", "we", "us" and "our"** mean {publisherName}, an individual developer based in {publisherCountry}, who publishes TablePro.
-- **"Application"** means TablePro for Mac, TablePro for Linux, and TablePro for iPhone and iPad, including their updates and plugins.
+- **"Application"** means TablePro for Mac, TablePro for Windows, TablePro for Linux, and TablePro for iPhone and iPad, including their updates and plugins.
 - **"Website"** means tablepro.app, docs.tablepro.app and the other domains we operate.
-- **"Services"** means the Website, the account portal, and the server the Mac and Linux apps contact for license checks and the Team Library.
+- **"Services"** means the Website, the account portal, and the server the Mac, Windows and Linux apps contact for license checks and the Team Library.
 - **"License"** means a paid Pro or Team plan, and **"License Key"** the credential that versions of the Mac app from before the TablePro Account use to activate a License.
 - **"TablePro Account"** means your account in the account portal. It is also your account for OSMates, the app at osmates.com that we also publish.
 - **"You"** means the person or organization using the Services or holding a License.
@@ -22,7 +22,7 @@ The Application's source code, including the code of the paid features, is publi
 
 The AGPL places no conditions on running TablePro, in a company of any size. Its conditions apply when you give copies to others, modified or not, and when you modify TablePro and let other people use your modified version over a network. Nothing in these terms limits the rights the AGPLv3 gives you.
 
-The Mac and Linux apps are free to download and use without registering. A License adds optional features. The iPhone and iPad app is free, with no in-app purchases.
+The Mac, Windows and Linux apps are free to download and use without registering. A License adds optional features. The iPhone and iPad app is free, with no in-app purchases.
 
 ## Trademarks {#trademarks}
 
@@ -38,10 +38,10 @@ Refunds are described in the [refund policy](/refund-policy). It covers TablePro
 
 ## Using a license {#license}
 
-A License gives you a non-exclusive, non-transferable right to use the paid features of the Application on the computers signed in to your TablePro Account or, in versions of the Mac app from before the TablePro Account, activated with its License Key, up to the number, and for the period, of your plan. A computer signed in to your account in TablePro for Linux counts toward that number too:
+A License gives you a non-exclusive, non-transferable right to use the paid features of the Application on the computers signed in to your TablePro Account or, in versions of the Mac app from before the TablePro Account, activated with its License Key, up to the number, and for the period, of your plan. A computer signed in to your account in TablePro for Windows or Linux counts toward that number too:
 
-- A **Pro** License is for one person, on up to {deviceLimit} computers, Mac or Linux.
-- A **Team** License is priced per seat, with at least {teamMinSeats} seats. Each seat is for one person, on up to {deviceLimit} computers, Mac or Linux. The team's owner and admins invite its members, who join from an emailed invitation link. A team can also hold OSMates plans, whose seats are separate.
+- A **Pro** License is for one person, on up to {deviceLimit} computers, Mac, Windows or Linux.
+- A **Team** License is priced per seat, with at least {teamMinSeats} seats. Each seat is for one person, on up to {deviceLimit} computers, Mac, Windows or Linux. The team's owner and admins invite its members, who join from an emailed invitation link. A team can also hold OSMates plans, whose seats are separate.
 
 The limit of {deviceLimit} computers applies per account, across all the Licenses it uses. Macs signed in to OSMates count toward OSMates' own limit, not this one. You may not share your account or a License Key beyond the people and computers your plan covers, or sublicense, sell, rent or otherwise transfer a License or License Key, without our written permission.
 
