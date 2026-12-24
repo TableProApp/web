@@ -1,16 +1,16 @@
 ---
 title: 隱私政策
 description: TablePro 收集的資料、用途、接收方、儲存時間，以及您的選擇和權利。
-updatedAt: "2026-12-23"
+updatedAt: "2026-12-24"
 ---
 
-本政策涵蓋 Mac、Linux、iPhone 和 iPad 上的 TablePro；tablepro.app；docs.tablepro.app；以及帳戶、購買、支援和郵件訂閱服務。[技術清單](https://docs.tablepro.app/account/privacy)列出欄位、端點和控制選項。App原始碼位於[公開倉庫]({github})。TablePro 帳戶也是 OSMates 的帳戶，因此本政策也涵蓋 OSMates 傳送到帳戶的內容和 OSMates 的購買。OSMates 的 App 和網站適用 [OSMates 隱私政策](https://osmates.com/privacy)。
+本政策涵蓋 Mac、Windows、Linux、iPhone 和 iPad 上的 TablePro；tablepro.app；docs.tablepro.app；以及帳戶、購買、支援和郵件訂閱服務。[技術清單](https://docs.tablepro.app/account/privacy)列出欄位、端點和控制選項。App原始碼位於[公開倉庫]({github})。TablePro 帳戶也是 OSMates 的帳戶，因此本政策也涵蓋 OSMates 傳送到帳戶的內容和 OSMates 的購買。OSMates 的 App 和網站適用 [OSMates 隱私政策](https://osmates.com/privacy)。
 
 ## 概要 {#summary}
 
 普通查詢和結果在您的裝置與資料庫之間傳輸。使用資料不含 SQL、結果行或憑據。您選擇用 TablePro Sync 同步或釋出到 Team Library 的內容則不同：它儲存在我們的伺服器上，如果您使用組織的伺服器，則儲存在該伺服器上。TablePro Sync 的內容以端到端加密方式傳送到那裡，我們無法讀取；我們仍能看到中繼資料，例如您同步的每種項目數量、大致大小以及變更時間。Team Library 的內容仍可由我們讀取，但其密碼除外，密碼以端到端加密方式傳送。您傳送給支援或與 AI 及外部工具共享的內容會到達相應接收方。
 
-Mac 和 Linux 預設開啟使用資料，可關閉。已發布的 iPhone 和 iPad App只在您同意後傳送報告。直接傳送的分析資料可關聯帳戶和購買記錄。關閉不會停止帳戶請求或伺服器分析。
+Mac 和 Linux 預設開啟使用資料，可關閉。Windows App 不傳送使用資料。已發布的 iPhone 和 iPad App只在您同意後傳送報告。直接傳送的分析資料可關聯帳戶和購買記錄。關閉不會停止帳戶請求或伺服器分析。
 
 網站統計訪問並在每頁載入 Crisp。Google Analytics Cookie 需要您的選擇。郵件訂閱測量開啟和點選。刪除帳戶仍會留下部分記錄，包括 PostHog 和 Crisp 中的資料。請閱讀[儲存期限](#retention)和[權利](#rights)。[控制者](#controller)也接受無帳戶的隱私請求。
 
@@ -32,7 +32,7 @@ Mac 和 Linux 預設開啟使用資料，可關閉。已發布的 iPhone 和 iPa
 
 ### 帳戶和裝置 {#account}
 
-免費本地使用無需帳戶。帳戶服務需要電子郵箱。我們儲存姓名、語言、登入方式、授權、訂單、裝置、團隊角色及席位。Mac 和 Linux 裝置註冊傳送機器標識、裝置名、平臺及App/系統版本。裝置名可能包含您的姓名。此流程與使用資料分開。目的和依據是按合同提供帳戶與套餐。
+免費本地使用無需帳戶。帳戶服務需要電子郵箱。我們儲存姓名、語言、登入方式、授權、訂單、裝置、團隊角色及席位。Mac、Windows 和 Linux 裝置註冊傳送機器標識、裝置名、平臺及App/系統版本。裝置名可能包含您的姓名。此流程與使用資料分開。目的和依據是按合同提供帳戶與套餐。
 
 登入使用郵件連結和驗證碼、通行金鑰或 Apple、GitHub、Google。通行金鑰記錄包括公鑰、名稱、同步狀態和使用日期。身份提供方給出 ID 和已驗證郵箱；Apple 還可能提供姓名。Apple 令牌加密儲存，在解綁或刪除帳戶時撤銷。帳戶變更記錄附帶 IP 和使用者代理。合法利益是保護帳戶及調查濫用。
 
@@ -72,11 +72,11 @@ OSMates 團隊的所有者和管理員可以開啟團隊 Mac 的每日報告。�
 
 邀請人提供郵箱、角色及席位選擇。所有者和管理員檢視成員姓名/郵箱、邀請及團隊變更，包括受邀地址，但看不到審計 IP 或瀏覽器。成員檢視團隊、套餐、席位數及自己的角色。我們按合同使用這些記錄提供團隊服務。
 
-在 Mac 釋出到 Team Library 會把連線設定和已儲存查詢上傳伺服器，供有許可權成員使用。設定包括主機、埠、資料庫、使用者名稱、SSH/SSL、啟動命令、Tunnel Command 和 AI 設定。查詢包括名稱、SQL、關鍵詞和資料夾。我們可以讀取這些內容。連線的密碼、SSH 密碼和 TOTP 金鑰使用團隊金鑰端到端加密後傳送，所有者或管理員確認成員後，該成員才會取得團隊金鑰；我們以密文形式儲存它們。只有在團隊同步密碼時才會傳送這些內容，關閉該選項會從我們的伺服器刪除團隊已儲存的密碼。金鑰密碼短語留在 Mac 上。SQL 或其他自由文字中輸入的秘密不會被刪除，仍可讀取。庫顯示最後修改者。成員還能看到其他成員的金鑰何時變更，以及誰確認了誰。退出團隊不會自動清除共享內容。參閱[刪除時間](#retention)。Team Catalog 則寫入您選擇的共享資料夾。
+在 Mac 和 Windows 釋出到 Team Library 會把連線設定和已儲存查詢上傳伺服器，供有許可權成員使用。設定包括主機、埠、資料庫、使用者名稱、SSH/SSL、啟動命令、Tunnel Command 和 AI 設定。查詢包括名稱、SQL、關鍵詞和資料夾。我們可以讀取這些內容。連線的密碼、SSH 密碼和 TOTP 金鑰使用團隊金鑰端到端加密後傳送，所有者或管理員確認成員後，該成員才會取得團隊金鑰；我們以密文形式儲存它們。只有在團隊同步密碼時才會傳送這些內容，關閉該選項會從我們的伺服器刪除團隊已儲存的密碼。金鑰密碼短語留在您的電腦上。SQL 或其他自由文字中輸入的秘密不會被刪除，仍可讀取。庫顯示最後修改者。成員還能看到其他成員的金鑰何時變更，以及誰確認了誰。退出團隊不會自動清除共享內容。參閱[刪除時間](#retention)。Team Catalog 則寫入您選擇的共享資料夾。
 
 ### TablePro Sync {#sync}
 
-TablePro Sync 在您於 Mac App 中選擇開啟前保持關閉，需要 Pro、Team 席位或您組織伺服器上的席位。它將您同步的內容傳送到我們的伺服器；如果您登入了組織的伺服器，則傳送到該伺服器。該組織營運其伺服器，並決定資料在那裡保存多久；本節說明的是我們的伺服器。
+TablePro Sync 在您於 Mac 或 Windows App 中選擇開啟前保持關閉，需要 Pro、Team 席位或您組織伺服器上的席位。它將您同步的內容傳送到我們的伺服器；如果您登入了組織的伺服器，則傳送到該伺服器。該組織營運其伺服器，並決定資料在那裡保存多久；本節說明的是我們的伺服器。
 
 它同步連線、分組和標籤、專案、SSH 配置和認證設定檔、已儲存查詢及其資料夾、喜好項目、資料表資料夾、設定和查詢歷史。您標記為 Local only 的連線留在裝置上。除非您關閉，密碼也會同步：包括連線、SSH 和認證設定檔的密碼、金鑰密碼短語和 TOTP 金鑰。
 
@@ -105,6 +105,7 @@ Amazon SES 傳送驗證碼、邀請、帳戶通知和訂閱郵件。登入、帳
 | App和版本 | 使用資料 | 控制 |
 | --- | --- | --- |
 | Mac 0.86.0，從 0.86.0-beta.1 起 | 直接發往 PostHog；預設開啟 | Settings > General > Privacy |
+| Windows | App 不傳送 | 無需設定 |
 | Linux 從 0.1.0-beta.1 起 | 直接發往 PostHog；預設開啟 | Preferences > General > Privacy |
 | 已發布的 iPhone 和 iPad | 經伺服器報告；同意前關閉 | Settings > Privacy |
 
@@ -133,6 +134,14 @@ App透過 updates.tablepro.app 從 GitHub 獲取更新源和外掛目錄。下�
 0.86.0 前，同一預設開啟的開關控制傳送至伺服器的報告。包含機器 ID 雜湊、系統/App詳情、連線型別/數量、授權狀態、首次嘗試及成功日期。更新設定會傳送，但伺服器丟棄。當前伺服器附 Cloudflare 國家資訊轉發 PostHog，不帶 IP 或授權金鑰，不建立個人檔案。機器 ID 可關聯帳戶裝置。目前不儲存專門的心跳歷史，但任務、日誌、備份和舊檔案可能保留資料。參閱[儲存期限](#retention)。
 
 舊版僅在輸入金鑰後訪問授權服務。檢查傳送金鑰、機器 ID、Mac 名及版本。裝置記錄屬於帳戶；啟用/停用審計附 IP 和使用者代理。[技術清單](https://docs.tablepro.app/account/usage-data#older-versions)列出欄位與時間。
+
+### Windows {#windows-app}
+
+App 不傳送使用資料。登入按[帳戶](#account)所述註冊電腦，標識由 Windows 機器 ID 衍生，絕不傳送該 ID 本身。密碼和您的登入資訊留在 Windows 認證管理員中。當機後，App 將報告儲存在您的電腦上，並詢問是否檢視。App 絕不傳送該報告。
+
+使用 AI 時，App 從 updates.tablepro.app 取得 AI 模型清單。0.1.0 版還會在啟動時以及每天一次向該位址請求更新檔案。這些請求帶有您的 IP 位址。
+
+App 及其更新來自 Microsoft Store，適用 [Microsoft 隱私權聲明](https://privacy.microsoft.com/privacystatement)。Microsoft 向身為發行者的我們提供以下報告：安裝情況，包括其掌握的國家/地區、年齡層和性別，以及引向我們 Store 頁面的連結的推廣代碼；使用情況，例如活躍裝置、工作階段和解除安裝；當機情況，包括裝置型號和 Windows 組建，有時還有堆疊追蹤或診斷檔案。您裝置的隱私權設定可能會限制當機資料。
 
 ### iPhone 和 iPad {#ios-app}
 

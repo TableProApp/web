@@ -1,16 +1,16 @@
 ---
 title: Privacy policy
 description: What TablePro collects, why it is used, who receives it, how long it stays, and your choices and rights.
-updatedAt: "2026-12-23"
+updatedAt: "2026-12-24"
 ---
 
-This policy covers TablePro for Mac, Linux, iPhone and iPad; tablepro.app; docs.tablepro.app; and our account, purchase, support and newsletter services. The [technical inventory](https://docs.tablepro.app/account/privacy) lists app fields, endpoints and controls. The apps' source is in the [public repository]({github}). The TablePro Account is also the account for OSMates, so this policy covers what OSMates sends to it and OSMates purchases. [OSMates' privacy policy](https://osmates.com/privacy) covers its app and website.
+This policy covers TablePro for Mac, Windows, Linux, iPhone and iPad; tablepro.app; docs.tablepro.app; and our account, purchase, support and newsletter services. The [technical inventory](https://docs.tablepro.app/account/privacy) lists app fields, endpoints and controls. The apps' source is in the [public repository]({github}). The TablePro Account is also the account for OSMates, so this policy covers what OSMates sends to it and OSMates purchases. [OSMates' privacy policy](https://osmates.com/privacy) covers its app and website.
 
 ## In brief {#summary}
 
 Ordinary database queries and results travel between your device and your database. Usage data contains no SQL, rows or credentials. Content you choose to sync with TablePro Sync or publish to Team Library is different: it is stored on our server, or your organization's if you use one. TablePro Sync content goes there end-to-end encrypted, and we cannot read it; we still see metadata, such as how many items of each kind you sync, their approximate sizes and when they change. Team Library content stays readable to us, except its passwords, which go there end-to-end encrypted. Content you send to support or share with AI and external tools reaches those recipients.
 
-Mac and Linux usage data is on by default, with an off switch. The shipped iPhone and iPad app sends its usage report only after you opt in. Direct app analytics can link to your account and purchases. Turning it off does not stop account traffic or server analytics.
+Mac and Linux usage data is on by default, with an off switch. The Windows app sends none. The shipped iPhone and iPad app sends its usage report only after you opt in. Direct app analytics can link to your account and purchases. Turning it off does not stop account traffic or server analytics.
 
 The website uses page analytics and loads Crisp chat on every page. Google Analytics cookies need your choice. Newsletters measure opens and clicks. Account deletion leaves some records, including data at PostHog and Crisp. Read [retention](#retention) and [your rights](#rights) before choosing. The [controller](#controller) handles privacy requests, including requests without an account.
 
@@ -32,7 +32,7 @@ For the EEA and UK, the lawful basis is stated with each purpose: contract (Arti
 
 ### Accounts and devices {#account}
 
-Free local use works without an account. Account services need your email address. We keep your name and language, sign-in methods, licenses, orders, devices, team roles and seats. Mac and Linux device registration sends a machine identifier, device name, platform and app/OS versions. A device name can contain your name. This is separate from usage data. The purpose and basis are providing your account and plan under contract.
+Free local use works without an account. Account services need your email address. We keep your name and language, sign-in methods, licenses, orders, devices, team roles and seats. Mac, Windows and Linux device registration sends a machine identifier, device name, platform and app/OS versions. A device name can contain your name. This is separate from usage data. The purpose and basis are providing your account and plan under contract.
 
 Sign-in uses emailed links and codes, passkeys, or Apple, GitHub or Google. Passkey records include a public key, name, sync status and use dates. Identity providers supply an ID and verified email; Apple can also supply your name. An Apple token is encrypted and revoked when you unlink it or delete the account. We record account changes with the request's IP address and user agent. Our legitimate interest is securing accounts and investigating abuse.
 
@@ -72,11 +72,11 @@ The file waits in a Cloudflare R2 bucket of its own, which is not backed up, unt
 
 An inviter supplies an email, role and seat choice. Owners and admins see member names and emails, invitations and team changes, including invited addresses, but no audit IP addresses or browsers. Members see the team, plan, seat counts and their own role. We use these records to provide the team service under contract.
 
-On Mac, publishing to Team Library sends connection settings and saved queries to our server for members with access. Settings include host, port, database, username, SSH/SSL options, startup commands, Tunnel Command and AI settings. Queries include names, SQL text, keywords and folders. We can read these. A connection's password, SSH password and TOTP secret go end-to-end encrypted with the team's key, which reaches a member once an owner or admin confirms them; we store them as ciphertext. They go only while the team syncs passwords, and turning that off removes the team's stored passwords from our server. Key passphrases stay on the Mac. Secrets typed into SQL or other free text are not removed and stay readable. The library shows who last changed an item. Members also see when another member's keys changed and who confirmed whom. Leaving a team does not by itself erase its shared content. See [deletion timing](#retention). Team Catalog instead writes files to a shared folder you choose.
+On Mac and Windows, publishing to Team Library sends connection settings and saved queries to our server for members with access. Settings include host, port, database, username, SSH/SSL options, startup commands, Tunnel Command and AI settings. Queries include names, SQL text, keywords and folders. We can read these. A connection's password, SSH password and TOTP secret go end-to-end encrypted with the team's key, which reaches a member once an owner or admin confirms them; we store them as ciphertext. They go only while the team syncs passwords, and turning that off removes the team's stored passwords from our server. Key passphrases stay on your computer. Secrets typed into SQL or other free text are not removed and stay readable. The library shows who last changed an item. Members also see when another member's keys changed and who confirmed whom. Leaving a team does not by itself erase its shared content. See [deletion timing](#retention). Team Catalog instead writes files to a shared folder you choose.
 
 ### TablePro Sync {#sync}
 
-TablePro Sync is off until you choose it in the Mac app, and needs Pro, a Team seat or a seat on your organization's server. It sends what you sync to our server, or to your organization's server if you signed in to one. That organization runs its server and decides how long data stays there; this section covers ours.
+TablePro Sync is off until you choose it in the Mac or Windows app, and needs Pro, a Team seat or a seat on your organization's server. It sends what you sync to our server, or to your organization's server if you signed in to one. That organization runs its server and decides how long data stays there; this section covers ours.
 
 It syncs connections, groups and tags, projects, SSH and credential profiles, saved queries and their folders, favorites, table folders, settings and query history. Connections you mark Local only stay on the device. Passwords sync unless you turn that off: connection, SSH and credential profile passwords, key passphrases and TOTP secrets.
 
@@ -105,6 +105,7 @@ Messages, attachments and diagnostics you send reach us and the support service 
 | App and version | Usage data | Control |
 | --- | --- | --- |
 | Mac 0.86.0, starting with 0.86.0-beta.1 | Direct to PostHog; on by default | Settings > General > Privacy |
+| Windows | None sent by the app | Not needed |
 | Linux from 0.1.0-beta.1 | Direct to PostHog; on by default | Preferences > General > Privacy |
 | Shipped iPhone and iPad app | Report through our server; off until you opt in | Settings > Privacy |
 
@@ -133,6 +134,14 @@ The app fetches its update feed and plugin catalog from GitHub through updates.t
 Before 0.86.0, usage data uses a report to our server under the same default-on switch. It contains a hashed machine ID, system/app details, open connection types/count, license status and first connection attempt/success dates. Update settings are sent but discarded by the server. The current server relays it to PostHog with Cloudflare's country, without an IP address or license key, and without a person profile. The machine ID can link it to account devices. No dedicated heartbeat history is kept now, but processing jobs, logs, backups and the old archive can retain data. See [retention](#retention).
 
 Older builds contact the license service only after you enter a key. Checks send that key, machine ID, Mac name and app/OS versions. Device records belong to the account; activation and deactivation are audited with IP and user agent. [The technical inventory](https://docs.tablepro.app/account/usage-data#older-versions) keeps fields and timing.
+
+### Windows {#windows-app}
+
+The app sends no usage data. Signing in registers the computer as described under [accounts](#account), with an identifier derived from its Windows machine ID, never the ID itself. Passwords and your sign-in stay in Windows Credential Manager. After a crash, the app saves a report on your computer and offers to show it. It never sends the report.
+
+When you use AI, the app fetches a list of AI models from updates.tablepro.app. Version 0.1.0 also asks that address for an update file when it starts and once a day. These requests carry your IP address.
+
+The app and its updates come from the Microsoft Store, under [Microsoft's privacy statement](https://privacy.microsoft.com/privacystatement). Microsoft gives us, as the publisher, reports on installs, with country, age group and gender where it has them, and the campaign code of the link that led to our Store page; on use, such as active devices, sessions and uninstalls; and on crashes, with the device model and Windows build, and sometimes a stack trace or diagnostic file. Your device's privacy settings can limit crash data.
 
 ### iPhone and iPad {#ios-app}
 

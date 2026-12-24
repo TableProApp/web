@@ -1,17 +1,17 @@
 ---
 title: Termos de serviço
 description: Os termos do site, do portal da conta, do servidor de licenças e da Team Library do TablePro e da compra de uma licença Pro ou Team.
-updatedAt: "2026-12-01"
+updatedAt: "2026-12-24"
 ---
 
-Estes termos regem o site tablepro.app, o portal da conta, nosso servidor de licenças, a Team Library e as Licenças e Chaves de Licença pagas descritas abaixo. Ao usá-los, ou ao comprar ou ativar uma Licença, você concorda com estes termos. O TablePro para Mac, o TablePro para Linux e o TablePro para iPhone e iPad são licenciados somente sob a AGPLv3: você não precisa aceitar estes termos para baixá-los, instalá-los ou executá-los. Sua conta no portal da conta, a Conta TablePro, também é sua conta do OSMates. Para o OSMates, estes termos cobrem essa conta; os [termos do OSMates](https://osmates.com/terms) regem o app, os planos e as compras dele.
+Estes termos regem o site tablepro.app, o portal da conta, nosso servidor de licenças, a Team Library e as Licenças e Chaves de Licença pagas descritas abaixo. Ao usá-los, ou ao comprar ou ativar uma Licença, você concorda com estes termos. O TablePro para Mac, o TablePro para Windows, o TablePro para Linux e o TablePro para iPhone e iPad são licenciados somente sob a AGPLv3: você não precisa aceitar estes termos para baixá-los, instalá-los ou executá-los. Sua conta no portal da conta, a Conta TablePro, também é sua conta do OSMates. Para o OSMates, estes termos cobrem essa conta; os [termos do OSMates](https://osmates.com/terms) regem o app, os planos e as compras dele.
 
 ## Definições {#definitions}
 
 - **"TablePro", "nós", "nos" e "nosso"** significam {publisherName}, um desenvolvedor independente no {publisherCountry}, que publica o TablePro.
-- **"Aplicativo"** significa TablePro para Mac, TablePro para Linux e TablePro para iPhone e iPad, incluindo atualizações e plugins.
+- **"Aplicativo"** significa TablePro para Mac, TablePro para Windows, TablePro para Linux e TablePro para iPhone e iPad, incluindo atualizações e plugins.
 - **"Site"** significa tablepro.app, docs.tablepro.app e os demais domínios que operamos.
-- **"Serviços"** significa o Site, o portal da conta e o servidor que os apps para Mac e para Linux contatam para verificações de licença e para a Team Library.
+- **"Serviços"** significa o Site, o portal da conta e o servidor que os apps para Mac, para Windows e para Linux contatam para verificações de licença e para a Team Library.
 - **"Licença"** significa um plano pago Pro ou Team, e **"Chave de Licença"**, a credencial que as versões do app para Mac anteriores à Conta TablePro usam para ativar uma Licença.
 - **"Conta TablePro"** significa sua conta no portal da conta. Ela também é sua conta do OSMates, o app em osmates.com que também publicamos.
 - **"Você"** significa a pessoa ou organização que usa os Serviços ou detém uma Licença.
@@ -22,7 +22,7 @@ O código-fonte do Aplicativo, incluindo o código dos recursos pagos, é public
 
 A AGPL não impõe condições à execução do TablePro em empresas de qualquer tamanho. Suas condições se aplicam quando você fornece cópias a outras pessoas, modificadas ou não, e quando modifica TablePro e permite que outras pessoas usem a versão modificada pela rede. Nada nestes termos limita os direitos que a AGPLv3 concede a você.
 
-Os apps para Mac e para Linux são gratuitos para baixar e usar sem cadastro. Uma Licença adiciona recursos opcionais. O app para iPhone e iPad é gratuito, sem compras no app.
+Os apps para Mac, para Windows e para Linux são gratuitos para baixar e usar sem cadastro. Uma Licença adiciona recursos opcionais. O app para iPhone e iPad é gratuito, sem compras no app.
 
 ## Marcas comerciais {#trademarks}
 
@@ -38,10 +38,10 @@ Os reembolsos são descritos na [política de reembolso](/pt-BR/refund-policy). 
 
 ## Uso de uma licença {#license}
 
-Uma Licença concede um direito não exclusivo e intransferível de usar os recursos pagos do Aplicativo nos computadores conectados à sua Conta TablePro ou, nas versões do app para Mac anteriores à Conta TablePro, ativados com a Chave de Licença dela, até o número e pelo período previstos no plano. Um computador conectado à sua conta no TablePro para Linux também conta nesse número:
+Uma Licença concede um direito não exclusivo e intransferível de usar os recursos pagos do Aplicativo nos computadores conectados à sua Conta TablePro ou, nas versões do app para Mac anteriores à Conta TablePro, ativados com a Chave de Licença dela, até o número e pelo período previstos no plano. Um computador conectado à sua conta no TablePro para Windows ou Linux também conta nesse número:
 
-- Uma Licença **Pro** é para uma pessoa, em até {deviceLimit} computadores, Mac ou Linux.
-- Uma Licença **Team** é cobrada por vaga, com no mínimo {teamMinSeats} vagas. Cada vaga é para uma pessoa, em até {deviceLimit} computadores, Mac ou Linux. O proprietário e os administradores da equipe convidam os membros, que participam por um link de convite enviado por email. Uma equipe também pode ter planos do OSMates, cujas vagas são separadas.
+- Uma Licença **Pro** é para uma pessoa, em até {deviceLimit} computadores, Mac, Windows ou Linux.
+- Uma Licença **Team** é cobrada por vaga, com no mínimo {teamMinSeats} vagas. Cada vaga é para uma pessoa, em até {deviceLimit} computadores, Mac, Windows ou Linux. O proprietário e os administradores da equipe convidam os membros, que participam por um link de convite enviado por email. Uma equipe também pode ter planos do OSMates, cujas vagas são separadas.
 
 O limite de {deviceLimit} computadores vale por conta, somando todas as Licenças que ela usa. Macs conectados ao OSMates contam para o limite próprio do OSMates, não para este. Você não pode compartilhar sua conta ou uma Chave de Licença além das pessoas e computadores cobertos pelo plano, nem sublicenciar, vender, alugar ou transferir de outra forma uma Licença ou Chave de Licença sem nossa autorização por escrito.
 

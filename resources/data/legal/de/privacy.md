@@ -1,16 +1,16 @@
 ---
 title: Datenschutzerklärung
 description: Welche Daten TablePro erhebt, wofür, wer sie erhält, wie lange sie bleiben und welche Rechte du hast.
-updatedAt: "2026-12-23"
+updatedAt: "2026-12-24"
 ---
 
-Diese Erklärung gilt für TablePro auf Mac, Linux, iPhone und iPad; tablepro.app; docs.tablepro.app; sowie Konto, Käufe, Support und Newsletter. Das [technische Verzeichnis](https://docs.tablepro.app/account/privacy) nennt Felder, Ziele und Einstellungen. Der Code steht im [öffentlichen Repository]({github}). Das TablePro-Konto ist auch das Konto für OSMates; daher umfasst diese Erklärung, was OSMates an das Konto sendet, und Käufe von OSMates. Für App und Website von OSMates gilt die [Datenschutzerklärung von OSMates](https://osmates.com/privacy).
+Diese Erklärung gilt für TablePro auf Mac, Windows, Linux, iPhone und iPad; tablepro.app; docs.tablepro.app; sowie Konto, Käufe, Support und Newsletter. Das [technische Verzeichnis](https://docs.tablepro.app/account/privacy) nennt Felder, Ziele und Einstellungen. Der Code steht im [öffentlichen Repository]({github}). Das TablePro-Konto ist auch das Konto für OSMates; daher umfasst diese Erklärung, was OSMates an das Konto sendet, und Käufe von OSMates. Für App und Website von OSMates gilt die [Datenschutzerklärung von OSMates](https://osmates.com/privacy).
 
 ## Kurz erklärt {#summary}
 
 Normale Abfragen und Ergebnisse gehen zwischen deinem Gerät und deiner Datenbank hin und her. Nutzungsdaten enthalten weder SQL noch Zeilen oder Zugangsdaten. Anders ist es bei Inhalten, die du mit TablePro Sync synchronisierst oder in Team Library veröffentlichst: Sie werden auf unserem Server gespeichert oder, falls du einen nutzt, auf dem deiner Organisation. Inhalte von TablePro Sync gehen Ende-zu-Ende-verschlüsselt dorthin, und wir können sie nicht lesen; wir sehen weiterhin Metadaten, etwa wie viele Einträge jeder Art du synchronisierst, ihre ungefähre Größe und wann sie sich ändern. Inhalte in Team Library bleiben für uns lesbar, außer ihren Passwörtern, die Ende-zu-Ende-verschlüsselt dorthin gehen. Was du dem Support sendest oder mit KI und externen Werkzeugen teilst, erreicht diese Empfänger.
 
-Nutzungsdaten sind auf Mac und Linux standardmäßig eingeschaltet und abschaltbar. Die veröffentlichte iPhone/iPad-App sendet erst nach Zustimmung. Direkte Analysen können mit Konto und Käufen verknüpft werden. Abschalten stoppt weder Kontoanfragen noch Serveranalysen.
+Nutzungsdaten sind auf Mac und Linux standardmäßig eingeschaltet und abschaltbar. Die Windows-App sendet keine. Die veröffentlichte iPhone/iPad-App sendet erst nach Zustimmung. Direkte Analysen können mit Konto und Käufen verknüpft werden. Abschalten stoppt weder Kontoanfragen noch Serveranalysen.
 
 Die Website misst Besuche und lädt Crisp auf jeder Seite. Google-Analytics-Cookies erfordern deine Wahl. Newsletter messen Öffnungen und Klicks. Beim Löschen des Kontos bleiben Daten zurück, auch bei PostHog und Crisp. Lies [Aufbewahrung](#retention) und [Rechte](#rights). Der [Verantwortliche](#controller) bearbeitet Anfragen auch ohne Konto.
 
@@ -32,7 +32,7 @@ Für EWR und Vereinigtes Königreich nennen wir je Zweck die Rechtsgrundlage: Ve
 
 ### Konten und Geräte {#account}
 
-Kostenlose lokale Nutzung braucht kein Konto. Kontodienste benötigen deine E-Mail-Adresse. Wir speichern Name, Sprache, Anmeldearten, Lizenzen, Bestellungen, Geräte, Teamrollen und Arbeitsplätze. Mac/Linux-Geräteregistrierung sendet Maschinenkennung, Gerätename, Plattform und App-/Systemversionen. Der Gerätename kann deinen Namen enthalten. Das ist von Nutzungsdaten getrennt. Zweck und Grundlage sind Konto und Tarif nach Vertrag.
+Kostenlose lokale Nutzung braucht kein Konto. Kontodienste benötigen deine E-Mail-Adresse. Wir speichern Name, Sprache, Anmeldearten, Lizenzen, Bestellungen, Geräte, Teamrollen und Arbeitsplätze. Mac/Windows/Linux-Geräteregistrierung sendet Maschinenkennung, Gerätename, Plattform und App-/Systemversionen. Der Gerätename kann deinen Namen enthalten. Das ist von Nutzungsdaten getrennt. Zweck und Grundlage sind Konto und Tarif nach Vertrag.
 
 Die Anmeldung nutzt E-Mail-Links und Codes, Passkeys, Apple, GitHub oder Google. Passkey-Daten umfassen öffentlichen Schlüssel, Name, Synchronisierungsstatus und Nutzungsdaten. Identitätsanbieter liefern ID und bestätigte E-Mail, Apple gegebenenfalls den Namen. Apples Token wird verschlüsselt und beim Trennen oder Kontolöschen widerrufen. Kontoänderungen werden mit IP und User-Agent protokolliert. Unser berechtigtes Interesse ist Kontoschutz und Aufklärung von Missbrauch.
 
@@ -72,11 +72,11 @@ Die Datei liegt bis zu unserer Entscheidung in einem eigenen Cloudflare-R2-Bucke
 
 Einladende geben E-Mail, Rolle und Arbeitsplatzwahl an. Eigentümer und Admins sehen Namen, E-Mails, Einladungen und Teamänderungen samt eingeladener Adressen, aber keine Audit-IP oder Browser. Mitglieder sehen Team, Tarif, Arbeitsplätze und eigene Rolle. Diese Daten dienen dem vertraglichen Teamdienst.
 
-Auf Mac sendet Veröffentlichen in Team Library Verbindungseinstellungen und gespeicherte Abfragen an unseren Server für berechtigte Mitglieder. Dazu gehören Host, Port, Datenbank, Benutzer, SSH/SSL, Startbefehle, Tunnel Command und KI-Einstellungen. Abfragen enthalten Namen, SQL, Schlüsselwörter und Ordner. Diese Einstellungen und Abfragen können wir lesen. Passwort, SSH-Passwort und TOTP-Geheimnis einer Verbindung gehen Ende-zu-Ende-verschlüsselt mit dem Schlüssel des Teams, den ein Mitglied erhält, sobald ein Eigentümer oder Admin es bestätigt; wir speichern sie als Chiffrat. Sie werden nur gesendet, solange das Team Passwörter synchronisiert, und das Abschalten entfernt die gespeicherten Passwörter des Teams von unserem Server. Passphrasen von Schlüsseln bleiben auf dem Mac. Geheimnisse in SQL oder anderem Freitext werden nicht entfernt und bleiben lesbar. Der letzte Bearbeiter wird angezeigt. Mitglieder sehen außerdem, wann sich die Schlüssel eines anderen Mitglieds geändert haben und wer wen bestätigt hat. Ein Teamaustritt löscht gemeinsame Inhalte nicht. Siehe [Löschfristen](#retention). Team Catalog schreibt stattdessen Dateien in einen gewählten gemeinsamen Ordner.
+Auf Mac und Windows sendet Veröffentlichen in Team Library Verbindungseinstellungen und gespeicherte Abfragen an unseren Server für berechtigte Mitglieder. Dazu gehören Host, Port, Datenbank, Benutzer, SSH/SSL, Startbefehle, Tunnel Command und KI-Einstellungen. Abfragen enthalten Namen, SQL, Schlüsselwörter und Ordner. Diese Einstellungen und Abfragen können wir lesen. Passwort, SSH-Passwort und TOTP-Geheimnis einer Verbindung gehen Ende-zu-Ende-verschlüsselt mit dem Schlüssel des Teams, den ein Mitglied erhält, sobald ein Eigentümer oder Admin es bestätigt; wir speichern sie als Chiffrat. Sie werden nur gesendet, solange das Team Passwörter synchronisiert, und das Abschalten entfernt die gespeicherten Passwörter des Teams von unserem Server. Passphrasen von Schlüsseln bleiben auf deinem Computer. Geheimnisse in SQL oder anderem Freitext werden nicht entfernt und bleiben lesbar. Der letzte Bearbeiter wird angezeigt. Mitglieder sehen außerdem, wann sich die Schlüssel eines anderen Mitglieds geändert haben und wer wen bestätigt hat. Ein Teamaustritt löscht gemeinsame Inhalte nicht. Siehe [Löschfristen](#retention). Team Catalog schreibt stattdessen Dateien in einen gewählten gemeinsamen Ordner.
 
 ### TablePro Sync {#sync}
 
-TablePro Sync ist aus, bis du es in der Mac-App wählst, und braucht Pro, einen Team-Arbeitsplatz oder einen Arbeitsplatz auf dem Server deiner Organisation. Es sendet, was du synchronisierst, an unseren Server oder an den Server deiner Organisation, wenn du dich dort angemeldet hast. Diese Organisation betreibt ihren Server und entscheidet, wie lange Daten dort bleiben; dieser Abschnitt behandelt unseren.
+TablePro Sync ist aus, bis du es in der Mac- oder Windows-App wählst, und braucht Pro, einen Team-Arbeitsplatz oder einen Arbeitsplatz auf dem Server deiner Organisation. Es sendet, was du synchronisierst, an unseren Server oder an den Server deiner Organisation, wenn du dich dort angemeldet hast. Diese Organisation betreibt ihren Server und entscheidet, wie lange Daten dort bleiben; dieser Abschnitt behandelt unseren.
 
 Es synchronisiert Verbindungen, Gruppen und Tags, Projekte, SSH- und Anmeldedatenprofile, gespeicherte Abfragen und ihre Ordner, Favoriten, Tabellenordner, Einstellungen und Abfrageverlauf. Verbindungen, die du als Local only markierst, bleiben auf dem Gerät. Passwörter werden synchronisiert, außer du schaltest das aus: Passwörter von Verbindungen, SSH und Anmeldedatenprofilen, Passphrasen von Schlüsseln und TOTP-Geheimnisse.
 
@@ -105,6 +105,7 @@ Nachrichten, Anhänge und Diagnosen erreichen uns und den gewählten Supportdien
 | App und Version | Nutzungsdaten | Einstellung |
 | --- | --- | --- |
 | Mac 0.86.0, ab 0.86.0-beta.1 | Direkt an PostHog; eingeschaltet | Settings > General > Privacy |
+| Windows | Die App sendet keine | Nicht nötig |
 | Linux ab 0.1.0-beta.1 | Direkt an PostHog; eingeschaltet | Preferences > General > Privacy |
 | Veröffentlichtes iPhone/iPad | Bericht über unseren Server; bis Zustimmung aus | Settings > Privacy |
 
@@ -133,6 +134,14 @@ Updatefeed und Pluginkatalog kommen von GitHub über updates.tablepro.app. Downl
 Vor 0.86.0 steuert derselbe eingeschaltete Schalter einen Serverbericht. Er enthält gehashte Maschinen-ID, System-/App-Daten, Verbindungstypen/-anzahl, Lizenzstatus und erste Versuch-/Erfolgsdaten. Gesendete Updateeinstellungen werden verworfen. Der aktuelle Server leitet an PostHog mit Cloudflare-Land weiter, ohne IP oder Lizenzschlüssel und ohne Personenprofil. Die Maschinen-ID kann Kontogeräte verknüpfen. Heute gibt es keinen eigenen Heartbeatverlauf, aber Jobs, Logs, Backups und Altarchiv können Daten behalten. Siehe [Aufbewahrung](#retention).
 
 Alte Versionen kontaktieren den Lizenzdienst erst nach Schlüsseleingabe. Prüfungen senden Schlüssel, ID, Mac-Name und Versionen. Geräte gehören zum Konto; Aktivierung/Deaktivierung wird mit IP und User-Agent protokolliert. Das [Verzeichnis](https://docs.tablepro.app/account/usage-data#older-versions) nennt Felder und Zeiten.
+
+### Windows {#windows-app}
+
+Die App sendet keine Nutzungsdaten. Die Anmeldung registriert den Computer laut [Konten](#account), mit einer Kennung, die aus der Windows-Maschinen-ID abgeleitet ist, nie mit der ID selbst. Passwörter und deine Anmeldung bleiben in der Windows-Anmeldeinformationsverwaltung. Nach einem Absturz speichert die App einen Bericht auf deinem Computer und bietet an, ihn zu zeigen. Sie sendet ihn nie.
+
+Wenn du KI nutzt, ruft die App eine Liste von KI-Modellen von updates.tablepro.app ab. Version 0.1.0 fragt dort außerdem beim Start und einmal täglich nach einer Update-Datei. Diese Anfragen enthalten deine IP-Adresse.
+
+Die App und ihre Updates kommen aus dem Microsoft Store, nach [Microsofts Datenschutzerklärung](https://privacy.microsoft.com/privacystatement). Microsoft gibt uns als Herausgeber Berichte über Installationen, mit Land, Altersgruppe und Geschlecht, soweit vorhanden, und dem Kampagnencode des Links, der zu unserer Store-Seite führte; über die Nutzung, etwa aktive Geräte, Sitzungen und Deinstallationen; und über Abstürze, mit Gerätemodell und Windows-Build und manchmal einem Stacktrace oder einer Diagnosedatei. Die Datenschutzeinstellungen deines Geräts können Absturzdaten einschränken.
 
 ### iPhone und iPad {#ios-app}
 

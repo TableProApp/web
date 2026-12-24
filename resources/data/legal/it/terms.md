@@ -1,17 +1,17 @@
 ---
 title: Termini di servizio
 description: I termini per sito, portale dell’account, server delle licenze e Team Library di TablePro e per l’acquisto di una licenza Pro o Team.
-updatedAt: "2026-12-01"
+updatedAt: "2026-12-24"
 ---
 
-Questi termini regolano il sito tablepro.app, il portale dell’account, il nostro server delle licenze, la Team Library e le Licenze e Chiavi di licenza a pagamento descritte sotto. Usandoli, oppure acquistando o attivando una Licenza, accetti questi termini. TablePro per Mac, TablePro per Linux e TablePro per iPhone e iPad sono concessi in licenza solo con la AGPLv3: non devi accettare questi termini per scaricarli, installarli o eseguirli. Il tuo account nel portale dell’account, l’Account TablePro, è anche il tuo account per OSMates. Per OSMates, questi termini coprono quell’account; i [termini di OSMates](https://osmates.com/terms) regolano la sua app, i suoi piani e i suoi acquisti.
+Questi termini regolano il sito tablepro.app, il portale dell’account, il nostro server delle licenze, la Team Library e le Licenze e Chiavi di licenza a pagamento descritte sotto. Usandoli, oppure acquistando o attivando una Licenza, accetti questi termini. TablePro per Mac, TablePro per Windows, TablePro per Linux e TablePro per iPhone e iPad sono concessi in licenza solo con la AGPLv3: non devi accettare questi termini per scaricarli, installarli o eseguirli. Il tuo account nel portale dell’account, l’Account TablePro, è anche il tuo account per OSMates. Per OSMates, questi termini coprono quell’account; i [termini di OSMates](https://osmates.com/terms) regolano la sua app, i suoi piani e i suoi acquisti.
 
 ## Definizioni {#definitions}
 
 - **"TablePro", "noi", "ci" e "nostro"** indicano {publisherName}, sviluppatore indipendente in {publisherCountry}, che pubblica TablePro.
-- **"Applicazione"** indica TablePro per Mac, TablePro per Linux e TablePro per iPhone e iPad, inclusi aggiornamenti e plugin.
+- **"Applicazione"** indica TablePro per Mac, TablePro per Windows, TablePro per Linux e TablePro per iPhone e iPad, inclusi aggiornamenti e plugin.
 - **"Sito"** indica tablepro.app, docs.tablepro.app e gli altri domini che gestiamo.
-- **"Servizi"** indica il Sito, il portale dell’account e il server che le app per Mac e per Linux contattano per le verifiche delle licenze e la Team Library.
+- **"Servizi"** indica il Sito, il portale dell’account e il server che le app per Mac, per Windows e per Linux contattano per le verifiche delle licenze e la Team Library.
 - **"Licenza"** indica un piano Pro o Team a pagamento e **"Chiave di licenza"** la credenziale con cui le versioni dell’app per Mac precedenti all’Account TablePro attivano una Licenza.
 - **"Account TablePro"** indica il tuo account nel portale dell’account. È anche il tuo account per OSMates, l’app su osmates.com che pubblichiamo anche noi.
 - **"Tu"** indica la persona o l’organizzazione che usa i Servizi o è titolare di una Licenza.
@@ -22,7 +22,7 @@ Il codice sorgente dell’Applicazione, incluso il codice delle funzionalità a 
 
 La AGPL non impone condizioni sull’esecuzione di TablePro in un’azienda di qualsiasi dimensione. Le condizioni si applicano quando fornisci copie ad altri, modificate o meno, e quando modifichi TablePro e consenti ad altri di usare la versione modificata tramite rete. Nulla in questi termini limita i diritti concessi dalla AGPLv3.
 
-Le app per Mac e per Linux si scaricano e si usano gratuitamente senza registrazione. Una Licenza aggiunge funzionalità opzionali. L’app per iPhone e iPad è gratuita, senza acquisti in-app.
+Le app per Mac, per Windows e per Linux si scaricano e si usano gratuitamente senza registrazione. Una Licenza aggiunge funzionalità opzionali. L’app per iPhone e iPad è gratuita, senza acquisti in-app.
 
 ## Marchi {#trademarks}
 
@@ -38,10 +38,10 @@ I rimborsi sono descritti nella [politica di rimborso](/it/refund-policy). Copre
 
 ## Uso di una licenza {#license}
 
-Una Licenza concede un diritto non esclusivo e non trasferibile di usare le funzionalità a pagamento dell’Applicazione sui computer collegati al tuo Account TablePro o, nelle versioni dell’app per Mac precedenti all’Account TablePro, attivati con la sua Chiave di licenza, entro il numero e per il periodo previsti dal piano. Anche un computer collegato al tuo account in TablePro per Linux conta in quel numero:
+Una Licenza concede un diritto non esclusivo e non trasferibile di usare le funzionalità a pagamento dell’Applicazione sui computer collegati al tuo Account TablePro o, nelle versioni dell’app per Mac precedenti all’Account TablePro, attivati con la sua Chiave di licenza, entro il numero e per il periodo previsti dal piano. Anche un computer collegato al tuo account in TablePro per Windows o Linux conta in quel numero:
 
-- Una Licenza **Pro** è per una persona, su un massimo di {deviceLimit} computer, Mac o Linux.
-- Una Licenza **Team** ha un prezzo per posto, con almeno {teamMinSeats} posti. Ogni posto è per una persona, su un massimo di {deviceLimit} computer, Mac o Linux. Il proprietario e gli amministratori del team invitano i membri, che partecipano tramite un link di invito ricevuto via email. Un team può avere anche piani OSMates, i cui posti sono separati.
+- Una Licenza **Pro** è per una persona, su un massimo di {deviceLimit} computer, Mac, Windows o Linux.
+- Una Licenza **Team** ha un prezzo per posto, con almeno {teamMinSeats} posti. Ogni posto è per una persona, su un massimo di {deviceLimit} computer, Mac, Windows o Linux. Il proprietario e gli amministratori del team invitano i membri, che partecipano tramite un link di invito ricevuto via email. Un team può avere anche piani OSMates, i cui posti sono separati.
 
 Il limite di {deviceLimit} computer vale per account, sommando tutte le Licenze che usa. I Mac collegati a OSMates contano per il limite proprio di OSMates, non per questo. Non puoi condividere il tuo account o una Chiave di licenza oltre le persone e i computer coperti dal piano, né concedere in sublicenza, vendere, noleggiare o trasferire altrimenti una Licenza o una Chiave di licenza senza la nostra autorizzazione scritta.
 

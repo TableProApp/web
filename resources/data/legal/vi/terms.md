@@ -1,17 +1,17 @@
 ---
 title: Điều khoản sử dụng
 description: Các điều khoản cho website, trang tài khoản, máy chủ license và Team Library của TablePro, và khi mua license Pro hoặc Team.
-updatedAt: "2026-12-01"
+updatedAt: "2026-12-24"
 ---
 
-Các điều khoản này điều chỉnh website tablepro.app, trang tài khoản, máy chủ license của chúng tôi, Team Library, cùng các License và License Key trả phí được mô tả dưới đây. Khi sử dụng chúng, hoặc khi mua hay kích hoạt một License, bạn đồng ý với các điều khoản này. TablePro cho Mac, TablePro cho Linux và TablePro cho iPhone và iPad chỉ được cấp phép theo giấy phép AGPLv3: bạn không cần chấp nhận các điều khoản này để tải về, cài đặt hay chạy các ứng dụng đó. Tài khoản của bạn trên trang tài khoản, tức Tài khoản TablePro, cũng là tài khoản OSMates của bạn. Với OSMates, các điều khoản này chỉ áp dụng cho tài khoản đó; [điều khoản của OSMates](https://osmates.com/terms) điều chỉnh ứng dụng, các gói và việc mua OSMates.
+Các điều khoản này điều chỉnh website tablepro.app, trang tài khoản, máy chủ license của chúng tôi, Team Library, cùng các License và License Key trả phí được mô tả dưới đây. Khi sử dụng chúng, hoặc khi mua hay kích hoạt một License, bạn đồng ý với các điều khoản này. TablePro cho Mac, TablePro cho Windows, TablePro cho Linux và TablePro cho iPhone và iPad chỉ được cấp phép theo giấy phép AGPLv3: bạn không cần chấp nhận các điều khoản này để tải về, cài đặt hay chạy các ứng dụng đó. Tài khoản của bạn trên trang tài khoản, tức Tài khoản TablePro, cũng là tài khoản OSMates của bạn. Với OSMates, các điều khoản này chỉ áp dụng cho tài khoản đó; [điều khoản của OSMates](https://osmates.com/terms) điều chỉnh ứng dụng, các gói và việc mua OSMates.
 
 ## Định nghĩa {#definitions}
 
 - **"TablePro", "chúng tôi"** là {publisherName}, một lập trình viên độc lập tại {publisherCountry}, người phát hành TablePro.
-- **"Ứng dụng"** là TablePro cho Mac, TablePro cho Linux và TablePro cho iPhone và iPad, bao gồm các bản cập nhật và plugin của chúng.
+- **"Ứng dụng"** là TablePro cho Mac, TablePro cho Windows, TablePro cho Linux và TablePro cho iPhone và iPad, bao gồm các bản cập nhật và plugin của chúng.
 - **"Website"** là tablepro.app, docs.tablepro.app và các tên miền khác do chúng tôi vận hành.
-- **"Dịch vụ"** là Website, trang tài khoản, và máy chủ mà ứng dụng cho Mac và ứng dụng cho Linux liên lạc để kiểm tra license và dùng Team Library.
+- **"Dịch vụ"** là Website, trang tài khoản, và máy chủ mà ứng dụng cho Mac, cho Windows và cho Linux liên lạc để kiểm tra license và dùng Team Library.
 - **"License"** là một gói trả phí Pro hoặc Team, và **"License Key"** là thông tin mà các phiên bản ứng dụng cho Mac trước khi có Tài khoản TablePro dùng để kích hoạt một License.
 - **"Tài khoản TablePro"** là tài khoản của bạn trên trang tài khoản. Đây cũng là tài khoản của bạn cho OSMates, ứng dụng tại osmates.com mà chúng tôi cũng phát hành.
 - **"Bạn"** là cá nhân hoặc tổ chức sử dụng Dịch vụ hoặc sở hữu một License.
@@ -22,7 +22,7 @@ Mã nguồn của Ứng dụng, kể cả phần mã của các tính năng tr�
 
 Giấy phép AGPL không đặt điều kiện nào cho việc chạy TablePro, trong công ty ở bất kỳ quy mô nào. Các điều kiện của giấy phép AGPL áp dụng khi bạn đưa bản sao cho người khác, dù đã sửa đổi hay chưa, và khi bạn sửa đổi TablePro rồi cho người khác dùng phiên bản đã sửa đổi đó qua mạng. Không điều nào trong các điều khoản này giới hạn những quyền mà giấy phép AGPLv3 trao cho bạn.
 
-Bạn có thể tải về và dùng ứng dụng cho Mac và ứng dụng cho Linux miễn phí mà không cần đăng ký. Một License bổ sung các tính năng tùy chọn. Ứng dụng cho iPhone và iPad miễn phí, không có mua hàng trong ứng dụng.
+Bạn có thể tải về và dùng ứng dụng cho Mac, cho Windows và cho Linux miễn phí mà không cần đăng ký. Một License bổ sung các tính năng tùy chọn. Ứng dụng cho iPhone và iPad miễn phí, không có mua hàng trong ứng dụng.
 
 ## Nhãn hiệu {#trademarks}
 
@@ -38,10 +38,10 @@ Việc hoàn tiền được mô tả trong [chính sách hoàn tiền](/vi/refu
 
 ## Sử dụng license {#license}
 
-Một License cho bạn quyền không độc quyền, không chuyển nhượng, để dùng các tính năng trả phí của Ứng dụng trên những máy tính đã đăng nhập Tài khoản TablePro của bạn hoặc, ở các phiên bản ứng dụng cho Mac trước khi có Tài khoản TablePro, đã kích hoạt bằng License Key của License đó, trong giới hạn số máy và thời hạn của gói bạn mua. Một máy tính đăng nhập tài khoản của bạn trong TablePro cho Linux cũng được tính vào số máy đó:
+Một License cho bạn quyền không độc quyền, không chuyển nhượng, để dùng các tính năng trả phí của Ứng dụng trên những máy tính đã đăng nhập Tài khoản TablePro của bạn hoặc, ở các phiên bản ứng dụng cho Mac trước khi có Tài khoản TablePro, đã kích hoạt bằng License Key của License đó, trong giới hạn số máy và thời hạn của gói bạn mua. Một máy tính đăng nhập tài khoản của bạn trong TablePro cho Windows hoặc Linux cũng được tính vào số máy đó:
 
-- License **Pro** dành cho một người, trên tối đa {deviceLimit} máy tính, Mac hoặc Linux.
-- License **Team** tính giá theo seat, tối thiểu {teamMinSeats} seat. Mỗi seat dành cho một người, trên tối đa {deviceLimit} máy tính, Mac hoặc Linux. Chủ sở hữu và quản trị viên của nhóm mời các thành viên, và họ tham gia bằng liên kết mời gửi qua email. Một nhóm cũng có thể có gói OSMates, với seat riêng.
+- License **Pro** dành cho một người, trên tối đa {deviceLimit} máy tính, Mac, Windows hoặc Linux.
+- License **Team** tính giá theo seat, tối thiểu {teamMinSeats} seat. Mỗi seat dành cho một người, trên tối đa {deviceLimit} máy tính, Mac, Windows hoặc Linux. Chủ sở hữu và quản trị viên của nhóm mời các thành viên, và họ tham gia bằng liên kết mời gửi qua email. Một nhóm cũng có thể có gói OSMates, với seat riêng.
 
 Giới hạn {deviceLimit} máy tính được tính theo tài khoản, chung cho mọi License mà tài khoản đó dùng. Máy Mac đăng nhập OSMates tính vào giới hạn riêng của OSMates, không tính vào giới hạn này. Bạn không được chia sẻ tài khoản hoặc License Key ra ngoài phạm vi những người và máy tính mà gói của bạn bao gồm, cũng không được cấp phép lại, bán, cho thuê hoặc chuyển nhượng License hay License Key dưới bất kỳ hình thức nào khác, nếu không có sự cho phép bằng văn bản của chúng tôi.
 
