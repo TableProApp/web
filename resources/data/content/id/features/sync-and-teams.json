@@ -24,7 +24,7 @@
                 "icloud-sync"
             ],
             "notes": [
-                "Gratis di iPhone dan iPad, untuk koneksi, grup, dan tag. Riwayat kueri, Data Rewind, sumber kata sandi, dan perintah tunnel tidak pernah disinkronkan lewat iCloud."
+                "Gratis di iPhone dan iPad, untuk koneksi, grup, tag, dan kueri tersimpan. Riwayat kueri, Data Rewind, sumber kata sandi, dan perintah tunnel tidak pernah disinkronkan lewat iCloud."
             ],
             "docs": "/account/sync"
         },
@@ -32,8 +32,8 @@
             "id": "tablepro-sync",
             "title": "TablePro Sync",
             "text": [
-                "Sinkronkan antar-Mac melalui akun TablePro Anda, atau server milik perusahaan Anda: koneksi, grup dan tag, profil SSH dan profil kredensial, kueri tersimpan, favorit, folder tabel, pengaturan, kata sandi, dan riwayat kueri. Semuanya terenkripsi end-to-end: setiap Mac menyegelnya sebelum dikirim, dan hanya perangkat yang Anda setujui yang dapat membukanya. Server tidak melihat host, pengguna, SQL, atau kata sandi apa pun.",
-                "Mac baru menerima data Anda setelah perangkat Anda yang lain menyetujuinya dan Anda mengonfirmasi lima kata yang sama di keduanya, atau setelah Anda memasukkan kunci pemulihan."
+                "Sinkronkan antarkomputer Mac dan Windows melalui akun TablePro Anda, atau server milik perusahaan Anda: koneksi, grup dan tag, profil SSH dan profil kredensial, kueri tersimpan, favorit, folder tabel, pengaturan, kata sandi, dan riwayat kueri. Semuanya terenkripsi end-to-end: setiap komputer menyegelnya sebelum dikirim, dan hanya perangkat yang Anda setujui yang dapat membukanya. Server tidak melihat host, pengguna, SQL, atau kata sandi apa pun.",
+                "Komputer baru menerima data Anda setelah perangkat Anda yang lain menyetujuinya dan Anda mengonfirmasi lima kata yang sama di keduanya, atau setelah Anda memasukkan kunci pemulihan."
             ],
             "paid": [
                 "tablepro-sync"
@@ -73,7 +73,7 @@
                 "team-library"
             ],
             "notes": [
-                "Mac rekan tim dapat membuka kata sandi setelah pemilik atau admin mengonfirmasi kunci rekan tim tersebut."
+                "Team Catalog tersedia di Mac, dan Team Library di Mac dan Windows. Komputer rekan tim dapat membuka kata sandi setelah pemilik atau admin mengonfirmasi kunci rekan tim tersebut."
             ],
             "links": [
                 {
@@ -96,6 +96,17 @@
                 "linked-folders"
             ],
             "docs": "/account/share-connections#share-a-folder"
+        },
+        {
+            "id": "shared-links",
+            "title": "Shared Links",
+            "text": [
+                "Bagikan kueri atau hasilnya sebagai tautan yang terbuka di browser, dari Mac, Windows, atau Linux dan dengan akun TablePro gratis. Pro memungkinkan lebih banyak tautan, lebih banyak baris, kata sandi, dan tanpa tanggal berakhir."
+            ],
+            "paid": [
+                "shared-links"
+            ],
+            "docs": "/account/share-results"
         },
         {
             "id": "handoff",

@@ -1,18 +1,18 @@
 {
     "compare-sync": {
-        "detail": "比较支持的数据库，并检查结构或数据同步脚本。",
+        "detail": "比较支持的数据库，并检查结构或数据同步脚本。仅限 Mac。",
         "lapse": "打开时会显示要求许可证的提示。"
     },
     "query-insights": {
-        "detail": "在这台 Mac 的本地历史中查找缓慢、失败和常用查询。",
+        "detail": "在这台 Mac 的本地历史中查找缓慢、失败和常用查询。仅限 Mac。",
         "lapse": "视图保留，但会被许可证提示覆盖。"
     },
     "result-charts": {
-        "detail": "将查询结果绘制为柱状图、折线图、面积图或散点图。",
+        "detail": "将查询结果绘制为柱状图、折线图、面积图或散点图。仅限 Mac。",
         "lapse": "图表保留，但会被许可证提示覆盖。"
     },
     "data-rewind": {
-        "detail": "检查并恢复最近保存中符合条件的值。不是备份功能。",
+        "detail": "检查并恢复最近保存中符合条件的值。不是备份功能。仅限 Mac。",
         "lapse": "不再记录保存操作，恢复时会显示提示。"
     },
     "icloud-sync": {
@@ -20,27 +20,31 @@
         "lapse": "同步暂停，Settings 会说明原因。"
     },
     "tablepro-sync": {
-        "detail": "通过您的 TablePro 账户在多台 Mac 之间同步连接、已保存查询、设置、密码和查询历史，全部端到端加密。",
-        "lapse": "上传暂停，Settings 会说明原因。Mac 仍会继续下载更改。"
+        "detail": "通过您的 TablePro 账户在多台电脑之间同步连接、已保存查询、设置、密码和查询历史，全部端到端加密。适用于 Mac 和 Windows。",
+        "lapse": "上传暂停，Settings 会说明原因。电脑仍会继续下载更改。"
     },
     "linked-folders": {
-        "detail": "从共享文件夹、Git 仓库或团队网盘读取连接文件。",
+        "detail": "从共享文件夹、Git 仓库或团队网盘读取连接文件。仅限 Mac。",
         "lapse": "Linked Folders 中的连接会从连接列表中移除。"
     },
     "encrypted-export": {
-        "detail": "导出 .tablepro 文件，用口令加密其中的密码。",
+        "detail": "导出 .tablepro 文件，用口令加密其中的密码。仅限 Mac。",
         "lapse": "导出时无法再选择包含密码。普通导出和导入加密文件仍可使用。"
     },
     "environment-variables": {
-        "detail": "连接时解析支持的连接字段中的 $VAR。",
+        "detail": "连接时解析支持的连接字段中的 $VAR。仅限 Mac。",
         "lapse": "$VAR 不再替换，也不会提示；连接将使用原样文本。"
     },
+    "shared-links": {
+        "detail": "更多分享链接、更多行，可设密码，无截止日期。适用于 Mac、Windows 和 Linux。",
+        "lapse": "您的链接会在 30 天后失效。"
+    },
     "team-catalog": {
-        "detail": "将不含密码的连接文件发布到共享文件夹。",
+        "detail": "将不含密码的连接文件发布到共享文件夹。仅限 Mac。",
         "lapse": "发布命令会被隐藏。"
     },
     "team-library": {
-        "detail": "通过 TablePro 服务器共享连接和已保存的查询，密码为团队进行端到端加密。",
+        "detail": "通过 TablePro 服务器共享连接和已保存的查询，密码为团队进行端到端加密。适用于 Mac 和 Windows。",
         "lapse": "团队连接和查询会被隐藏，直到 Team 方案重新生效。"
     }
 }

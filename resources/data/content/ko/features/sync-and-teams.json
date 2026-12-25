@@ -24,7 +24,7 @@
                 "icloud-sync"
             ],
             "notes": [
-                "iPhone과 iPad에서는 연결, 그룹, 태그 동기화가 무료입니다. 쿼리 기록, Data Rewind, 암호 소스, 터널 명령은 iCloud로 동기화되지 않습니다."
+                "iPhone과 iPad에서는 연결, 그룹, 태그, 저장된 쿼리 동기화가 무료입니다. 쿼리 기록, Data Rewind, 암호 소스, 터널 명령은 iCloud로 동기화되지 않습니다."
             ],
             "docs": "/account/sync"
         },
@@ -32,8 +32,8 @@
             "id": "tablepro-sync",
             "title": "TablePro Sync",
             "text": [
-                "TablePro 계정이나 회사 자체 서버를 통해 Mac 간에 동기화합니다. 대상은 연결, 그룹과 태그, SSH 및 자격 증명 프로필, 저장된 쿼리, 즐겨찾기, 테이블 폴더, 설정, 암호, 쿼리 기록입니다. 모두 종단 간 암호화됩니다. 각 Mac이 보내기 전에 봉인하며, 승인한 기기만 열 수 있습니다. 서버는 호스트, 사용자, SQL, 암호를 볼 수 없습니다.",
-                "새 Mac은 다른 기기가 승인하고 두 기기에 나타난 같은 다섯 단어를 양쪽에서 확인하거나, 복구 키를 입력해야 데이터를 받습니다."
+                "TablePro 계정이나 회사 자체 서버를 통해 Mac과 Windows 컴퓨터 간에 동기화합니다. 대상은 연결, 그룹과 태그, SSH 및 자격 증명 프로필, 저장된 쿼리, 즐겨찾기, 테이블 폴더, 설정, 암호, 쿼리 기록입니다. 모두 종단 간 암호화됩니다. 각 컴퓨터가 보내기 전에 봉인하며, 승인한 기기만 열 수 있습니다. 서버는 호스트, 사용자, SQL, 암호를 볼 수 없습니다.",
+                "새 컴퓨터는 다른 기기가 승인하고 두 기기에 나타난 같은 다섯 단어를 양쪽에서 확인하거나, 복구 키를 입력해야 데이터를 받습니다."
             ],
             "paid": [
                 "tablepro-sync"
@@ -73,7 +73,7 @@
                 "team-library"
             ],
             "notes": [
-                "팀원의 Mac은 소유자나 관리자가 그 팀원의 키를 확인한 뒤에 암호를 열 수 있습니다."
+                "Team Catalog는 Mac에서, Team Library는 Mac과 Windows에서 사용할 수 있습니다. 팀원의 컴퓨터는 소유자나 관리자가 그 팀원의 키를 확인한 뒤에 암호를 열 수 있습니다."
             ],
             "links": [
                 {
@@ -96,6 +96,17 @@
                 "linked-folders"
             ],
             "docs": "/account/share-connections#share-a-folder"
+        },
+        {
+            "id": "shared-links",
+            "title": "Shared Links",
+            "text": [
+                "쿼리나 그 결과를 브라우저에서 열리는 링크로 공유하세요. Mac, Windows, Linux에서 무료 TablePro 계정으로 사용할 수 있습니다. Pro에서는 더 많은 링크와 행, 암호, 기한 없는 링크를 쓸 수 있습니다."
+            ],
+            "paid": [
+                "shared-links"
+            ],
+            "docs": "/account/share-results"
         },
         {
             "id": "handoff",

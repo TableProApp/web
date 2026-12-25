@@ -1,6 +1,6 @@
 /**
  * resources/data/paid-features.json, typed: the features a Pro or
- * Team plan adds to the Mac app, in display order.
+ * Team plan adds to the desktop apps, in display order.
  *
  * The names are byte-identical to `ProFeature.displayName` in the app, and
  * stay English in every locale. The one-line descriptions live in

@@ -24,7 +24,7 @@
                 "icloud-sync"
             ],
             "notes": [
-                "Gratuit sur iPhone et iPad, pour les connexions, groupes et tags. L’historique des requêtes, Data Rewind, les sources de mot de passe et les commandes de tunnel ne se synchronisent jamais via iCloud."
+                "Gratuit sur iPhone et iPad, pour les connexions, groupes, tags et requêtes enregistrées. L’historique des requêtes, Data Rewind, les sources de mot de passe et les commandes de tunnel ne se synchronisent jamais via iCloud."
             ],
             "docs": "/account/sync"
         },
@@ -32,8 +32,8 @@
             "id": "tablepro-sync",
             "title": "TablePro Sync",
             "text": [
-                "Synchronisez entre Mac via votre compte TablePro, ou le serveur de votre entreprise : connexions, groupes et tags, profils SSH et d’identifiants, requêtes enregistrées, favoris, dossiers de tables, réglages, mots de passe et historique des requêtes. Tout est chiffré de bout en bout : chaque Mac le scelle avant qu’il parte, et seuls vos appareils approuvés l’ouvrent. Le serveur ne voit aucun hôte, utilisateur, SQL ni mot de passe.",
-                "Un nouveau Mac reçoit vos données une fois qu’un autre de vos appareils l’approuve et que vous confirmez les mêmes cinq mots sur les deux, ou une fois que vous saisissez votre clé de récupération."
+                "Synchronisez entre ordinateurs Mac et Windows via votre compte TablePro, ou le serveur de votre entreprise : connexions, groupes et tags, profils SSH et d’identifiants, requêtes enregistrées, favoris, dossiers de tables, réglages, mots de passe et historique des requêtes. Tout est chiffré de bout en bout : chaque ordinateur le scelle avant qu’il parte, et seuls vos appareils approuvés l’ouvrent. Le serveur ne voit aucun hôte, utilisateur, SQL ni mot de passe.",
+                "Un nouvel ordinateur reçoit vos données une fois qu’un autre de vos appareils l’approuve et que vous confirmez les mêmes cinq mots sur les deux, ou une fois que vous saisissez votre clé de récupération."
             ],
             "paid": [
                 "tablepro-sync"
@@ -73,7 +73,7 @@
                 "team-library"
             ],
             "notes": [
-                "Le Mac d’un collègue ouvre les mots de passe une fois qu’un propriétaire ou un administrateur a confirmé ses clés."
+                "Team Catalog existe sur Mac, et Team Library sur Mac et Windows. L’ordinateur d’un collègue ouvre les mots de passe une fois qu’un propriétaire ou un administrateur a confirmé ses clés."
             ],
             "links": [
                 {
@@ -96,6 +96,17 @@
                 "linked-folders"
             ],
             "docs": "/account/share-connections#share-a-folder"
+        },
+        {
+            "id": "shared-links",
+            "title": "Shared Links",
+            "text": [
+                "Partagez une requête ou son résultat par un lien qui s’ouvre dans un navigateur, depuis Mac, Windows ou Linux et avec un compte TablePro gratuit. Pro permet plus de liens, plus de lignes, un mot de passe et aucune date de fin."
+            ],
+            "paid": [
+                "shared-links"
+            ],
+            "docs": "/account/share-results"
         },
         {
             "id": "handoff",

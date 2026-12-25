@@ -1,18 +1,18 @@
 {
     "compare-sync": {
-        "detail": "Vergleiche unterstützte Datenbanken und prüfe ein Schema- oder Datensynchronisierungsskript.",
+        "detail": "Vergleiche unterstützte Datenbanken und prüfe ein Schema- oder Datensynchronisierungsskript. Nur Mac.",
         "lapse": "Beim Öffnen erscheint ein Hinweis, der eine Lizenz verlangt."
     },
     "query-insights": {
-        "detail": "Finde langsame, fehlschlagende und häufig ausgeführte Abfragen im lokalen Verlauf dieses Macs.",
+        "detail": "Finde langsame, fehlschlagende und häufig ausgeführte Abfragen im lokalen Verlauf dieses Macs. Nur Mac.",
         "lapse": "Die Ansicht bleibt erhalten und wird von einer Lizenzaufforderung überdeckt."
     },
     "result-charts": {
-        "detail": "Stelle Abfrageergebnisse als Balken-, Linien-, Flächen- oder Streudiagramme dar.",
+        "detail": "Stelle Abfrageergebnisse als Balken-, Linien-, Flächen- oder Streudiagramme dar. Nur Mac.",
         "lapse": "Das Diagramm bleibt erhalten und wird von einer Lizenzaufforderung überdeckt."
     },
     "data-rewind": {
-        "detail": "Prüfe und stelle geeignete Werte einer kürzlich gespeicherten Änderung wieder her. Kein Backup.",
+        "detail": "Prüfe und stelle geeignete Werte einer kürzlich gespeicherten Änderung wieder her. Kein Backup. Nur Mac.",
         "lapse": "Speichervorgänge werden nicht mehr aufgezeichnet; beim Wiederherstellen erscheint ein Hinweis."
     },
     "icloud-sync": {
@@ -20,27 +20,31 @@
         "lapse": "Die Synchronisierung pausiert; in den Einstellungen steht der Grund."
     },
     "tablepro-sync": {
-        "detail": "Synchronisiere Verbindungen, gespeicherte Abfragen, Einstellungen, Passwörter und Abfrageverlauf zwischen Macs über dein TablePro-Konto, alles Ende-zu-Ende-verschlüsselt.",
-        "lapse": "Uploads pausieren; in den Einstellungen steht der Grund. Der Mac lädt Änderungen weiter herunter."
+        "detail": "Synchronisiere Verbindungen, gespeicherte Abfragen, Einstellungen, Passwörter und Abfrageverlauf zwischen Computern über dein TablePro-Konto, alles Ende-zu-Ende-verschlüsselt. Mac und Windows.",
+        "lapse": "Uploads pausieren; in den Einstellungen steht der Grund. Deine Computer laden Änderungen weiter herunter."
     },
     "linked-folders": {
-        "detail": "Lies Verbindungsdateien aus einem gemeinsamen Ordner, Git-Repository oder Team-Laufwerk.",
+        "detail": "Lies Verbindungsdateien aus einem gemeinsamen Ordner, Git-Repository oder Team-Laufwerk. Nur Mac.",
         "lapse": "Verbindungen aus Linked Folders werden aus deiner Verbindungsliste entfernt."
     },
     "encrypted-export": {
-        "detail": "Exportiere .tablepro-Dateien mit per Passphrase verschlüsselten Passwörtern.",
+        "detail": "Exportiere .tablepro-Dateien mit per Passphrase verschlüsselten Passwörtern. Nur Mac.",
         "lapse": "Die Option zum Einschließen von Passwörtern entfällt beim Export. Unverschlüsselte Exporte und der Import verschlüsselter Dateien funktionieren weiterhin."
     },
     "environment-variables": {
-        "detail": "Löse $VAR beim Verbinden in unterstützten Verbindungsfeldern auf.",
+        "detail": "Löse $VAR beim Verbinden in unterstützten Verbindungsfeldern auf. Nur Mac.",
         "lapse": "$VAR wird ohne Hinweis nicht mehr ersetzt: Die Verbindung verwendet den Text unverändert."
     },
+    "shared-links": {
+        "detail": "Mehr geteilte Links, mit mehr Zeilen, Passwort und ohne Ablaufdatum. Mac, Windows und Linux.",
+        "lapse": "Deine Links funktionieren nach 30 Tagen nicht mehr."
+    },
     "team-catalog": {
-        "detail": "Veröffentliche Verbindungsdateien ohne Passwörter in einem gemeinsamen Ordner.",
+        "detail": "Veröffentliche Verbindungsdateien ohne Passwörter in einem gemeinsamen Ordner. Nur Mac.",
         "lapse": "Die Befehle zum Veröffentlichen werden ausgeblendet."
     },
     "team-library": {
-        "detail": "Teile Verbindungen und gespeicherte Abfragen über TablePros Server, Passwörter Ende-zu-Ende-verschlüsselt für das Team.",
+        "detail": "Teile Verbindungen und gespeicherte Abfragen über TablePros Server, Passwörter Ende-zu-Ende-verschlüsselt für das Team. Mac und Windows.",
         "lapse": "Team-Verbindungen und -Abfragen werden ausgeblendet, bis wieder ein aktiver Team-Tarif besteht."
     }
 }

@@ -24,7 +24,7 @@
                 "icloud-sync"
             ],
             "notes": [
-                "Free on iPhone and iPad, for connections, groups and tags. Query history, Data Rewind, password sources and tunnel commands never sync through iCloud."
+                "Free on iPhone and iPad, for connections, groups, tags and saved queries. Query history, Data Rewind, password sources and tunnel commands never sync through iCloud."
             ],
             "docs": "/account/sync"
         },
@@ -32,8 +32,8 @@
             "id": "tablepro-sync",
             "title": "TablePro Sync",
             "text": [
-                "Sync between Macs through your TablePro account, or your company’s own server: connections, groups and tags, SSH and credential profiles, saved queries, favorites, table folders, settings, passwords and query history. All of it is end-to-end encrypted: each Mac seals it before it leaves, and only your approved devices open it. The server sees no host, user, SQL or password.",
-                "A new Mac gets your data once another of your devices approves it and you confirm the same five words on both, or once you enter your recovery key."
+                "Sync between Mac and Windows computers through your TablePro account, or your company’s own server: connections, groups and tags, SSH and credential profiles, saved queries, favorites, table folders, settings, passwords and query history. All of it is end-to-end encrypted: each computer seals it before it leaves, and only your approved devices open it. The server sees no host, user, SQL or password.",
+                "A new computer gets your data once another of your devices approves it and you confirm the same five words on both, or once you enter your recovery key."
             ],
             "paid": [
                 "tablepro-sync"
@@ -73,7 +73,7 @@
                 "team-library"
             ],
             "notes": [
-                "A teammate’s Mac opens the passwords once an owner or admin confirms that teammate’s keys."
+                "Team Catalog is on the Mac, and Team Library on Mac and Windows. A teammate’s computer opens the passwords once an owner or admin confirms that teammate’s keys."
             ],
             "links": [
                 {
@@ -96,6 +96,17 @@
                 "linked-folders"
             ],
             "docs": "/account/share-connections#share-a-folder"
+        },
+        {
+            "id": "shared-links",
+            "title": "Shared Links",
+            "text": [
+                "Share a query or its result as a link that opens in a browser, from Mac, Windows or Linux and with a free TablePro account. Pro allows more links, more rows, a password and no end date."
+            ],
+            "paid": [
+                "shared-links"
+            ],
+            "docs": "/account/share-results"
         },
         {
             "id": "handoff",

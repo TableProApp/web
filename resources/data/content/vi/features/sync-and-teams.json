@@ -24,7 +24,7 @@
                 "icloud-sync"
             ],
             "notes": [
-                "Miễn phí trên iPhone và iPad, cho connection, nhóm và tag. Lịch sử query, Data Rewind, nguồn mật khẩu và tunnel command không bao giờ được đồng bộ qua iCloud."
+                "Miễn phí trên iPhone và iPad, cho connection, nhóm, tag và query đã lưu. Lịch sử query, Data Rewind, nguồn mật khẩu và tunnel command không bao giờ được đồng bộ qua iCloud."
             ],
             "docs": "/account/sync"
         },
@@ -32,8 +32,8 @@
             "id": "tablepro-sync",
             "title": "TablePro Sync",
             "text": [
-                "Đồng bộ giữa các máy Mac qua tài khoản TablePro, hoặc qua server riêng của công ty bạn: connection, nhóm và tag, SSH profile và credential profile, query đã lưu, mục yêu thích, thư mục table, cài đặt, mật khẩu và lịch sử query. Tất cả đều được mã hóa đầu cuối: mỗi máy Mac niêm phong dữ liệu trước khi gửi đi, và chỉ các thiết bị bạn đã duyệt mới mở được. Server không thấy host, user, SQL hay mật khẩu nào.",
-                "Một máy Mac mới chỉ nhận dữ liệu của bạn khi một thiết bị khác của bạn duyệt nó và bạn xác nhận cùng năm từ trên cả hai máy, hoặc khi bạn nhập recovery key."
+                "Đồng bộ giữa các máy Mac và Windows qua tài khoản TablePro, hoặc qua server riêng của công ty bạn: connection, nhóm và tag, SSH profile và credential profile, query đã lưu, mục yêu thích, thư mục table, cài đặt, mật khẩu và lịch sử query. Tất cả đều được mã hóa đầu cuối: mỗi máy niêm phong dữ liệu trước khi gửi đi, và chỉ các thiết bị bạn đã duyệt mới mở được. Server không thấy host, user, SQL hay mật khẩu nào.",
+                "Một máy tính mới chỉ nhận dữ liệu của bạn khi một thiết bị khác của bạn duyệt nó và bạn xác nhận cùng năm từ trên cả hai máy, hoặc khi bạn nhập recovery key."
             ],
             "paid": [
                 "tablepro-sync"
@@ -73,7 +73,7 @@
                 "team-library"
             ],
             "notes": [
-                "Máy Mac của một thành viên mở được mật khẩu sau khi chủ sở hữu hoặc quản trị viên xác nhận key của thành viên đó."
+                "Team Catalog có trên Mac, còn Team Library có trên Mac và Windows. Máy của một thành viên mở được mật khẩu sau khi chủ sở hữu hoặc quản trị viên xác nhận key của thành viên đó."
             ],
             "links": [
                 {
@@ -96,6 +96,17 @@
                 "linked-folders"
             ],
             "docs": "/account/share-connections#share-a-folder"
+        },
+        {
+            "id": "shared-links",
+            "title": "Shared Links",
+            "text": [
+                "Chia sẻ một query hoặc kết quả của nó bằng link mở được trong trình duyệt, từ Mac, Windows hoặc Linux và với tài khoản TablePro miễn phí. Pro cho nhiều link hơn, nhiều dòng hơn, đặt mật khẩu và không có ngày hết hạn."
+            ],
+            "paid": [
+                "shared-links"
+            ],
+            "docs": "/account/share-results"
         },
         {
             "id": "handoff",

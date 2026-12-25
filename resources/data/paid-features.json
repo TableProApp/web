@@ -59,7 +59,7 @@
         "proFeature": "serviceSync",
         "name": "TablePro Sync",
         "tier": "starter",
-        "platforms": ["mac"],
+        "platforms": ["mac", "windows"],
         "sinceAppVersion": "0.89.0",
         "lapse": ["disabled"],
         "highlight": false,
@@ -85,7 +85,7 @@
         "sinceAppVersion": "0.25.0",
         "lapse": ["disabled"],
         "highlight": false,
-        "page": { "path": "/features/sync-and-teams", "anchor": "share" }
+        "page": { "path": "/features/sync-and-teams", "anchor": "shared-links" }
     },
     {
         "id": "environment-variables",
@@ -97,6 +97,17 @@
         "lapse": ["silent"],
         "highlight": false,
         "page": { "path": "/features/connections", "anchor": "credentials" }
+    },
+    {
+        "id": "shared-links",
+        "proFeature": "sharedLinks",
+        "name": "Shared Links",
+        "tier": "starter",
+        "platforms": ["mac", "windows", "linux"],
+        "sinceAppVersion": "0.88.0",
+        "lapse": ["disabled"],
+        "highlight": false,
+        "page": { "path": "/features/sync-and-teams", "anchor": "shared-links" }
     },
     {
         "id": "team-catalog",
@@ -114,7 +125,7 @@
         "proFeature": "teamLibrary",
         "name": "Team Library",
         "tier": "team",
-        "platforms": ["mac"],
+        "platforms": ["mac", "windows"],
         "sinceAppVersion": "0.56.0",
         "lapse": ["hidden"],
         "highlight": true,

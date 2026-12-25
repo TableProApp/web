@@ -1,5 +1,6 @@
 <?php
 
+use App\Support\Localization\Locales;
 use Illuminate\Support\Facades\File;
 
 function pricingJson(): array
@@ -83,6 +84,19 @@ describe('pricing.json', function (): void {
 });
 
 describe('paid-features.json', function (): void {
+    it('says in every locale which desktop apps have each feature', function (): void {
+        foreach (Locales::codes() as $locale) {
+            $copy = json_decode(File::get(resource_path("data/content/{$locale}/paid-features.json")), true, 512, JSON_THROW_ON_ERROR);
+
+            foreach (paidFeaturesJson() as $feature) {
+                foreach (['mac' => 'Mac', 'windows' => 'Windows', 'linux' => 'Linux'] as $platform => $name) {
+                    expect(str_contains($copy[$feature['id']]['detail'], $name))
+                        ->toBe(in_array($platform, $feature['platforms'], true), "{$locale} {$feature['id']}: {$name}");
+                }
+            }
+        }
+    });
+
     it('gives every feature the fields the pages read', function (): void {
         $ids = array_column(paidFeaturesJson(), 'id');
 

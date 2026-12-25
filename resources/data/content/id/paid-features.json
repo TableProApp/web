@@ -1,18 +1,18 @@
 {
     "compare-sync": {
-        "detail": "Bandingkan database yang didukung dan tinjau skema atau skrip sinkronisasi data.",
+        "detail": "Bandingkan database yang didukung dan tinjau skema atau skrip sinkronisasi data. Khusus Mac.",
         "lapse": "Saat dibuka, muncul peringatan yang meminta lisensi."
     },
     "query-insights": {
-        "detail": "Temukan kueri yang lambat, gagal, dan sering dijalankan di riwayat lokal Mac ini.",
+        "detail": "Temukan kueri yang lambat, gagal, dan sering dijalankan di riwayat lokal Mac ini. Khusus Mac.",
         "lapse": "Tampilan tetap ada, tertutup permintaan lisensi."
     },
     "result-charts": {
-        "detail": "Plot hasil kueri sebagai diagram batang, garis, area, atau sebar.",
+        "detail": "Plot hasil kueri sebagai diagram batang, garis, area, atau sebar. Khusus Mac.",
         "lapse": "Diagram tetap ada, tertutup permintaan lisensi."
     },
     "data-rewind": {
-        "detail": "Tinjau dan pulihkan nilai yang memenuhi syarat dari penyimpanan terbaru. Bukan cadangan.",
+        "detail": "Tinjau dan pulihkan nilai yang memenuhi syarat dari penyimpanan terbaru. Bukan cadangan. Khusus Mac.",
         "lapse": "Penyimpanan tidak lagi direkam, dan pemulihan menampilkan peringatan."
     },
     "icloud-sync": {
@@ -20,27 +20,31 @@
         "lapse": "Sinkronisasi dijeda, dan Pengaturan menjelaskan alasannya."
     },
     "tablepro-sync": {
-        "detail": "Menyinkronkan koneksi, kueri tersimpan, pengaturan, kata sandi, dan riwayat kueri antar-Mac melalui akun TablePro Anda, semuanya terenkripsi end-to-end.",
-        "lapse": "Unggahan dijeda, dan Pengaturan menjelaskan alasannya. Mac tetap mengunduh perubahan."
+        "detail": "Menyinkronkan koneksi, kueri tersimpan, pengaturan, kata sandi, dan riwayat kueri antarkomputer melalui akun TablePro Anda, semuanya terenkripsi end-to-end. Mac dan Windows.",
+        "lapse": "Unggahan dijeda, dan Pengaturan menjelaskan alasannya. Komputer Anda tetap mengunduh perubahan."
     },
     "linked-folders": {
-        "detail": "Membaca file koneksi dari folder bersama, repositori Git, atau drive tim.",
+        "detail": "Membaca file koneksi dari folder bersama, repositori Git, atau drive tim. Khusus Mac.",
         "lapse": "Koneksi dari Linked Folders hilang dari daftar koneksi Anda."
     },
     "encrypted-export": {
-        "detail": "Ekspor file .tablepro dengan kata sandi yang dienkripsi dengan frasa sandi.",
+        "detail": "Ekspor file .tablepro dengan kata sandi yang dienkripsi dengan frasa sandi. Khusus Mac.",
         "lapse": "Ekspor kehilangan opsi untuk menyertakan kata sandi. Ekspor biasa dan impor file terenkripsi tetap berfungsi."
     },
     "environment-variables": {
-        "detail": "Selesaikan $VAR di bidang koneksi yang didukung saat Anda terhubung.",
+        "detail": "Selesaikan $VAR di bidang koneksi yang didukung saat Anda terhubung. Khusus Mac.",
         "lapse": "$VAR tidak lagi diganti, dan tidak ada pemberitahuan: koneksi memakai teks persis seperti yang ditulis."
     },
+    "shared-links": {
+        "detail": "Lebih banyak tautan bersama, dengan lebih banyak baris, kata sandi, dan tanpa tanggal berakhir. Mac, Windows, dan Linux.",
+        "lapse": "Tautan Anda berhenti berfungsi setelah 30 hari."
+    },
     "team-catalog": {
-        "detail": "Publikasikan file koneksi tanpa kata sandi ke folder bersama.",
+        "detail": "Publikasikan file koneksi tanpa kata sandi ke folder bersama. Khusus Mac.",
         "lapse": "Perintah publikasi disembunyikan."
     },
     "team-library": {
-        "detail": "Berbagi koneksi dan kueri tersimpan melalui server TablePro, dengan kata sandi terenkripsi end-to-end untuk tim.",
+        "detail": "Berbagi koneksi dan kueri tersimpan melalui server TablePro, dengan kata sandi terenkripsi end-to-end untuk tim. Mac dan Windows.",
         "lapse": "Koneksi dan kueri tim disembunyikan hingga paket Team aktif kembali."
     }
 }

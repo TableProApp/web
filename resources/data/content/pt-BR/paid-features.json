@@ -1,18 +1,18 @@
 {
     "compare-sync": {
-        "detail": "Compare os bancos de dados suportados e revise um esquema ou script de sincronização de dados.",
+        "detail": "Compare os bancos de dados suportados e revise um esquema ou script de sincronização de dados. Somente Mac.",
         "lapse": "Ao abrir, aparece um alerta solicitando uma licença."
     },
     "query-insights": {
-        "detail": "Encontre consultas lentas, com falha e executadas com frequência no histórico local deste Mac.",
+        "detail": "Encontre consultas lentas, com falha e executadas com frequência no histórico local deste Mac. Somente Mac.",
         "lapse": "A visualização permanece, coberta por uma solicitação de licença."
     },
     "result-charts": {
-        "detail": "Plote os resultados da consulta como gráficos de barras, linhas, áreas ou dispersão.",
+        "detail": "Plote os resultados da consulta como gráficos de barras, linhas, áreas ou dispersão. Somente Mac.",
         "lapse": "O gráfico permanece, coberto por uma solicitação de licença."
     },
     "data-rewind": {
-        "detail": "Revise e restaure valores elegíveis de um salvamento recente. Não é um backup.",
+        "detail": "Revise e restaure valores elegíveis de um salvamento recente. Não é um backup. Somente Mac.",
         "lapse": "Os salvamentos deixam de ser registrados, e a restauração exibe um alerta."
     },
     "icloud-sync": {
@@ -20,27 +20,31 @@
         "lapse": "A sincronização é pausada, e Ajustes explica o motivo."
     },
     "tablepro-sync": {
-        "detail": "Sincronize conexões, consultas salvas, configurações, senhas e histórico de consultas entre Macs pela sua conta TablePro, tudo criptografado de ponta a ponta.",
-        "lapse": "Os envios são pausados, e Ajustes explica o motivo. O Mac continua baixando as mudanças."
+        "detail": "Sincronize conexões, consultas salvas, configurações, senhas e histórico de consultas entre computadores pela sua conta TablePro, tudo criptografado de ponta a ponta. Mac e Windows.",
+        "lapse": "Os envios são pausados, e Ajustes explica o motivo. Seus computadores continuam baixando as mudanças."
     },
     "linked-folders": {
-        "detail": "Leia arquivos de conexão de uma pasta compartilhada, repositório Git ou unidade de equipe.",
+        "detail": "Leia arquivos de conexão de uma pasta compartilhada, repositório Git ou unidade de equipe. Somente Mac.",
         "lapse": "As conexões de Linked Folders saem da sua lista de conexões."
     },
     "encrypted-export": {
-        "detail": "Exporte arquivos .tablepro com senhas criptografadas por uma senha.",
+        "detail": "Exporte arquivos .tablepro com senhas criptografadas por uma senha. Somente Mac.",
         "lapse": "As exportações perdem a opção de incluir senhas. Exportações sem criptografia e a importação de arquivos criptografados continuam funcionando."
     },
     "environment-variables": {
-        "detail": "Resolva $VAR em campos de conexão suportados quando você se conectar.",
+        "detail": "Resolva $VAR em campos de conexão suportados quando você se conectar. Somente Mac.",
         "lapse": "$VAR deixa de ser substituída, sem nenhum aviso: a conexão usa o texto como foi escrito."
     },
+    "shared-links": {
+        "detail": "Mais links compartilhados, com mais linhas, senha e sem data de término. Mac, Windows e Linux.",
+        "lapse": "Seus links param de funcionar após 30 dias."
+    },
     "team-catalog": {
-        "detail": "Publicar arquivos de conexão sem senhas em uma pasta compartilhada.",
+        "detail": "Publicar arquivos de conexão sem senhas em uma pasta compartilhada. Somente Mac.",
         "lapse": "Os comandos de publicação ficam ocultos."
     },
     "team-library": {
-        "detail": "Compartilhe conexões e consultas salvas através do servidor do TablePro, com as senhas criptografadas de ponta a ponta para a equipe.",
+        "detail": "Compartilhe conexões e consultas salvas através do servidor do TablePro, com as senhas criptografadas de ponta a ponta para a equipe. Mac e Windows.",
         "lapse": "As conexões e consultas da equipe ficam ocultas até um plano Team ser ativado novamente."
     }
 }
