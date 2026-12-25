@@ -76,6 +76,18 @@
             ],
             "docs": "/mac/backup",
             "asset": "features-import-export-backup"
+        },
+        {
+            "id": "copy",
+            "title": "Copy tables between databases",
+            "text": [
+                "Copy To moves tables and their data to another database, across engines too, once you have reviewed the DDL, the row counts and the type conversions. A conversion can lose a constraint: a MariaDB <code>ENUM</code> becomes a PostgreSQL <code>VARCHAR</code>. Duplicate Database is free as well."
+            ],
+            "docs": "/mac/copy",
+            "asset": "features-schema-copy",
+            "also": [
+                "between-databases"
+            ]
         }
     ],
     "more": [
@@ -93,19 +105,6 @@
                 {
                     "label": "DuckDB",
                     "href": "/duckdb-client"
-                }
-            ]
-        },
-        {
-            "id": "between-databases",
-            "title": "From one database to another",
-            "text": [
-                "Copy or transfer tables between connections without a file in between."
-            ],
-            "links": [
-                {
-                    "label": "Copy To",
-                    "href": "/features/schema#copy"
                 }
             ]
         },

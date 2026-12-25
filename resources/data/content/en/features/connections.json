@@ -11,16 +11,20 @@
         "title": "Connections",
         "lead": "Save and organize connections, reach private servers through SSH and tunnels, and sign in with your cloud account.",
         "docs": "/mac/connections",
-        "asset": "mac-home-connections"
+        "asset": "features-connections-projects"
     },
     "bands": [
         {
             "id": "organize",
             "title": "Organize connections",
             "text": [
-                "Paste a URL, <code>jdbc:</code> and <code>+ssh</code> ones included, and the form fills itself. Arrange connections in nested groups with tags, colors and favorites, keep several in one window or give one its own, and each remembers its last tab."
+                "Paste a URL, <code>jdbc:</code> and <code>+ssh</code> ones included, and the form fills itself. Arrange connections in nested groups with tags, colors and favorites, keep several in one window or give one its own, and switch between them from the keyboard.",
+                "A project narrows the list to one client or product. Its saved queries and history narrow with it, which makes it harder to run something against the wrong database."
             ],
-            "docs": "/mac/connections"
+            "docs": "/mac/connections",
+            "also": [
+                "projects"
+            ]
         },
         {
             "id": "import",
