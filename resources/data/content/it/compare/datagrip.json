@@ -137,7 +137,7 @@
     "switching": {
         "intro": "Importa le fonti dati globali di DataGrip e quelle dei progetti recenti. DataGrip può restare chiuso e i suoi file non vengono modificati.",
         "steps": [
-            "In TablePro, scegli <ui>File > Import > Import from Other App…</ui>",
+            "In TablePro, scegli <ui>File > Import > Import from Another App…</ui>",
             "Seleziona DataGrip. Attiva <ui>Include passwords</ui> per leggere le password salvate da DataGrip nel Portachiavi macOS, incluse password SSH e passphrase delle chiavi.",
             "macOS chiede la password di accesso una volta per ogni password salvata. Scegli <ui>Always Allow</ui> a ogni richiesta.",
             "Controlla l’elenco, decidi come gestire eventuali duplicati e fai clic su <ui>Import</ui>. Vengono trasferiti gruppi, tunnel SSH e imposti SSL. Una connessione a un motore non supportato da TablePro arriva deselezionata.",

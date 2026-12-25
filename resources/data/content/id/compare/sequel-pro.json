@@ -116,12 +116,6 @@
                 "href": null
             },
             {
-                "text": "TablePro hanya menghubungkan MySQL dan MariaDB melalui TCP, bukan file socket lokal.",
-                "cite": [],
-                "feature": null,
-                "href": null
-            },
-            {
                 "text": "Beberapa fitur berbayar. Pro menambahkan fitur seperti {starterExamples}.",
                 "cite": [],
                 "feature": null,
@@ -134,7 +128,7 @@
         "steps": [],
         "after": [
             "Di Sequel Ace, ikuti panduan “Migrating from Sequel Pro” yang menyalin file favorit dan preferensi ke Sequel Ace. Panduan menyatakan kata sandi tidak dipindahkan otomatis dan menyediakan skrip untuknya, serta kunci SSH harus dipilih ulang.",
-            "Di TablePro, pilih <ui>File > Import > Import from Other App…</ui>, pilih Sequel Ace, dan aktifkan <ui>Include passwords</ui>.",
+            "Di TablePro, pilih <ui>File > Import > Import from Another App…</ui>, pilih Sequel Ace, dan aktifkan <ui>Include passwords</ui>.",
             "Sebelum menghapus salah satu aplikasi, buka koneksi yang memiliki kata sandi untuk memastikan kata sandinya ikut dipindahkan."
         ],
         "docs": "/mac/switch"

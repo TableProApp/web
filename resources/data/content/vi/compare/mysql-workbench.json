@@ -37,7 +37,7 @@
         },
         "enterpriseBackup": {
             "label": "Sao lưu",
-            "tablepro": "Miễn phí: Backup Dump và Restore Dump chạy mysqldump và mysql do bạn tự cài"
+            "tablepro": "Miễn phí: Back Up Database và Restore Database chạy mysqldump và mysql do bạn tự cài"
         },
         "migration": {
             "label": "Migration sang MySQL HeatWave",
@@ -112,7 +112,7 @@
                 "href": null
             },
             {
-                "text": "<link>Backup Dump</link> chạy mysqldump và Restore Dump chạy mysql, nên sao lưu không cần MySQL Enterprise Backup. Cả hai đều miễn phí.",
+                "text": "<link>Back Up Database</link> chạy mysqldump và Restore Database chạy mysql, nên sao lưu không cần MySQL Enterprise Backup. Cả hai đều miễn phí.",
                 "cite": [
                     "cells.enterpriseBackup"
                 ],
@@ -144,12 +144,6 @@
             },
             {
                 "text": "TablePro không tích hợp MySQL Enterprise Backup hay trợ lý chuyển sang MySQL HeatWave.",
-                "cite": [],
-                "feature": null,
-                "href": null
-            },
-            {
-                "text": "Chỉ kết nối MySQL qua TCP, không qua file socket local.",
                 "cite": [],
                 "feature": null,
                 "href": null

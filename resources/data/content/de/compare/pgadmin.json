@@ -29,7 +29,7 @@
     "rows": {
         "debugger": {
             "label": "Debugger für prozedurale Sprachen",
-            "tablepro": "Nicht verfügbar"
+            "tablepro": "PL/pgSQL, in der Mac-App, sobald das Modul Routine Debugger aktiviert ist. Kostenlos"
         },
         "schemaDiff": {
             "label": "Schemavergleich",
@@ -37,11 +37,11 @@
         },
         "diagram": {
             "label": "ER-Diagramm",
-            "tablepro": "Kostenloses schreibgeschütztes ER-Diagramm, als PNG oder SQL exportierbar"
+            "tablepro": "Ein bearbeitbares ER-Diagramm, Export als PNG, SVG, PDF, Mermaid oder Graphviz DOT, kostenlos"
         },
         "backupRestore": {
             "label": "Sicherung und Wiederherstellung",
-            "tablepro": "Kostenlos: Backup Dump und Restore Dump führen pg_dump und pg_restore aus, die du selbst installierst"
+            "tablepro": "Kostenlos: Back Up Database und Restore Database führen pg_dump und pg_restore aus, die du selbst installierst"
         },
         "jobScheduler": {
             "label": "Jobplanung",
@@ -119,7 +119,7 @@
                 "href": "/features/querying#performance"
             },
             {
-                "text": "Jede Verbindung hat eine <link>Safe Mode</link>-Stufe von Silent bis Read-Only, mit Touch ID auf den strengeren Stufen.",
+                "text": "Jede Verbindung hat eine <link>Safe Mode</link>-Stufe von Off bis Read-Only, mit Touch ID auf den strengeren Stufen.",
                 "cite": [],
                 "feature": null,
                 "href": "/features/data-editing#safe-mode"
@@ -148,13 +148,7 @@
                 "href": null
             },
             {
-                "text": "Es gibt keinen Debugger für prozedurale Sprachen und keine Jobplanung.",
-                "cite": [],
-                "feature": null,
-                "href": null
-            },
-            {
-                "text": "Das ER-Diagramm ist schreibgeschützt: Tabellen änderst du im Tab Structure, nicht durch Zeichnen.",
+                "text": "Es gibt keine Jobplanung.",
                 "cite": [],
                 "feature": null,
                 "href": null

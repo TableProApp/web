@@ -101,7 +101,7 @@
                 "href": "/features/ai-mcp"
             },
             {
-                "text": "Khi <link>làm việc với MySQL</link>, EXPLAIN hiện dưới dạng sơ đồ, ER diagram export được ra PNG hoặc SQL, và editor có chế độ Vim. Tất cả đều miễn phí.",
+                "text": "Khi <link>làm việc với MySQL</link>, EXPLAIN hiện dưới dạng sơ đồ, ER diagram sửa được table, và editor có chế độ Vim. Tất cả đều miễn phí.",
                 "cite": [],
                 "feature": null,
                 "href": "/mysql-client"
@@ -123,12 +123,6 @@
     "limits": {
         "intro": "",
         "items": [
-            {
-                "text": "TablePro chỉ kết nối tới MySQL và MariaDB qua TCP, không qua socket file trên máy.",
-                "cite": [],
-                "feature": null,
-                "href": null
-            },
             {
                 "text": "TablePro không có tính năng nào giống Bundles của Sequel Ace để bạn tự thêm lệnh vào ứng dụng.",
                 "cite": [],
@@ -154,7 +148,7 @@
     "switching": {
         "intro": "Import favorite Sequel Ace và mật khẩu macOS Keychain. Sequel Ace có thể đóng, file không bị thay đổi.",
         "steps": [
-            "Trong TablePro, chọn <ui>Tệp > Nhập > Nhập từ ứng dụng khác…</ui> (File > Import > Import from Other App…).",
+            "Trong TablePro, chọn <ui>Tệp > Nhập > Nhập từ ứng dụng khác…</ui> (File > Import > Import from Another App…).",
             "Chọn Sequel Ace. Bật <ui>Bao gồm mật khẩu</ui> (Include passwords) để đọc mật khẩu cơ sở dữ liệu và mật khẩu SSH đã lưu trong Keychain của macOS.",
             "macOS sẽ hỏi mật khẩu đăng nhập máy một lần cho mỗi mật khẩu đã lưu. Chọn <ui>Luôn cho phép</ui> (Always Allow) ở mỗi lần hỏi. Nếu bạn hủy một lần hỏi, các mật khẩu còn lại sẽ được bỏ qua.",
             "Xem lại danh sách, chọn cách xử lý các connection bị trùng, rồi bấm <ui>Nhập</ui> (Import). Nhóm, màu của connection, SSH tunnel và thiết lập SSL đều được chuyển sang.",
@@ -163,8 +157,7 @@
         "after": [
             "Query favorite, lịch sử query, bundle và phím tắt vẫn nằm lại trong Sequel Ace.",
             "Mọi connection đều được chuyển sang dưới dạng connection MySQL, kể cả connection tới server MariaDB.",
-            "SSH key được liên kết theo đường dẫn file. Passphrase của key không được import.",
-            "TablePro không kết nối qua socket file, nên connection nào từng dùng socket cần có host và port trước khi mở được."
+            "SSH key được liên kết theo đường dẫn file. Passphrase của key không được import."
         ],
         "docs": "/mac/switch"
     },

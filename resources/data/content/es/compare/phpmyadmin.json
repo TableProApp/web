@@ -37,7 +37,7 @@
         },
         "designer": {
             "label": "Diagrama del esquema",
-            "tablepro": "Diagrama ER de solo lectura, exportable a PNG o SQL, gratuito"
+            "tablepro": "Un diagrama ER editable, exportable a PNG, SVG, PDF, Mermaid o Graphviz DOT, gratis"
         },
         "queryByExample": {
             "label": "Consulta mediante ejemplos (QBE)",
@@ -117,7 +117,7 @@
                 "href": null
             },
             {
-                "text": "Cada conexión tiene un nivel de <link>Safe Mode</link>, desde Silent hasta Read-Only, con Touch ID en los niveles más estrictos.",
+                "text": "Cada conexión tiene un nivel de <link>Safe Mode</link>, desde Off hasta Read-Only, con Touch ID en los niveles más estrictos.",
                 "cite": [],
                 "feature": null,
                 "href": "/features/data-editing#safe-mode"
@@ -129,7 +129,7 @@
                 "href": "/databases"
             },
             {
-                "text": "La <link>importación y exportación</link> se ejecuta en tu Mac: entrada de CSV, JSON, XLSX y SQL; salida de CSV, JSON, SQL, XLSX, Markdown, HTML y XML.",
+                "text": "La <link>importación y exportación</link> se ejecuta en tu Mac: entrada de CSV, JSON, XLSX y SQL; salida de CSV, JSON, SQL, XLSX y Markdown.",
                 "cite": [],
                 "feature": null,
                 "href": "/features/import-export"

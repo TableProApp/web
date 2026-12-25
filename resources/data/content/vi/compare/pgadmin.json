@@ -29,7 +29,7 @@
     "rows": {
         "debugger": {
             "label": "Debugger cho procedural language",
-            "tablepro": "Không có"
+            "tablepro": "PL/pgSQL, trong ứng dụng Mac, sau khi bật module Trình gỡ lỗi routine (Routine Debugger). Miễn phí"
         },
         "schemaDiff": {
             "label": "So sánh schema",
@@ -37,11 +37,11 @@
         },
         "diagram": {
             "label": "Sơ đồ ER",
-            "tablepro": "Sơ đồ ER chỉ đọc, export ra PNG hoặc SQL, miễn phí"
+            "tablepro": "ER diagram sửa được, export ra PNG, SVG, PDF, Mermaid hoặc Graphviz DOT, miễn phí"
         },
         "backupRestore": {
             "label": "Sao lưu và khôi phục",
-            "tablepro": "Miễn phí: Backup Dump và Restore Dump chạy pg_dump và pg_restore do bạn tự cài"
+            "tablepro": "Miễn phí: Back Up Database và Restore Database chạy pg_dump và pg_restore do bạn tự cài"
         },
         "jobScheduler": {
             "label": "Lên lịch job",
@@ -119,7 +119,7 @@
                 "href": "/features/querying#performance"
             },
             {
-                "text": "Mỗi connection có một mức <link>Safe Mode</link>, từ Silent tới Read-Only, với Touch ID ở các mức nghiêm ngặt hơn.",
+                "text": "Mỗi connection có một mức <link>Safe Mode</link>, từ Off tới Read-Only, với Touch ID ở các mức nghiêm ngặt hơn.",
                 "cite": [],
                 "feature": null,
                 "href": "/features/data-editing#safe-mode"
@@ -148,13 +148,7 @@
                 "href": null
             },
             {
-                "text": "Không có debugger cho procedural language và không có trình lên lịch job.",
-                "cite": [],
-                "feature": null,
-                "href": null
-            },
-            {
-                "text": "Sơ đồ ER chỉ đọc: bạn sửa table trong tab Structure, không phải bằng cách vẽ.",
+                "text": "Không có trình lên lịch job.",
                 "cite": [],
                 "feature": null,
                 "href": null

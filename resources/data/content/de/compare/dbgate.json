@@ -29,7 +29,7 @@
     "rows": {
         "diagram": {
             "label": "ER-Diagramm",
-            "tablepro": "Kostenloses schreibgeschütztes ER-Diagramm, als PNG oder SQL exportierbar"
+            "tablepro": "Ein bearbeitbares ER-Diagramm, Export als PNG, SVG, PDF, Mermaid oder Graphviz DOT, kostenlos"
         },
         "queryDesigner": {
             "label": "Visueller Abfrage-Designer",
@@ -41,7 +41,7 @@
         },
         "backup": {
             "label": "Sicherung und Wiederherstellung",
-            "tablepro": "Kostenlos in der Mac-App: Backup Dump und Restore Dump über das Dump-Tool der Engine, sofern sie eines hat"
+            "tablepro": "Kostenlos in der Mac-App: Back Up Database und Restore Database über das Dump-Tool der Engine, sofern sie eines hat"
         },
         "cloudAuth": {
             "label": "Cloud-Anmeldung",
@@ -60,7 +60,7 @@
                 "href": null
             },
             {
-                "text": "Es verbindet sich mit Engines, die TablePro nicht unterstützt, etwa Firebird, und die kostenpflichtigen Editionen ergänzen Azure Cosmos DB und Firestore.",
+                "text": "Es verbindet sich mit Engines, die TablePro nicht unterstützt, etwa Firebird, und die kostenpflichtigen Editionen ergänzen Azure Cosmos DB.",
                 "cite": [
                     "cells.databases"
                 ],
@@ -155,13 +155,13 @@
                 "href": null
             },
             {
-                "text": "Firebird, Azure Cosmos DB und Firestore gehören nicht zu den unterstützten Engines.",
+                "text": "Firebird und Azure Cosmos DB gehören nicht zu den unterstützten Engines.",
                 "cite": [],
                 "feature": null,
                 "href": null
             },
             {
-                "text": "Es gibt keinen visuellen Abfrage-Designer, und das ER-Diagramm ist schreibgeschützt.",
+                "text": "Es gibt keinen visuellen Abfrage-Designer.",
                 "cite": [],
                 "feature": null,
                 "href": null
@@ -178,7 +178,7 @@
         "intro": "TablePro hat keinen Importer für DbGate. Lege jede Verbindung von Hand an: Fülle das Verbindungsformular aus oder füge eine mit postgresql://, mysql:// oder mongodb:// beginnende URL unter <ui>File > Import > Import from URL…</ui> ein.",
         "steps": [],
         "after": [
-            "Richte einen SSH-Tunnel im Tab <ui>Network</ui> der Verbindung ein. Auf dem Mac werden auch Sprunghosts unterstützt.",
+            "Richte einen SSH-Tunnel im Tab <ui>Network</ui> der Verbindung ein. Es werden auch Sprunghosts unterstützt.",
             "Wenn ein Projekt seine Datenbankeinstellungen in einer .env-Datei speichert, liest <ui>File > Import > Open Project Folder…</ui> sie ein und öffnet das ausgefüllte Verbindungsformular.",
             "Passwörter kommen in den macOS-Schlüsselbund, und der Abfrageverlauf beginnt in TablePro neu."
         ],

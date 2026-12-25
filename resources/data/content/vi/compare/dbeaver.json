@@ -28,7 +28,7 @@
     "rows": {
         "diagram": {
             "label": "ER diagram",
-            "tablepro": "ER diagram chỉ đọc, export ra PNG hoặc SQL, miễn phí"
+            "tablepro": "ER diagram sửa được, export ra PNG, SVG, PDF, Mermaid hoặc Graphviz DOT, miễn phí"
         },
         "queryBuilder": {
             "label": "Visual query builder",
@@ -112,7 +112,7 @@
                 "href": "/databases"
             },
             {
-                "text": "ER diagram là snapshot chỉ đọc, không có visual query builder hoặc task scheduler.",
+                "text": "Không có visual query builder hoặc task scheduler.",
                 "cite": [],
                 "feature": null,
                 "href": null
@@ -122,7 +122,7 @@
     "switching": {
         "intro": "Import connection từ workspace DBeaver Community hoặc bản trả phí. DBeaver có thể đóng, file không bị thay đổi.",
         "steps": [
-            "Trong TablePro, chọn <ui>Tệp > Nhập > Nhập từ ứng dụng khác…</ui> (File > Import > Import from Other App…).",
+            "Trong TablePro, chọn <ui>Tệp > Nhập > Nhập từ ứng dụng khác…</ui> (File > Import > Import from Another App…).",
             "Chọn DBeaver và bật <ui>Bao gồm mật khẩu</ui> (Include passwords). TablePro tự giải mã các mật khẩu DBeaver đã lưu, nên bạn không phải cấp quyền gì trong Keychain.",
             "Xem lại danh sách, chọn cách xử lý các connection bị trùng, rồi bấm <ui>Nhập</ui> (Import). Thư mục trong DBeaver trở thành nhóm, và thiết lập SSH tunnel cũng được chuyển sang. Connection tới cơ sở dữ liệu TablePro không hỗ trợ sẽ không được chọn sẵn.",
             "Trước khi gỡ DBeaver, hãy mở thử một connection có mật khẩu để chắc rằng mật khẩu đã được chuyển sang."

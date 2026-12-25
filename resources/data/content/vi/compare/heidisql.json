@@ -114,7 +114,7 @@
         "intro": "TablePro không có công cụ import từ HeidiSQL. Hãy thêm từng session thành một connection trong TablePro: điền vào form connection, hoặc dán URL bắt đầu bằng mysql://, postgresql:// hay sqlserver:// vào <ui>Tệp > Nhập > Nhập từ URL…</ui> (File > Import > Import from URL…).",
         "steps": [],
         "after": [
-            "Thiết lập SSH tunnel ở tab <ui>Mạng</ui> (Network) của connection. Trên Mac, TablePro hỗ trợ cả jump host.",
+            "Thiết lập SSH tunnel ở tab <ui>Mạng</ui> (Network) của connection. TablePro hỗ trợ cả jump host.",
             "Mật khẩu được lưu trong Keychain của macOS.",
             "Lịch sử query không được chuyển sang. TablePro ghi lại từ query đầu tiên bạn chạy."
         ],

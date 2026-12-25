@@ -137,7 +137,7 @@
     "switching": {
         "intro": "导入DataGrip的全球数据源和近期项目的数据源。 DataGrip 可以保持关闭状态，并且其文件不会更改。",
         "steps": [
-            "在 TablePro 中选择<ui>文件 > 导入 > 从其他应用导入…</ui>（File > Import > Import from Other App…）。",
+            "在 TablePro 中选择<ui>文件 > 导入 > 从其他应用导入…</ui>（File > Import > Import from Another App…）。",
             "选择 DataGrip，开启<ui>包含密码</ui>（Include passwords），读取 DataGrip 保存在 macOS 钥匙串中的密码，包括 SSH 密码和密钥口令。",
             "macOS 会为每个已保存密码请求一次登录密码。每次提示都选择<ui>始终允许</ui>（Always Allow）。",
             "检查列表，决定如何处理重复项，然后点击<ui>导入</ui>（Import）。分组、SSH 隧道和 SSL 设置会一并迁移。TablePro 不支持的引擎连接默认不勾选。",

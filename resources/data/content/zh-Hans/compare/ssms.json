@@ -38,15 +38,15 @@
         },
         "securityManagement": {
             "label": "登录名、用户及角色",
-            "tablepro": "SQL Server 不提供。Users & Roles 适用于 MySQL、MariaDB 和 PostgreSQL"
+            "tablepro": "Users & Roles 管理登录名、用户、角色和权限"
         },
         "queryStatistics": {
             "label": "性能工具",
-            "tablepro": "SQL Server 没有执行计划视图，也没有优化顾问"
+            "tablepro": "以图表显示估计和实际执行计划。没有优化顾问"
         },
         "diagram": {
             "label": "数据库关系图和表设计",
-            "tablepro": "Structure 标签页可编辑表，ER 图为只读"
+            "tablepro": "Structure 标签页和 ER 图均可编辑表"
         },
         "microsoftOnMac": {
             "label": "Microsoft 在 Mac 上的工具",
@@ -147,13 +147,13 @@
         "intro": "",
         "items": [
             {
-                "text": "SQL Server 没有 SQL Server Agent、Always On 管理和执行计划视图。",
+                "text": "没有 SQL Server Agent 和 Always On 管理。",
                 "cite": [],
                 "feature": null,
                 "href": null
             },
             {
-                "text": "Users & Roles 不支持 SQL Server，也没有优化顾问。",
+                "text": "没有优化顾问。",
                 "cite": [],
                 "feature": null,
                 "href": null

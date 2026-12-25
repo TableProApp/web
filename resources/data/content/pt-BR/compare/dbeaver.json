@@ -28,7 +28,7 @@
     "rows": {
         "diagram": {
             "label": "Diagrama ER",
-            "tablepro": "Um diagrama ER somente leitura, exportado como PNG ou SQL, gratuito"
+            "tablepro": "Um diagrama ER editável, exportado como PNG, SVG, PDF, Mermaid ou Graphviz DOT, gratuito"
         },
         "queryBuilder": {
             "label": "Construtor visual de consultas",
@@ -112,7 +112,7 @@
                 "href": "/databases"
             },
             {
-                "text": "O diagrama ER é um instantâneo somente leitura, e não há construtor visual de consultas nem agendador de tarefas.",
+                "text": "Não há construtor visual de consultas nem agendador de tarefas.",
                 "cite": [],
                 "feature": null,
                 "href": null
@@ -122,7 +122,7 @@
     "switching": {
         "intro": "Importe conexões de um workspace DBeaver, Community ou pago. DBeaver pode ficar fechado e seus arquivos não são alterados.",
         "steps": [
-            "No TablePro, escolha <ui>File > Import > Import from Other App…</ui>",
+            "No TablePro, escolha <ui>File > Import > Import from Another App…</ui>",
             "Selecione DBeaver e ative <ui>Include passwords</ui>. TablePro descriptografa as senhas salvas pelo DBeaver, então não há nada a aprovar nas Chaves.",
             "Revise a lista, decida o que fazer com duplicatas e clique em <ui>Import</ui>. Pastas viram grupos, e configurações de túneis SSH são transferidas. Uma conexão a um banco não suportado pelo TablePro chega desmarcada.",
             "Antes de remover DBeaver, abra uma conexão que tinha senha para verificar se ela foi transferida."

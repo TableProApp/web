@@ -37,7 +37,7 @@
         },
         "dataModeling": {
             "label": "Modélisation des données",
-            "tablepro": "Pas d’outil de modélisation. Le diagramme ER est une image en lecture seule tirée des clés étrangères"
+            "tablepro": "Pas d’outil de modélisation ni de diagramme ER pour MongoDB"
         },
         "explainPlan": {
             "label": "Plan d’exécution visuel",
@@ -45,7 +45,7 @@
         },
         "serverStats": {
             "label": "Métriques serveur en direct",
-            "tablepro": "Pas pour MongoDB. Le Server Dashboard couvre des moteurs comme PostgreSQL, MySQL et SQL Server"
+            "tablepro": "Le Server Dashboard affiche les sessions, les métriques et les requêtes lentes"
         }
     },
     "stronger": {
@@ -103,7 +103,7 @@
                 "href": "/mongodb-client"
             },
             {
-                "text": "L’onglet Structure renomme ou supprime un champ dans toute une collection, chaque modification apparaissant d’abord dans Preview SQL.",
+                "text": "L’onglet Structure renomme ou supprime un champ dans toute une collection, chaque modification apparaissant d’abord dans Review Changes.",
                 "cite": [],
                 "feature": null,
                 "href": null
@@ -134,19 +134,13 @@
                 "href": null
             },
             {
-                "text": "Il n’y a ni analyse de schéma, ni diagramme de plan, ni vue des métriques serveur pour MongoDB.",
+                "text": "Il n’y a ni analyse de schéma ni diagramme de plan pour MongoDB.",
                 "cite": [],
                 "feature": null,
                 "href": null
             },
             {
                 "text": "Les transactions, GridFS et les change streams ne sont pas pris en charge.",
-                "cite": [],
-                "feature": null,
-                "href": null
-            },
-            {
-                "text": "Les connexions MongoDB ne s’ouvrent pas dans l’app iPhone et iPad.",
                 "cite": [],
                 "feature": null,
                 "href": null

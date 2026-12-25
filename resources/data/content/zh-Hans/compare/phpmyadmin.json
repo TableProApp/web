@@ -37,7 +37,7 @@
         },
         "designer": {
             "label": "结构图",
-            "tablepro": "免费只读 ER 图，导出 PNG 或 SQL"
+            "tablepro": "可编辑的 ER 图，可导出为 PNG、SVG、PDF、Mermaid 或 Graphviz DOT，免费"
         },
         "queryByExample": {
             "label": "示例查询（QBE）",
@@ -117,7 +117,7 @@
                 "href": null
             },
             {
-                "text": "每连接有从 Silent 到 Read-Only 的 <link>Safe Mode</link>，严格级别使用 Touch ID。",
+                "text": "每连接有从 Off 到 Read-Only 的 <link>Safe Mode</link>，严格级别使用 Touch ID。",
                 "cite": [],
                 "feature": null,
                 "href": "/features/data-editing#safe-mode"
@@ -129,7 +129,7 @@
                 "href": "/databases"
             },
             {
-                "text": "<link>导入导出</link>在 Mac 运行：导入 CSV、JSON、XLSX、SQL，导出 CSV、JSON、SQL、XLSX、Markdown、HTML、XML。",
+                "text": "<link>导入导出</link>在 Mac 运行：导入 CSV、JSON、XLSX、SQL，导出 CSV、JSON、SQL、XLSX、Markdown。",
                 "cite": [],
                 "feature": null,
                 "href": "/features/import-export"

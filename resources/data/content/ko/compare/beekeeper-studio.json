@@ -29,7 +29,7 @@
     "rows": {
         "diagram": {
             "label": "ER 다이어그램",
-            "tablepro": "PNG 또는 SQL로 내보낼 수 있는 무료 읽기 전용 ER 다이어그램"
+            "tablepro": "편집할 수 있는 ER 다이어그램, PNG, SVG, PDF, Mermaid, Graphviz DOT로 내보내기, 무료"
         },
         "vim": {
             "label": "Vim 모드",
@@ -37,7 +37,7 @@
         },
         "importExport": {
             "label": "가져오기, 내보내기, 백업",
-            "tablepro": "Mac 앱에서 무료: CSV, JSON, XLSX, SQL 파일 가져오기, CSV, JSON, SQL, XLSX 등으로 내보내기, 엔진에 덤프 도구가 있는 경우 Backup Dump와 Restore Dump"
+            "tablepro": "Mac 앱에서 무료: CSV, JSON, XLSX, SQL 파일 가져오기, CSV, JSON, SQL, XLSX 등으로 내보내기, 엔진에 덤프 도구가 있는 경우 Back Up Database와 Restore Database"
         },
         "lifetimeLicense": {
             "label": "구독 종료 후",
@@ -135,12 +135,6 @@
                 "href": "/databases"
             },
             {
-                "text": "ER 다이어그램은 무료지만 읽기 전용입니다. 테이블을 그려서 바꾸는 것이 아니라 Structure 탭에서 변경합니다.",
-                "cite": [],
-                "feature": null,
-                "href": null
-            },
-            {
                 "text": "Beekeeper Studio의 라이선스는 결제 기간에 출시된 버전에 적용됩니다. 월간 플랜은 12개월 후에 자격을 얻습니다. TablePro 구독은 종료 시 유료 기능이 잠기며 무료 앱은 계속 사용할 수 있습니다. TablePro 일회성 구매는 만료일이 없고 모든 업데이트가 포함됩니다.",
                 "cite": [
                     "cells.lifetimeLicense"
@@ -153,7 +147,7 @@
     "switching": {
         "intro": "Beekeeper Studio의 로컬 작업 공간 연결을 가져옵니다. 앱은 닫힌 상태로 유지될 수 있으며 해당 파일은 변경되지 않습니다.",
         "steps": [
-            "TablePro에서 <ui>파일 > 가져오기 > 다른 앱에서 가져오기…</ui>(File > Import > Import from Other App…)를 선택합니다.",
+            "TablePro에서 <ui>파일 > 가져오기 > 다른 앱에서 가져오기…</ui>(File > Import > Import from Another App…)를 선택합니다.",
             "Beekeeper Studio를 선택하고 <ui>암호 포함</ui>(Include passwords)을 켭니다. TablePro가 SSH 암호와 키 암호 문구를 포함해 Beekeeper Studio에 저장된 암호를 복호화하므로 키체인에서 승인할 것은 없습니다.",
             "목록을 검토하고 중복 처리 방식을 정한 뒤 <ui>가져오기</ui>(Import)를 클릭합니다. 폴더는 그룹이 되고 연결 색상과 SSL 설정이 이전되며 SSH 배스천 호스트는 점프 호스트가 됩니다. TablePro가 지원하지 않는 엔진의 연결은 체크되지 않은 상태로 표시됩니다.",
             "Beekeeper Studio를 삭제하기 전에 암호가 있던 연결을 열어 암호가 이전되었는지 확인합니다."
@@ -174,7 +168,7 @@
         {
             "id": "vim",
             "question": "Beekeeper Studio에서 Vim 모드를 씁니다. TablePro에도 있나요?",
-            "answer": "네, 무료입니다. <ui>설정 > 편집기 > Vim 모드</ui>(Settings > Editor > Vim mode)를 켜면 이동 명령, 레지스터, 매크로를 사용할 수 있으며 :w는 쿼리를 실행합니다.",
+            "answer": "네, 무료입니다. <ui>설정 > 편집기 > 키 바인딩</ui>(Settings > Editor > Key bindings)을 <ui>Vim</ui>으로 설정하면 이동 명령, 레지스터, 매크로를 사용할 수 있으며 :w는 쿼리를 실행합니다.",
             "href": null
         }
     ],

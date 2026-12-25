@@ -28,7 +28,7 @@
     "rows": {
         "diagram": {
             "label": "ER 図",
-            "tablepro": "無料の読み取り専用 ER 図。PNG または SQL に書き出せる"
+            "tablepro": "編集できる ER 図。PNG、SVG、PDF、Mermaid、Graphviz DOT で書き出し、無料"
         },
         "queryBuilder": {
             "label": "ビジュアルクエリビルダー",
@@ -112,7 +112,7 @@
                 "href": "/databases"
             },
             {
-                "text": "ER 図は読み取り専用のスナップショットで、ビジュアルクエリビルダーやタスクスケジューラーはありません。",
+                "text": "ビジュアルクエリビルダーやタスクスケジューラーはありません。",
                 "cite": [],
                 "feature": null,
                 "href": null
@@ -122,7 +122,7 @@
     "switching": {
         "intro": "DBeaver ワークスペース、コミュニティ、または有料エディションから接続をインポートします。 DBeaver は閉じたままにすることができ、そのファイルは変更されません。",
         "steps": [
-            "TablePro で <ui>File > Import > Import from Other App…</ui> を選びます。",
+            "TablePro で <ui>File > Import > Import from Another App…</ui> を選びます。",
             "DBeaver を選び、<ui>Include passwords</ui> をオンにします。TablePro が DBeaver の保存したパスワードを復号するため、キーチェーンでの承認は不要です。",
             "一覧を確認し、重複の扱いを決めて <ui>Import</ui> をクリックします。フォルダーはグループになり、SSH トンネル設定も引き継がれます。TablePro 非対応のデータベースへの接続はチェックされていません。",
             "DBeaver を削除する前に、パスワード付きだった接続を開き、引き継がれたことを確認します。"

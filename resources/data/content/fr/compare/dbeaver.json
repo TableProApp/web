@@ -28,7 +28,7 @@
     "rows": {
         "diagram": {
             "label": "Diagramme ER",
-            "tablepro": "Diagramme ER en lecture seule, exportable en PNG ou SQL, gratuit"
+            "tablepro": "Un diagramme ER modifiable, exportable en PNG, SVG, PDF, Mermaid ou Graphviz DOT, gratuit"
         },
         "queryBuilder": {
             "label": "Générateur visuel de requêtes",
@@ -112,7 +112,7 @@
                 "href": "/databases"
             },
             {
-                "text": "Le diagramme ER est un instantané en lecture seule, et il n’y a ni générateur visuel de requêtes ni planificateur de tâches.",
+                "text": "Il n’y a ni générateur visuel de requêtes ni planificateur de tâches.",
                 "cite": [],
                 "feature": null,
                 "href": null
@@ -122,7 +122,7 @@
     "switching": {
         "intro": "Importez les connexions d’un espace de travail DBeaver, Community ou payant. DBeaver peut rester fermé et ses fichiers ne sont pas modifiés.",
         "steps": [
-            "Dans TablePro, choisissez <ui>Fichier > Importer > Importer depuis une autre app…</ui> (File > Import > Import from Other App…)",
+            "Dans TablePro, choisissez <ui>Fichier > Importer > Importer depuis une autre app…</ui> (File > Import > Import from Another App…)",
             "Sélectionnez DBeaver et activez <ui>Inclure les mots de passe</ui> (Include passwords). TablePro déchiffre les mots de passe enregistrés par DBeaver : vous n’avez donc rien à approuver dans le Trousseau.",
             "Vérifiez la liste, décidez du sort des doublons et cliquez sur <ui>Importer</ui> (Import). Les dossiers deviennent des groupes, et les réglages de tunnel SSH sont repris. Une connexion à une base que TablePro ne prend pas en charge arrive décochée.",
             "Avant de retirer DBeaver, ouvrez une connexion qui avait un mot de passe pour vérifier qu’il a bien été repris."

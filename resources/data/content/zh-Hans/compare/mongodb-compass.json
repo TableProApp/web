@@ -37,7 +37,7 @@
         },
         "dataModeling": {
             "label": "数据建模",
-            "tablepro": "没有建模工具。ER 图是根据外键绘制的只读图"
+            "tablepro": "没有适用于 MongoDB 的建模工具和 ER 图"
         },
         "explainPlan": {
             "label": "可视化执行计划",
@@ -45,7 +45,7 @@
         },
         "serverStats": {
             "label": "实时服务器指标",
-            "tablepro": "MongoDB 不提供。Server Dashboard 适用于 PostgreSQL、MySQL 和 SQL Server 等引擎"
+            "tablepro": "Server Dashboard 显示会话、指标和慢查询"
         }
     },
     "stronger": {
@@ -103,7 +103,7 @@
                 "href": "/mongodb-client"
             },
             {
-                "text": "Structure 标签页可在整个集合中重命名或删除字段，每项更改都先在 Preview SQL 中显示。",
+                "text": "Structure 标签页可在整个集合中重命名或删除字段，每项更改都先在 Review Changes 中显示。",
                 "cite": [],
                 "feature": null,
                 "href": null
@@ -134,19 +134,13 @@
                 "href": null
             },
             {
-                "text": "MongoDB 没有 schema 分析、执行计划图或服务器指标视图。",
+                "text": "MongoDB 没有 schema 分析和执行计划图。",
                 "cite": [],
                 "feature": null,
                 "href": null
             },
             {
                 "text": "不支持事务、GridFS 和变更流。",
-                "cite": [],
-                "feature": null,
-                "href": null
-            },
-            {
-                "text": "MongoDB 连接无法在 iPhone 和 iPad 应用中打开。",
                 "cite": [],
                 "feature": null,
                 "href": null

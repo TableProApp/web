@@ -114,7 +114,7 @@
         "intro": "TablePro に HeidiSQL のインポーターはありません。各セッションを接続として追加し、フォームを入力するか、mysql://、postgresql:// や sqlserver:// の URL を <ui>File > Import > Import from URL…</ui> に貼り付けます。",
         "steps": [],
         "after": [
-            "接続の <ui>Network</ui> タブで SSH トンネルを設定します。Mac は踏み台にも対応します。",
+            "接続の <ui>Network</ui> タブで SSH トンネルを設定します。踏み台にも対応します。",
             "パスワードは macOS キーチェーンに保存します。",
             "クエリ履歴は TablePro で新しく始まります。"
         ],

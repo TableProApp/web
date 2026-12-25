@@ -32,7 +32,7 @@
         },
         "dataModeling": {
             "label": "データモデリング",
-            "tablepro": "モデリングツールなし。読み取り専用の ER 図を PNG または SQL に書き出せる。無料"
+            "tablepro": "モデリングツールなし。編集できる ER 図。PNG、SVG、PDF、Mermaid、Graphviz DOT で書き出し、無料"
         },
         "singleEngine": {
             "label": "単一エンジン版",
@@ -43,7 +43,7 @@
         "intro": "",
         "items": [
             {
-                "text": "Premium Enterprise はデータモデリングツールを追加します。TablePro の ER 図は既存のスキーマを表示するだけです。",
+                "text": "Premium Enterprise はデータモデリングツールを追加します。",
                 "cite": [
                     "cells.dataModeling"
                 ],
@@ -102,7 +102,7 @@
                 "href": "/ios"
             },
             {
-                "text": "TablePro は、Navicat プレミアムのリスト エンジンに加えて、<link>ClickHouse、DuckDB、Cassandra および Elasticsearch</link> を追加します。 Premium Enterprise には、KingbaseES や openGauss など、TablePro に記載されていないいくつかのものがリストされています。表には、それらが共有するエンジンがリストされています。",
+                "text": "TablePro は、Navicat プレミアムのリスト エンジンに加えて、<link>ClickHouse、DuckDB、Cassandra および Elasticsearch</link> を追加します。 Premium Enterprise には、openGauss など、TablePro に記載されていないいくつかのものがリストされています。表には、それらが共有するエンジンがリストされています。",
                 "cite": [
                     "cells.databases"
                 ],
@@ -115,7 +115,7 @@
         "intro": "",
         "items": [
             {
-                "text": "データモデリングツールはありません。<link>ER 図</link>は既存のスキーマの読み取り専用ビューで、PNG または SQL に書き出せます。",
+                "text": "データモデリングツールはありません。<link>ER 図</link>では接続中のデータベースのテーブルを編集します。",
                 "cite": [],
                 "feature": null,
                 "href": "/features/schema#er-diagram"
@@ -127,7 +127,7 @@
                 "href": null
             },
             {
-                "text": "TablePro の iPhone および iPad アプリはいくつかのエンジンをカバーしていますが、AI アシスタント、MCP サーバー、オートコンプリートはありません。",
+                "text": "TablePro の iPhone および iPad アプリはいくつかのエンジンをカバーしていますが、AI アシスタントと MCP サーバーはありません。",
                 "cite": [],
                 "feature": null,
                 "href": null
@@ -144,7 +144,7 @@
         "intro": "接続ファイルを Navicat からエクスポートし、それを TablePro にインポートします。 Navicat の設定は変更されません。",
         "steps": [
             "Navicat で <ui>File > Export Connections…</ui> を選び、接続を選択して <ui>Export Password</ui> をオンにし、.ncx ファイルを保存します。",
-            "TablePro で <ui>File > Import > Import from Other App…</ui> を選びます。",
+            "TablePro で <ui>File > Import > Import from Another App…</ui> を選びます。",
             "Navicat を選び、<ui>Include passwords</ui> をオンにして <ui>Continue</ui> をクリックし、.ncx ファイルを選択します。TablePro が保存されたパスワードを復号するため、キーチェーンでの承認は不要です。",
             "一覧を確認し、重複する接続の扱いを決めて <ui>Import</ui> をクリックします。SSH トンネルと SSL の設定も引き継がれます。TablePro 非対応のデータベースへの接続はチェックされていません。",
             "Navicat を削除する前に、パスワード付きだった接続を開き、引き継がれたことを確認します。"

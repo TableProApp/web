@@ -37,7 +37,7 @@
         },
         "dataModeling": {
             "label": "Mô hình hóa dữ liệu",
-            "tablepro": "Không có công cụ mô hình hóa. Sơ đồ ER là hình ảnh chỉ đọc, vẽ từ khóa ngoại"
+            "tablepro": "Không có công cụ modeling và ER diagram cho MongoDB"
         },
         "explainPlan": {
             "label": "Explain plan trực quan",
@@ -45,7 +45,7 @@
         },
         "serverStats": {
             "label": "Số liệu server theo thời gian thực",
-            "tablepro": "Không có cho MongoDB. Server Dashboard dành cho các engine như PostgreSQL, MySQL và SQL Server"
+            "tablepro": "Server Dashboard hiển thị session, số liệu và query chậm"
         }
     },
     "stronger": {
@@ -103,7 +103,7 @@
                 "href": "/mongodb-client"
             },
             {
-                "text": "Tab Structure đổi tên hoặc xóa một field trên toàn bộ collection, mỗi thay đổi hiện trước trong Preview SQL.",
+                "text": "Tab Structure đổi tên hoặc xóa một field trên toàn bộ collection, mỗi thay đổi hiện trước trong Review Changes.",
                 "cite": [],
                 "feature": null,
                 "href": null
@@ -134,19 +134,13 @@
                 "href": null
             },
             {
-                "text": "Không có phân tích schema, sơ đồ plan hay màn hình số liệu server cho MongoDB.",
+                "text": "Không có phân tích schema và sơ đồ plan cho MongoDB.",
                 "cite": [],
                 "feature": null,
                 "href": null
             },
             {
                 "text": "TablePro không hỗ trợ transaction, GridFS và change stream.",
-                "cite": [],
-                "feature": null,
-                "href": null
-            },
-            {
-                "text": "Không mở được connection MongoDB trong ứng dụng cho iPhone và iPad.",
                 "cite": [],
                 "feature": null,
                 "href": null

@@ -29,7 +29,7 @@
     "rows": {
         "debugger": {
             "label": "过程语言调试器",
-            "tablepro": "不提供"
+            "tablepro": "PL/pgSQL，在 Mac App 中开启 例程调试器 (Routine Debugger) 模块后可用。免费"
         },
         "schemaDiff": {
             "label": "Schema 差异比较",
@@ -37,11 +37,11 @@
         },
         "diagram": {
             "label": "ER 图",
-            "tablepro": "免费的只读 ER 图，可导出为 PNG 或 SQL"
+            "tablepro": "可编辑的 ER 图，可导出为 PNG、SVG、PDF、Mermaid 或 Graphviz DOT，免费"
         },
         "backupRestore": {
             "label": "备份和恢复",
-            "tablepro": "免费：Backup Dump 和 Restore Dump 运行您自行安装的 pg_dump 和 pg_restore"
+            "tablepro": "免费：Back Up Database 和 Restore Database 运行您自行安装的 pg_dump 和 pg_restore"
         },
         "jobScheduler": {
             "label": "作业调度",
@@ -119,7 +119,7 @@
                 "href": "/features/querying#performance"
             },
             {
-                "text": "每个连接都有从 Silent 到 Read-Only 的 <link>Safe Mode</link> 级别，较严格的级别使用 Touch ID。",
+                "text": "每个连接都有从 Off 到 Read-Only 的 <link>Safe Mode</link> 级别，较严格的级别使用 Touch ID。",
                 "cite": [],
                 "feature": null,
                 "href": "/features/data-editing#safe-mode"
@@ -148,13 +148,7 @@
                 "href": null
             },
             {
-                "text": "没有过程语言调试器，也没有作业调度器。",
-                "cite": [],
-                "feature": null,
-                "href": null
-            },
-            {
-                "text": "ER 图是只读的：需要在 Structure 标签页修改表，而不是通过绘图。",
+                "text": "没有作业调度器。",
                 "cite": [],
                 "feature": null,
                 "href": null

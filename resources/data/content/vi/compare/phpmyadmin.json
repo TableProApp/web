@@ -37,7 +37,7 @@
         },
         "designer": {
             "label": "Sơ đồ schema",
-            "tablepro": "ER diagram chỉ đọc, export ra PNG hoặc SQL, miễn phí"
+            "tablepro": "ER diagram sửa được, export ra PNG, SVG, PDF, Mermaid hoặc Graphviz DOT, miễn phí"
         },
         "queryByExample": {
             "label": "Query theo mẫu (QBE)",
@@ -117,7 +117,7 @@
                 "href": null
             },
             {
-                "text": "Mỗi connection có một mức <link>Safe Mode</link>, từ Silent tới Read-Only, dùng Touch ID ở các mức nghiêm ngặt hơn.",
+                "text": "Mỗi connection có một mức <link>Safe Mode</link>, từ Off tới Read-Only, dùng Touch ID ở các mức nghiêm ngặt hơn.",
                 "cite": [],
                 "feature": null,
                 "href": "/features/data-editing#safe-mode"
@@ -129,7 +129,7 @@
                 "href": "/databases"
             },
             {
-                "text": "<link>Import và export</link> chạy ngay trên máy Mac: import từ file CSV, JSON, XLSX và SQL, export ra CSV, JSON, SQL, XLSX, Markdown, HTML và XML.",
+                "text": "<link>Import và export</link> chạy ngay trên máy Mac: import từ file CSV, JSON, XLSX và SQL, export ra CSV, JSON, SQL, XLSX và Markdown.",
                 "cite": [],
                 "feature": null,
                 "href": "/features/import-export"

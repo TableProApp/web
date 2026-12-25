@@ -32,7 +32,7 @@
         },
         "dataModeling": {
             "label": "Data modeling",
-            "tablepro": "No modeling tool. A read-only ER diagram, exported as PNG or SQL, free"
+            "tablepro": "No modeling tool. An ER diagram you can edit, exported as PNG, SVG, PDF, Mermaid or Graphviz DOT, free"
         },
         "singleEngine": {
             "label": "Single-engine editions",
@@ -43,7 +43,7 @@
         "intro": "",
         "items": [
             {
-                "text": "Premium Enterprise adds a data modeling tool. TablePro’s ER diagram only shows a schema that already exists.",
+                "text": "Premium Enterprise adds a data modeling tool.",
                 "cite": [
                     "cells.dataModeling"
                 ],
@@ -102,7 +102,7 @@
                 "href": "/ios"
             },
             {
-                "text": "TablePro adds <link>ClickHouse, DuckDB, Cassandra and Elasticsearch</link> beyond Navicat Premium’s listed engines. Premium Enterprise in turn lists some that TablePro does not, including KingbaseES and openGauss. The table lists the engines they share.",
+                "text": "TablePro adds <link>ClickHouse, DuckDB, Cassandra and Elasticsearch</link> beyond Navicat Premium’s listed engines. Premium Enterprise in turn lists some that TablePro does not, including openGauss. The table lists the engines they share.",
                 "cite": [
                     "cells.databases"
                 ],
@@ -115,7 +115,7 @@
         "intro": "",
         "items": [
             {
-                "text": "There is no data modeling tool. The <link>ER diagram</link> is a read-only view of an existing schema, which you can export as PNG or SQL.",
+                "text": "There is no data modeling tool. The <link>ER diagram</link> edits the tables of the connected database.",
                 "cite": [],
                 "feature": null,
                 "href": "/features/schema#er-diagram"
@@ -127,7 +127,7 @@
                 "href": null
             },
             {
-                "text": "TablePro’s iPhone and iPad app covers several engines, but has no AI assistant, MCP server or autocomplete.",
+                "text": "TablePro’s iPhone and iPad app covers several engines, but has no AI assistant or MCP server.",
                 "cite": [],
                 "feature": null,
                 "href": null
@@ -144,7 +144,7 @@
         "intro": "Export a connection file from Navicat, then import it in TablePro. Navicat’s settings are not changed.",
         "steps": [
             "In Navicat, choose <ui>File > Export Connections…</ui>, select the connections, turn on <ui>Export Password</ui> and save the .ncx file.",
-            "In TablePro, choose <ui>File > Import > Import from Other App…</ui>",
+            "In TablePro, choose <ui>File > Import > Import from Another App…</ui>",
             "Select Navicat, turn on <ui>Include passwords</ui>, click <ui>Continue</ui> and choose the .ncx file. TablePro decrypts the saved passwords, so there is nothing to approve in the Keychain.",
             "Review the list, decide what happens to any duplicates, and click <ui>Import</ui>. SSH tunnel and SSL settings come across. A connection to a database TablePro does not support arrives unchecked.",
             "Before you remove Navicat, open a connection that had a password to check that it came across."

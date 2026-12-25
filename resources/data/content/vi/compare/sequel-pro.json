@@ -116,12 +116,6 @@
                 "href": null
             },
             {
-                "text": "TablePro chỉ kết nối tới MySQL và MariaDB qua TCP, không qua socket file trên máy.",
-                "cite": [],
-                "feature": null,
-                "href": null
-            },
-            {
                 "text": "Một số tính năng phải trả phí. Gói Pro bổ sung những tính năng như {starterExamples}.",
                 "cite": [],
                 "feature": null,
@@ -134,7 +128,7 @@
         "steps": [],
         "after": [
             "Trong Sequel Ace, làm theo hướng dẫn “Migrating from Sequel Pro” của Sequel Ace để chép file favorite và các thiết lập sang Sequel Ace. Hướng dẫn cho biết mật khẩu không được chuyển tự động và có kèm một script cho việc này, còn SSH key thì bạn phải chọn lại.",
-            "Trong TablePro, chọn <ui>Tệp > Nhập > Nhập từ ứng dụng khác…</ui> (File > Import > Import from Other App…), chọn Sequel Ace rồi bật <ui>Bao gồm mật khẩu</ui> (Include passwords).",
+            "Trong TablePro, chọn <ui>Tệp > Nhập > Nhập từ ứng dụng khác…</ui> (File > Import > Import from Another App…), chọn Sequel Ace rồi bật <ui>Bao gồm mật khẩu</ui> (Include passwords).",
             "Trước khi gỡ ứng dụng nào, hãy mở thử một connection có mật khẩu để chắc rằng mật khẩu đã được chuyển sang."
         ],
         "docs": "/mac/switch"

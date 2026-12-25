@@ -29,7 +29,7 @@
     "rows": {
         "diagram": {
             "label": "ER 图",
-            "tablepro": "免费的只读 ER 图，可导出为 PNG 或 SQL"
+            "tablepro": "可编辑的 ER 图，可导出为 PNG、SVG、PDF、Mermaid 或 Graphviz DOT，免费"
         },
         "vim": {
             "label": "Vim 模式",
@@ -37,7 +37,7 @@
         },
         "importExport": {
             "label": "导入、导出和备份",
-            "tablepro": "Mac 应用中免费提供：导入 CSV、JSON、XLSX 和 SQL 文件，导出为 CSV、JSON、SQL、XLSX 等格式；引擎具备转储工具时可使用 Backup Dump 和 Restore Dump"
+            "tablepro": "Mac 应用中免费提供：导入 CSV、JSON、XLSX 和 SQL 文件，导出为 CSV、JSON、SQL、XLSX 等格式；引擎具备转储工具时可使用 Back Up Database 和 Restore Database"
         },
         "lifetimeLicense": {
             "label": "订阅结束后",
@@ -135,12 +135,6 @@
                 "href": "/databases"
             },
             {
-                "text": "ER 图免费但只读：需要在 Structure 标签页更改表，而不是通过绘图更改。",
-                "cite": [],
-                "feature": null,
-                "href": null
-            },
-            {
                 "text": "Beekeeper Studio 的许可证涵盖您付费期间发布的版本；月付方案在 12 个月后符合条件。TablePro 订阅结束时会锁定付费功能，免费应用程序仍然可用。TablePro 一次性购买没有到期日，并包含所有更新。",
                 "cite": [
                     "cells.lifetimeLicense"
@@ -153,7 +147,7 @@
     "switching": {
         "intro": "导入 Beekeeper Studio 的本地工作空间连接。该应用程序可以保持关闭状态，并且其文件不会更改。",
         "steps": [
-            "在 TablePro 中选择<ui>文件 > 导入 > 从其他应用导入…</ui>（File > Import > Import from Other App…）。",
+            "在 TablePro 中选择<ui>文件 > 导入 > 从其他应用导入…</ui>（File > Import > Import from Another App…）。",
             "选择 Beekeeper Studio 并开启<ui>包含密码</ui>（Include passwords）。TablePro 会解密 Beekeeper Studio 保存的密码，包括 SSH 密码和密钥口令，因此无需在钥匙串中批准。",
             "检查列表，决定如何处理重复项，然后点击<ui>导入</ui>（Import）。文件夹转为分组，连接颜色和 SSL 设置一并迁移，SSH 堡垒主机转为跳板主机。TablePro 不支持的引擎连接默认不勾选。",
             "删除 Beekeeper Studio 前，打开一个原本有密码的连接，确认密码已成功迁移。"
@@ -174,7 +168,7 @@
         {
             "id": "vim",
             "question": "我在 Beekeeper Studio 使用 Vim 模式，TablePro 也有吗？",
-            "answer": "有，而且免费。开启<ui>设置 > 编辑器 > Vim 模式</ui>（Settings > Editor > Vim mode）即可使用移动、寄存器和宏，:w 用于执行查询。",
+            "answer": "有，而且免费。将<ui>设置 > 编辑器 > 键绑定</ui>（Settings > Editor > Key bindings）设为 <ui>Vim</ui>即可使用移动、寄存器和宏，:w 用于执行查询。",
             "href": null
         }
     ],

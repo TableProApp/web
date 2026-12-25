@@ -32,7 +32,7 @@
         },
         "dataModeling": {
             "label": "資料建模",
-            "tablepro": "無建模工具。免費提供唯讀 ER 圖，可匯出為 PNG 或 SQL"
+            "tablepro": "沒有建模工具。可編輯的 ER 圖，可匯出為 PNG、SVG、PDF、Mermaid 或 Graphviz DOT，免費"
         },
         "singleEngine": {
             "label": "單一引擎版本",
@@ -43,7 +43,7 @@
         "intro": "",
         "items": [
             {
-                "text": "Premium Enterprise 新增資料建模工具。TablePro 的 ER 圖只顯示現有結構。",
+                "text": "Premium Enterprise 新增資料建模工具。",
                 "cite": [
                     "cells.dataModeling"
                 ],
@@ -102,7 +102,7 @@
                 "href": "/ios"
             },
             {
-                "text": "除了 Navicat Premium 列出的引擎，TablePro 還支援 <link>ClickHouse、DuckDB、Cassandra 和 Elasticsearch</link>。Premium Enterprise 也列出 TablePro 不支援的引擎，例如 KingbaseES 和 openGauss。表格列出兩者共同支援的引擎。",
+                "text": "除了 Navicat Premium 列出的引擎，TablePro 還支援 <link>ClickHouse、DuckDB、Cassandra 和 Elasticsearch</link>。Premium Enterprise 也列出 TablePro 不支援的引擎，例如 openGauss。表格列出兩者共同支援的引擎。",
                 "cite": [
                     "cells.databases"
                 ],
@@ -115,7 +115,7 @@
         "intro": "",
         "items": [
             {
-                "text": "沒有資料建模工具。<link>ER 圖</link>是現有結構的唯讀檢視，可匯出為 PNG 或 SQL。",
+                "text": "沒有資料建模工具。<link>ER 圖</link>用於編輯已連線資料庫中的資料表。",
                 "cite": [],
                 "feature": null,
                 "href": "/features/schema#er-diagram"
@@ -127,7 +127,7 @@
                 "href": null
             },
             {
-                "text": "TablePro 的 iPhone 和 iPad App 支援多種引擎，但沒有 AI 助手、MCP 伺服器或自動完成。",
+                "text": "TablePro 的 iPhone 和 iPad App 支援多種引擎，但沒有 AI 助理或 MCP 伺服器。",
                 "cite": [],
                 "feature": null,
                 "href": null
@@ -144,7 +144,7 @@
         "intro": "從 Navicat 匯出連線文件，然後將其匯入 TablePro 中。 Navicat的設定沒有改變。",
         "steps": [
             "在 Navicat 中選擇 <ui>File > Export Connections…</ui>，選取連線，開啟 <ui>Export Password</ui> 並儲存 .ncx 檔案。",
-            "在 TablePro 中選擇<ui>檔案 > 匯入 > 從其他 App 匯入…</ui>（File > Import > Import from Other App…）。",
+            "在 TablePro 中選擇<ui>檔案 > 匯入 > 從其他 App 匯入…</ui>（File > Import > Import from Another App…）。",
             "選擇 Navicat，開啟<ui>包含密碼</ui>（Include passwords），按一下<ui>繼續</ui>（Continue）並選取 .ncx 檔案。TablePro 會解密已儲存的密碼，因此無須在鑰匙圈中核准。",
             "檢查清單，決定如何處理重複項目，然後按一下<ui>匯入</ui>（Import）。SSH 通道和 SSL 設定會一併匯入。TablePro 不支援的資料庫連線預設不勾選。",
             "刪除 Navicat 前，開啟一個原本有密碼的連線，確認密碼已成功移轉。"

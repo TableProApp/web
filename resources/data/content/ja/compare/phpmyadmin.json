@@ -37,7 +37,7 @@
         },
         "designer": {
             "label": "スキーマ図",
-            "tablepro": "無料の読み取り専用 ER 図、PNG や SQL にエクスポート"
+            "tablepro": "編集できる ER 図。PNG、SVG、PDF、Mermaid、Graphviz DOT で書き出し、無料"
         },
         "queryByExample": {
             "label": "例によるクエリ（QBE）",
@@ -117,7 +117,7 @@
                 "href": null
             },
             {
-                "text": "接続ごとに Silent から Read-Only まで <link>Safe Mode</link> を設定し、厳しいレベルは Touch ID を使います。",
+                "text": "接続ごとに Off から Read-Only まで <link>Safe Mode</link> を設定し、厳しいレベルは Touch ID を使います。",
                 "cite": [],
                 "feature": null,
                 "href": "/features/data-editing#safe-mode"
@@ -129,7 +129,7 @@
                 "href": "/databases"
             },
             {
-                "text": "<link>インポートとエクスポート</link>は Mac で実行し、CSV、JSON、XLSX と SQL を取り込み、CSV、JSON、SQL、XLSX、Markdown、HTML と XML を書き出します。",
+                "text": "<link>インポートとエクスポート</link>は Mac で実行し、CSV、JSON、XLSX と SQL を取り込み、CSV、JSON、SQL、XLSX、Markdown を書き出します。",
                 "cite": [],
                 "feature": null,
                 "href": "/features/import-export"

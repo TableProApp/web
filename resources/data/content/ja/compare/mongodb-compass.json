@@ -37,7 +37,7 @@
         },
         "dataModeling": {
             "label": "データモデリング",
-            "tablepro": "モデリングツールはなし。ER 図は外部キーから描く読み取り専用の図"
+            "tablepro": "MongoDB 向けのモデリングツールと ER 図はなし"
         },
         "explainPlan": {
             "label": "視覚的な実行プラン",
@@ -45,7 +45,7 @@
         },
         "serverStats": {
             "label": "リアルタイムのサーバー指標",
-            "tablepro": "MongoDB ではなし。Server Dashboard は PostgreSQL、MySQL、SQL Server などのエンジンが対象"
+            "tablepro": "Server Dashboard でセッション、指標、遅いクエリを表示"
         }
     },
     "stronger": {
@@ -103,7 +103,7 @@
                 "href": "/mongodb-client"
             },
             {
-                "text": "Structure タブでコレクション全体のフィールドの名前変更や削除ができ、各変更は Preview SQL で先に確認できます。",
+                "text": "Structure タブでコレクション全体のフィールドの名前変更や削除ができ、各変更は Review Changes で先に確認できます。",
                 "cite": [],
                 "feature": null,
                 "href": null
@@ -134,19 +134,13 @@
                 "href": null
             },
             {
-                "text": "MongoDB のスキーマ分析、プラン図、サーバー指標の画面はありません。",
+                "text": "MongoDB のスキーマ分析とプラン図はありません。",
                 "cite": [],
                 "feature": null,
                 "href": null
             },
             {
                 "text": "トランザクション、GridFS、チェンジストリームには対応しません。",
-                "cite": [],
-                "feature": null,
-                "href": null
-            },
-            {
-                "text": "MongoDB 接続は iPhone・iPad アプリでは開けません。",
                 "cite": [],
                 "feature": null,
                 "href": null

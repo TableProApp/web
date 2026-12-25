@@ -38,15 +38,15 @@
         },
         "securityManagement": {
             "label": "ログイン、ユーザー、ロール",
-            "tablepro": "SQL Server ではなし。Users & Roles は MySQL、MariaDB、PostgreSQL が対象"
+            "tablepro": "Users & Roles でログイン、ユーザー、ロール、権限を管理"
         },
         "queryStatistics": {
             "label": "パフォーマンスツール",
-            "tablepro": "SQL Server の実行プラン表示とチューニングアドバイザーはなし"
+            "tablepro": "推定と実際の実行プランを図で表示。チューニングアドバイザーはなし"
         },
         "diagram": {
             "label": "データベースダイアグラムとテーブル設計",
-            "tablepro": "Structure タブでテーブルを編集。ER 図は読み取り専用の図"
+            "tablepro": "Structure タブと ER 図の両方でテーブルを編集"
         },
         "microsoftOnMac": {
             "label": "Mac での Microsoft のツール",
@@ -147,13 +147,13 @@
         "intro": "",
         "items": [
             {
-                "text": "SQL Server エージェント、Always On の管理、SQL Server の実行プラン表示はありません。",
+                "text": "SQL Server エージェントと Always On の管理はありません。",
                 "cite": [],
                 "feature": null,
                 "href": null
             },
             {
-                "text": "Users & Roles は SQL Server に対応せず、チューニングアドバイザーもありません。",
+                "text": "チューニングアドバイザーはありません。",
                 "cite": [],
                 "feature": null,
                 "href": null

@@ -37,7 +37,7 @@
         },
         "enterpriseBackup": {
             "label": "Backups",
-            "tablepro": "Free: Backup Dump and Restore Dump run mysqldump and mysql, which you install"
+            "tablepro": "Free: Back Up Database and Restore Database run mysqldump and mysql, which you install"
         },
         "migration": {
             "label": "Migration to MySQL HeatWave",
@@ -112,7 +112,7 @@
                 "href": null
             },
             {
-                "text": "<link>Backup Dump</link> runs mysqldump and Restore Dump runs mysql, so backups need no MySQL Enterprise Backup. Both are free.",
+                "text": "<link>Back Up Database</link> runs mysqldump and Restore Database runs mysql, so backups need no MySQL Enterprise Backup. Both are free.",
                 "cite": [
                     "cells.enterpriseBackup"
                 ],
@@ -144,12 +144,6 @@
             },
             {
                 "text": "TablePro has no MySQL Enterprise Backup integration and no migration assistant for MySQL HeatWave.",
-                "cite": [],
-                "feature": null,
-                "href": null
-            },
-            {
-                "text": "It connects to MySQL over TCP only, not through a local socket file.",
                 "cite": [],
                 "feature": null,
                 "href": null

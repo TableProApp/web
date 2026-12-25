@@ -29,7 +29,7 @@
     "rows": {
         "debugger": {
             "label": "程序語言偵錯工具",
-            "tablepro": "不提供"
+            "tablepro": "PL/pgSQL，在 Mac App 中開啟 常式除錯器 (Routine Debugger) 模組後可用。免費"
         },
         "schemaDiff": {
             "label": "Schema 差異比較",
@@ -37,11 +37,11 @@
         },
         "diagram": {
             "label": "ER 圖",
-            "tablepro": "免費的唯讀 ER 圖，可匯出為 PNG 或 SQL"
+            "tablepro": "可編輯的 ER 圖，可匯出為 PNG、SVG、PDF、Mermaid 或 Graphviz DOT，免費"
         },
         "backupRestore": {
             "label": "備份與還原",
-            "tablepro": "免費：Backup Dump 與 Restore Dump 執行您自行安裝的 pg_dump 和 pg_restore"
+            "tablepro": "免費：Back Up Database 與 Restore Database 執行您自行安裝的 pg_dump 和 pg_restore"
         },
         "jobScheduler": {
             "label": "工作排程",
@@ -119,7 +119,7 @@
                 "href": "/features/querying#performance"
             },
             {
-                "text": "每個連線都有從 Silent 到 Read-Only 的 <link>Safe Mode</link> 層級，較嚴格的層級使用 Touch ID。",
+                "text": "每個連線都有從 Off 到 Read-Only 的 <link>Safe Mode</link> 層級，較嚴格的層級使用 Touch ID。",
                 "cite": [],
                 "feature": null,
                 "href": "/features/data-editing#safe-mode"
@@ -148,13 +148,7 @@
                 "href": null
             },
             {
-                "text": "沒有程序語言偵錯工具，也沒有工作排程器。",
-                "cite": [],
-                "feature": null,
-                "href": null
-            },
-            {
-                "text": "ER 圖為唯讀：需要在 Structure 分頁變更資料表，而不是透過繪圖。",
+                "text": "沒有工作排程器。",
                 "cite": [],
                 "feature": null,
                 "href": null

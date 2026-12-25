@@ -101,7 +101,7 @@
                 "href": "/features/ai-mcp"
             },
             {
-                "text": "<link>MySQL 작업</link>에서 EXPLAIN을 다이어그램으로 열고 ER 다이어그램을 PNG·SQL로 내보내며 편집기 Vim 모드를 씁니다. 모두 무료입니다.",
+                "text": "<link>MySQL 작업</link>에서 EXPLAIN을 다이어그램으로 열고 ER 다이어그램에서 테이블을 편집하며 편집기 Vim 모드를 씁니다. 모두 무료입니다.",
                 "cite": [],
                 "feature": null,
                 "href": "/mysql-client"
@@ -123,12 +123,6 @@
     "limits": {
         "intro": "",
         "items": [
-            {
-                "text": "MySQL·MariaDB는 TCP로만 연결하며 로컬 소켓 파일은 지원하지 않습니다.",
-                "cite": [],
-                "feature": null,
-                "href": null
-            },
             {
                 "text": "Sequel Ace Bundles처럼 앱에 자체 명령을 추가하는 기능은 없습니다.",
                 "cite": [],
@@ -154,7 +148,7 @@
     "switching": {
         "intro": "Sequel Ace의 즐겨찾기와 macOS Keychain 비밀번호를 가져옵니다. Sequel Ace는 닫힌 상태로 유지될 수 있으며 해당 파일은 변경되지 않습니다.",
         "steps": [
-            "TablePro에서 <ui>파일 > 가져오기 > 다른 앱에서 가져오기…</ui>(File > Import > Import from Other App…)를 고르세요.",
+            "TablePro에서 <ui>파일 > 가져오기 > 다른 앱에서 가져오기…</ui>(File > Import > Import from Another App…)를 고르세요.",
             "Sequel Ace를 고르고 <ui>암호 포함</ui>(Include passwords)을 켜 macOS 키체인의 데이터베이스·SSH 비밀번호를 읽습니다.",
             "macOS는 저장 비밀번호마다 로그인 비밀번호를 한 번 묻습니다. 각 창에서 <ui>항상 허용</ui>(Always Allow)을 고르세요. 취소하면 남은 비밀번호는 건너뜁니다.",
             "목록을 확인하고 중복 처리 방식을 정한 뒤 <ui>가져오기</ui>(Import)를 클릭하세요. 그룹·연결 색·SSH 터널·SSL 설정도 옮겨집니다.",
@@ -163,8 +157,7 @@
         "after": [
             "쿼리 즐겨찾기·기록·Bundles·키보드 단축키는 Sequel Ace에 남습니다.",
             "MariaDB 서버를 포함해 모든 연결은 MySQL 연결로 들어옵니다.",
-            "SSH 키는 파일 경로로 연결됩니다. 키의 암호는 가져오지 않습니다.",
-            "TablePro는 소켓 파일로 연결하지 않아 그런 연결은 열기 전 호스트·포트가 필요합니다."
+            "SSH 키는 파일 경로로 연결됩니다. 키의 암호는 가져오지 않습니다."
         ],
         "docs": "/mac/switch"
     },

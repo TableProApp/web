@@ -137,7 +137,7 @@
     "switching": {
         "intro": "Import data source toàn cục và data source của dự án gần đây trong DataGrip. DataGrip có thể đóng, file không bị thay đổi.",
         "steps": [
-            "Trong TablePro, chọn <ui>Tệp > Nhập > Nhập từ ứng dụng khác…</ui> (File > Import > Import from Other App…).",
+            "Trong TablePro, chọn <ui>Tệp > Nhập > Nhập từ ứng dụng khác…</ui> (File > Import > Import from Another App…).",
             "Chọn DataGrip. Bật <ui>Bao gồm mật khẩu</ui> (Include passwords) để đọc các mật khẩu DataGrip đã lưu trong Keychain của macOS, kể cả mật khẩu SSH và passphrase của key.",
             "macOS sẽ hỏi mật khẩu đăng nhập máy một lần cho mỗi mật khẩu đã lưu. Chọn <ui>Luôn cho phép</ui> (Always Allow) ở mỗi lần hỏi.",
             "Xem lại danh sách, chọn cách xử lý các connection bị trùng, rồi bấm <ui>Nhập</ui> (Import). Nhóm, SSH tunnel và thiết lập SSL đều được chuyển sang. Connection tới engine TablePro không hỗ trợ sẽ không được chọn sẵn.",

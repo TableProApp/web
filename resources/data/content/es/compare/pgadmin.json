@@ -29,7 +29,7 @@
     "rows": {
         "debugger": {
             "label": "Depurador de lenguajes procedurales",
-            "tablepro": "No disponible"
+            "tablepro": "PL/pgSQL, en la app para Mac, al activar el módulo Routine Debugger. Gratis"
         },
         "schemaDiff": {
             "label": "Comparación de esquemas",
@@ -37,11 +37,11 @@
         },
         "diagram": {
             "label": "Diagrama ER",
-            "tablepro": "Diagrama ER de solo lectura, exportable a PNG o SQL, gratuito"
+            "tablepro": "Un diagrama ER editable, exportable a PNG, SVG, PDF, Mermaid o Graphviz DOT, gratis"
         },
         "backupRestore": {
             "label": "Copia de seguridad y restauración",
-            "tablepro": "Gratis: Backup Dump y Restore Dump ejecutan pg_dump y pg_restore, que debes instalar"
+            "tablepro": "Gratis: Back Up Database y Restore Database ejecutan pg_dump y pg_restore, que debes instalar"
         },
         "jobScheduler": {
             "label": "Programación de tareas",
@@ -119,7 +119,7 @@
                 "href": "/features/querying#performance"
             },
             {
-                "text": "Cada conexión tiene un nivel de <link>Safe Mode</link>, de Silent a Read-Only, con Touch ID en los niveles más estrictos.",
+                "text": "Cada conexión tiene un nivel de <link>Safe Mode</link>, de Off a Read-Only, con Touch ID en los niveles más estrictos.",
                 "cite": [],
                 "feature": null,
                 "href": "/features/data-editing#safe-mode"
@@ -148,13 +148,7 @@
                 "href": null
             },
             {
-                "text": "No hay depurador de lenguajes procedurales ni programador de tareas.",
-                "cite": [],
-                "feature": null,
-                "href": null
-            },
-            {
-                "text": "El diagrama ER es de solo lectura: las tablas se cambian en la pestaña Structure, no dibujándolas.",
+                "text": "No hay programador de tareas.",
                 "cite": [],
                 "feature": null,
                 "href": null

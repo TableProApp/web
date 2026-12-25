@@ -28,7 +28,7 @@
     "rows": {
         "diagram": {
             "label": "ER 다이어그램",
-            "tablepro": "PNG 또는 SQL로 내보낼 수 있는 무료 읽기 전용 ER 다이어그램"
+            "tablepro": "편집할 수 있는 ER 다이어그램, PNG, SVG, PDF, Mermaid, Graphviz DOT로 내보내기, 무료"
         },
         "queryBuilder": {
             "label": "시각적 쿼리 빌더",
@@ -112,7 +112,7 @@
                 "href": "/databases"
             },
             {
-                "text": "ER 다이어그램은 읽기 전용 스냅샷이며 시각적 쿼리 빌더나 작업 스케줄러는 없습니다.",
+                "text": "시각적 쿼리 빌더나 작업 스케줄러는 없습니다.",
                 "cite": [],
                 "feature": null,
                 "href": null
@@ -122,7 +122,7 @@
     "switching": {
         "intro": "DBeaver 작업 공간, 커뮤니티 또는 유료 버전에서 연결을 가져옵니다. DBeaver는 닫힌 상태로 유지될 수 있으며 해당 파일은 변경되지 않습니다.",
         "steps": [
-            "TablePro에서 <ui>파일 > 가져오기 > 다른 앱에서 가져오기…</ui>(File > Import > Import from Other App…)를 선택합니다.",
+            "TablePro에서 <ui>파일 > 가져오기 > 다른 앱에서 가져오기…</ui>(File > Import > Import from Another App…)를 선택합니다.",
             "DBeaver를 선택하고 <ui>암호 포함</ui>(Include passwords)을 켭니다. TablePro가 DBeaver에 저장된 암호를 복호화하므로 키체인에서 승인할 것은 없습니다.",
             "목록을 검토하고 중복 처리 방식을 정한 뒤 <ui>가져오기</ui>(Import)를 클릭합니다. 폴더는 그룹이 되고 SSH 터널 설정이 함께 이전됩니다. TablePro가 지원하지 않는 데이터베이스의 연결은 체크되지 않은 상태로 표시됩니다.",
             "DBeaver를 삭제하기 전에 암호가 있던 연결을 열어 암호가 이전되었는지 확인합니다."

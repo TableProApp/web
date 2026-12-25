@@ -29,7 +29,7 @@
     "rows": {
         "diagram": {
             "label": "Diagramma ER",
-            "tablepro": "Un diagramma ER in sola lettura, esportabile come PNG o SQL, gratuito"
+            "tablepro": "Un diagramma ER modificabile, esportabile come PNG, SVG, PDF, Mermaid o Graphviz DOT, gratuito"
         },
         "queryDesigner": {
             "label": "Designer visuale di query",
@@ -41,7 +41,7 @@
         },
         "backup": {
             "label": "Backup e ripristino",
-            "tablepro": "Gratuiti nell’app Mac: Backup Dump e Restore Dump tramite lo strumento di dump del motore, dove disponibile"
+            "tablepro": "Gratuiti nell’app Mac: Back Up Database e Restore Database tramite lo strumento di dump del motore, dove disponibile"
         },
         "cloudAuth": {
             "label": "Accesso con account cloud",
@@ -60,7 +60,7 @@
                 "href": null
             },
             {
-                "text": "Si connette a motori non supportati da TablePro, come Firebird, e le edizioni a pagamento aggiungono Azure Cosmos DB e Firestore.",
+                "text": "Si connette a motori non supportati da TablePro, come Firebird, e le edizioni a pagamento aggiungono Azure Cosmos DB.",
                 "cite": [
                     "cells.databases"
                 ],
@@ -155,13 +155,13 @@
                 "href": null
             },
             {
-                "text": "Firebird, Azure Cosmos DB e Firestore non sono tra i motori supportati.",
+                "text": "Firebird e Azure Cosmos DB non sono tra i motori supportati.",
                 "cite": [],
                 "feature": null,
                 "href": null
             },
             {
-                "text": "Non c’è un designer visuale di query e il diagramma ER è in sola lettura.",
+                "text": "Non c’è un designer visuale di query.",
                 "cite": [],
                 "feature": null,
                 "href": null
@@ -178,7 +178,7 @@
         "intro": "TablePro non ha un importatore per DbGate. Aggiungi ogni connessione a mano: compila il modulo oppure incolla un URL che inizia con postgresql://, mysql:// o mongodb:// in <ui>File > Import > Import from URL…</ui>",
         "steps": [],
         "after": [
-            "Configura un tunnel SSH nella scheda <ui>Network</ui> della connessione. Sul Mac sono supportati anche i jump host.",
+            "Configura un tunnel SSH nella scheda <ui>Network</ui> della connessione. Sono supportati anche i jump host.",
             "Se un progetto conserva le imposti del database in un file .env, <ui>File > Import > Open Project Folder…</ui> le legge e apre il modulo compilato.",
             "Le password vanno nel Portachiavi di macOS e la cronologia delle query ricomincia da zero in TablePro."
         ],

@@ -37,7 +37,7 @@
         },
         "enterpriseBackup": {
             "label": "Pencadangan",
-            "tablepro": "Gratis: Backup Dump dan Restore Dump menjalankan mysqldump dan mysql yang Anda pasang"
+            "tablepro": "Gratis: Back Up Database dan Restore Database menjalankan mysqldump dan mysql yang Anda pasang"
         },
         "migration": {
             "label": "Migrasi ke MySQL HeatWave",
@@ -112,7 +112,7 @@
                 "href": null
             },
             {
-                "text": "<link>Backup Dump</link> menjalankan mysqldump dan Restore Dump menjalankan mysql, jadi pencadangan tidak memerlukan MySQL Enterprise Backup. Keduanya gratis.",
+                "text": "<link>Back Up Database</link> menjalankan mysqldump dan Restore Database menjalankan mysql, jadi pencadangan tidak memerlukan MySQL Enterprise Backup. Keduanya gratis.",
                 "cite": [
                     "cells.enterpriseBackup"
                 ],
@@ -144,12 +144,6 @@
             },
             {
                 "text": "TablePro tidak memiliki integrasi MySQL Enterprise Backup dan tidak memiliki asisten migrasi ke MySQL HeatWave.",
-                "cite": [],
-                "feature": null,
-                "href": null
-            },
-            {
-                "text": "TablePro hanya terhubung ke MySQL melalui TCP, bukan file socket lokal.",
                 "cite": [],
                 "feature": null,
                 "href": null

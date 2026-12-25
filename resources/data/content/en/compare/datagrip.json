@@ -137,7 +137,7 @@
     "switching": {
         "intro": "Import DataGrip’s global data sources and recent projects’ data sources. DataGrip can stay closed, and its files are not changed.",
         "steps": [
-            "In TablePro, choose <ui>File > Import > Import from Other App…</ui>",
+            "In TablePro, choose <ui>File > Import > Import from Another App…</ui>",
             "Select DataGrip. Turn on <ui>Include passwords</ui> to read the passwords DataGrip saved in the macOS Keychain, including SSH passwords and key passphrases.",
             "macOS asks for your login password once for each saved password. Choose <ui>Always Allow</ui> on each prompt.",
             "Review the list, decide what happens to any duplicates, and click <ui>Import</ui>. Groups, SSH tunnels and SSL settings come across. A connection to an engine TablePro does not support arrives unchecked.",

@@ -38,15 +38,15 @@
         },
         "securityManagement": {
             "label": "Connexions, utilisateurs et rôles",
-            "tablepro": "Pas pour SQL Server. Users & Roles couvre MySQL, MariaDB et PostgreSQL"
+            "tablepro": "Users & Roles gère les connexions, les utilisateurs, les rôles et les privilèges"
         },
         "queryStatistics": {
             "label": "Outils de performance",
-            "tablepro": "Pas de vue des plans d’exécution ni d’assistants de paramétrage pour SQL Server"
+            "tablepro": "Plans d’exécution estimés et réels sous forme de diagrammes. Pas d’assistants de paramétrage"
         },
         "diagram": {
             "label": "Diagrammes de base de données et conception de tables",
-            "tablepro": "L’onglet Structure modifie les tables, et le diagramme ER est une image en lecture seule"
+            "tablepro": "L’onglet Structure et le diagramme ER modifient tous deux les tables"
         },
         "microsoftOnMac": {
             "label": "L’outil de Microsoft sur Mac",
@@ -147,13 +147,13 @@
         "intro": "",
         "items": [
             {
-                "text": "Il n’y a ni SQL Server Agent, ni gestion d’Always On, ni vue des plans d’exécution pour SQL Server.",
+                "text": "Il n’y a ni SQL Server Agent ni gestion d’Always On.",
                 "cite": [],
                 "feature": null,
                 "href": null
             },
             {
-                "text": "Users & Roles n’est pas disponible pour SQL Server, et il n’y a pas d’assistants de paramétrage.",
+                "text": "Il n’y a pas d’assistants de paramétrage.",
                 "cite": [],
                 "feature": null,
                 "href": null

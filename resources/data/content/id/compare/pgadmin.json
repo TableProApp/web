@@ -29,7 +29,7 @@
     "rows": {
         "debugger": {
             "label": "Debugger bahasa prosedural",
-            "tablepro": "Tidak tersedia"
+            "tablepro": "PL/pgSQL, di aplikasi Mac, setelah modul Routine Debugger diaktifkan. Gratis"
         },
         "schemaDiff": {
             "label": "Perbandingan skema",
@@ -37,11 +37,11 @@
         },
         "diagram": {
             "label": "Diagram ER",
-            "tablepro": "Diagram ER hanya baca, dapat diekspor sebagai PNG atau SQL, gratis"
+            "tablepro": "Diagram ER yang dapat diedit, diekspor sebagai PNG, SVG, PDF, Mermaid, atau Graphviz DOT, gratis"
         },
         "backupRestore": {
             "label": "Pencadangan dan pemulihan",
-            "tablepro": "Gratis: Backup Dump dan Restore Dump menjalankan pg_dump dan pg_restore yang Anda pasang"
+            "tablepro": "Gratis: Back Up Database dan Restore Database menjalankan pg_dump dan pg_restore yang Anda pasang"
         },
         "jobScheduler": {
             "label": "Penjadwalan job",
@@ -119,7 +119,7 @@
                 "href": "/features/querying#performance"
             },
             {
-                "text": "Setiap koneksi memiliki tingkat <link>Safe Mode</link>, dari Silent hingga Read-Only, dengan Touch ID pada tingkat yang lebih ketat.",
+                "text": "Setiap koneksi memiliki tingkat <link>Safe Mode</link>, dari Off hingga Read-Only, dengan Touch ID pada tingkat yang lebih ketat.",
                 "cite": [],
                 "feature": null,
                 "href": "/features/data-editing#safe-mode"
@@ -148,13 +148,7 @@
                 "href": null
             },
             {
-                "text": "Tidak ada debugger bahasa prosedural dan tidak ada penjadwal job.",
-                "cite": [],
-                "feature": null,
-                "href": null
-            },
-            {
-                "text": "Diagram ER hanya baca: Anda mengubah tabel di tab Structure, bukan dengan menggambarnya.",
+                "text": "Tidak ada penjadwal job.",
                 "cite": [],
                 "feature": null,
                 "href": null

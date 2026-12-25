@@ -38,15 +38,15 @@
         },
         "securityManagement": {
             "label": "로그인, 사용자, 역할",
-            "tablepro": "SQL Server에는 없음. Users & Roles는 MySQL, MariaDB, PostgreSQL용"
+            "tablepro": "Users & Roles에서 로그인, 사용자, 역할, 권한 관리"
         },
         "queryStatistics": {
             "label": "성능 도구",
-            "tablepro": "SQL Server용 실행 계획 보기와 튜닝 어드바이저는 없음"
+            "tablepro": "예상 및 실제 실행 계획을 다이어그램으로 표시. 튜닝 어드바이저는 없음"
         },
         "diagram": {
             "label": "데이터베이스 다이어그램과 테이블 설계",
-            "tablepro": "Structure 탭에서 테이블을 편집하며 ER 다이어그램은 읽기 전용 그림"
+            "tablepro": "Structure 탭과 ER 다이어그램에서 모두 테이블 편집"
         },
         "microsoftOnMac": {
             "label": "Mac용 Microsoft 도구",
@@ -147,13 +147,13 @@
         "intro": "",
         "items": [
             {
-                "text": "SQL Server 에이전트, Always On 관리, SQL Server용 실행 계획 보기가 없습니다.",
+                "text": "SQL Server 에이전트와 Always On 관리가 없습니다.",
                 "cite": [],
                 "feature": null,
                 "href": null
             },
             {
-                "text": "Users & Roles는 SQL Server를 지원하지 않으며 튜닝 어드바이저도 없습니다.",
+                "text": "튜닝 어드바이저는 없습니다.",
                 "cite": [],
                 "feature": null,
                 "href": null

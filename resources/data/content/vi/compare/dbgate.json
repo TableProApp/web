@@ -29,7 +29,7 @@
     "rows": {
         "diagram": {
             "label": "Sơ đồ ER",
-            "tablepro": "Sơ đồ ER chỉ đọc, export ra PNG hoặc SQL, miễn phí"
+            "tablepro": "ER diagram sửa được, export ra PNG, SVG, PDF, Mermaid hoặc Graphviz DOT, miễn phí"
         },
         "queryDesigner": {
             "label": "Thiết kế query trực quan",
@@ -41,7 +41,7 @@
         },
         "backup": {
             "label": "Sao lưu và khôi phục",
-            "tablepro": "Miễn phí trong ứng dụng Mac: Backup Dump và Restore Dump qua công cụ dump của từng engine, với các engine có công cụ này"
+            "tablepro": "Miễn phí trong ứng dụng Mac: Back Up Database và Restore Database qua công cụ dump của từng engine, với các engine có công cụ này"
         },
         "cloudAuth": {
             "label": "Đăng nhập bằng tài khoản cloud",
@@ -60,7 +60,7 @@
                 "href": null
             },
             {
-                "text": "DbGate kết nối được tới những engine TablePro không hỗ trợ, như Firebird, và các bản trả phí có thêm Azure Cosmos DB và Firestore.",
+                "text": "DbGate kết nối được tới những engine TablePro không hỗ trợ, như Firebird, và các bản trả phí có thêm Azure Cosmos DB.",
                 "cite": [
                     "cells.databases"
                 ],
@@ -155,13 +155,13 @@
                 "href": null
             },
             {
-                "text": "Firebird, Azure Cosmos DB và Firestore không nằm trong danh sách engine được hỗ trợ.",
+                "text": "Firebird và Azure Cosmos DB không nằm trong danh sách engine được hỗ trợ.",
                 "cite": [],
                 "feature": null,
                 "href": null
             },
             {
-                "text": "Không có công cụ thiết kế query trực quan, và sơ đồ ER chỉ đọc.",
+                "text": "Không có công cụ thiết kế query trực quan.",
                 "cite": [],
                 "feature": null,
                 "href": null
@@ -178,7 +178,7 @@
         "intro": "TablePro không có công cụ import từ DbGate. Hãy thêm từng connection: điền vào form connection, hoặc dán URL bắt đầu bằng postgresql://, mysql:// hay mongodb:// vào <ui>Tệp > Nhập > Nhập từ URL…</ui> (File > Import > Import from URL…).",
         "steps": [],
         "after": [
-            "Thiết lập SSH tunnel ở tab <ui>Mạng</ui> (Network) của connection. Trên Mac, TablePro hỗ trợ cả jump host.",
+            "Thiết lập SSH tunnel ở tab <ui>Mạng</ui> (Network) của connection. TablePro hỗ trợ cả jump host.",
             "Nếu project lưu thiết lập cơ sở dữ liệu trong file .env, <ui>Tệp > Nhập > Mở thư mục dự án…</ui> (File > Import > Open Project Folder…) sẽ đọc thiết lập đó và mở form connection đã điền sẵn.",
             "Mật khẩu được lưu trong Keychain của macOS, và lịch sử query bắt đầu lại từ đầu trong TablePro."
         ],

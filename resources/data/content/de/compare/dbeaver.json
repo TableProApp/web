@@ -28,7 +28,7 @@
     "rows": {
         "diagram": {
             "label": "ER-Diagramm",
-            "tablepro": "Schreibgeschütztes ER-Diagramm, Export als PNG oder SQL, kostenlos"
+            "tablepro": "Ein bearbeitbares ER-Diagramm, Export als PNG, SVG, PDF, Mermaid oder Graphviz DOT, kostenlos"
         },
         "queryBuilder": {
             "label": "Visueller Abfragegenerator",
@@ -112,7 +112,7 @@
                 "href": "/databases"
             },
             {
-                "text": "Das ER-Diagramm ist ein schreibgeschützter Snapshot, und es gibt weder einen visuellen Abfragegenerator noch einen Aufgabenplaner.",
+                "text": "Es gibt weder einen visuellen Abfragegenerator noch einen Aufgabenplaner.",
                 "cite": [],
                 "feature": null,
                 "href": null
@@ -122,7 +122,7 @@
     "switching": {
         "intro": "Importiere Verbindungen aus einem DBeaver-Arbeitsbereich, aus Community oder einer kostenpflichtigen Edition. DBeaver kann geschlossen bleiben; seine Dateien werden nicht verändert.",
         "steps": [
-            "Wähle in TablePro <ui>File > Import > Import from Other App…</ui>",
+            "Wähle in TablePro <ui>File > Import > Import from Another App…</ui>",
             "Wähle DBeaver und aktiviere <ui>Include passwords</ui>. TablePro entschlüsselt die Passwörter, die DBeaver gespeichert hat, sodass du im Schlüsselbund nichts bestätigen musst.",
             "Prüfe die Liste, entscheide, was mit Duplikaten geschieht, und klicke auf <ui>Import</ui>. Ordner werden zu Gruppen, und die SSH-Tunnel-Einstellungen werden übernommen. Eine Verbindung zu einer Datenbank, die TablePro nicht unterstützt, kommt abgewählt an.",
             "Öffne vor dem Entfernen von DBeaver eine Verbindung mit Passwort, um zu prüfen, ob es übernommen wurde."

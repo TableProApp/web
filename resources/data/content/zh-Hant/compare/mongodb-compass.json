@@ -37,7 +37,7 @@
         },
         "dataModeling": {
             "label": "資料建模",
-            "tablepro": "沒有建模工具。ER 圖是依外鍵繪製的唯讀圖"
+            "tablepro": "沒有適用於 MongoDB 的建模工具和 ER 圖"
         },
         "explainPlan": {
             "label": "視覺化執行計畫",
@@ -45,7 +45,7 @@
         },
         "serverStats": {
             "label": "即時伺服器指標",
-            "tablepro": "MongoDB 不提供。Server Dashboard 適用於 PostgreSQL、MySQL 和 SQL Server 等引擎"
+            "tablepro": "Server Dashboard 顯示工作階段、指標和慢查詢"
         }
     },
     "stronger": {
@@ -103,7 +103,7 @@
                 "href": "/mongodb-client"
             },
             {
-                "text": "Structure 分頁可在整個集合中重新命名或移除欄位，每項變更都會先在 Preview SQL 中顯示。",
+                "text": "Structure 分頁可在整個集合中重新命名或移除欄位，每項變更都會先在 Review Changes 中顯示。",
                 "cite": [],
                 "feature": null,
                 "href": null
@@ -134,19 +134,13 @@
                 "href": null
             },
             {
-                "text": "MongoDB 沒有 schema 分析、執行計畫圖或伺服器指標檢視。",
+                "text": "MongoDB 沒有 schema 分析和執行計畫圖。",
                 "cite": [],
                 "feature": null,
                 "href": null
             },
             {
                 "text": "不支援交易、GridFS 和變更串流。",
-                "cite": [],
-                "feature": null,
-                "href": null
-            },
-            {
-                "text": "MongoDB 連線無法在 iPhone 與 iPad App 中開啟。",
                 "cite": [],
                 "feature": null,
                 "href": null

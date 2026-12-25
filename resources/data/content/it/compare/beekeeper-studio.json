@@ -29,7 +29,7 @@
     "rows": {
         "diagram": {
             "label": "Diagramma ER",
-            "tablepro": "Un diagramma ER in sola lettura, esportabile come PNG o SQL, gratuito"
+            "tablepro": "Un diagramma ER modificabile, esportabile come PNG, SVG, PDF, Mermaid o Graphviz DOT, gratuito"
         },
         "vim": {
             "label": "Modalità Vim",
@@ -37,7 +37,7 @@
         },
         "importExport": {
             "label": "Importazione, esportazione e backup",
-            "tablepro": "Gratuiti nell’app Mac: importa file CSV, JSON, XLSX e SQL, esporta in CSV, JSON, SQL, XLSX e altri formati e usa Backup Dump e Restore Dump dove il motore ha uno strumento di dump"
+            "tablepro": "Gratuiti nell’app Mac: importa file CSV, JSON, XLSX e SQL, esporta in CSV, JSON, SQL, XLSX e altri formati e usa Back Up Database e Restore Database dove il motore ha uno strumento di dump"
         },
         "lifetimeLicense": {
             "label": "Dopo la fine dell’abbonamento",
@@ -135,12 +135,6 @@
                 "href": "/databases"
             },
             {
-                "text": "Il diagramma ER è gratuito ma in sola lettura: modifichi le tabelle nella scheda Structure, non disegnandole.",
-                "cite": [],
-                "feature": null,
-                "href": null
-            },
-            {
                 "text": "La licenza Beekeeper Studio copre le versioni pubblicate mentre pagavi; i piani mensili maturano questo diritto dopo 12 mesi. Gli abbonamenti TablePro disattivano le funzioni a pagamento alla scadenza; l’app gratuita resta disponibile. Un acquisto una tantum di TablePro non scade e include tutti gli aggiornamenti.",
                 "cite": [
                     "cells.lifetimeLicense"
@@ -153,7 +147,7 @@
     "switching": {
         "intro": "Importa le connessioni dei workspace locali di Beekeeper Studio. L’app può restare chiusa e i suoi file non vengono modificati.",
         "steps": [
-            "In TablePro, scegli <ui>File > Import > Import from Other App…</ui>",
+            "In TablePro, scegli <ui>File > Import > Import from Another App…</ui>",
             "Seleziona Beekeeper Studio e attiva <ui>Include passwords</ui>. TablePro decifra le password salvate da Beekeeper Studio, incluse password SSH e passphrase delle chiavi, quindi non c’è nulla da autorizzare nel Portachiavi.",
             "Controlla l’elenco, decidi come gestire eventuali duplicati e fai clic su <ui>Import</ui>. Le cartelle diventano gruppi, i colori delle connessioni e le imposti SSL vengono trasferiti e un bastion host SSH diventa un jump host. Una connessione a un motore non supportato da TablePro arriva deselezionata.",
             "Prima di rimuovere Beekeeper Studio, apri una connessione che aveva una password per verificarne il trasferimento."
@@ -174,7 +168,7 @@
         {
             "id": "vim",
             "question": "Uso la modalità Vim in Beekeeper Studio. TablePro ne ha una?",
-            "answer": "Sì, ed è gratuita. Attiva <ui>Settings > Editor > Vim mode</ui> per movimenti, registri e macro; :w esegue la query.",
+            "answer": "Sì, ed è gratuita. Imposta <ui>Settings > Editor > Key bindings</ui> su <ui>Vim</ui> per movimenti, registri e macro; :w esegue la query.",
             "href": null
         }
     ],

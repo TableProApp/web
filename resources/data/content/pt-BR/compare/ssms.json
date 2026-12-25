@@ -38,15 +38,15 @@
         },
         "securityManagement": {
             "label": "Logins, usuários e funções",
-            "tablepro": "Não para SQL Server. Users & Roles atende MySQL, MariaDB e PostgreSQL"
+            "tablepro": "Users & Roles gerencia logins, usuários, funções e privilégios"
         },
         "queryStatistics": {
             "label": "Ferramentas de desempenho",
-            "tablepro": "Sem visualização de plano de execução nem assistentes de ajuste para SQL Server"
+            "tablepro": "Planos de execução estimados e reais como diagramas. Sem assistentes de ajuste"
         },
         "diagram": {
             "label": "Diagramas de banco e design de tabelas",
-            "tablepro": "A aba Structure edita tabelas, e o diagrama ER é uma imagem somente leitura"
+            "tablepro": "A aba Structure e o diagrama ER editam tabelas"
         },
         "microsoftOnMac": {
             "label": "A ferramenta da Microsoft no Mac",
@@ -147,13 +147,13 @@
         "intro": "",
         "items": [
             {
-                "text": "Não há SQL Server Agent, gerenciamento de Always On nem visualização de plano de execução para SQL Server.",
+                "text": "Não há SQL Server Agent nem gerenciamento de Always On.",
                 "cite": [],
                 "feature": null,
                 "href": null
             },
             {
-                "text": "Users & Roles não está disponível para SQL Server, e não há assistentes de ajuste.",
+                "text": "Não há assistentes de ajuste.",
                 "cite": [],
                 "feature": null,
                 "href": null

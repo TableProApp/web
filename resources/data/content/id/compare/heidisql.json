@@ -114,7 +114,7 @@
         "intro": "TablePro tidak memiliki pengimpor untuk HeidiSQL. Tambahkan setiap sesi sebagai koneksi TablePro: isi formulir atau tempel URL yang diawali mysql://, postgresql://, atau sqlserver:// pada <ui>File > Import > Import from URL…</ui>",
         "steps": [],
         "after": [
-            "Atur tunnel SSH pada tab <ui>Network</ui> koneksi. Pada Mac, jump host juga didukung.",
+            "Atur tunnel SSH pada tab <ui>Network</ui> koneksi. Jump host juga didukung.",
             "Kata sandi dimasukkan ke Rantai Kunci macOS.",
             "Riwayat kueri dimulai dari awal di TablePro."
         ],

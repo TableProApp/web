@@ -29,7 +29,7 @@
     "rows": {
         "diagram": {
             "label": "Diagrama ER",
-            "tablepro": "Um diagrama ER somente leitura, exportado como PNG ou SQL, gratuito"
+            "tablepro": "Um diagrama ER editável, exportado como PNG, SVG, PDF, Mermaid ou Graphviz DOT, gratuito"
         },
         "queryDesigner": {
             "label": "Designer visual de consultas",
@@ -41,7 +41,7 @@
         },
         "backup": {
             "label": "Backup e restauração",
-            "tablepro": "Gratuitos no app Mac: Backup Dump e Restore Dump pela ferramenta de dump do mecanismo, quando houver"
+            "tablepro": "Gratuitos no app Mac: Back Up Database e Restore Database pela ferramenta de dump do mecanismo, quando houver"
         },
         "cloudAuth": {
             "label": "Login na nuvem",
@@ -60,7 +60,7 @@
                 "href": null
             },
             {
-                "text": "Ele se conecta a mecanismos que TablePro não suporta, como Firebird, e suas edições pagas adicionam Azure Cosmos DB e Firestore.",
+                "text": "Ele se conecta a mecanismos que TablePro não suporta, como Firebird, e suas edições pagas adicionam Azure Cosmos DB.",
                 "cite": [
                     "cells.databases"
                 ],
@@ -155,13 +155,13 @@
                 "href": null
             },
             {
-                "text": "Firebird, Azure Cosmos DB e Firestore não estão entre os mecanismos suportados.",
+                "text": "Firebird e Azure Cosmos DB não estão entre os mecanismos suportados.",
                 "cite": [],
                 "feature": null,
                 "href": null
             },
             {
-                "text": "Não há designer visual de consultas, e o diagrama ER é somente leitura.",
+                "text": "Não há designer visual de consultas.",
                 "cite": [],
                 "feature": null,
                 "href": null
@@ -178,7 +178,7 @@
         "intro": "TablePro não tem importador para DbGate. Adicione cada conexão manualmente: preencha o formulário ou cole uma URL iniciada por postgresql://, mysql:// ou mongodb:// em <ui>File > Import > Import from URL…</ui>",
         "steps": [],
         "after": [
-            "Configure um túnel SSH na aba <ui>Network</ui> da conexão. No Mac, hosts intermediários também são suportados.",
+            "Configure um túnel SSH na aba <ui>Network</ui> da conexão. Hosts intermediários também são suportados.",
             "Se um projeto guarda as configurações do banco em um arquivo .env, <ui>File > Import > Open Project Folder…</ui> as lê e abre o formulário preenchido.",
             "As senhas ficam nas Chaves do macOS, e o histórico de consultas começa do zero no TablePro."
         ],
