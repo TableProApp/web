@@ -87,8 +87,8 @@ it('labels a link to the platform chooser Download, not Download for Mac, once L
         $this->markTestSkipped('Linux is not released.');
     }
 
-    // The DMG button on /download is the only Mac-specific download.
-    $allowed = ['components/download/mac-download.tsx'];
+    // The DMG button on /download, and the button of /mac.
+    $allowed = ['components/download/mac-download.tsx', 'pages/Platform.tsx'];
 
     foreach (File::allFiles(resource_path('js')) as $file) {
         $path = str_replace(resource_path('js') . '/', '', $file->getPathname());

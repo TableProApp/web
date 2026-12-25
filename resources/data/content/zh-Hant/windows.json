@@ -1,0 +1,127 @@
+{
+    "seo": {
+        "title": "Windows 版 TablePro：原生資料庫用戶端",
+        "description": "適用於 Windows 10 和 11 的原生資料庫用戶端，支援 Intel、AMD 和 Arm 電腦。使用 Windows 帳戶登入 SQL Server，用鍵盤完成操作。"
+    },
+    "og": {
+        "kicker": "Windows",
+        "title": "Windows 版 TablePro"
+    },
+    "header": {
+        "title": "Windows 版 TablePro",
+        "lead": "在原生 Windows App 中瀏覽、編輯和查詢您的資料庫，支援 Intel、AMD 和 Arm 電腦。",
+        "docs": "/windows/quickstart",
+        "asset": "windows-home-data-editing"
+    },
+    "databases": {
+        "title": "資料庫",
+        "notes": [
+            "MongoDB 只能連線至單一伺服器，不支援 Atlas 或複本集。SAP HANA 資料表和 Redis 鍵可在表格中讀取，但不能在其中編輯。"
+        ]
+    },
+    "bands": [
+        {
+            "id": "connect",
+            "title": "登入與連線",
+            "text": [
+                "SQL Server 可使用您的 Windows 帳戶登入。其他密碼儲存在 Windows 認證管理員中，不會寫入檔案。",
+                "透過 SSH 和跳板主機存取私人伺服器，可使用金鑰、密碼、SSH 代理程式或 Pageant。也可以複製連線 URL 並按 <kbd>Ctrl+V</kbd>，表單會自動填入。"
+            ],
+            "notes": [
+                "TablePro 在 Windows 上不讀取 <code>.ssh/config</code>，因此請輸入伺服器的真實位址。"
+            ],
+            "docs": "/windows/connections",
+            "asset": "windows-home-connections"
+        },
+        {
+            "id": "keyboard",
+            "title": "用鍵盤操作",
+            "text": [
+                "<kbd>F6</kbd> 從樹狀目錄移到編輯器，再移到結果；<kbd>Alt</kbd> 開啟選單，每個命令都標有字母。<kbd>Ctrl+Shift+O</kbd> 依名稱尋找資料表、已儲存查詢、連線、命令或設定。",
+                "您可以變更任何快速鍵，或從其他資料庫 App 的快速鍵開始。"
+            ],
+            "docs": "/windows/keyboard-shortcuts",
+            "asset": "windows-home-querying"
+        },
+        {
+            "id": "terminal",
+            "title": "PowerShell 與資料庫用戶端",
+            "text": [
+                "在分頁中開啟 <code>psql</code>、<code>mysql</code>、<code>sqlcmd</code> 或其他用戶端，無需再次登入；也可在資料表旁邊開啟 PowerShell 或命令提示字元。在 PowerShell 中，<code>tablepro query</code> 可在已儲存的連線上執行 SQL。"
+            ],
+            "notes": [
+                "終端機分頁和該命令所需的 MCP 伺服器預設關閉，需在設定中開啟。"
+            ],
+            "docs": "/windows/terminal",
+            "links": [
+                {
+                    "label": "終端機與命令列",
+                    "href": "/features/terminal"
+                }
+            ]
+        },
+        {
+            "id": "ai",
+            "title": "助手",
+            "text": [
+                "使用 Anthropic、OpenAI，或透過 Ollama 在您自己的電腦上執行的模型，詢問資料庫相關問題。助手起初只能看到綱要。設為 <ui>Full access</ui> 後，它還可以讀取列和執行查詢；除非您在該連線上允許並逐次確認變更，否則它不能變更資料。"
+            ],
+            "docs": "/windows/ai",
+            "asset": "windows-home-ai-mcp"
+        },
+        {
+            "id": "switch",
+            "title": "帶著您的連線過來",
+            "text": [
+                "<ui>Import from another app</ui> 讀取 TablePlus、DBeaver、DataGrip、Beekeeper Studio、Navicat 和 DBX。來自 DBeaver、DataGrip 和 DBX 的已儲存查詢也會一併匯入。"
+            ],
+            "notes": [
+                "密碼也會一併匯入，TablePlus 除外。對於 DataGrip，僅當它將密碼儲存在自己的檔案中時才會匯入。"
+            ],
+            "docs": "/windows/connections"
+        }
+    ],
+    "more": [
+        {
+            "id": "files",
+            "title": "資料庫檔案",
+            "text": [
+                "在檔案總管中按兩下 SQLite 或 DuckDB 檔案即可開啟，無需設定連線。"
+            ]
+        },
+        {
+            "id": "notifications",
+            "title": "通知",
+            "text": [
+                "耗時超過 20 秒的查詢、匯入或匯出完成後，Windows 會通知您。"
+            ]
+        },
+        {
+            "id": "sync",
+            "title": "與 Mac 或另一台電腦同步",
+            "text": [
+                "TablePro Sync 讓連線、已儲存查詢和歷史在 Windows 與 Mac 上保持一致。只有您自己的裝置能讀取它們。"
+            ],
+            "paid": [
+                "tablepro-sync"
+            ]
+        },
+        {
+            "id": "limits",
+            "title": "僅在 Mac App 中提供",
+            "text": [
+                "更多資料庫的驅動程式、Compare & Sync、Data Rewind、Table Health 和常式除錯器在 Mac 版 TablePro 中。"
+            ],
+            "links": [
+                {
+                    "label": "Mac 版 TablePro",
+                    "href": "/mac"
+                }
+            ]
+        }
+    ],
+    "closing": {
+        "title": "取得 Windows 版 TablePro",
+        "text": "從 Microsoft Store 安裝，然後開啟範例資料庫四處看看。"
+    }
+}

@@ -1,0 +1,127 @@
+{
+    "seo": {
+        "title": "TablePro untuk Windows: klien database native",
+        "description": "Klien database native untuk Windows 10 dan 11, di PC Intel, AMD, dan Arm. Masuk ke SQL Server dengan akun Windows Anda, dan bekerja dari keyboard."
+    },
+    "og": {
+        "kicker": "Windows",
+        "title": "TablePro untuk Windows"
+    },
+    "header": {
+        "title": "TablePro untuk Windows",
+        "lead": "Telusuri, edit, dan kueri database Anda di aplikasi Windows native, di PC Intel, AMD, dan Arm.",
+        "docs": "/windows/quickstart",
+        "asset": "windows-home-data-editing"
+    },
+    "databases": {
+        "title": "Database",
+        "notes": [
+            "MongoDB terhubung ke satu server, bukan ke Atlas atau replica set. Tabel SAP HANA dan key Redis dapat dibaca di grid, tetapi tidak dapat diedit di sana."
+        ]
+    },
+    "bands": [
+        {
+            "id": "connect",
+            "title": "Masuk dan terhubung",
+            "text": [
+                "SQL Server dapat memakai akun Windows Anda untuk masuk. Kata sandi lainnya disimpan di Windows Credential Manager, bukan di file.",
+                "Jangkau server pribadi melalui SSH dan jump host, dengan kunci, kata sandi, agen SSH, atau Pageant. Atau salin URL koneksi dan tekan <kbd>Ctrl+V</kbd>, dan formulir terisi sendiri."
+            ],
+            "notes": [
+                "TablePro tidak membaca <code>.ssh/config</code> di Windows, jadi masukkan alamat server yang sebenarnya."
+            ],
+            "docs": "/windows/connections",
+            "asset": "windows-home-connections"
+        },
+        {
+            "id": "keyboard",
+            "title": "Bekerja dari keyboard",
+            "text": [
+                "<kbd>F6</kbd> berpindah dari pohon ke editor lalu ke hasil, dan <kbd>Alt</kbd> membuka menu dengan satu huruf di setiap perintah. <kbd>Ctrl+Shift+O</kbd> mencari tabel, kueri tersimpan, koneksi, perintah, atau pengaturan berdasarkan nama.",
+                "Ubah pintasan mana pun, atau mulai dari pintasan aplikasi database lain."
+            ],
+            "docs": "/windows/keyboard-shortcuts",
+            "asset": "windows-home-querying"
+        },
+        {
+            "id": "terminal",
+            "title": "PowerShell dan klien database",
+            "text": [
+                "Buka <code>psql</code>, <code>mysql</code>, <code>sqlcmd</code>, atau klien lain di tab, langsung masuk, atau PowerShell atau command prompt di samping tabel Anda. Di PowerShell, <code>tablepro query</code> menjalankan SQL pada koneksi yang sudah Anda simpan."
+            ],
+            "notes": [
+                "Tab terminal dan server MCP yang diperlukan perintah tersebut nonaktif hingga Anda mengaktifkannya di Pengaturan."
+            ],
+            "docs": "/windows/terminal",
+            "links": [
+                {
+                    "label": "Terminal dan baris perintah",
+                    "href": "/features/terminal"
+                }
+            ]
+        },
+        {
+            "id": "ai",
+            "title": "Asisten",
+            "text": [
+                "Tanyakan tentang database Anda dengan Anthropic, OpenAI, atau model di PC Anda sendiri lewat Ollama. Asisten mulai hanya dengan skema. Dengan <ui>Full access</ui>, asisten juga dapat membaca baris dan menjalankan kueri, dan tidak dapat mengubah data kecuali Anda mengizinkannya pada koneksi dan mengonfirmasi setiap perubahan."
+            ],
+            "docs": "/windows/ai",
+            "asset": "windows-home-ai-mcp"
+        },
+        {
+            "id": "switch",
+            "title": "Bawa koneksi Anda",
+            "text": [
+                "<ui>Import from another app</ui> membaca TablePlus, DBeaver, DataGrip, Beekeeper Studio, Navicat, dan DBX. Kueri tersimpan ikut terbawa dari DBeaver, DataGrip, dan DBX."
+            ],
+            "notes": [
+                "Kata sandi juga ikut terbawa, kecuali dari TablePlus. Dari DataGrip, hanya jika DataGrip menyimpannya di filenya sendiri."
+            ],
+            "docs": "/windows/connections"
+        }
+    ],
+    "more": [
+        {
+            "id": "files",
+            "title": "File database",
+            "text": [
+                "Klik dua kali file SQLite atau DuckDB di File Explorer untuk membukanya, tanpa perlu menyiapkan koneksi."
+            ]
+        },
+        {
+            "id": "notifications",
+            "title": "Notifikasi",
+            "text": [
+                "Windows memberi tahu Anda saat kueri, impor, atau ekspor yang berlangsung lebih dari 20 detik selesai."
+            ]
+        },
+        {
+            "id": "sync",
+            "title": "Sinkronkan dengan Mac atau PC lain",
+            "text": [
+                "TablePro Sync menjaga koneksi, kueri tersimpan, dan riwayat tetap sama di Windows dan Mac. Hanya perangkat Anda sendiri yang dapat membacanya."
+            ],
+            "paid": [
+                "tablepro-sync"
+            ]
+        },
+        {
+            "id": "limits",
+            "title": "Hanya di aplikasi Mac",
+            "text": [
+                "Driver untuk lebih banyak database, Compare & Sync, Data Rewind, Table Health, dan debugger rutin ada di TablePro untuk Mac."
+            ],
+            "links": [
+                {
+                    "label": "TablePro untuk Mac",
+                    "href": "/mac"
+                }
+            ]
+        }
+    ],
+    "closing": {
+        "title": "Dapatkan TablePro untuk Windows",
+        "text": "Instal dari Microsoft Store, lalu buka database contoh untuk melihat-lihat."
+    }
+}

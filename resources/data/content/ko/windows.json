@@ -1,0 +1,127 @@
+{
+    "seo": {
+        "title": "Windows용 TablePro: 네이티브 데이터베이스 클라이언트",
+        "description": "Windows 10 및 11용 네이티브 데이터베이스 클라이언트로, Intel, AMD, Arm PC에서 실행됩니다. Windows 계정으로 SQL Server에 로그인하고 키보드로 작업하세요."
+    },
+    "og": {
+        "kicker": "Windows",
+        "title": "Windows용 TablePro"
+    },
+    "header": {
+        "title": "Windows용 TablePro",
+        "lead": "Intel, AMD, Arm PC를 지원하는 네이티브 Windows 앱에서 데이터베이스를 탐색하고 편집하며 쿼리하세요.",
+        "docs": "/windows/quickstart",
+        "asset": "windows-home-data-editing"
+    },
+    "databases": {
+        "title": "데이터베이스",
+        "notes": [
+            "MongoDB는 단일 서버에만 연결되며 Atlas나 복제 세트에는 연결되지 않습니다. SAP HANA 테이블과 Redis 키는 그리드에서 읽을 수 있지만 편집할 수는 없습니다."
+        ]
+    },
+    "bands": [
+        {
+            "id": "connect",
+            "title": "로그인 및 연결",
+            "text": [
+                "SQL Server에는 Windows 계정으로 로그인할 수 있습니다. 다른 암호는 파일이 아니라 Windows 자격 증명 관리자에 저장됩니다.",
+                "키, 암호, SSH 에이전트 또는 Pageant를 사용해 SSH와 점프 호스트로 비공개 서버에 접속하세요. 연결 URL을 복사하고 <kbd>Ctrl+V</kbd>를 누르면 양식이 자동으로 채워집니다."
+            ],
+            "notes": [
+                "Windows에서 TablePro는 <code>.ssh/config</code>를 읽지 않으므로 서버의 실제 주소를 입력하세요."
+            ],
+            "docs": "/windows/connections",
+            "asset": "windows-home-connections"
+        },
+        {
+            "id": "keyboard",
+            "title": "키보드로 작업",
+            "text": [
+                "<kbd>F6</kbd>은 트리에서 편집기로, 편집기에서 결과로 이동하고, <kbd>Alt</kbd>는 명령마다 글자가 표시된 메뉴를 엽니다. <kbd>Ctrl+Shift+O</kbd>는 테이블, 저장된 쿼리, 연결, 명령, 설정을 이름으로 찾습니다.",
+                "모든 단축키를 바꿀 수 있고, 다른 데이터베이스 앱의 단축키에서 시작할 수도 있습니다."
+            ],
+            "docs": "/windows/keyboard-shortcuts",
+            "asset": "windows-home-querying"
+        },
+        {
+            "id": "terminal",
+            "title": "PowerShell 및 데이터베이스 클라이언트",
+            "text": [
+                "<code>psql</code>, <code>mysql</code>, <code>sqlcmd</code> 등의 클라이언트를 로그인된 상태로 탭에서 열거나, 테이블 옆에 PowerShell이나 명령 프롬프트를 여세요. PowerShell에서 <code>tablepro query</code>는 저장된 연결에서 SQL을 실행합니다."
+            ],
+            "notes": [
+                "터미널 탭과 이 명령에 필요한 MCP 서버는 설정에서 켜기 전까지 꺼져 있습니다."
+            ],
+            "docs": "/windows/terminal",
+            "links": [
+                {
+                    "label": "터미널 및 명령줄",
+                    "href": "/features/terminal"
+                }
+            ]
+        },
+        {
+            "id": "ai",
+            "title": "어시스턴트",
+            "text": [
+                "Anthropic, OpenAI 또는 Ollama로 PC에서 실행하는 모델을 사용해 데이터베이스에 대해 질문하세요. 어시스턴트는 처음에 스키마만 사용합니다. <ui>Full access</ui>에서는 행을 읽고 쿼리를 실행할 수도 있습니다. 데이터는 연결에서 변경을 허용하고 변경할 때마다 직접 확인해야만 바꿀 수 있습니다."
+            ],
+            "docs": "/windows/ai",
+            "asset": "windows-home-ai-mcp"
+        },
+        {
+            "id": "switch",
+            "title": "연결 가져오기",
+            "text": [
+                "<ui>Import from another app</ui>은 TablePlus, DBeaver, DataGrip, Beekeeper Studio, Navicat, DBX에서 연결을 읽습니다. DBeaver, DataGrip, DBX에서는 저장된 쿼리도 함께 가져옵니다."
+            ],
+            "notes": [
+                "TablePlus를 제외하면 암호도 함께 가져옵니다. DataGrip은 암호를 자체 파일에 보관하는 경우에만 가져옵니다."
+            ],
+            "docs": "/windows/connections"
+        }
+    ],
+    "more": [
+        {
+            "id": "files",
+            "title": "데이터베이스 파일",
+            "text": [
+                "파일 탐색기에서 SQLite 또는 DuckDB 파일을 두 번 클릭하면 연결을 설정하지 않고 열 수 있습니다."
+            ]
+        },
+        {
+            "id": "notifications",
+            "title": "알림",
+            "text": [
+                "20초 넘게 걸린 쿼리, 가져오기, 내보내기가 끝나면 Windows가 알려 줍니다."
+            ]
+        },
+        {
+            "id": "sync",
+            "title": "Mac이나 다른 PC와 동기화",
+            "text": [
+                "TablePro Sync는 연결, 저장된 쿼리, 기록을 Windows와 Mac에서 똑같이 유지합니다. 자신의 기기에서만 내용을 읽을 수 있습니다."
+            ],
+            "paid": [
+                "tablepro-sync"
+            ]
+        },
+        {
+            "id": "limits",
+            "title": "Mac 앱에만 있는 기능",
+            "text": [
+                "더 많은 데이터베이스용 드라이버, Compare & Sync, Data Rewind, Table Health, 루틴 디버거는 Mac용 TablePro에 있습니다."
+            ],
+            "links": [
+                {
+                    "label": "Mac용 TablePro",
+                    "href": "/mac"
+                }
+            ]
+        }
+    ],
+    "closing": {
+        "title": "Windows용 TablePro 받기",
+        "text": "Microsoft Store에서 설치한 뒤 샘플 데이터베이스를 열어 둘러보세요."
+    }
+}

@@ -1,0 +1,137 @@
+{
+    "seo": {
+        "title": "Mac 版 TablePro：原生資料庫用戶端",
+        "description": "適用於 Mac 的原生資料庫用戶端，支援 Apple silicon 和 Intel。支援 Keychain 與 Touch ID、Apple 捷徑、Raycast 和本機 AI 模型，並可與 iPhone 同步。"
+    },
+    "og": {
+        "kicker": "Mac",
+        "title": "Mac 版 TablePro"
+    },
+    "header": {
+        "title": "Mac 版 TablePro",
+        "lead": "在原生 Mac App 中瀏覽、編輯和查詢您的資料庫，支援 Apple silicon 和 Intel。",
+        "docs": "/mac/quickstart",
+        "asset": "mac-home-data-editing"
+    },
+    "databases": {
+        "title": "資料庫",
+        "notes": [
+            "常用資料庫的驅動程式已內建。其他驅動程式會在您選擇該資料庫時於 App 內下載。"
+        ],
+        "more": "以及更多"
+    },
+    "bands": [
+        {
+            "id": "keychain",
+            "title": "Keychain 與 Touch ID",
+            "text": [
+                "密碼、SSH 通關片語和 AI 金鑰儲存在您的 Keychain 中。如果您的團隊將它們存放在 1Password、Vault 或 AWS Secrets Manager 中，連線可以從那裡讀取。",
+                "將連線設為 <ui>使用 Touch ID 或密碼確認</ui> (Ask with Touch ID or Password)，變更其資料前就會等待您用指紋或密碼確認。"
+            ],
+            "docs": "/mac/safe-mode",
+            "asset": "mac-home-connections"
+        },
+        {
+            "id": "automation",
+            "title": "捷徑、Siri 與 Raycast",
+            "text": [
+                "在捷徑 App 中，<ui>執行查詢</ui> (Run Query) 可將資料庫中的一個數字傳給通知，<ui>新增多列到資料表</ui> (Add Rows to Table) 可插入 CSV 或 JSON 檔案。也支援 Siri 和 AppleScript。",
+                "在 Raycast 中，您可以開啟連線、尋找資料表和執行查詢。"
+            ],
+            "notes": [
+                "捷徑需要 macOS 14 或以上版本。"
+            ],
+            "docs": "/mac/apple-shortcuts",
+            "links": [
+                {
+                    "label": "整合",
+                    "href": "/integrations"
+                }
+            ]
+        },
+        {
+            "id": "files",
+            "title": "不需資料庫即可處理 CSV 檔案",
+            "text": [
+                "在 Finder 中按兩下 CSV、TSV 或 JSON 檔案，即可像資料表一樣排序、篩選和清理。在您按下 <kbd>⌘S</kbd> 之前，檔案不會變更。Excel 檔案也能開啟，並儲存為 CSV。"
+            ],
+            "docs": "/mac/data-files"
+        },
+        {
+            "id": "ai",
+            "title": "可以只在 Mac 上執行的 AI",
+            "text": [
+                "使用 Ollama、llama.cpp 或 MLX 時，模型在您的 Mac 上執行，不會向任何地方傳送內容。Apple Intelligence 可在您輸入時建議 SQL，並解釋查詢。您也可以使用自己的 Claude、OpenAI、Gemini、GitHub Copilot 等帳戶。"
+            ],
+            "notes": [
+                "Apple Intelligence 需要 macOS 26 和支援該功能的 Mac。"
+            ],
+            "docs": "/mac/ai",
+            "asset": "mac-home-ai-mcp"
+        },
+        {
+            "id": "devices",
+            "title": "與 iPhone 和 iPad 搭配使用",
+            "text": [
+                "iCloud Sync 透過您自己的 iCloud 帳戶，與 iPhone 和 iPad App 共用連線、群組、標籤和已儲存查詢。Handoff 可在另一台裝置上開啟您正在查看的資料表。"
+            ],
+            "paid": [
+                "icloud-sync"
+            ],
+            "docs": "/account/sync",
+            "links": [
+                {
+                    "label": "iPhone 與 iPad 版 TablePro",
+                    "href": "/ios"
+                }
+            ],
+            "asset": "diagram-icloud-sync"
+        }
+    ],
+    "more": [
+        {
+            "id": "switch",
+            "title": "帶著您的連線過來",
+            "text": [
+                "<ui>從其他 App 匯入</ui> (Import from Another App) 讀取 {connectionImportApps}，包括群組、SSH 設定和已儲存查詢。<ui>快速鍵來源</ui> (Use Shortcuts From) 讓您繼續使用熟悉的按鍵。"
+            ]
+        },
+        {
+            "id": "tools",
+            "title": "維護資料庫",
+            "text": [
+                "Table Health、Compare & Sync、伺服器儀表板、使用者和角色，以及 PL/pgSQL 和 PL/SQL 除錯器都在 Mac App 中。"
+            ],
+            "links": [
+                {
+                    "label": "綱要與管理",
+                    "href": "/features/schema"
+                }
+            ]
+        },
+        {
+            "id": "terminal",
+            "title": "終端機分頁",
+            "text": [
+                "開啟 <code>psql</code>、<code>mysql</code> 或其他用戶端，無需再次登入；也可開啟通道所經伺服器上的 shell。"
+            ],
+            "links": [
+                {
+                    "label": "終端機與命令列",
+                    "href": "/features/terminal"
+                }
+            ]
+        },
+        {
+            "id": "source",
+            "title": "開放原始碼",
+            "text": [
+                "App 採用 AGPLv3 開放原始碼。"
+            ]
+        }
+    ],
+    "closing": {
+        "title": "取得 Mac 版 TablePro",
+        "text": "直接下載或透過 Homebrew 安裝，然後開啟範例資料庫四處看看。"
+    }
+}

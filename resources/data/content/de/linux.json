@@ -1,0 +1,128 @@
+{
+    "seo": {
+        "title": "TablePro für Linux: ein nativer Datenbankclient",
+        "description": "Nativer Datenbankclient für Linux, gebaut mit GTK und libadwaita. Für Ubuntu, Fedora und jede Distribution mit Flatpak, auf Intel, AMD und Arm."
+    },
+    "og": {
+        "kicker": "Linux",
+        "title": "TablePro für Linux"
+    },
+    "header": {
+        "title": "TablePro für Linux",
+        "lead": "Durchsuche, bearbeite und frage deine Datenbanken in einer nativen App ab, gebaut mit GTK und libadwaita.",
+        "docs": "/linux/quickstart",
+        "asset": "linux-home-data-editing"
+    },
+    "databases": {
+        "title": "Datenbanken",
+        "notes": [
+            "Jede ist mit den Serverversionen getestet, die ihr Hersteller noch unterstützt. Redis Cluster und Sentinel funktionieren nicht, und Redis-Schlüssel lassen sich im Raster lesen, aber dort nicht bearbeiten."
+        ]
+    },
+    "bands": [
+        {
+            "id": "connect",
+            "title": "Dein vorhandenes SSH-Setup",
+            "text": [
+                "Tunnel laufen über das OpenSSH des Systems, daher funktionieren die Namen in deiner <code>~/.ssh/config</code>, deine Schlüssel, dein Agent und deine Jump Hosts wie in einem Terminal. Passwörter kommen in den Schlüsselbund deines Desktops.",
+                "SQL Server akzeptiert das Kerberos-Ticket von <code>kinit</code>, und PostgreSQL und MySQL auf demselben Computer verbinden sich über einen Unix-Socket."
+            ],
+            "notes": [
+                "Das Flatpak ist stärker von deinem System abgeschottet: Es liest <code>~/.ssh</code>, aber nicht <code>/etc/ssh</code>."
+            ],
+            "docs": "/linux/connections",
+            "asset": "linux-home-connections"
+        },
+        {
+            "id": "desktop",
+            "title": "Auf deinem Desktop zu Hause",
+            "text": [
+                "Die App folgt deinem hellen oder dunklen Stil, öffnet sich mit den Tabs, die du offen gelassen hast, und sendet eine Benachrichtigung, wenn eine lange Abfrage, ein Speichervorgang oder ein Export fertig ist. Das Raster lässt sich per Tastatur bedienen und benennt seine Zellen für Screenreader. Die App gibt es auf Englisch und Vietnamesisch."
+            ],
+            "docs": "/linux/keyboard-shortcuts",
+            "asset": "linux-home-querying"
+        },
+        {
+            "id": "terminal",
+            "title": "Terminal-Tabs",
+            "text": [
+                "Öffne <code>psql</code>, <code>mysql</code>, <code>mongosh</code> oder einen anderen Client in einem Tab, schon angemeldet, oder eine Shell neben deinen Tabellen. <ui>Open SSH Shell</ui> öffnet eine auf dem Server, über den deine Verbindung tunnelt.",
+                "In jedem Terminal öffnet <code>tablepro app.sqlite3</code> eine Datei, und <code>tablepro query</code> führt SQL über eine gespeicherte Verbindung aus."
+            ],
+            "notes": [
+                "Terminal-Tabs und der MCP-Server, den <code>tablepro query</code> braucht, sind aus, bis du sie in den Einstellungen einschaltest."
+            ],
+            "docs": "/linux/terminal",
+            "links": [
+                {
+                    "label": "Terminal und Kommandozeile",
+                    "href": "/features/terminal"
+                }
+            ]
+        },
+        {
+            "id": "ai",
+            "title": "KI, in der App und außerhalb",
+            "text": [
+                "Der Assistent antwortet mit Anthropic, OpenAI oder über Ollama mit einem Modell auf deinem eigenen Computer. Er schreibt SQL, das du ausführst, führt selbst nie welches aus und bekommt deine Zeilen nicht gesendet.",
+                "Um deine Datenbanken aus Claude Code, Cursor, VS Code oder Zed zu nutzen, klicke in den Einstellungen neben der App auf <ui>Install</ui>. Jede Verbindung legt fest, ob diese Apps lesen oder Daten ändern dürfen oder sie gar nicht sehen."
+            ],
+            "docs": "/linux/ai",
+            "asset": "linux-home-ai-mcp"
+        },
+        {
+            "id": "packages",
+            "title": "Updates mit deinem System",
+            "text": [
+                "Die Repositories für Ubuntu, Fedora und Flatpak enthalten Builds für x86_64 und arm64, und neue Versionen kommen mit deinen übrigen Updates. Die Pakete brauchen ein aktuelles Ubuntu oder Fedora. Ältere Versionen und andere Distributionen nutzen das Flatpak."
+            ],
+            "docs": "/linux/install",
+            "links": [
+                {
+                    "label": "Installationsbefehle",
+                    "href": "/download#linux"
+                }
+            ]
+        }
+    ],
+    "more": [
+        {
+            "id": "switch",
+            "title": "Verbindungen mitbringen",
+            "text": [
+                "<ui>Import from Another App</ui> liest TablePlus, DBeaver, DataGrip, Beekeeper Studio, Navicat und DBX. Passwörter, die die andere App im Schlüsselbund speichert, bleiben dort."
+            ]
+        },
+        {
+            "id": "files",
+            "title": "Deine Dateien",
+            "text": [
+                "Verbindungen liegen in <code>~/.config/tablepro</code> und der Verlauf in <code>~/.local/state/tablepro</code>, du weißt also, was du sichern musst."
+            ]
+        },
+        {
+            "id": "limits",
+            "title": "Nur in der Mac-App",
+            "text": [
+                "Treiber für weitere Datenbanken, Compare & Sync, Data Rewind, Table Health und der Routine-Debugger sind in TablePro für Mac. Unter Linux ist SSH die einzige Art von Tunnel, und eine Synchronisierung gibt es noch nicht."
+            ],
+            "links": [
+                {
+                    "label": "TablePro für Mac",
+                    "href": "/mac"
+                }
+            ]
+        },
+        {
+            "id": "source",
+            "title": "Open Source",
+            "text": [
+                "Die App ist quelloffen unter der AGPLv3. Ihren Treiber- und SSH-Code teilt sie mit der Windows-App."
+            ]
+        }
+    ],
+    "closing": {
+        "title": "TablePro für Linux herunterladen",
+        "text": "Füge das Repository für deine Distribution hinzu und öffne dann die Beispieldatenbank, um dich umzusehen."
+    }
+}

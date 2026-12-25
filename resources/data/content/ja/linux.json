@@ -1,0 +1,128 @@
+{
+    "seo": {
+        "title": "Linux 版 TablePro：ネイティブデータベースクライアント",
+        "description": "GTK と libadwaita で作られた Linux 向けネイティブデータベースクライアント。Ubuntu、Fedora、Flatpak が使えるディストリビューションにインストールでき、Intel、AMD、Arm に対応します。"
+    },
+    "og": {
+        "kicker": "Linux",
+        "title": "Linux 版 TablePro"
+    },
+    "header": {
+        "title": "Linux 版 TablePro",
+        "lead": "GTK と libadwaita で作られたネイティブアプリで、データベースを閲覧・編集し、クエリを実行できます。",
+        "docs": "/linux/quickstart",
+        "asset": "linux-home-data-editing"
+    },
+    "databases": {
+        "title": "データベース",
+        "notes": [
+            "それぞれ、ベンダーが現在もサポートしているサーバーバージョンでテストしています。Redis Cluster と Sentinel には対応していません。Redis のキーは、グリッドで読めますが編集はできません。"
+        ]
+    },
+    "bands": [
+        {
+            "id": "connect",
+            "title": "いつもの SSH 設定のまま",
+            "text": [
+                "トンネルはシステムの OpenSSH を使うため、<code>~/.ssh/config</code> の名前、キー、エージェント、踏み台ホストがターミナルと同じように使えます。パスワードはデスクトップのキーリングに保存されます。",
+                "SQL Server は <code>kinit</code> で取得した Kerberos チケットに対応し、同じコンピューター上の PostgreSQL と MySQL には Unix ソケットで接続できます。"
+            ],
+            "notes": [
+                "Flatpak 版はシステムへのアクセスがより制限されていて、<code>~/.ssh</code> は読み取りますが <code>/etc/ssh</code> は読み取りません。"
+            ],
+            "docs": "/linux/connections",
+            "asset": "linux-home-connections"
+        },
+        {
+            "id": "desktop",
+            "title": "デスクトップになじむ",
+            "text": [
+                "アプリはライトとダークのスタイルに従い、前回のタブを開いた状態で起動し、時間のかかるクエリ、保存、エクスポートが終わると通知します。グリッドはキーボードで操作でき、スクリーンリーダーにセルの名前を伝えます。アプリの表示言語は英語とベトナム語です。"
+            ],
+            "docs": "/linux/keyboard-shortcuts",
+            "asset": "linux-home-querying"
+        },
+        {
+            "id": "terminal",
+            "title": "ターミナルタブ",
+            "text": [
+                "<code>psql</code>、<code>mysql</code>、<code>mongosh</code> などのクライアントを、サインイン済みの状態でタブに開けます。シェルもテーブルの隣に開けます。<ui>Open SSH Shell</ui> では、接続のトンネルが経由するサーバーのシェルを開けます。",
+                "どのターミナルからでも、<code>tablepro app.sqlite3</code> でファイルを開き、<code>tablepro query</code> で保存済み接続に SQL を実行できます。"
+            ],
+            "notes": [
+                "ターミナルタブと、<code>tablepro query</code> に必要な MCP サーバーは、設定でオンにするまでオフです。"
+            ],
+            "docs": "/linux/terminal",
+            "links": [
+                {
+                    "label": "ターミナルとコマンドライン",
+                    "href": "/features/terminal"
+                }
+            ]
+        },
+        {
+            "id": "ai",
+            "title": "アプリの中でも外でも使える AI",
+            "text": [
+                "アシスタントは、Anthropic、OpenAI、または Ollama を使った自分のコンピューター上のモデルで回答します。SQL を書きますが、実行するのは自分で、アシスタントが実行することはありません。行のデータがアシスタントに送られることもありません。",
+                "Claude Code、Cursor、VS Code、Zed からデータベースを使うには、設定で各アプリの横にある <ui>Install</ui> をクリックします。読み取りを許可するか、データの変更も許可するか、まったく見せないかは、接続ごとに決められます。"
+            ],
+            "docs": "/linux/ai",
+            "asset": "linux-home-ai-mcp"
+        },
+        {
+            "id": "packages",
+            "title": "システムと一緒にアップデート",
+            "text": [
+                "Ubuntu、Fedora、Flatpak のリポジトリには x86_64 と arm64 向けのビルドがあり、新しいバージョンはほかのアップデートと一緒に届きます。パッケージには新しめの Ubuntu または Fedora が必要です。古いリリースやその他のディストリビューションでは Flatpak を使います。"
+            ],
+            "docs": "/linux/install",
+            "links": [
+                {
+                    "label": "インストールコマンド",
+                    "href": "/download#linux"
+                }
+            ]
+        }
+    ],
+    "more": [
+        {
+            "id": "switch",
+            "title": "接続を移行",
+            "text": [
+                "<ui>Import from Another App</ui> は TablePlus、DBeaver、DataGrip、Beekeeper Studio、Navicat、DBX を読み取ります。元のアプリがキーリングに保存しているパスワードは取り込まれず、そのまま残ります。"
+            ]
+        },
+        {
+            "id": "files",
+            "title": "ファイルの場所",
+            "text": [
+                "接続は <code>~/.config/tablepro</code>、履歴は <code>~/.local/state/tablepro</code> にあるので、何をバックアップすればよいかがわかります。"
+            ]
+        },
+        {
+            "id": "limits",
+            "title": "Mac 版にだけある機能",
+            "text": [
+                "その他のデータベースのドライバー、Compare & Sync、Data Rewind、Table Health、ルーチンデバッガーは Mac 版 TablePro にあります。Linux で使えるトンネルは SSH だけで、同期にはまだ対応していません。"
+            ],
+            "links": [
+                {
+                    "label": "Mac 版 TablePro",
+                    "href": "/mac"
+                }
+            ]
+        },
+        {
+            "id": "source",
+            "title": "オープンソース",
+            "text": [
+                "アプリは AGPLv3 のオープンソースです。ドライバーと SSH のコードは Windows アプリと共通です。"
+            ]
+        }
+    ],
+    "closing": {
+        "title": "Linux 版 TablePro を入手",
+        "text": "お使いのディストリビューション用のリポジトリを追加し、サンプルデータベースを開いて試してみてください。"
+    }
+}

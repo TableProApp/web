@@ -1,0 +1,127 @@
+{
+    "seo": {
+        "title": "Windows 版 TablePro：ネイティブデータベースクライアント",
+        "description": "Windows 10 と 11 向けのネイティブデータベースクライアント。Intel、AMD、Arm の PC で動作します。SQL Server に Windows アカウントでサインインでき、キーボードで操作できます。"
+    },
+    "og": {
+        "kicker": "Windows",
+        "title": "Windows 版 TablePro"
+    },
+    "header": {
+        "title": "Windows 版 TablePro",
+        "lead": "Intel、AMD、Arm の PC に対応したネイティブな Windows アプリで、データベースを閲覧・編集し、クエリを実行できます。",
+        "docs": "/windows/quickstart",
+        "asset": "windows-home-data-editing"
+    },
+    "databases": {
+        "title": "データベース",
+        "notes": [
+            "MongoDB は単一のサーバーに接続します。Atlas とレプリカセットには接続できません。SAP HANA のテーブルと Redis のキーは、グリッドで読めますが編集はできません。"
+        ]
+    },
+    "bands": [
+        {
+            "id": "connect",
+            "title": "サインインと接続",
+            "text": [
+                "SQL Server には Windows アカウントでサインインできます。その他のパスワードはファイルではなく Windows 資格情報マネージャーに保存されます。",
+                "非公開サーバーには、キー、パスワード、SSH エージェント、Pageant を使い、SSH と踏み台ホスト経由で接続できます。接続 URL をコピーして <kbd>Ctrl+V</kbd> を押せば、フォームに自動入力されます。"
+            ],
+            "notes": [
+                "Windows 版の TablePro は <code>.ssh/config</code> を読み取らないため、サーバーの実際のアドレスを入力してください。"
+            ],
+            "docs": "/windows/connections",
+            "asset": "windows-home-connections"
+        },
+        {
+            "id": "keyboard",
+            "title": "キーボードで操作",
+            "text": [
+                "<kbd>F6</kbd> でツリー、エディター、結果の順に移動し、<kbd>Alt</kbd> で各コマンドに文字が割り当てられたメニューを開きます。<kbd>Ctrl+Shift+O</kbd> では、テーブル、保存済みクエリ、接続、コマンド、設定を名前で探せます。",
+                "ショートカットはどれも変更でき、ほかのデータベースアプリの設定を出発点にすることもできます。"
+            ],
+            "docs": "/windows/keyboard-shortcuts",
+            "asset": "windows-home-querying"
+        },
+        {
+            "id": "terminal",
+            "title": "PowerShell とデータベースのクライアント",
+            "text": [
+                "<code>psql</code>、<code>mysql</code>、<code>sqlcmd</code> などのクライアントを、サインイン済みの状態でタブに開けます。PowerShell やコマンドプロンプトもテーブルの隣に開けます。PowerShell では、<code>tablepro query</code> が保存済み接続で SQL を実行します。"
+            ],
+            "notes": [
+                "ターミナルタブと、このコマンドに必要な MCP サーバーは、設定でオンにするまでオフです。"
+            ],
+            "docs": "/windows/terminal",
+            "links": [
+                {
+                    "label": "ターミナルとコマンドライン",
+                    "href": "/features/terminal"
+                }
+            ]
+        },
+        {
+            "id": "ai",
+            "title": "アシスタント",
+            "text": [
+                "Anthropic、OpenAI、または Ollama を使った自分の PC 上のモデルで、データベースについて質問できます。アシスタントが最初に使えるのはスキーマだけです。<ui>Full access</ui> では行の読み取りとクエリの実行もできます。データを変更できるのは、接続でそれを許可し、変更を一つずつ確認した場合だけです。"
+            ],
+            "docs": "/windows/ai",
+            "asset": "windows-home-ai-mcp"
+        },
+        {
+            "id": "switch",
+            "title": "接続を移行",
+            "text": [
+                "<ui>Import from another app</ui> は TablePlus、DBeaver、DataGrip、Beekeeper Studio、Navicat、DBX を読み取ります。DBeaver、DataGrip、DBX からは保存済みクエリも取り込みます。"
+            ],
+            "notes": [
+                "TablePlus を除き、パスワードも取り込みます。DataGrip からは、DataGrip 独自のファイルに保存されている場合だけです。"
+            ],
+            "docs": "/windows/connections"
+        }
+    ],
+    "more": [
+        {
+            "id": "files",
+            "title": "データベースファイル",
+            "text": [
+                "エクスプローラーで SQLite や DuckDB のファイルをダブルクリックすると、接続を設定せずに開けます。"
+            ]
+        },
+        {
+            "id": "notifications",
+            "title": "通知",
+            "text": [
+                "20 秒を超えたクエリ、インポート、エクスポートが終わると、Windows の通知でお知らせします。"
+            ]
+        },
+        {
+            "id": "sync",
+            "title": "Mac や別の PC と同期",
+            "text": [
+                "TablePro Sync は、接続、保存済みクエリ、履歴を Windows と Mac で同じ状態に保ちます。内容を読めるのは自分のデバイスだけです。"
+            ],
+            "paid": [
+                "tablepro-sync"
+            ]
+        },
+        {
+            "id": "limits",
+            "title": "Mac 版にだけある機能",
+            "text": [
+                "その他のデータベースのドライバー、Compare & Sync、Data Rewind、Table Health、ルーチンデバッガーは Mac 版 TablePro にあります。"
+            ],
+            "links": [
+                {
+                    "label": "Mac 版 TablePro",
+                    "href": "/mac"
+                }
+            ]
+        }
+    ],
+    "closing": {
+        "title": "Windows 版 TablePro を入手",
+        "text": "Microsoft Store からインストールし、サンプルデータベースを開いて試してみてください。"
+    }
+}

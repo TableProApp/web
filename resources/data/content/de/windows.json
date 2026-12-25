@@ -1,0 +1,127 @@
+{
+    "seo": {
+        "title": "TablePro für Windows: ein nativer Datenbankclient",
+        "description": "Nativer Datenbankclient für Windows 10 und 11, auf Intel-, AMD- und Arm-PCs. Melde dich mit deinem Windows-Konto bei SQL Server an und arbeite per Tastatur."
+    },
+    "og": {
+        "kicker": "Windows",
+        "title": "TablePro für Windows"
+    },
+    "header": {
+        "title": "TablePro für Windows",
+        "lead": "Durchsuche, bearbeite und frage deine Datenbanken in einer nativen Windows-App ab, auf Intel-, AMD- und Arm-PCs.",
+        "docs": "/windows/quickstart",
+        "asset": "windows-home-data-editing"
+    },
+    "databases": {
+        "title": "Datenbanken",
+        "notes": [
+            "MongoDB verbindet sich mit einem einzelnen Server, nicht mit Atlas oder einem Replica Set. SAP-HANA-Tabellen und Redis-Schlüssel lassen sich im Raster lesen, aber dort nicht bearbeiten."
+        ]
+    },
+    "bands": [
+        {
+            "id": "connect",
+            "title": "Anmelden und verbinden",
+            "text": [
+                "Bei SQL Server kannst du dich mit deinem Windows-Konto anmelden. Andere Passwörter kommen in die Windows-Anmeldeinformationsverwaltung, nicht in eine Datei.",
+                "Erreiche einen privaten Server über SSH und Jump Hosts, mit einem Schlüssel, einem Passwort, dem SSH-Agent oder Pageant. Oder kopiere eine Verbindungs-URL und drücke <kbd>Ctrl+V</kbd>, und das Formular füllt sich selbst."
+            ],
+            "notes": [
+                "TablePro liest <code>.ssh/config</code> unter Windows nicht, gib also die echte Adresse des Servers ein."
+            ],
+            "docs": "/windows/connections",
+            "asset": "windows-home-connections"
+        },
+        {
+            "id": "keyboard",
+            "title": "Mit der Tastatur arbeiten",
+            "text": [
+                "<kbd>F6</kbd> springt vom Baum zum Editor und weiter zu den Ergebnissen, und <kbd>Alt</kbd> öffnet ein Menü mit einem Buchstaben an jedem Befehl. <kbd>Ctrl+Shift+O</kbd> findet eine Tabelle, eine gespeicherte Abfrage, eine Verbindung, einen Befehl oder eine Einstellung nach Namen.",
+                "Ändere jedes Tastenkürzel oder beginne mit denen einer anderen Datenbank-App."
+            ],
+            "docs": "/windows/keyboard-shortcuts",
+            "asset": "windows-home-querying"
+        },
+        {
+            "id": "terminal",
+            "title": "PowerShell und Datenbank-Clients",
+            "text": [
+                "Öffne <code>psql</code>, <code>mysql</code>, <code>sqlcmd</code> oder einen anderen Client in einem Tab, schon angemeldet, oder eine PowerShell oder Eingabeaufforderung neben deinen Tabellen. In PowerShell führt <code>tablepro query</code> SQL über eine gespeicherte Verbindung aus."
+            ],
+            "notes": [
+                "Terminal-Tabs und der MCP-Server, den der Befehl braucht, sind aus, bis du sie in den Einstellungen einschaltest."
+            ],
+            "docs": "/windows/terminal",
+            "links": [
+                {
+                    "label": "Terminal und Kommandozeile",
+                    "href": "/features/terminal"
+                }
+            ]
+        },
+        {
+            "id": "ai",
+            "title": "Assistent",
+            "text": [
+                "Stelle Fragen zu deiner Datenbank mit Anthropic, OpenAI oder über Ollama mit einem Modell auf deinem eigenen PC. Der Assistent beginnt nur mit dem Schema. Mit <ui>Full access</ui> kann er auch Zeilen lesen und Abfragen ausführen, und er kann keine Daten ändern, außer du erlaubst es bei der Verbindung und bestätigst jede Änderung."
+            ],
+            "docs": "/windows/ai",
+            "asset": "windows-home-ai-mcp"
+        },
+        {
+            "id": "switch",
+            "title": "Verbindungen mitbringen",
+            "text": [
+                "<ui>Import from another app</ui> liest TablePlus, DBeaver, DataGrip, Beekeeper Studio, Navicat und DBX. Gespeicherte Abfragen kommen aus DBeaver, DataGrip und DBX mit."
+            ],
+            "notes": [
+                "Passwörter kommen auch mit, außer aus TablePlus. Aus DataGrip nur, wenn es sie in seiner eigenen Datei speichert."
+            ],
+            "docs": "/windows/connections"
+        }
+    ],
+    "more": [
+        {
+            "id": "files",
+            "title": "Datenbankdateien",
+            "text": [
+                "Doppelklicke im Explorer auf eine SQLite- oder DuckDB-Datei, um sie zu öffnen, ohne eine Verbindung einzurichten."
+            ]
+        },
+        {
+            "id": "notifications",
+            "title": "Benachrichtigungen",
+            "text": [
+                "Windows sagt dir Bescheid, wenn eine Abfrage, ein Import oder ein Export fertig ist, der länger als 20 Sekunden gedauert hat."
+            ]
+        },
+        {
+            "id": "sync",
+            "title": "Mit einem Mac oder einem anderen PC synchronisieren",
+            "text": [
+                "TablePro Sync hält Verbindungen, gespeicherte Abfragen und Verlauf unter Windows und auf dem Mac gleich. Nur deine eigenen Geräte können sie lesen."
+            ],
+            "paid": [
+                "tablepro-sync"
+            ]
+        },
+        {
+            "id": "limits",
+            "title": "Nur in der Mac-App",
+            "text": [
+                "Treiber für weitere Datenbanken, Compare & Sync, Data Rewind, Table Health und der Routine-Debugger sind in TablePro für Mac."
+            ],
+            "links": [
+                {
+                    "label": "TablePro für Mac",
+                    "href": "/mac"
+                }
+            ]
+        }
+    ],
+    "closing": {
+        "title": "TablePro für Windows herunterladen",
+        "text": "Installiere die App aus dem Microsoft Store und öffne dann die Beispieldatenbank, um dich umzusehen."
+    }
+}

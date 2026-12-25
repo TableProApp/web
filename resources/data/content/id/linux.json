@@ -1,0 +1,128 @@
+{
+    "seo": {
+        "title": "TablePro untuk Linux: klien database native",
+        "description": "Klien database native untuk Linux, dibuat dengan GTK dan libadwaita. Instal di Ubuntu, Fedora, atau distribusi apa pun dengan Flatpak, di Intel, AMD, dan Arm."
+    },
+    "og": {
+        "kicker": "Linux",
+        "title": "TablePro untuk Linux"
+    },
+    "header": {
+        "title": "TablePro untuk Linux",
+        "lead": "Telusuri, edit, dan kueri database Anda di aplikasi native yang dibuat dengan GTK dan libadwaita.",
+        "docs": "/linux/quickstart",
+        "asset": "linux-home-data-editing"
+    },
+    "databases": {
+        "title": "Database",
+        "notes": [
+            "Masing-masing diuji dengan versi server yang masih didukung vendornya. Redis Cluster dan Sentinel tidak berfungsi, dan key Redis dapat dibaca di grid, tetapi tidak dapat diedit di sana."
+        ]
+    },
+    "bands": [
+        {
+            "id": "connect",
+            "title": "Pengaturan SSH yang sudah Anda miliki",
+            "text": [
+                "Tunnel berjalan melalui OpenSSH milik sistem, sehingga nama di <code>~/.ssh/config</code>, kunci, agen, dan jump host Anda berfungsi seperti di terminal. Kata sandi disimpan di keyring desktop Anda.",
+                "SQL Server menerima tiket Kerberos dari <code>kinit</code>, dan PostgreSQL serta MySQL di komputer yang sama terhubung lewat soket Unix."
+            ],
+            "notes": [
+                "Akses Flatpak ke sistem Anda lebih terbatas: Flatpak membaca <code>~/.ssh</code> tetapi tidak membaca <code>/etc/ssh</code>."
+            ],
+            "docs": "/linux/connections",
+            "asset": "linux-home-connections"
+        },
+        {
+            "id": "desktop",
+            "title": "Menyatu dengan desktop Anda",
+            "text": [
+                "Aplikasi mengikuti gaya terang atau gelap Anda, terbuka dengan tab yang Anda tinggalkan, dan mengirim notifikasi saat kueri, penyimpanan, atau ekspor yang lama selesai. Grid dapat dipakai dari keyboard dan menyebutkan nama selnya untuk pembaca layar. Aplikasi tersedia dalam bahasa Inggris dan Vietnam."
+            ],
+            "docs": "/linux/keyboard-shortcuts",
+            "asset": "linux-home-querying"
+        },
+        {
+            "id": "terminal",
+            "title": "Tab terminal",
+            "text": [
+                "Buka <code>psql</code>, <code>mysql</code>, <code>mongosh</code>, atau klien lain di tab, langsung masuk, atau shell di samping tabel Anda. <ui>Open SSH Shell</ui> membuka shell di server yang dilewati tunnel koneksi Anda.",
+                "Dari terminal mana pun, <code>tablepro app.sqlite3</code> membuka file, dan <code>tablepro query</code> menjalankan SQL pada koneksi yang sudah Anda simpan."
+            ],
+            "notes": [
+                "Tab terminal dan server MCP yang diperlukan <code>tablepro query</code> nonaktif hingga Anda mengaktifkannya di Pengaturan."
+            ],
+            "docs": "/linux/terminal",
+            "links": [
+                {
+                    "label": "Terminal dan baris perintah",
+                    "href": "/features/terminal"
+                }
+            ]
+        },
+        {
+            "id": "ai",
+            "title": "AI, di dalam dan di luar aplikasi",
+            "text": [
+                "Asisten menjawab dengan Anthropic, OpenAI, atau model di komputer Anda sendiri lewat Ollama. Asisten menulis SQL untuk Anda jalankan, tidak pernah menjalankannya sendiri, dan tidak dikirimi baris data Anda.",
+                "Untuk memakai database Anda dari Claude Code, Cursor, VS Code, atau Zed, klik <ui>Install</ui> di samping aplikasi tersebut di Pengaturan. Setiap koneksi menentukan apakah aplikasi itu dapat membaca, mengubah data, atau tidak melihatnya sama sekali."
+            ],
+            "docs": "/linux/ai",
+            "asset": "linux-home-ai-mcp"
+        },
+        {
+            "id": "packages",
+            "title": "Pembaruan bersama sistem Anda",
+            "text": [
+                "Repositori Ubuntu, Fedora, dan Flatpak memiliki build untuk x86_64 dan arm64, dan versi baru datang bersama pembaruan Anda yang lain. Paketnya memerlukan Ubuntu atau Fedora versi terkini. Rilis lama dan distribusi lain menggunakan Flatpak."
+            ],
+            "docs": "/linux/install",
+            "links": [
+                {
+                    "label": "Perintah instalasi",
+                    "href": "/download#linux"
+                }
+            ]
+        }
+    ],
+    "more": [
+        {
+            "id": "switch",
+            "title": "Bawa koneksi Anda",
+            "text": [
+                "<ui>Import from Another App</ui> membaca TablePlus, DBeaver, DataGrip, Beekeeper Studio, Navicat, dan DBX. Kata sandi yang disimpan aplikasi lain di keyring tetap berada di sana."
+            ]
+        },
+        {
+            "id": "files",
+            "title": "File Anda",
+            "text": [
+                "Koneksi ada di <code>~/.config/tablepro</code> dan riwayat di <code>~/.local/state/tablepro</code>, jadi Anda tahu apa yang perlu dicadangkan."
+            ]
+        },
+        {
+            "id": "limits",
+            "title": "Hanya di aplikasi Mac",
+            "text": [
+                "Driver untuk lebih banyak database, Compare & Sync, Data Rewind, Table Health, dan debugger rutin ada di TablePro untuk Mac. Di Linux, SSH adalah satu-satunya jenis tunnel, dan belum ada sinkronisasi."
+            ],
+            "links": [
+                {
+                    "label": "TablePro untuk Mac",
+                    "href": "/mac"
+                }
+            ]
+        },
+        {
+            "id": "source",
+            "title": "Sumber terbuka",
+            "text": [
+                "Aplikasi ini bersumber terbuka di bawah AGPLv3. Kode driver dan SSH-nya dipakai bersama dengan aplikasi Windows."
+            ]
+        }
+    ],
+    "closing": {
+        "title": "Dapatkan TablePro untuk Linux",
+        "text": "Tambahkan repositori untuk distribusi Anda, lalu buka database contoh untuk melihat-lihat."
+    }
+}

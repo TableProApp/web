@@ -72,29 +72,31 @@ it('has one link per platform page, in the site\'s order', function (): void {
     expect(array_column($platforms, 'page'))->toBe(['/mac', '/windows', '/linux', '/ios']);
 });
 
-it('keeps the shape, tokens and markup of the English page in every language', function (string $id, string $locale): void {
-    $flatten = fn(array $content): array => Arr::dot($content);
+it('keeps the shape, tokens and markup of the English page in every language', function (string $id): void {
     $marks = function (string $text): array {
         preg_match_all('/\{[A-Za-z]+\}|<\/?(?:code|kbd|ui)>|(?<=<code>)[^<]+|(?<=<kbd>)[^<]+/', $text, $matches);
         sort($matches[0]);
 
         return $matches[0];
     };
-    $english = $flatten(platformPageContent($id));
-    $translated = $flatten(platformPageContent($id, $locale));
+    $english = Arr::dot(platformPageContent($id));
 
-    expect(array_keys($translated))->toBe(array_keys($english));
+    foreach (array_diff(Locales::codes(), ['en']) as $locale) {
+        $translated = Arr::dot(platformPageContent($id, $locale));
 
-    foreach ($english as $key => $value) {
-        expect($marks((string) $translated[$key]))->toBe($marks((string) $value), "{$locale}/{$id}: {$key}");
+        expect(array_keys($translated))->toBe(array_keys($english), "{$locale}/{$id}");
 
-        if (preg_match('/(^|\.)(id|docs|href|asset|paid\.\d+)$/', $key) === 1) {
-            expect($translated[$key])->toBe($value, "{$locale}/{$id}: {$key}");
+        foreach ($english as $key => $value) {
+            expect($marks((string) $translated[$key]))->toBe($marks((string) $value), "{$locale}/{$id}: {$key}");
+
+            if (preg_match('/(^|\.)(id|docs|href|asset|paid\.\d+)$/', $key) === 1) {
+                expect($translated[$key])->toBe($value, "{$locale}/{$id}: {$key}");
+            }
         }
-    }
 
-    get(LocalizedUrl::path("/{$id}", $locale))->assertOk();
-})->with(PLATFORM_PAGE_IDS)->with(fn(): array => array_values(array_diff(Locales::codes(), ['en'])));
+        get(LocalizedUrl::path("/{$id}", $locale))->assertOk();
+    }
+})->with(PLATFORM_PAGE_IDS);
 
 it('points every internal link at a page that answers', function (string $id): void {
     $content = platformPageContent($id);

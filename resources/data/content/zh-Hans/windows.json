@@ -1,0 +1,127 @@
+{
+    "seo": {
+        "title": "Windows 版 TablePro：原生数据库客户端",
+        "description": "适用于 Windows 10 和 11 的原生数据库客户端，支持 Intel、AMD 和 Arm 电脑。使用 Windows 账户登录 SQL Server，用键盘完成操作。"
+    },
+    "og": {
+        "kicker": "Windows",
+        "title": "Windows 版 TablePro"
+    },
+    "header": {
+        "title": "Windows 版 TablePro",
+        "lead": "在原生 Windows 应用中浏览、编辑和查询您的数据库，支持 Intel、AMD 和 Arm 电脑。",
+        "docs": "/windows/quickstart",
+        "asset": "windows-home-data-editing"
+    },
+    "databases": {
+        "title": "数据库",
+        "notes": [
+            "MongoDB 只能连接单台服务器，不支持 Atlas 或副本集。SAP HANA 表和 Redis 键可在表格中读取，但不能在其中编辑。"
+        ]
+    },
+    "bands": [
+        {
+            "id": "connect",
+            "title": "登录和连接",
+            "text": [
+                "SQL Server 可使用您的 Windows 账户登录。其他密码保存在 Windows 凭据管理器中，不会写入文件。",
+                "通过 SSH 和跳板机访问私有服务器，可使用密钥、密码、SSH agent 或 Pageant。也可以复制连接 URL 并按 <kbd>Ctrl+V</kbd>，表单会自动填写。"
+            ],
+            "notes": [
+                "TablePro 在 Windows 上不读取 <code>.ssh/config</code>，因此请输入服务器的真实地址。"
+            ],
+            "docs": "/windows/connections",
+            "asset": "windows-home-connections"
+        },
+        {
+            "id": "keyboard",
+            "title": "用键盘操作",
+            "text": [
+                "<kbd>F6</kbd> 从树移到编辑器，再移到结果；<kbd>Alt</kbd> 打开菜单，每个命令都标有字母。<kbd>Ctrl+Shift+O</kbd> 按名称查找表、已保存查询、连接、命令或设置。",
+                "您可以更改任意快捷键，或从其他数据库应用的快捷键开始。"
+            ],
+            "docs": "/windows/keyboard-shortcuts",
+            "asset": "windows-home-querying"
+        },
+        {
+            "id": "terminal",
+            "title": "PowerShell 和数据库客户端",
+            "text": [
+                "在标签页中打开 <code>psql</code>、<code>mysql</code>、<code>sqlcmd</code> 或其他客户端，无需再次登录；也可在表旁边打开 PowerShell 或命令提示符。在 PowerShell 中，<code>tablepro query</code> 可在已保存的连接上运行 SQL。"
+            ],
+            "notes": [
+                "终端标签页和该命令所需的 MCP 服务器默认关闭，需在设置中开启。"
+            ],
+            "docs": "/windows/terminal",
+            "links": [
+                {
+                    "label": "终端与命令行",
+                    "href": "/features/terminal"
+                }
+            ]
+        },
+        {
+            "id": "ai",
+            "title": "助手",
+            "text": [
+                "使用 Anthropic、OpenAI，或通过 Ollama 在您自己的电脑上运行的模型，询问有关数据库的问题。助手起初只能看到结构。设为 <ui>Full access</ui> 后，它还可以读取行和运行查询；除非您在该连接上允许并逐次确认更改，否则它不能更改数据。"
+            ],
+            "docs": "/windows/ai",
+            "asset": "windows-home-ai-mcp"
+        },
+        {
+            "id": "switch",
+            "title": "带上您的连接",
+            "text": [
+                "<ui>Import from another app</ui> 读取 TablePlus、DBeaver、DataGrip、Beekeeper Studio、Navicat 和 DBX。来自 DBeaver、DataGrip 和 DBX 的已保存查询也会一并导入。"
+            ],
+            "notes": [
+                "密码也会一并导入，TablePlus 除外。对于 DataGrip，仅当它将密码保存在自己的文件中时才会导入。"
+            ],
+            "docs": "/windows/connections"
+        }
+    ],
+    "more": [
+        {
+            "id": "files",
+            "title": "数据库文件",
+            "text": [
+                "在文件资源管理器中双击 SQLite 或 DuckDB 文件即可打开，无需设置连接。"
+            ]
+        },
+        {
+            "id": "notifications",
+            "title": "通知",
+            "text": [
+                "耗时超过 20 秒的查询、导入或导出完成后，Windows 会通知您。"
+            ]
+        },
+        {
+            "id": "sync",
+            "title": "与 Mac 或另一台电脑同步",
+            "text": [
+                "TablePro Sync 让连接、已保存查询和历史在 Windows 和 Mac 上保持一致。只有您自己的设备能读取它们。"
+            ],
+            "paid": [
+                "tablepro-sync"
+            ]
+        },
+        {
+            "id": "limits",
+            "title": "仅在 Mac 应用中提供",
+            "text": [
+                "更多数据库的驱动、Compare & Sync、Data Rewind、Table Health 和例程调试器在 Mac 版 TablePro 中。"
+            ],
+            "links": [
+                {
+                    "label": "Mac 版 TablePro",
+                    "href": "/mac"
+                }
+            ]
+        }
+    ],
+    "closing": {
+        "title": "获取 Windows 版 TablePro",
+        "text": "从 Microsoft Store 安装，然后打开示例数据库四处看看。"
+    }
+}

@@ -1,0 +1,137 @@
+{
+    "seo": {
+        "title": "TablePro cho Mac: database client native",
+        "description": "Database client native cho Mac, chạy trên Apple silicon và Intel. Có Keychain và Touch ID, Phím tắt, Raycast, model AI chạy trên máy, và đồng bộ với iPhone."
+    },
+    "og": {
+        "kicker": "Mac",
+        "title": "TablePro cho Mac"
+    },
+    "header": {
+        "title": "TablePro cho Mac",
+        "lead": "Xem, sửa và chạy query trên cơ sở dữ liệu của bạn trong một ứng dụng native cho Mac, trên Apple silicon và Intel.",
+        "docs": "/mac/quickstart",
+        "asset": "mac-home-data-editing"
+    },
+    "databases": {
+        "title": "Cơ sở dữ liệu",
+        "notes": [
+            "Driver cho các cơ sở dữ liệu phổ biến có sẵn trong ứng dụng. Các driver còn lại được tải ngay trong ứng dụng khi bạn chọn cơ sở dữ liệu đó."
+        ],
+        "more": "và nhiều cơ sở dữ liệu khác"
+    },
+    "bands": [
+        {
+            "id": "keychain",
+            "title": "Keychain và Touch ID",
+            "text": [
+                "Mật khẩu, passphrase SSH và key AI nằm trong Keychain của bạn. Nếu nhóm của bạn lưu mật khẩu trong 1Password, Vault hoặc AWS Secrets Manager, connection có thể đọc từ đó.",
+                "Đặt connection ở mức <ui>Xác nhận bằng Touch ID hoặc mật khẩu</ui> (Ask with Touch ID or Password), và mỗi thay đổi dữ liệu sẽ chờ vân tay hoặc mật khẩu của bạn."
+            ],
+            "docs": "/mac/safe-mode",
+            "asset": "mac-home-connections"
+        },
+        {
+            "id": "automation",
+            "title": "Phím tắt, Siri và Raycast",
+            "text": [
+                "Trong ứng dụng Phím tắt, <ui>Chạy truy vấn</ui> (Run Query) đưa một con số từ cơ sở dữ liệu vào thông báo, còn <ui>Thêm nhiều dòng vào bảng</ui> (Add Rows to Table) chèn một file CSV hoặc JSON. Siri và AppleScript cũng dùng được.",
+                "Từ Raycast, bạn có thể mở connection, tìm table và chạy query."
+            ],
+            "notes": [
+                "Phím tắt cần macOS 14 trở lên."
+            ],
+            "docs": "/mac/apple-shortcuts",
+            "links": [
+                {
+                    "label": "Tích hợp",
+                    "href": "/integrations"
+                }
+            ]
+        },
+        {
+            "id": "files",
+            "title": "File CSV không cần cơ sở dữ liệu",
+            "text": [
+                "Bấm đúp vào file CSV, TSV hoặc JSON trong Finder để sắp xếp, lọc và dọn dữ liệu như với một table. File của bạn không thay đổi cho tới khi bạn nhấn <kbd>⌘S</kbd>. File Excel cũng mở được, và lưu thành CSV."
+            ],
+            "docs": "/mac/data-files"
+        },
+        {
+            "id": "ai",
+            "title": "AI có thể ở lại trên máy Mac",
+            "text": [
+                "Với Ollama, llama.cpp hoặc MLX, model chạy trên máy Mac của bạn và không có gì được gửi đi đâu. Apple Intelligence có thể gợi ý SQL khi bạn gõ và giải thích query. Hoặc dùng tài khoản của riêng bạn với Claude, OpenAI, Gemini, GitHub Copilot và các nhà cung cấp khác."
+            ],
+            "notes": [
+                "Apple Intelligence cần macOS 26 và máy Mac có hỗ trợ."
+            ],
+            "docs": "/mac/ai",
+            "asset": "mac-home-ai-mcp"
+        },
+        {
+            "id": "devices",
+            "title": "Dùng cùng iPhone và iPad",
+            "text": [
+                "iCloud Sync chia sẻ connection, nhóm, tag và query đã lưu với ứng dụng cho iPhone và iPad qua tài khoản iCloud của chính bạn. Handoff mở table bạn đang xem trên thiết bị kia."
+            ],
+            "paid": [
+                "icloud-sync"
+            ],
+            "docs": "/account/sync",
+            "links": [
+                {
+                    "label": "TablePro cho iPhone và iPad",
+                    "href": "/ios"
+                }
+            ],
+            "asset": "diagram-icloud-sync"
+        }
+    ],
+    "more": [
+        {
+            "id": "switch",
+            "title": "Mang connection của bạn sang",
+            "text": [
+                "<ui>Nhập từ ứng dụng khác</ui> (Import from Another App) đọc {connectionImportApps}, kèm nhóm, cài đặt SSH và query đã lưu. <ui>Dùng phím tắt của</ui> (Use Shortcuts From) giữ lại các phím tắt bạn đã quen."
+            ]
+        },
+        {
+            "id": "tools",
+            "title": "Chăm sóc cơ sở dữ liệu",
+            "text": [
+                "Table Health, Compare & Sync, server dashboard, quản lý người dùng và role, cùng debugger cho PL/pgSQL và PL/SQL đều có trong ứng dụng cho Mac."
+            ],
+            "links": [
+                {
+                    "label": "Schema và quản trị",
+                    "href": "/features/schema"
+                }
+            ]
+        },
+        {
+            "id": "terminal",
+            "title": "Tab terminal",
+            "text": [
+                "Mở <code>psql</code>, <code>mysql</code> hoặc client khác, đã đăng nhập sẵn, hoặc mở shell trên server mà tunnel của bạn đi qua."
+            ],
+            "links": [
+                {
+                    "label": "Terminal và dòng lệnh",
+                    "href": "/features/terminal"
+                }
+            ]
+        },
+        {
+            "id": "source",
+            "title": "Mã nguồn mở",
+            "text": [
+                "Ứng dụng là mã nguồn mở theo giấy phép AGPLv3."
+            ]
+        }
+    ],
+    "closing": {
+        "title": "Tải TablePro cho Mac",
+        "text": "Tải về hoặc cài bằng Homebrew, rồi mở cơ sở dữ liệu mẫu để xem thử."
+    }
+}
