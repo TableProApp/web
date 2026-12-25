@@ -365,7 +365,7 @@ it('gives a Windows reader the Microsoft Store, the band between the Mac and Lin
 
     expect(count($windows['title']) + count($windows['lead']) + count($windows['action']))->toBe(3)
         ->and(downloadText($windows['title'][0]))->toBe('TablePro 0.1')
-        ->and(downloadText($windows['lead'][0]))->toBe('Released December 23, 2026.')
+        ->and(downloadText($windows['lead'][0]))->toBe('Released ' . CarbonImmutable::parse(downloadWindowsRecord()['release']['publishedAt'])->format('F j, Y') . '.')
         ->and($windows['action'][0]->querySelector('a')?->getAttribute('href'))->toBe($store)
         ->and(downloadText($windows['action'][0]))->toContain('Download for Windows')
         ->and(downloadText($windows['action'][0]))->toContain('Free, from the Microsoft Store. Requires Windows 10 version 1809 or later.')

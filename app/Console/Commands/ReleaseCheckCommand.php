@@ -162,6 +162,7 @@ class ReleaseCheckCommand extends Command
     /**
      * The package the Microsoft Store serves. Its full name carries the version (`TablePro.TablePro_0.1.0.0_neutral_~_…`,
      * whose fourth part the Store reserves), and the minimum Windows is one 64-bit number of four 16-bit parts.
+     * The Store can list an older package beside the new one, and a device gets the highest rank it can run.
      *
      * @return array{version: string, minimum: string|null}|null
      */
@@ -178,7 +179,8 @@ class ReleaseCheckCommand extends Command
             return null;
         }
 
-        $package = $response->ok() ? $response->json('Products.0.DisplaySkuAvailabilities.0.Sku.Properties.Packages.0') : null;
+        $packages = $response->ok() ? $response->json('Products.0.DisplaySkuAvailabilities.0.Sku.Properties.Packages') : null;
+        $package = collect(is_array($packages) ? $packages : [])->sortByDesc('PackageRank')->first();
 
         if (! is_array($package) || ! is_string($package['PackageFullName'] ?? null) || preg_match('/^[^_]+_(\d+\.\d+\.\d+)\.\d+_/', $package['PackageFullName'], $matches) !== 1) {
             return null;
