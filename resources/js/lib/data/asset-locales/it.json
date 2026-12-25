@@ -5,6 +5,12 @@
         },
         "caption": null
     },
+    "home-hero-windows": {
+        "alt": {
+            "it": "TablePro per Windows su un portatile, con una tabella aperta."
+        },
+        "caption": null
+    },
     "home-hero-linux": {
         "alt": {
             "it": "TablePro per Linux su un portatile Framework, con la tabella orders filtrata."
@@ -55,7 +61,7 @@
     },
     "mac-home-connections": {
         "alt": {
-            "it": "Il selettore di connessioni di TablePro su Mac, con l’elenco delle connessioni ai database salvate."
+            "it": "Il modulo di connessione di TablePro su Mac, impostato per raggiungere un database PostgreSQL tramite un tunnel SSH."
         },
         "caption": null
     },
@@ -92,6 +98,42 @@
     "linux-home-connections": {
         "alt": {
             "it": "Il modulo di connessione di TablePro per Linux, con un tunnel SSH attraverso un bastion host."
+        },
+        "caption": null
+    },
+    "windows-home-querying": {
+        "alt": {
+            "it": "L’editor SQL di TablePro per Windows, con l’elenco di completamento delle colonne aperto su una query e i risultati sotto."
+        },
+        "caption": null
+    },
+    "windows-home-data-editing": {
+        "alt": {
+            "it": "La griglia dei dati di TablePro per Windows, filtrata per category, con tre modifiche di prezzo non salvate."
+        },
+        "caption": null
+    },
+    "windows-home-schema": {
+        "alt": {
+            "it": "L’editor di struttura di TablePro per Windows, con l’SQL di una nuova colonna mostrato prima dell’esecuzione."
+        },
+        "caption": null
+    },
+    "windows-home-import-export": {
+        "alt": {
+            "it": "La finestra di esportazione di TablePro per Windows, impostata su Excel."
+        },
+        "caption": null
+    },
+    "windows-home-ai-mcp": {
+        "alt": {
+            "it": "L’assistente di TablePro per Windows, che risponde con una query SQL che somma i ricavi per stato dell’ordine."
+        },
+        "caption": null
+    },
+    "windows-home-connections": {
+        "alt": {
+            "it": "Il modulo di connessione di TablePro per Windows, con un tunnel SSH attraverso un jump host e Safe Mode attivo."
         },
         "caption": null
     },

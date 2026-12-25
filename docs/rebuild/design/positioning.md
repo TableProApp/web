@@ -95,16 +95,14 @@ and meta. The Vietnamese column is judged as a fluent Vietnamese developer would
 
 | Slot | English | Tiếng Việt |
 |---|---|---|
-| H1 | A native database client. | Database client native. |
-| Subtitle | Built with each platform’s own toolkit, so it behaves like the rest of your apps. | (in `content/vi/home.json`) |
+| H1 | A database client for everyday work. | Database client cho công việc hằng ngày. |
+| Subtitle | Look up a row, fix a value, run a query. TablePro is a native app on your computer, tablet and phone. | (in `content/vi/home.json`) |
 
-**Why this wording (Home redesign, 2026-11-07):**
+**Why this wording (2026-12-25):**
 
-- **The H1 names two things:** the category (database client) and the implementation (native). It holds no
-  platform, count or universal, so it never changes.
-- **The subtitle says what "native" means** instead of listing engines: each app is built with its platform's own
-  toolkit, so it behaves like the reader's other apps. It names no platform, so it stays true as Linux and later
-  Windows ship. The engines are the databases band directly under the hero (sitemap §D).
+- **The H1 names two things:** the category (database client) and what it is for (everyday work). It holds no platform,
+  count or universal, so it never changes.
+- **The subtitle shows that work in three verbs,** then says "native", which is the proof and not the headline.
 - **No line of facts under the actions.** The owner rejected the dot-separated requirement and platform lines as the
   look of generated pages. Versions and requirements live on `/download`; the platforms are in the hero's picture.
 - **Typography:** Vietnamese headings need line-height ≥ 1.2 for stacked diacritics (design-system §3.3).
@@ -117,8 +115,8 @@ and meta. The Vietnamese column is judged as a fluent Vietnamese developer would
 | Text link | Documentation ↗ | `facts.links.docs` |
 
 **Below the actions:** one illustration of every released platform's app, real captures in their device frames
-(Mac on a MacBook Pro, Linux on a Framework Laptop 13 Pro, iPad Pro, iPhone), layered on one baseline in the
-platform order of §3.3. Windows joins between the Mac and Linux when it ships.
+(Mac on a MacBook Pro, Windows on a laptop drawn for this site, Linux on a Framework Laptop 13 Pro, iPad Pro, iPhone),
+layered on one baseline in the platform order of §3.3.
 
 **Deliberately absent from the hero:** a version number, a file size, "Universal", a star count or "#1 trending",
 "No account", "Free" (the free-to-use sentence sits in the pricing lead, next to the paid plans), and any list of

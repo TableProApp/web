@@ -22,7 +22,7 @@ export type PricingCardVariant = 'full' | 'compact';
 interface PricingCardProps {
     tier: TierId;
     cycle: BillingCycle;
-    // `compact` (the homepage) leaves out the Includes list.
+    // `compact` leaves out the Includes list.
     variant: PricingCardVariant;
     headingLevel: 'h2' | 'h3';
     checkout: Checkout;
@@ -35,10 +35,11 @@ interface PricingCardProps {
     regional: Regional | null;
     // The one plan a page leads with: its card is raised and its button the only filled one.
     leads?: boolean;
+    allFeaturesHref?: string;
 }
 
 // From 1024px the rows sit on the parent's subgrid tracks, so prices, actions and lists line up across the cards.
-export default function PricingCard({ tier, cycle, variant, headingLevel, checkout, seats, maxSeats, onSeatsChange, discountCode, regional, leads = false }: PricingCardProps) {
+export default function PricingCard({ tier, cycle, variant, headingLevel, checkout, seats, maxSeats, onSeatsChange, discountCode, regional, leads = false, allFeaturesHref = '#features' }: PricingCardProps) {
     const { m, plural } = useI18n();
     const { offer } = useCampaign();
     const id = useId();
@@ -116,7 +117,7 @@ export default function PricingCard({ tier, cycle, variant, headingLevel, checko
                 )}
             </div>
 
-            {variant === 'full' && <Includes tier={tier} />}
+            {variant === 'full' && <Includes tier={tier} href={allFeaturesHref} />}
         </article>
     );
 }
@@ -308,7 +309,7 @@ function PaidPrice({ tier, cycle, seats, maxSeats, onSeatsChange, regional, type
     );
 }
 
-function Includes({ tier }: { tier: TierId }) {
+function Includes({ tier, href }: { tier: TierId; href: string }) {
     const { m } = useI18n();
     const copy = m.pricing.tiers[tier];
     const items =
@@ -320,7 +321,7 @@ function Includes({ tier }: { tier: TierId }) {
     return (
         <div className="-mx-(--cell-bleed) border-t border-rule px-(--cell-bleed) pt-5">
             <p className="text-sm leading-[1.3] font-medium text-foreground">{copy.includesTitle}</p>
-            <ul className="type-small mt-3 grid gap-2 text-foreground">
+            <ul className="type-small mt-3 grid gap-x-4 gap-y-2 text-foreground max-lg:grid-cols-2">
                 {items.map((item) => (
                     <li key={item} className="flex items-start gap-2.5">
                         <CheckGlyph className="mt-[0.2em] shrink-0" />
@@ -330,10 +331,10 @@ function Includes({ tier }: { tier: TierId }) {
             </ul>
             {more && (
                 <p className="mt-3">
-                    <a href="#features" className={textLinkClasses('standalone')}>
+                    <LocaleLink href={href} className={textLinkClasses('standalone')}>
                         {m.pricing.allFeatures}
-                        <span aria-hidden="true">↓</span>
-                    </a>
+                        <span aria-hidden="true">{href.startsWith('#') ? '↓' : '→'}</span>
+                    </LocaleLink>
                 </p>
             )}
         </div>

@@ -36,7 +36,31 @@ it('keeps every id an old link to the homepage can name', function (): void {
 it('shows every platform\'s app in the hero, as captures in their frames', function (): void {
     $hero = homeDocument('en')->getElementById('top');
 
-    foreach (['home-hero-mac', 'home-hero-linux', 'home-hero-ipad', 'home-hero-iphone'] as $id) {
+    foreach (['home-hero-mac', 'home-hero-windows', 'home-hero-linux', 'home-hero-ipad', 'home-hero-iphone'] as $id) {
         expect($hero->querySelector("img[src*=\"/{$id}-\"]"))->not->toBeNull("{$id} is not in the hero");
     }
+})->group('ssr');
+
+it('offers the feature captures for every desktop platform, in the site\'s platform order', function (): void {
+    $labels = [];
+
+    foreach (homeDocument('en')->querySelectorAll('#features fieldset label') as $label) {
+        $labels[] = trim($label->textContent);
+    }
+
+    expect($labels)->toBe(['Mac', 'Windows', 'Linux']);
+})->group('ssr');
+
+it('says what each plan includes, and leaves Enterprise and discount codes to /pricing', function (): void {
+    $pricing = homeDocument('en')->getElementById('pricing');
+
+    expect($pricing->textContent)->toContain('Compare & Sync', 'Team Library', 'SQL editor and data grid')
+        ->and($pricing->textContent)->not->toContain('Enterprise')
+        ->and($pricing->textContent)->not->toContain('Have a discount code?')
+        ->and($pricing->querySelector('a[href="/pricing#features"]'))->not->toBeNull();
+})->group('ssr');
+
+it('names every released platform beside the closing download', function (): void {
+    expect(homeDocument('en')->getElementById('open-source')->textContent)
+        ->toContain('Available for Mac, Windows, Linux, iPhone and iPad.');
 })->group('ssr');

@@ -6,17 +6,17 @@
     },
     "og": {
         "kicker": "",
-        "title": "Un client natif de bases de données."
+        "title": "Un client de bases de données pour le travail quotidien."
     },
     "hero": {
-        "title": "Un client natif de bases de données.",
-        "subtitle": "Développé avec le toolkit graphique de chaque plateforme, TablePro se comporte comme vos autres apps.",
+        "title": "Un client de bases de données pour le travail quotidien.",
+        "subtitle": "Retrouvez une ligne, corrigez une valeur, lancez une requête. TablePro est une app native sur votre ordinateur, votre tablette et votre téléphone.",
         "download": "Télécharger",
         "docs": "Documentation"
     },
     "databases": {
         "title": "Bases de données prises en charge",
-        "more": "et d’autres moteurs"
+        "more": "Toutes les bases de données"
     },
     "sponsors": {
         "title": "Sponsors",
@@ -29,21 +29,21 @@
         }
     },
     "features": {
-        "title": "Travailler avec vos bases de données",
+        "title": "Le travail quotidien, sur votre système",
         "platform": "Afficher l’app sur",
         "tabs": "Fonctionnalités",
         "more": "En savoir plus : {feature}",
         "items": {
-            "querying": "Écrivez du SQL avec l’autocomplétion tirée de votre schéma, puis exécutez-le et lisez les résultats en dessous.",
-            "dataEditing": "Modifiez les cellules dans la grille. Les modifications attendent l’enregistrement, et vous pouvez les annuler.",
-            "schema": "Ajoutez et modifiez colonnes, index et clés étrangères. Rien ne change avant l’enregistrement.",
-            "importExport": "Exportez tables et résultats de requêtes vers des fichiers, et importez des fichiers CSV et SQL.",
-            "aiMcp": "Posez des questions sur votre base de données dans un chat, ou laissez votre agent de codage y travailler via MCP.",
-            "connections": "Connectez-vous via SSH et TLS, et enregistrez vos serveurs comme connexions."
+            "querying": "Écrivez du SQL avec la complétion tirée de votre schéma, exécutez-le et lisez le plan de requête quand c’est lent.",
+            "dataEditing": "Filtrez les lignes utiles, modifiez-les dans la grille, prévisualisez le SQL, puis enregistrez ou annulez.",
+            "schema": "Modifiez colonnes, index et clés étrangères, et lisez le SQL avant son exécution.",
+            "importExport": "Exportez en CSV, Excel, JSON, Markdown ou SQL, et importez des fichiers CSV et SQL.",
+            "aiMcp": "Utilisez votre propre fournisseur d’IA ou un modèle local, et laissez votre agent de code travailler avec vos bases via MCP.",
+            "connections": "Atteignez des serveurs privés par SSH, hôtes de rebond compris, et réglez une connexion pour qu’elle demande avant chaque modification ou reste en lecture seule."
         }
     },
     "testimonials": {
-        "title": "Ce qu’en disent les développeurs",
+        "title": "Ce qu’en disent les utilisateurs",
         "lead": "Citations tirées de publications publiques, chacune avec un lien vers l’original.",
         "postOn": "{name} sur {platform}",
         "translatedFrom": {
@@ -52,14 +52,14 @@
             "zh": "Traduit du chinois"
         },
         "more": {
-            "one": "{count} autre avis de développeurs",
-            "other": "{count} autres avis de développeurs"
+            "one": "{count} autre avis",
+            "other": "{count} autres avis"
         },
         "fewer": "Afficher moins"
     },
     "pricing": {
         "title": "Tarifs",
-        "lead": "Utilisation gratuite, sans période d’essai. Pro et Team ajoutent des fonctionnalités, et une licence couvre {deviceLimit} ordinateurs, Mac, Windows ou Linux."
+        "lead": "Utilisation gratuite, sans période d’essai. Pro et Team ajoutent des fonctionnalités."
     },
     "openSource": {
         "title": "Open source",

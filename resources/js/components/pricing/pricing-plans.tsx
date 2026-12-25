@@ -16,19 +16,22 @@ import { useCheckout } from './use-checkout';
 const ALL_TIERS: readonly TierId[] = ['free', 'starter', 'team'];
 
 interface PricingPlansProps {
-    // `compact` (no Includes lists) in the homepage section.
+    // `compact` leaves out the Includes lists.
     variant?: PricingCardVariant;
     headingLevel?: 'h2' | 'h3';
     // /teams shows Team alone, sold monthly or yearly.
     tiers?: readonly TierId[];
     cycles?: readonly BillingCycle[];
     enterprise?: boolean;
+    discount?: boolean;
+    // Where the whole list of paid features is: on /pricing itself, or there from another page.
+    allFeaturesHref?: string;
     className?: string;
 }
 
 // The regional price and the seat maximum arrive after the first render, so the cached page and its structured data
 // carry the list prices and no maximum.
-export default function PricingPlans({ variant = 'full', headingLevel = 'h3', tiers = ALL_TIERS, cycles = PRICING.cycles, enterprise = true, className }: PricingPlansProps) {
+export default function PricingPlans({ variant = 'full', headingLevel = 'h3', tiers = ALL_TIERS, cycles = PRICING.cycles, enterprise = true, discount = true, allFeaturesHref, className }: PricingPlansProps) {
     const { m, fmt, plural } = useI18n();
     const [cycle, setCycle] = useState<BillingCycle>('yearly');
     const [seats, setSeats] = useState<number>(PRICING.tiers.team.seats.min);
@@ -63,6 +66,7 @@ export default function PricingPlans({ variant = 'full', headingLevel = 'h3', ti
                         discountCode={discountCode}
                         regional={regional}
                         leads={single || tier === 'starter'}
+                        allFeaturesHref={allFeaturesHref}
                     />
                 ))}
                 {enterprise && <EnterpriseRow plan="selfHosted" headingLevel={headingLevel} className="max-lg:order-2 lg:col-span-3" />}
@@ -84,7 +88,7 @@ export default function PricingPlans({ variant = 'full', headingLevel = 'h3', ti
                     />{' '}
                     {fmt(m.pricing.finePrint, { merchant: PRICING.merchantOfRecord.name })}
                 </p>
-                <DiscountField onApplied={setDiscountCode} />
+                {discount && <DiscountField onApplied={setDiscountCode} />}
             </div>
         </div>
     );

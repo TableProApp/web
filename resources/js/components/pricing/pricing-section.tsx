@@ -22,8 +22,8 @@ interface PricingSectionProps {
 /**
  * The homepage's pricing section (sitemap §D, row 9; design-system §8.1 §9):
  * a heading and one line on the free core and open source, then the same
- * working plan block as `/pricing`, without the Includes lists, and a link to
- * the full comparison.
+ * working plan block as `/pricing`, without the Enterprise rows and the
+ * discount field, and a link to the full comparison.
  *
  * It is the target of the Mac app's `/?ref=…#pricing` links, so it renders
  * `id="pricing"` on `/` and on `/vi`, and keeps `#license` as an alias.
@@ -45,7 +45,7 @@ export default function PricingSection({ id = 'pricing', aliasId = 'license', ti
             }
         >
             {aliasId && <span id={aliasId} aria-hidden="true" />}
-            <PricingPlans variant="compact" />
+            <PricingPlans allFeaturesHref="/pricing#features" enterprise={false} discount={false} />
         </Section>
     );
 }
