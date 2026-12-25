@@ -125,7 +125,7 @@
                 "href": "/features/data-editing#safe-mode"
             },
             {
-                "text": "<link>MCP 伺服器</link>讓 Claude Code 或 Cursor 等 AI 用戶端在看不到密碼的情況下使用已儲存的連線，在 Mac App 中免費。",
+                "text": "<link>MCP 伺服器</link>讓 Claude Code 或 Cursor 等 AI 用戶端在看不到密碼的情況下使用已儲存的連線，並且免費。",
                 "cite": [],
                 "feature": null,
                 "href": "/features/ai-mcp"
@@ -183,13 +183,13 @@
         {
             "id": "ai",
             "question": "兩者都有 AI 助手嗎？",
-            "answer": "都有。pgAdmin 的 Query Tool 可依自然語言撰寫 SQL，AI Reports 可檢視安全性、效能和設計，服務商可選 Anthropic、OpenAI，或透過 Ollama、Docker Model Runner 使用本機模型。TablePro 的 AI 助手在 Mac App 中免費，可自選服務商，TablePro 另提供 MCP 伺服器給外部 AI 用戶端使用。<link>了解 TablePro 中的 AI</link>。",
+            "answer": "都有。pgAdmin 的 Query Tool 可依自然語言撰寫 SQL，AI Reports 可檢視安全性、效能和設計，服務商可選 Anthropic、OpenAI，或透過 Ollama、Docker Model Runner 使用本機模型。TablePro 的 AI 助手免費，可自選服務商，TablePro 另提供 MCP 伺服器給外部 AI 用戶端使用。<link>了解 TablePro 中的 AI</link>。",
             "href": "/features/ai-mcp"
         },
         {
             "id": "web",
             "question": "團隊能像共用 pgAdmin 伺服器那樣共用 TablePro 嗎？",
-            "answer": "無法透過瀏覽器：TablePro 在每台 Mac 上執行。團隊成員可透過連線檔案分享連線，或在 Team 方案中使用 Team Catalog 和 Team Library。<link>了解分享方式</link>。",
+            "answer": "無法透過瀏覽器：TablePro 在每個人的電腦上執行。團隊成員可透過連線檔案分享連線，或在 Team 方案中使用 Team Catalog 和 Team Library。<link>了解分享方式</link>。",
             "href": "/features/sync-and-teams"
         }
     ],

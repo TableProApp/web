@@ -32,7 +32,7 @@
         },
         "queryBuilder": {
             "label": "ビジュアルクエリビルダー",
-            "tablepro": "なし"
+            "tablepro": "Mac では Build Join Query でテーブルと列を選ぶと、外部キーから結合を書く。本格的なクエリデザイナーはなし"
         },
         "scheduler": {
             "label": "タスクのスケジュール実行",
@@ -83,7 +83,7 @@
                 "href": null
             },
             {
-                "text": "<link>AI アシスタントと MCP サーバー</link>は Mac アプリで無料です。AI プロバイダーを選べ、MCP サーバーを通じて Claude Code や Cursor などが、パスワードを見ずに保存済みの接続を使えます。",
+                "text": "<link>AI アシスタントと MCP サーバー</link>は無料です。AI プロバイダーを選べ、MCP サーバーを通じて Claude Code や Cursor などが、パスワードを見ずに保存済みの接続を使えます。",
                 "cite": [],
                 "feature": null,
                 "href": "/features/ai-mcp"
@@ -112,7 +112,7 @@
                 "href": "/databases"
             },
             {
-                "text": "ビジュアルクエリビルダーやタスクスケジューラーはありません。",
+                "text": "本格的なビジュアルクエリデザイナーやタスクスケジューラーはありません。",
                 "cite": [],
                 "feature": null,
                 "href": null
@@ -128,7 +128,7 @@
             "DBeaver を削除する前に、パスワード付きだった接続を開き、引き継がれたことを確認します。"
         ],
         "after": [
-            "SQL スクリプト、クエリ履歴、キーボードショートカットは DBeaver に残ります。"
+            "保存済みクエリは引き継がれます。クエリ履歴は DBeaver に残ります。"
         ],
         "docs": "/mac/switch"
     },

@@ -60,7 +60,7 @@
             "nav": "Was dein Gerät verlässt",
             "title": "Dein Datenbankverkehr läuft nie über TablePro",
             "text": [
-                "Abgesehen von deinen Datenbankservern und SSH-Hosts ist das alles, was die Apps senden."
+                "Abgesehen von Verbindungen zu deinen Datenbankservern und SSH-Hosts senden die Apps Folgendes."
             ],
             "table": {
                 "caption": "Was die Apps senden, wann und wie du es abschaltest",
@@ -72,7 +72,7 @@
                 ],
                 "rows": [
                     [
-                        "PostHog, von Mac und Linux",
+                        "PostHog, von Mac, Windows und Linux",
                         "Nutzungsereignisse, nie Hostnamen, Benutzernamen, Passwörter, Abfragen oder Zeilen",
                         "Standardmäßig an",
                         "<ui>Share Usage Data</ui> in den Datenschutzeinstellungen der App"
@@ -97,7 +97,7 @@
                     ],
                     [
                         "Dein KI-Anbieter",
-                        "Deine Frage, das Schema und die gerade verwendete Abfrage",
+                        "Deine Frage, das Schema und die gerade verwendete Abfrage. Zeilen nur, wenn du sie erlaubst oder ihn Abfragen ausführen lässt",
                         "Wenn du den Assistenten fragst",
                         "Keinen Anbieter hinzufügen"
                     ],
@@ -118,6 +118,18 @@
                         "Verbindungen und gespeicherte Abfragen, die du veröffentlichst, für den Server lesbar, Passwörter Ende-zu-Ende-verschlüsselt",
                         "Wenn du veröffentlichst",
                         "Nichts veröffentlichen"
+                    ],
+                    [
+                        "Geteilte Links, auf dem Server von TablePro",
+                        "Die Abfrage, der Titel und die Zeilen, die du teilst. Ausgeblendete Spalten werden nie gesendet, maskierte nur so, wie die Maske sie hinterlässt",
+                        "Wenn du einen Link erstellst",
+                        "Den Link widerrufen"
+                    ],
+                    [
+                        "updates.tablepro.app",
+                        "Deine IP-Adresse, um die Plugin-Liste auf dem Mac und die Liste der KI-Modelle abzurufen",
+                        "Beim Start der Mac-App und wenn du Claude, OpenAI, Gemini, xAI oder Meta nutzt",
+                        "Den KI-Anbieter entfernen; eine Organisation kann die Plugin-Liste abschalten"
                     ]
                 ]
             },
@@ -160,7 +172,7 @@
                     [
                         "Der Assistent mit einem Cloud-Anbieter",
                         "Dein Anbieter, zu seinen Bedingungen",
-                        "Ergebniszeilen gehen nur mit, wenn du es erlaubst."
+                        "Ergebniszeilen gehen nur mit, wenn du es erlaubst oder den Assistenten Abfragen ausführen lässt."
                     ],
                     [
                         "Der Assistent mit einem lokalen Modell",
@@ -233,7 +245,7 @@
             "nav": "Safe Mode",
             "title": "Jede Verbindung hat ihre eigene Safe-Mode-Stufe",
             "text": [
-                "Auf dem Mac gibt es die Stufen {macSafeModeLevels}: Ask First fragt vor einem Schreibvorgang, Ask with Touch ID or Password prüft zusätzlich, ob du es bist, und Read-Only verweigert Schreibvorgänge. Ein Schalter erweitert beide Ask-Stufen auf Lesevorgänge. Auf jeder Stufe fragen DROP, TRUNCATE und ein DELETE ohne WHERE zuerst nach.",
+                "Auf dem Mac gibt es die Stufen {macSafeModeLevels}: Ask First fragt vor einem Schreibvorgang, Ask with Touch ID or Password prüft zusätzlich, ob du es bist, und Read-Only verweigert Schreibvorgänge. Ein Schalter erweitert beide Ask-Stufen auf Lesevorgänge. Auf jeder Stufe fragen DROP, TRUNCATE und ein DELETE ohne WHERE zuerst nach, unter Windows und Linux auch ein UPDATE ohne WHERE.",
                 "Windows hat {windowsSafeModeLevels}, Linux {linuxSafeModeLevels}, iPhone und iPad haben {iosSafeModeLevels}. Eine Organisation kann auf ihren Macs eine Mindeststufe erzwingen."
             ],
             "notes": [

@@ -33,7 +33,7 @@
             "id": "history",
             "title": "參數、歷史與已儲存查詢",
             "text": [
-                "寫下 <code>:customer_id</code>，TablePro 會在查詢執行前詢問值。依文字、來源、失敗或時間範圍搜尋歷史：保留 {historyEntries} 條記錄，期限為 {historyDays} 天，絕不參與同步。",
+                "寫下 <code>:customer_id</code>，TablePro 會在查詢執行前詢問值。依文字、來源、失敗或時間範圍搜尋歷史：保留 {historyEntries} 條記錄，期限為 {historyDays} 天。iCloud 從不同步歷史；TablePro Sync 會同步，並採用端對端加密。",
                 "儲存常用查詢，或將 <code>.sql</code> 檔案資料夾連結到側邊欄，支援雙向更新和 Git 狀態。"
             ],
             "notes": [

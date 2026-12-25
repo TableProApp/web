@@ -26,7 +26,7 @@
                 "외래 키를 따라 참조 행으로 이동하거나 현재 위치에서 미리 보고, JSON 값을 트리로 여세요."
             ],
             "notes": [
-                "저장된 필터와 강조 규칙은 만든 Mac에만 남습니다."
+                "저장된 필터와 강조 규칙은 만든 컴퓨터에만 남습니다."
             ],
             "docs": "/mac/filter"
         },
@@ -50,10 +50,10 @@
             "id": "safe-mode",
             "title": "Safe Mode",
             "text": [
-                "연결마다 수준을 지정하세요. 기본값인 {macSafeModeDefault}에서는 묻지 않고 구문을 실행합니다. Ask First는 변경을 확인하고, Ask with Touch ID or Password는 본인인지도 확인하며, Read-Only는 쓰기를 차단합니다. 스위치를 켜면 두 Ask 수준이 읽기까지 확인합니다. DROP, TRUNCATE, WHERE 없는 DELETE는 항상 확인합니다. Safe Mode는 무료입니다."
+                "연결마다 수준을 지정하세요. 기본값인 {macSafeModeDefault}에서는 묻지 않고 구문을 실행합니다. Ask First는 변경을 확인하고, Ask with Touch ID or Password는 본인인지도 확인하며, Read-Only는 쓰기를 차단합니다. 스위치를 켜면 두 Ask 수준이 읽기까지 확인합니다. DROP, TRUNCATE, WHERE 없는 DELETE는 항상 확인합니다. WHERE 없는 UPDATE는 확인하지 않으므로, 이것이 중요한 연결에는 Ask First를 사용하세요. Safe Mode는 무료입니다."
             ],
             "notes": [
-                "Windows는 {windowsSafeModeLevels}, Linux는 {linuxSafeModeLevels} 수준을 제공합니다. iPhone과 iPad는 {iosSafeModeLevels} 수준을 제공합니다."
+                "Windows는 {windowsSafeModeLevels}, Linux는 {linuxSafeModeLevels} 수준을 제공합니다. 둘 다 WHERE 없는 UPDATE 전에도 확인합니다. iPhone과 iPad는 {iosSafeModeLevels} 수준을 제공합니다."
             ],
             "docs": "/mac/safe-mode",
             "asset": "features-data-editing-safe-mode"

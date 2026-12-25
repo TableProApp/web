@@ -86,7 +86,7 @@
                 "href": null
             },
             {
-                "text": "<link>Trợ lý AI</link> TablePro miễn phí trên Mac; chọn nhà cung cấp cloud hoặc model local. Nhà cung cấp có thể tính phí. JetBrains AI có quota credit, nhận key nhà cung cấp hoặc model local.",
+                "text": "<link>Trợ lý AI</link> TablePro miễn phí; chọn nhà cung cấp cloud hoặc model local. Nhà cung cấp có thể tính phí. JetBrains AI có quota credit, nhận key nhà cung cấp hoặc model local.",
                 "cite": [
                     "cells.ai"
                 ],
@@ -94,7 +94,7 @@
                 "href": "/features/ai-mcp"
             },
             {
-                "text": "Cả hai đều có MCP server. <link>MCP server của TablePro</link> miễn phí, chỉ lắng nghe trên máy Mac của bạn, và mỗi connection tự quyết định ứng dụng bên ngoài được làm gì: Blocked, Read Only hoặc Read & Write.",
+                "text": "Cả hai đều có MCP server. <link>MCP server của TablePro</link> miễn phí, chỉ lắng nghe trên máy tính của bạn, và mỗi connection tự quyết định ứng dụng bên ngoài được làm gì: Blocked, Read Only hoặc Read & Write.",
                 "cite": [
                     "cells.mcp"
                 ],
@@ -144,7 +144,7 @@
             "Trước khi gỡ DataGrip, hãy mở thử một connection có mật khẩu để chắc rằng mật khẩu đã được chuyển sang."
         ],
         "after": [
-            "Console, scratch file, lịch sử query và phím tắt vẫn nằm lại trong DataGrip.",
+            "Query đã lưu được chuyển sang. Lịch sử query và scratch file vẫn nằm lại trong DataGrip.",
             "Mật khẩu mà DataGrip bảo vệ bằng master password thì không đọc được. Những connection đó được chuyển sang không kèm mật khẩu, và bạn tự nhập lại mật khẩu trong TablePro."
         ],
         "docs": "/mac/switch"

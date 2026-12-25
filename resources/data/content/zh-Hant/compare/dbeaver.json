@@ -32,7 +32,7 @@
         },
         "queryBuilder": {
             "label": "視覺化查詢建立器",
-            "tablepro": "不提供"
+            "tablepro": "Mac 上的 Build Join Query 可選擇資料表和欄位，並依外鍵寫出 JOIN。沒有完整的查詢設計工具"
         },
         "scheduler": {
             "label": "排程工作",
@@ -83,7 +83,7 @@
                 "href": null
             },
             {
-                "text": "<link>AI 助理和 MCP 伺服器</link>在 Mac App 中免費。您可選擇 AI 供應商，MCP 伺服器讓 Claude Code 或 Cursor 等用戶端在不看到密碼的情況下使用已儲存連線。",
+                "text": "<link>AI 助理和 MCP 伺服器</link>免費。您可選擇 AI 供應商，MCP 伺服器讓 Claude Code 或 Cursor 等用戶端在不看到密碼的情況下使用已儲存連線。",
                 "cite": [],
                 "feature": null,
                 "href": "/features/ai-mcp"
@@ -112,7 +112,7 @@
                 "href": "/databases"
             },
             {
-                "text": "沒有視覺化查詢建立器或工作排程器。",
+                "text": "沒有完整的視覺化查詢設計工具或工作排程器。",
                 "cite": [],
                 "feature": null,
                 "href": null
@@ -128,7 +128,7 @@
             "刪除 DBeaver 前，開啟一個原本有密碼的連線，確認密碼已成功移轉。"
         ],
         "after": [
-            "SQL 指令碼、查詢歷史和鍵盤快捷鍵留在 DBeaver 中。"
+            "已儲存查詢會一併移轉，查詢歷史留在 DBeaver 中。"
         ],
         "docs": "/mac/switch"
     },

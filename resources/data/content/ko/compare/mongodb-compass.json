@@ -109,7 +109,7 @@
                 "href": null
             },
             {
-                "text": "<link>AI 도우미</link>는 클라우드나 Mac에서 원하는 AI 제공업체로 작동하며 MCP 서버로 외부 AI 클라이언트가 저장된 연결을 씁니다. 둘 다 무료입니다. Compass의 AI 기능은 Azure OpenAI를 사용합니다.",
+                "text": "<link>AI 도우미</link>는 클라우드나 내 컴퓨터에서 원하는 AI 제공업체로 작동하며 MCP 서버로 외부 AI 클라이언트가 저장된 연결을 씁니다. 둘 다 무료입니다. Compass의 AI 기능은 Azure OpenAI를 사용합니다.",
                 "cite": [
                     "cells.ai"
                 ],
@@ -117,7 +117,7 @@
                 "href": "/features/ai-mcp"
             },
             {
-                "text": "연결마다 <link>Safe Mode</link> 수준이 있습니다. MongoDB에서는 모든 명령문을 쓰기로 취급하므로 엄격한 수준에서는 명령문을 하나씩 확인하거나 차단합니다.",
+                "text": "연결마다 <link>Safe Mode</link> 수준이 있습니다. db.orders.find() 같은 단순한 단일 호출은 읽기로 취급합니다. 변수나 반복문이 있는 스크립트는 쓰기로 취급하므로 엄격한 수준에서는 확인하거나 차단합니다.",
                 "cite": [],
                 "feature": null,
                 "href": "/features/data-editing#safe-mode"
@@ -167,7 +167,7 @@
         {
             "id": "ai",
             "question": "각각 어떤 AI를 쓰나요?",
-            "answer": "Compass의 자연어 쿼리와 도우미는 Azure OpenAI를 사용하며 설정에서 AI 기능을 끌 수 있습니다. TablePro의 AI 도우미는 Mac에서 실행하는 모델을 포함해 원하는 제공업체를 쓰며 Mac 앱에서 무료입니다. <link>TablePro의 AI 읽기</link>.",
+            "answer": "Compass의 자연어 쿼리와 도우미는 Azure OpenAI를 사용하며 설정에서 AI 기능을 끌 수 있습니다. TablePro의 AI 도우미는 내 컴퓨터에서 실행하는 모델을 포함해 원하는 제공업체를 쓰며 무료입니다. <link>TablePro의 AI 읽기</link>.",
             "href": "/features/ai-mcp"
         }
     ],

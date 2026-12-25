@@ -30,7 +30,7 @@
             "title": "连接",
             "text": [
                 "输入主机或副本集的 <code>host:port</code> 列表，或粘贴 <code>mongodb://</code> 或 <code>mongodb+srv://</code> URL。可使用 SCRAM-SHA-1、SCRAM-SHA-256、X.509 或 AWS IAM 登录，并将 <ui>Auth Database</ui> 设为定义您用户的数据库。",
-                "以 <code>.mongodb.net</code> 结尾的主机会开启 MongoDB Atlas 所需的 SRV 和 TLS；请先将您的 IP 地址加入集群的访问列表，否则连接会超时。新连接默认关闭 TLS，Preferred 的行为等同 Required。Read Preference 和 Write Concern 按连接设置。"
+                "以 <code>.mongodb.net</code> 结尾的主机会开启 MongoDB Atlas 所需的 SRV 和 TLS；请先将您的 IP 地址加入集群的访问列表，否则连接会超时。在 Windows 上，请连接单台服务器：目前尚不支持 Atlas、SRV 地址和副本集。新连接默认关闭 TLS，Preferred 的行为等同 Required。Read Preference 和 Write Concern 按连接设置。"
             ],
             "notes": [
                 "通过 SSH 隧道连接时仅使用列表中的第一个主机，因此该会话不进行副本集发现和故障转移。"

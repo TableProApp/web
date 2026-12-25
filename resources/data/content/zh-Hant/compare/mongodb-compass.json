@@ -109,7 +109,7 @@
                 "href": null
             },
             {
-                "text": "<link>AI 助手</link>使用您選擇的 AI 服務商，可用雲端或 Mac 本機模型，MCP 伺服器讓外部 AI 用戶端使用您已儲存的連線。兩者均免費。Compass 的 AI 功能使用 Azure OpenAI。",
+                "text": "<link>AI 助手</link>使用您選擇的 AI 服務商，可用雲端模型或您電腦上的本機模型，MCP 伺服器讓外部 AI 用戶端使用您已儲存的連線。兩者均免費。Compass 的 AI 功能使用 Azure OpenAI。",
                 "cite": [
                     "cells.ai"
                 ],
@@ -117,7 +117,7 @@
                 "href": "/features/ai-mcp"
             },
             {
-                "text": "每個連線都有 <link>Safe Mode</link> 層級。在 MongoDB 上，每個陳述式都視為寫入，因此較嚴格的層級會逐一確認或封鎖。",
+                "text": "每個連線都有 <link>Safe Mode</link> 層級。像 db.orders.find() 這樣的單一普通呼叫視為讀取。含變數或迴圈的指令碼視為寫入，因此較嚴格的層級會確認或封鎖它。",
                 "cite": [],
                 "feature": null,
                 "href": "/features/data-editing#safe-mode"
@@ -167,7 +167,7 @@
         {
             "id": "ai",
             "question": "兩者分別使用哪種 AI？",
-            "answer": "Compass 的自然語言查詢和助手使用 Azure OpenAI，可在設定中關閉 AI 功能。TablePro 的 AI 助手使用您選擇的服務商，包括在 Mac 上執行的模型，在 Mac App 中免費。<link>了解 TablePro 中的 AI</link>。",
+            "answer": "Compass 的自然語言查詢和助手使用 Azure OpenAI，可在設定中關閉 AI 功能。TablePro 的 AI 助手使用您選擇的服務商，包括在您的電腦上執行的模型，並且免費。<link>了解 TablePro 中的 AI</link>。",
             "href": "/features/ai-mcp"
         }
     ],

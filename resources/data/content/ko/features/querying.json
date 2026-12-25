@@ -33,7 +33,7 @@
             "id": "history",
             "title": "매개변수, 기록 및 저장된 쿼리",
             "text": [
-                "<code>:customer_id</code> 같은 매개변수를 쓰면 쿼리 실행 전에 TablePro가 값을 묻습니다. 텍스트, 출처, 실패, 기간으로 기록을 검색하세요. 기록은 {historyDays}일 동안 {historyEntries}개 항목을 보관하며 동기화하지 않습니다.",
+                "<code>:customer_id</code> 같은 매개변수를 쓰면 쿼리 실행 전에 TablePro가 값을 묻습니다. 텍스트, 출처, 실패, 기간으로 기록을 검색하세요. 기록은 {historyDays}일 동안 {historyEntries}개 항목을 보관합니다. iCloud로는 동기화되지 않으며, TablePro Sync는 종단 간 암호화해 동기화합니다.",
                 "자주 쓰는 쿼리를 저장하거나 <code>.sql</code> 파일 폴더를 사이드바에 연결하세요. 양방향 업데이트와 Git 상태를 지원합니다."
             ],
             "notes": [

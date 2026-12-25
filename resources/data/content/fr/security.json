@@ -60,7 +60,7 @@
             "nav": "Ce qui quitte votre appareil",
             "title": "Le trafic de vos bases de données ne passe jamais par TablePro",
             "text": [
-                "En dehors de vos serveurs de bases de données et de vos hôtes SSH, voici tout ce que les apps envoient."
+                "En dehors de vos serveurs de bases de données et de vos hôtes SSH, voici ce que les apps envoient."
             ],
             "table": {
                 "caption": "Ce que les apps envoient, quand, et comment le désactiver",
@@ -72,7 +72,7 @@
                 ],
                 "rows": [
                     [
-                        "PostHog, depuis Mac et Linux",
+                        "PostHog, depuis Mac, Windows et Linux",
                         "Des événements d’utilisation, jamais de noms d’hôtes, de noms d’utilisateur, de mots de passe, de requêtes ni de lignes",
                         "Activé par défaut",
                         "<ui>Partager des données d’utilisation</ui> (Share Usage Data) dans les réglages de confidentialité de l’app"
@@ -97,7 +97,7 @@
                     ],
                     [
                         "Votre fournisseur d’IA",
-                        "Votre question, le schéma et la requête en cours",
+                        "Votre question, le schéma et la requête en cours. Des lignes seulement si vous les autorisez ou laissez l’assistant exécuter des requêtes",
                         "Quand vous interrogez l’assistant",
                         "N’ajouter aucun fournisseur"
                     ],
@@ -118,6 +118,18 @@
                         "Les connexions et requêtes enregistrées que vous publiez, lisibles par le serveur, mots de passe chiffrés de bout en bout",
                         "Quand vous publiez",
                         "Ne rien publier"
+                    ],
+                    [
+                        "Liens partagés, sur le serveur de TablePro",
+                        "La requête, le titre et les lignes que vous choisissez de partager. Les colonnes cachées ne sont jamais envoyées, et les colonnes masquées ne le sont que telles que le masque les laisse",
+                        "Quand vous créez un lien",
+                        "Révoquer le lien"
+                    ],
+                    [
+                        "updates.tablepro.app",
+                        "Votre adresse IP, pour récupérer la liste des plugins sur Mac et la liste des modèles d’IA",
+                        "Au lancement de l’app Mac, et quand vous utilisez Claude, OpenAI, Gemini, xAI ou Meta",
+                        "Supprimer le fournisseur d’IA ; une organisation peut désactiver la liste des plugins"
                     ]
                 ]
             },
@@ -160,7 +172,7 @@
                     [
                         "L’assistant, avec un fournisseur cloud",
                         "Votre fournisseur, selon ses conditions",
-                        "Les lignes de résultat ne partent que si vous l’autorisez."
+                        "Les lignes de résultat ne partent que si vous l’autorisez, ou si vous laissez l’assistant exécuter des requêtes."
                     ],
                     [
                         "L’assistant, avec un modèle local",
@@ -233,7 +245,7 @@
             "nav": "Safe Mode",
             "title": "Chaque connexion a son propre niveau de Safe Mode",
             "text": [
-                "Sur Mac, les niveaux sont {macSafeModeLevels} : Ask First demande confirmation avant une écriture, Ask with Touch ID or Password vérifie aussi que c’est bien vous, et Read-Only refuse les écritures. Un interrupteur étend les deux niveaux Ask aux lectures. À tous les niveaux, DROP, TRUNCATE et un DELETE sans WHERE demandent d’abord confirmation.",
+                "Sur Mac, les niveaux sont {macSafeModeLevels} : Ask First demande confirmation avant une écriture, Ask with Touch ID or Password vérifie aussi que c’est bien vous, et Read-Only refuse les écritures. Un interrupteur étend les deux niveaux Ask aux lectures. À tous les niveaux, DROP, TRUNCATE et un DELETE sans WHERE demandent d’abord confirmation, tout comme un UPDATE sans WHERE sur Windows et Linux.",
                 "Windows propose {windowsSafeModeLevels}, Linux {linuxSafeModeLevels}, et iPhone et iPad {iosSafeModeLevels}. Une organisation peut imposer un niveau minimal sur ses Mac."
             ],
             "notes": [

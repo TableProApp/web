@@ -63,7 +63,7 @@
             "id": "copy",
             "title": "データベース間でテーブルをコピー",
             "text": [
-                "Copy To は、DDL、行数、型変換を確認したあと、テーブルとデータを別のデータベースに移します。エンジンをまたいでも使えます。変換で制約が失われる場合があります。MariaDB の <code>ENUM</code> は PostgreSQL の <code>VARCHAR</code> になります。Duplicate Database と Transfer To も無料です。"
+                "Copy To は、DDL、行数、型変換を確認したあと、テーブルとデータを別のデータベースに移します。エンジンをまたいでも使えます。変換で制約が失われる場合があります。MariaDB の <code>ENUM</code> は PostgreSQL の <code>VARCHAR</code> になります。Duplicate Database も無料です。"
             ],
             "docs": "/mac/copy",
             "asset": "features-schema-copy"

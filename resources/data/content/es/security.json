@@ -60,7 +60,7 @@
             "nav": "Qué sale de tu dispositivo",
             "title": "El tráfico de tus bases de datos nunca pasa por TablePro",
             "text": [
-                "Aparte de tus servidores de bases de datos y hosts SSH, esto es todo lo que envían las apps."
+                "Aparte de tus servidores de bases de datos y hosts SSH, esto es lo que envían las apps."
             ],
             "table": {
                 "caption": "Qué envían las apps, cuándo y cómo desactivarlo",
@@ -72,7 +72,7 @@
                 ],
                 "rows": [
                     [
-                        "PostHog, desde Mac y Linux",
+                        "PostHog, desde Mac, Windows y Linux",
                         "Eventos de uso, nunca nombres de host, usuarios, contraseñas, consultas ni filas",
                         "Activado por defecto",
                         "<ui>Share Usage Data</ui> en los ajustes de privacidad de la app"
@@ -97,7 +97,7 @@
                     ],
                     [
                         "Tu proveedor de IA",
-                        "Tu pregunta, el esquema y la consulta en curso",
+                        "Tu pregunta, el esquema y la consulta en curso. Filas solo si las permites o dejas que el asistente ejecute consultas",
                         "Cuando preguntas al asistente",
                         "No añadir ningún proveedor"
                     ],
@@ -118,6 +118,18 @@
                         "Las conexiones y consultas guardadas que publiques, legibles para el servidor, con las contraseñas cifradas de extremo a extremo",
                         "Cuando publicas",
                         "No publicar nada"
+                    ],
+                    [
+                        "Enlaces compartidos, en el servidor de TablePro",
+                        "La consulta, el título y las filas que elijas compartir. Las columnas ocultas nunca se envían, y las enmascaradas solo como las deja la máscara",
+                        "Cuando creas un enlace",
+                        "Revocar el enlace"
+                    ],
+                    [
+                        "updates.tablepro.app",
+                        "Tu dirección IP, para obtener la lista de plugins en el Mac y la lista de modelos de IA",
+                        "Al abrir la app para Mac, y cuando usas Claude, OpenAI, Gemini, xAI o Meta",
+                        "Quitar el proveedor de IA; una organización puede desactivar la lista de plugins"
                     ]
                 ]
             },
@@ -160,7 +172,7 @@
                     [
                         "El asistente, con un proveedor en la nube",
                         "Tu proveedor, según sus condiciones",
-                        "Las filas de resultados solo se envían si lo permites."
+                        "Las filas de resultados solo se envían si lo permites, o si dejas que el asistente ejecute consultas."
                     ],
                     [
                         "El asistente, con un modelo local",
@@ -233,7 +245,7 @@
             "nav": "Safe Mode",
             "title": "Cada conexión tiene su propio nivel de Safe Mode",
             "text": [
-                "En el Mac, los niveles son {macSafeModeLevels}: Ask First pregunta antes de una escritura, Ask with Touch ID or Password comprueba además que eres tú y Read-Only rechaza las escrituras. Un interruptor extiende los dos niveles Ask a las lecturas. En todos los niveles, DROP, TRUNCATE y un DELETE sin WHERE preguntan primero.",
+                "En el Mac, los niveles son {macSafeModeLevels}: Ask First pregunta antes de una escritura, Ask with Touch ID or Password comprueba además que eres tú y Read-Only rechaza las escrituras. Un interruptor extiende los dos niveles Ask a las lecturas. En todos los niveles, DROP, TRUNCATE y un DELETE sin WHERE preguntan primero, y en Windows y Linux también un UPDATE sin WHERE.",
                 "Windows tiene {windowsSafeModeLevels}; Linux, {linuxSafeModeLevels}, e iPhone y iPad, {iosSafeModeLevels}. Una organización puede imponer un nivel mínimo en sus Macs."
             ],
             "notes": [

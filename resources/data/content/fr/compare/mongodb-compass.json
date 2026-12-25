@@ -109,7 +109,7 @@
                 "href": null
             },
             {
-                "text": "L’<link>assistant IA</link> fonctionne avec le fournisseur d’IA de votre choix, dans le cloud ou sur votre Mac, et le serveur MCP permet aux clients IA externes d’utiliser vos connexions enregistrées. Les deux sont gratuits. Les fonctions IA de Compass utilisent Azure OpenAI.",
+                "text": "L’<link>assistant IA</link> fonctionne avec le fournisseur d’IA de votre choix, dans le cloud ou sur votre ordinateur, et le serveur MCP permet aux clients IA externes d’utiliser vos connexions enregistrées. Les deux sont gratuits. Les fonctions IA de Compass utilisent Azure OpenAI.",
                 "cite": [
                     "cells.ai"
                 ],
@@ -117,7 +117,7 @@
                 "href": "/features/ai-mcp"
             },
             {
-                "text": "Chaque connexion a un niveau de <link>Safe Mode</link>. Sur MongoDB, chaque instruction compte comme une écriture : les niveaux les plus stricts confirment ou bloquent chacune.",
+                "text": "Chaque connexion a un niveau de <link>Safe Mode</link>. Un appel simple et isolé comme db.orders.find() compte comme une lecture. Un script avec des variables ou une boucle compte comme une écriture : les niveaux les plus stricts demandent confirmation ou le bloquent.",
                 "cite": [],
                 "feature": null,
                 "href": "/features/data-editing#safe-mode"
@@ -167,7 +167,7 @@
         {
             "id": "ai",
             "question": "Quelle IA chacun utilise-t-il ?",
-            "answer": "Les requêtes en langage naturel et l’assistant de Compass utilisent Azure OpenAI, et vous pouvez désactiver les fonctions IA dans ses réglages. L’assistant IA de TablePro utilise le fournisseur de votre choix, y compris un modèle sur votre Mac, et il est gratuit dans l’app Mac. <link>Découvrez l’IA dans TablePro</link>.",
+            "answer": "Les requêtes en langage naturel et l’assistant de Compass utilisent Azure OpenAI, et vous pouvez désactiver les fonctions IA dans ses réglages. L’assistant IA de TablePro utilise le fournisseur de votre choix, y compris un modèle sur votre ordinateur, et il est gratuit. <link>Découvrez l’IA dans TablePro</link>.",
             "href": "/features/ai-mcp"
         }
     ],

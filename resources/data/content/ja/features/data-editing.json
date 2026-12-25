@@ -26,7 +26,7 @@
                 "外部キーから参照先の行に移動するか、その場でプレビューできます。JSON 値はツリーで開けます。"
             ],
             "notes": [
-                "保存済みフィルターとハイライトルールは、作成した Mac に残ります。"
+                "保存済みフィルターとハイライトルールは、作成したコンピューターに残ります。"
             ],
             "docs": "/mac/filter"
         },
@@ -50,10 +50,10 @@
             "id": "safe-mode",
             "title": "Safe Mode",
             "text": [
-                "接続ごとにレベルを設定します。既定の {macSafeModeDefault} は確認なしで文を実行します。Ask First は変更を確認し、Ask with Touch ID or Password は本人確認も行い、Read-Only は書き込みをブロックします。スイッチをオンにすると、どちらの Ask レベルも読み取りまで確認します。DROP、TRUNCATE、WHERE のない DELETE は常に確認が必要です。Safe Mode は無料です。"
+                "接続ごとにレベルを設定します。既定の {macSafeModeDefault} は確認なしで文を実行します。Ask First は変更を確認し、Ask with Touch ID or Password は本人確認も行い、Read-Only は書き込みをブロックします。スイッチをオンにすると、どちらの Ask レベルも読み取りまで確認します。DROP、TRUNCATE、WHERE のない DELETE は常に確認が必要です。WHERE のない UPDATE は確認しないため、それが問題になる接続では Ask First を使ってください。Safe Mode は無料です。"
             ],
             "notes": [
-                "Windows は {windowsSafeModeLevels}、Linux は {linuxSafeModeLevels} を提供します。iPhone と iPad は {iosSafeModeLevels} を提供します。"
+                "Windows は {windowsSafeModeLevels}、Linux は {linuxSafeModeLevels} を提供します。どちらも WHERE のない UPDATE の前にも確認します。iPhone と iPad は {iosSafeModeLevels} を提供します。"
             ],
             "docs": "/mac/safe-mode",
             "asset": "features-data-editing-safe-mode"

@@ -19,7 +19,7 @@
         ],
         "competitor": [
             "Client chạy trên web server.",
-            "Connection Firebird, Azure Cosmos DB hoặc Firestore.",
+            "Connection Firebird hoặc Azure Cosmos DB.",
             "Visual query designer trong {cells.queryDesigner.edition}, hoặc sync DbGate Cloud."
         ]
     },
@@ -108,7 +108,7 @@
                 "href": null
             },
             {
-                "text": "<link>Trợ lý AI</link> miễn phí trong ứng dụng Mac, với nhà cung cấp AI do bạn chọn, trên cloud hoặc ngay trên máy Mac. Database chat của DbGate nằm trong các bản trả phí và đi qua gateway của DbGate tới OpenAI.",
+                "text": "<link>Trợ lý AI</link> miễn phí, với nhà cung cấp AI do bạn chọn, trên cloud hoặc ngay trên máy tính của bạn. Database chat của DbGate nằm trong các bản trả phí và đi qua gateway của DbGate tới OpenAI.",
                 "cite": [
                     "cells.ai"
                 ],
@@ -161,7 +161,7 @@
                 "href": null
             },
             {
-                "text": "Không có công cụ thiết kế query trực quan.",
+                "text": "Không có công cụ thiết kế query trực quan đầy đủ. Trên Mac, <ui>Tạo truy vấn JOIN…</ui> (Build Join Query…) viết các phép join từ khóa ngoại.",
                 "cite": [],
                 "feature": null,
                 "href": null

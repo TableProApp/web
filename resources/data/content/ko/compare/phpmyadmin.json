@@ -1,7 +1,7 @@
 {
     "seo": {
         "title": "TablePro vs phpMyAdmin: 데스크톱 또는 브라우저",
-        "description": "phpMyAdmin은 웹 서버에서 실행해 브라우저로 열고 TablePro는 Mac에서 직접·SSH로 연결합니다. 데이터베이스·설정·접근을 비교합니다."
+        "description": "phpMyAdmin은 웹 서버에서 실행해 브라우저로 열고 TablePro는 컴퓨터에서 직접·SSH로 연결합니다. 데이터베이스·설정·접근을 비교합니다."
     },
     "og": {
         "kicker": "비교",
@@ -29,7 +29,7 @@
     "rows": {
         "cpanel": {
             "label": "cPanel에 포함",
-            "tablepro": "아니요. Mac에서 실행해 서버에 연결"
+            "tablepro": "아니요. 컴퓨터에서 실행해 서버에 연결"
         },
         "languages": {
             "label": "인터페이스 언어",
@@ -103,7 +103,7 @@
         "intro": "",
         "items": [
             {
-                "text": "서버 설치가 없습니다. TablePro는 Mac에서 MySQL에 직접·<link>SSH 터널</link>로 연결하며 Mac은 점프 호스트도 지원합니다.",
+                "text": "서버 설치가 없습니다. TablePro는 컴퓨터에서 MySQL에 직접·<link>SSH 터널</link>로 연결하며 Mac은 점프 호스트도 지원합니다.",
                 "cite": [],
                 "feature": null,
                 "href": "/features/connections#network"
@@ -140,7 +140,7 @@
         "intro": "",
         "items": [
             {
-                "text": "TablePro가 데이터베이스에 연결하려면 Mac에서 데이터베이스 포트에 접근할 수 있거나 서버에 SSH로 접근할 수 있어야 합니다. 호스팅 플랜이 둘 다 제공하지 않으면 phpMyAdmin을 사용합니다.",
+                "text": "TablePro가 데이터베이스에 연결하려면 컴퓨터에서 데이터베이스 포트에 접근할 수 있거나 서버에 SSH로 접근할 수 있어야 합니다. 호스팅 플랜이 둘 다 제공하지 않으면 phpMyAdmin을 사용합니다.",
                 "cite": [],
                 "feature": null,
                 "href": null

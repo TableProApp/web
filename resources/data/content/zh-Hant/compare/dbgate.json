@@ -19,7 +19,7 @@
         ],
         "competitor": [
             "部署在 Web 伺服器上的用戶端。",
-            "Firebird、Azure Cosmos DB 或 Firestore 連線。",
+            "Firebird 或 Azure Cosmos DB 連線。",
             "{cells.queryDesigner.edition} 或 DbGate 雲端同步中的視覺化查詢設計器。"
         ]
     },
@@ -108,7 +108,7 @@
                 "href": null
             },
             {
-                "text": "<link>AI 助手</link>在 Mac App 中免費，可自選 AI 服務商，使用雲端或 Mac 本機模型。DbGate 的資料庫聊天屬於付費版，經由 DbGate 的閘道連到 OpenAI。",
+                "text": "<link>AI 助手</link>免費，可自選 AI 服務商，使用雲端模型或您電腦上的本機模型。DbGate 的資料庫聊天屬於付費版，經由 DbGate 的閘道連到 OpenAI。",
                 "cite": [
                     "cells.ai"
                 ],
@@ -161,7 +161,7 @@
                 "href": null
             },
             {
-                "text": "沒有視覺化查詢設計工具。",
+                "text": "沒有完整的視覺化查詢設計工具。在 Mac 上，<ui>建立 JOIN 查詢…</ui>（Build Join Query…）可依外鍵寫出 JOIN。",
                 "cite": [],
                 "feature": null,
                 "href": null

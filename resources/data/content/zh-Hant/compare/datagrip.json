@@ -86,7 +86,7 @@
                 "href": null
             },
             {
-                "text": "TablePro的<link>AI助手</link>在Mac應用程式中免費；您選擇雲端提供者或原生模型。提供者可能會收取費用。 JetBrains AI 具有信用配額，並接受您自己的提供者金鑰或原生模型。",
+                "text": "TablePro 的 <link>AI 助理</link>免費；您選擇雲端供應商或本機模型。供應商可能會收取費用。JetBrains AI 具有信用配額，並接受您自己的供應商金鑰或本機模型。",
                 "cite": [
                     "cells.ai"
                 ],
@@ -94,7 +94,7 @@
                 "href": "/features/ai-mcp"
             },
             {
-                "text": "兩者都有 MCP 伺服器。<link>TablePro 的伺服器</link>免費，僅在本機 Mac 監聽，每個連線可決定外部 App 權限：Blocked、Read Only 或 Read & Write。",
+                "text": "兩者都有 MCP 伺服器。<link>TablePro 的伺服器</link>免費，僅在您的電腦上監聽，每個連線可決定外部 App 權限：Blocked、Read Only 或 Read & Write。",
                 "cite": [
                     "cells.mcp"
                 ],
@@ -144,7 +144,7 @@
             "刪除 DataGrip 前，開啟一個原本有密碼的連線，確認密碼已成功移轉。"
         ],
         "after": [
-            "主控台、暫存檔案、查詢歷史和鍵盤快捷鍵留在 DataGrip 中。",
+            "已儲存查詢會一併移轉，查詢歷史和暫存檔案留在 DataGrip 中。",
             "無法讀取 DataGrip 使用主密碼保護的密碼。這些連線會在不帶密碼的情況下匯入，之後需在 TablePro 中設定密碼。"
         ],
         "docs": "/mac/switch"

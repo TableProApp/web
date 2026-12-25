@@ -125,7 +125,7 @@
                 "href": "/features/data-editing#safe-mode"
             },
             {
-                "text": "Mit dem <link>MCP-Server</link> nutzen KI-Clients wie Claude Code oder Cursor deine gespeicherten Verbindungen, ohne ein Passwort zu sehen. Er ist in der Mac-App kostenlos.",
+                "text": "Mit dem <link>MCP-Server</link> nutzen KI-Clients wie Claude Code oder Cursor deine gespeicherten Verbindungen, ohne ein Passwort zu sehen. Er ist kostenlos.",
                 "cite": [],
                 "feature": null,
                 "href": "/features/ai-mcp"
@@ -183,13 +183,13 @@
         {
             "id": "ai",
             "question": "Haben beide einen KI-Assistenten?",
-            "answer": "Ja. Das Query Tool von pgAdmin schreibt SQL aus natürlicher Sprache, und seine AI Reports prüfen Sicherheit, Leistung und Design, mit Anthropic, OpenAI oder einem lokalen Modell über Ollama oder Docker Model Runner. Der KI-Assistent von TablePro ist in der Mac-App kostenlos, mit dem Anbieter deiner Wahl, und TablePro bietet zusätzlich einen MCP-Server für externe KI-Clients. <link>Mehr zu KI in TablePro</link>.",
+            "answer": "Ja. Das Query Tool von pgAdmin schreibt SQL aus natürlicher Sprache, und seine AI Reports prüfen Sicherheit, Leistung und Design, mit Anthropic, OpenAI oder einem lokalen Modell über Ollama oder Docker Model Runner. Der KI-Assistent von TablePro ist kostenlos, mit dem Anbieter deiner Wahl, und TablePro bietet zusätzlich einen MCP-Server für externe KI-Clients. <link>Mehr zu KI in TablePro</link>.",
             "href": "/features/ai-mcp"
         },
         {
             "id": "web",
             "question": "Kann mein Team TablePro so gemeinsam nutzen wie einen pgAdmin-Server?",
-            "answer": "Nicht im Browser: TablePro läuft auf jedem Mac. Verbindungen teilt ihr über Verbindungsdateien oder mit einem Team-Tarif über Team Catalog und Team Library. <link>Mehr zum Teilen</link>.",
+            "answer": "Nicht im Browser: TablePro läuft auf dem Computer jeder Person. Verbindungen teilt ihr über Verbindungsdateien oder mit einem Team-Tarif über Team Catalog und Team Library. <link>Mehr zum Teilen</link>.",
             "href": "/features/sync-and-teams"
         }
     ],

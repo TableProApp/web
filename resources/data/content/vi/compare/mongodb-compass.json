@@ -109,7 +109,7 @@
                 "href": null
             },
             {
-                "text": "<link>Trợ lý AI</link> làm việc với nhà cung cấp AI do bạn chọn, trên cloud hoặc ngay trên máy Mac, và MCP server cho phép các AI client bên ngoài dùng connection đã lưu của bạn. Cả hai đều miễn phí. Các tính năng AI của Compass dùng Azure OpenAI.",
+                "text": "<link>Trợ lý AI</link> làm việc với nhà cung cấp AI do bạn chọn, trên cloud hoặc ngay trên máy tính của bạn, và MCP server cho phép các AI client bên ngoài dùng connection đã lưu của bạn. Cả hai đều miễn phí. Các tính năng AI của Compass dùng Azure OpenAI.",
                 "cite": [
                     "cells.ai"
                 ],
@@ -117,7 +117,7 @@
                 "href": "/features/ai-mcp"
             },
             {
-                "text": "Mỗi connection có một mức <link>Safe Mode</link>. Trên MongoDB, mọi câu lệnh đều được tính là ghi, nên các mức nghiêm ngặt hơn sẽ hỏi xác nhận hoặc chặn từng câu lệnh.",
+                "text": "Mỗi connection có một mức <link>Safe Mode</link>. Một lệnh gọi đơn giản như db.orders.find() được tính là đọc. Script có biến hoặc vòng lặp được tính là ghi, nên các mức nghiêm ngặt hơn sẽ hỏi xác nhận hoặc chặn script đó.",
                 "cite": [],
                 "feature": null,
                 "href": "/features/data-editing#safe-mode"
@@ -167,7 +167,7 @@
         {
             "id": "ai",
             "question": "Mỗi bên dùng AI nào?",
-            "answer": "Truy vấn bằng ngôn ngữ tự nhiên và trợ lý của Compass dùng Azure OpenAI, và bạn có thể tắt các tính năng AI trong phần cài đặt. Trợ lý AI của TablePro dùng nhà cung cấp do bạn chọn, kể cả model chạy trên máy Mac, và miễn phí trong ứng dụng Mac. <link>Tìm hiểu AI trong TablePro</link>.",
+            "answer": "Truy vấn bằng ngôn ngữ tự nhiên và trợ lý của Compass dùng Azure OpenAI, và bạn có thể tắt các tính năng AI trong phần cài đặt. Trợ lý AI của TablePro dùng nhà cung cấp do bạn chọn, kể cả model chạy trên máy tính của bạn, và miễn phí. <link>Tìm hiểu AI trong TablePro</link>.",
             "href": "/features/ai-mcp"
         }
     ],

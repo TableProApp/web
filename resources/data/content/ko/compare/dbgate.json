@@ -19,7 +19,7 @@
         ],
         "competitor": [
             "웹 서버에서 실행하는 클라이언트입니다.",
-            "Firebird, Azure Cosmos DB 또는 Firestore 연결.",
+            "Firebird 또는 Azure Cosmos DB 연결.",
             "{cells.queryDesigner.edition} 또는 DbGate 클라우드 동기화의 시각적 쿼리 디자이너입니다."
         ]
     },
@@ -108,7 +108,7 @@
                 "href": null
             },
             {
-                "text": "<link>AI 도우미</link>는 Mac 앱에서 무료이며 클라우드나 Mac에서 실행되는 AI 제공업체를 고를 수 있습니다. DbGate의 데이터베이스 채팅은 유료 에디션에 있고 DbGate 게이트웨이를 거쳐 OpenAI를 사용합니다.",
+                "text": "<link>AI 도우미</link>는 무료이며 클라우드나 내 컴퓨터에서 실행되는 AI 제공업체를 고를 수 있습니다. DbGate의 데이터베이스 채팅은 유료 에디션에 있고 DbGate 게이트웨이를 거쳐 OpenAI를 사용합니다.",
                 "cite": [
                     "cells.ai"
                 ],
@@ -161,7 +161,7 @@
                 "href": null
             },
             {
-                "text": "시각적 쿼리 디자이너가 없습니다.",
+                "text": "완전한 시각적 쿼리 디자이너는 없습니다. Mac에서는 <ui>조인 쿼리 만들기…</ui>(Build Join Query…)가 외래 키를 바탕으로 조인을 작성합니다.",
                 "cite": [],
                 "feature": null,
                 "href": null

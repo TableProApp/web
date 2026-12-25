@@ -33,7 +33,7 @@
             "id": "history",
             "title": "Parâmetros, histórico e consultas salvas",
             "text": [
-                "Escreva <code>:customer_id</code> e o TablePro pede o valor antes de executar a consulta. Pesquise o histórico por texto, origem, falhas ou intervalo de tempo: ele guarda {historyEntries} entradas por {historyDays} dias e nunca sincroniza.",
+                "Escreva <code>:customer_id</code> e o TablePro pede o valor antes de executar a consulta. Pesquise o histórico por texto, origem, falhas ou intervalo de tempo: ele guarda {historyEntries} entradas por {historyDays} dias. O iCloud nunca o sincroniza; o TablePro Sync sim, criptografado de ponta a ponta.",
                 "Salve as consultas que você reutiliza ou vincule uma pasta de arquivos <code>.sql</code> à barra lateral, com atualizações bidirecionais e status do Git."
             ],
             "notes": [

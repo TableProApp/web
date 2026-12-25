@@ -14,7 +14,7 @@
     "bySituation": {
         "title": "Quel client convient à votre travail ?",
         "lead": "Partez des outils dont vous avez besoin.",
-        "tablepro": "TablePro est un client natif et open source pour plusieurs types de bases. Le chat IA et MCP sont gratuits dans l’app Mac. Il importe les connexions de {apps}.",
+        "tablepro": "TablePro est un client natif et open source pour plusieurs types de bases. Le chat IA et MCP sont gratuits. Il importe les connexions de {apps}.",
         "items": {
             "tableplus": "Des connexions Vertica et Greenplum.",
             "dbeaver": "Un client multiplateforme compatible avec les pilotes JDBC.",
@@ -183,8 +183,8 @@
             "licence": "Oui : {licence}, y compris le code des fonctions payantes",
             "databases": "{engines} et d’autres",
             "databasesLink": "Bases de données prises en charge",
-            "ai": "Gratuit dans l’app Mac. Choisissez un fournisseur cloud ou un modèle local ; des frais du fournisseur peuvent s’appliquer.",
-            "mcp": "Gratuit dans l’app Mac. Localhost uniquement, avec des contrôles d’accès par connexion.",
+            "ai": "Gratuit. Choisissez un fournisseur cloud ou un modèle local ; des frais du fournisseur peuvent s’appliquer.",
+            "mcp": "Gratuit. Localhost uniquement, avec des contrôles d’accès par connexion.",
             "ios": "App distincte et gratuite, sans achats intégrés",
             "sync": "iCloud Sync : inclus dans {tier} sur Mac, gratuit sur iPhone et iPad"
         },

@@ -30,7 +30,7 @@
             "title": "Hubungkan",
             "text": [
                 "Masukkan host atau daftar <code>host:port</code> replica set, atau tempel URL <code>mongodb://</code> atau <code>mongodb+srv://</code>. Masuk dengan SCRAM-SHA-1, SCRAM-SHA-256, X.509, atau AWS IAM, dengan <ui>Auth Database</ui> diatur ke database yang mendefinisikan pengguna Anda.",
-                "Host yang berakhiran <code>.mongodb.net</code> mengaktifkan SRV dan TLS, yang diwajibkan MongoDB Atlas; tambahkan alamat IP Anda ke daftar akses cluster terlebih dahulu, atau koneksi akan timeout. Koneksi baru dimulai dengan TLS nonaktif, dan Preferred berperilaku seperti Required. Read Preference dan Write Concern diatur per koneksi."
+                "Host yang berakhiran <code>.mongodb.net</code> mengaktifkan SRV dan TLS, yang diwajibkan MongoDB Atlas; tambahkan alamat IP Anda ke daftar akses cluster terlebih dahulu, atau koneksi akan timeout. Di Windows, hubungkan ke satu server: Atlas, alamat SRV, dan replica set belum didukung di sana. Koneksi baru dimulai dengan TLS nonaktif, dan Preferred berperilaku seperti Required. Read Preference dan Write Concern diatur per koneksi."
             ],
             "notes": [
                 "Melalui tunnel SSH, hanya host pertama dalam daftar yang digunakan, sehingga penemuan replica set dan failover nonaktif untuk sesi tersebut."

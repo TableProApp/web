@@ -30,7 +30,7 @@
             "title": "連線",
             "text": [
                 "輸入主機或複本集的 <code>host:port</code> 清單，或貼上 <code>mongodb://</code> 或 <code>mongodb+srv://</code> URL。以 SCRAM-SHA-1、SCRAM-SHA-256、X.509 或 AWS IAM 登入，並將 <ui>Auth Database</ui> 設為定義您使用者的資料庫。",
-                "以 <code>.mongodb.net</code> 結尾的主機會開啟 MongoDB Atlas 所需的 SRV 和 TLS；請先將您的 IP 位址加入叢集的存取清單，否則連線會逾時。新連線的 TLS 預設為關閉，Preferred 的行為等同 Required。Read Preference 和 Write Concern 依連線設定。"
+                "以 <code>.mongodb.net</code> 結尾的主機會開啟 MongoDB Atlas 所需的 SRV 和 TLS；請先將您的 IP 位址加入叢集的存取清單，否則連線會逾時。在 Windows 上，請連線至單一伺服器：目前尚不支援 Atlas、SRV 位址和複本集。新連線的 TLS 預設為關閉，Preferred 的行為等同 Required。Read Preference 和 Write Concern 依連線設定。"
             ],
             "notes": [
                 "透過 SSH 通道時只會使用清單中的第一個主機，因此該工作階段不進行複本集探索和容錯移轉。"

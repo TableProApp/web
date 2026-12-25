@@ -125,7 +125,7 @@
                 "href": "/features/data-editing#safe-mode"
             },
             {
-                "text": "<link>Server MCP</link> memungkinkan klien AI seperti Claude Code atau Cursor menggunakan koneksi tersimpan Anda tanpa melihat kata sandi. Fitur ini gratis dalam aplikasi Mac.",
+                "text": "<link>Server MCP</link> memungkinkan klien AI seperti Claude Code atau Cursor menggunakan koneksi tersimpan Anda tanpa melihat kata sandi. Fitur ini gratis.",
                 "cite": [],
                 "feature": null,
                 "href": "/features/ai-mcp"
@@ -183,13 +183,13 @@
         {
             "id": "ai",
             "question": "Apakah keduanya memiliki asisten AI?",
-            "answer": "Ya. Query Tool pgAdmin menulis SQL dari bahasa sehari-hari, dan AI Reports-nya meninjau keamanan, performa, dan desain, dengan Anthropic, OpenAI, atau model lokal melalui Ollama atau Docker Model Runner. Asisten AI TablePro gratis dalam aplikasi Mac, dengan penyedia pilihan Anda, dan TablePro menambahkan server MCP untuk klien AI eksternal. <link>Baca tentang AI di TablePro</link>.",
+            "answer": "Ya. Query Tool pgAdmin menulis SQL dari bahasa sehari-hari, dan AI Reports-nya meninjau keamanan, performa, dan desain, dengan Anthropic, OpenAI, atau model lokal melalui Ollama atau Docker Model Runner. Asisten AI TablePro gratis, dengan penyedia pilihan Anda, dan TablePro menambahkan server MCP untuk klien AI eksternal. <link>Baca tentang AI di TablePro</link>.",
             "href": "/features/ai-mcp"
         },
         {
             "id": "web",
             "question": "Bisakah tim saya berbagi TablePro seperti berbagi server pgAdmin?",
-            "answer": "Tidak melalui peramban: TablePro berjalan di setiap Mac. Koneksi dibagikan melalui file koneksi, atau melalui Team Catalog dan Team Library dengan paket Team. <link>Baca tentang berbagi</link>.",
+            "answer": "Tidak melalui peramban: TablePro berjalan di komputer masing-masing orang. Koneksi dibagikan melalui file koneksi, atau melalui Team Catalog dan Team Library dengan paket Team. <link>Baca tentang berbagi</link>.",
             "href": "/features/sync-and-teams"
         }
     ],

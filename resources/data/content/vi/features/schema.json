@@ -63,7 +63,7 @@
             "id": "copy",
             "title": "Sao chép table giữa các cơ sở dữ liệu",
             "text": [
-                "Copy To chuyển table và dữ liệu của chúng sang cơ sở dữ liệu khác, kể cả khác engine, sau khi bạn đã xem lại DDL, số dòng và các chuyển đổi kiểu. Chuyển đổi có thể làm mất ràng buộc: <code>ENUM</code> của MariaDB thành <code>VARCHAR</code> của PostgreSQL. Duplicate Database và Transfer To cũng miễn phí."
+                "Copy To chuyển table và dữ liệu của chúng sang cơ sở dữ liệu khác, kể cả khác engine, sau khi bạn đã xem lại DDL, số dòng và các chuyển đổi kiểu. Chuyển đổi có thể làm mất ràng buộc: <code>ENUM</code> của MariaDB thành <code>VARCHAR</code> của PostgreSQL. Duplicate Database cũng miễn phí."
             ],
             "docs": "/mac/copy",
             "asset": "features-schema-copy"

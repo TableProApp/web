@@ -26,7 +26,7 @@
                 "Sigue una clave foránea hasta su fila o previsualízala en el sitio, y abre valores JSON en un árbol."
             ],
             "notes": [
-                "Los filtros guardados y las reglas de resaltado permanecen en el Mac donde los creaste."
+                "Los filtros guardados y las reglas de resaltado permanecen en el ordenador donde los creaste."
             ],
             "docs": "/mac/filter"
         },
@@ -50,10 +50,10 @@
             "id": "safe-mode",
             "title": "Safe Mode",
             "text": [
-                "Asigna un nivel a cada conexión. El predeterminado, {macSafeModeDefault}, ejecuta las instrucciones sin preguntar; Ask First confirma los cambios, Ask with Touch ID or Password comprueba además que eres tú y Read-Only bloquea escrituras. Un interruptor extiende los dos niveles Ask a las lecturas. DROP, TRUNCATE y DELETE sin WHERE siempre preguntan. Safe Mode es gratis."
+                "Asigna un nivel a cada conexión. El predeterminado, {macSafeModeDefault}, ejecuta las instrucciones sin preguntar; Ask First confirma los cambios, Ask with Touch ID or Password comprueba además que eres tú y Read-Only bloquea escrituras. Un interruptor extiende los dos niveles Ask a las lecturas. DROP, TRUNCATE y DELETE sin WHERE siempre preguntan. Un UPDATE sin WHERE no, así que usa Ask First donde eso importe. Safe Mode es gratis."
             ],
             "notes": [
-                "Windows ofrece {windowsSafeModeLevels}, y Linux, {linuxSafeModeLevels}. iPhone y iPad ofrecen {iosSafeModeLevels}."
+                "Windows ofrece {windowsSafeModeLevels}, y Linux, {linuxSafeModeLevels}. Ambos preguntan también antes de un UPDATE sin WHERE. iPhone y iPad ofrecen {iosSafeModeLevels}."
             ],
             "docs": "/mac/safe-mode",
             "asset": "features-data-editing-safe-mode"

@@ -33,7 +33,7 @@
             "id": "history",
             "title": "Tham số, lịch sử và query đã lưu",
             "text": [
-                "Viết <code>:customer_id</code> và TablePro sẽ hỏi giá trị trước khi chạy query. Tìm lịch sử theo nội dung, nguồn, lỗi hoặc khoảng thời gian: lịch sử giữ {historyEntries} mục trong {historyDays} ngày và không bao giờ được đồng bộ.",
+                "Viết <code>:customer_id</code> và TablePro sẽ hỏi giá trị trước khi chạy query. Tìm lịch sử theo nội dung, nguồn, lỗi hoặc khoảng thời gian: lịch sử giữ {historyEntries} mục trong {historyDays} ngày. iCloud không bao giờ đồng bộ lịch sử; TablePro Sync thì có, ở dạng mã hóa đầu cuối.",
                 "Lưu các query bạn hay dùng lại, hoặc liên kết một thư mục file <code>.sql</code> vào sidebar, với cập nhật hai chiều và trạng thái Git."
             ],
             "notes": [

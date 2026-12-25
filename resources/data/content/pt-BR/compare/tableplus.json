@@ -28,7 +28,7 @@
     "rows": {
         "diagram": {
             "label": "Diagrama de esquema",
-            "tablepro": "Diagrama ER somente leitura, exportado como PNG ou SQL"
+            "tablepro": "Um diagrama ER editável, exportado como PNG, SVG, PDF, Mermaid ou Graphviz DOT, gratuito"
         },
         "excelExport": {
             "label": "Exportação para Excel",
@@ -36,7 +36,7 @@
         },
         "safeMode": {
             "label": "Safe Mode",
-            "tablepro": "Por conexão, de Silent a Read-Only, com Touch ID nos níveis mais rigorosos"
+            "tablepro": "Por conexão, de Off a Read-Only, com Touch ID nos níveis mais rigorosos"
         },
         "setapp": {
             "label": "Setapp",
@@ -118,16 +118,10 @@
         "intro": "",
         "items": [
             {
-                "text": "O app separado do TablePro para <link>iPhone e iPad</link> tem menos recursos que o app para Mac: sem assistente de AI, servidor MCP ou preenchimento automático.",
+                "text": "O app separado do TablePro para <link>iPhone e iPad</link> tem menos recursos que o app para Mac: sem assistente de IA, servidor MCP ou diagrama ER.",
                 "cite": [],
                 "feature": null,
                 "href": "/ios"
-            },
-            {
-                "text": "TablePro não é uma ferramenta de modelagem de esquemas: seu diagrama ER é um snapshot somente leitura do esquema atual.",
-                "cite": [],
-                "feature": null,
-                "href": null
             },
             {
                 "text": "As licenças do TablePlus continuam funcionando após o ano de atualizações. As compras únicas do TablePro não expiram e incluem todas as atualizações. As assinaturas do TablePro bloqueiam os recursos pagos quando terminam; o app gratuito continua funcionando.",
@@ -140,14 +134,14 @@
     "switching": {
         "intro": "Importe conexões TablePlus, incluindo as da edição Setapp. TablePlus pode permanecer fechado e seus arquivos não são alterados.",
         "steps": [
-            "No TablePro, escolha <ui>File > Import > Import from Other App…</ui>",
+            "No TablePro, escolha <ui>File > Import > Import from Another App…</ui>",
             "Selecione TablePlus. Ative <ui>Include passwords</ui> para ler senhas salvas nas Chaves do macOS.",
             "O macOS pede sua senha de login uma vez por senha salva. Escolha <ui>Always Allow</ui> em cada solicitação.",
-            "Revise a lista, decida o que acontece com duplicatas e clique em <ui>Import</ui>. Grupos, túneis SSH e cores das conexões são transferidos. Uma conexão a um mecanismo não suportado pelo TablePro chega desmarcada.",
+            "Revise a lista, decida o que acontece com duplicatas e clique em <ui>Import</ui>. Grupos, túneis SSH, cores das conexões e consultas salvas são transferidos. Uma conexão a um mecanismo não suportado pelo TablePro chega desmarcada.",
             "Antes de remover TablePlus, abra uma conexão que tinha senha para conferir se ela foi transferida."
         ],
         "after": [
-            "Consultas salvas, histórico de consultas e atalhos de teclado ficam no TablePlus.",
+            "Seu histórico de consultas fica no TablePlus.",
             "Uma conexão que pede senha a cada uso chega configurada para solicitá-la."
         ],
         "docs": "/mac/switch"

@@ -28,7 +28,7 @@
     "rows": {
         "diagram": {
             "label": "スキーマ図",
-            "tablepro": "読み取り専用の ER 図。PNG または SQL に書き出せる"
+            "tablepro": "編集できる ER 図。PNG、SVG、PDF、Mermaid、Graphviz DOT に無料で書き出せる"
         },
         "excelExport": {
             "label": "Excel にエクスポート",
@@ -36,7 +36,7 @@
         },
         "safeMode": {
             "label": "Safe Mode",
-            "tablepro": "接続ごとに Silent から Read-Only まで設定でき、厳しいレベルでは Touch ID を使用"
+            "tablepro": "接続ごとに Off から Read-Only まで設定でき、厳しいレベルでは Touch ID を使用"
         },
         "setapp": {
             "label": "Setapp",
@@ -118,16 +118,10 @@
         "intro": "",
         "items": [
             {
-                "text": "[[183]] TablePro の別の <link>iPhone および iPad アプリ</link> には、Mac アプリよりも機能が少なく、AI アシスタント、MCP サーバー、オートコンプリートはありません。",
+                "text": "TablePro の <link>iPhone・iPad アプリ</link>は別のアプリで、Mac アプリより機能が少なく、AI アシスタント、MCP サーバー、ER 図はありません。",
                 "cite": [],
                 "feature": null,
                 "href": "/ios"
-            },
-            {
-                "text": "TablePro はスキーマ設計ツールではありません。ER 図は現在のスキーマの読み取り専用スナップショットです。",
-                "cite": [],
-                "feature": null,
-                "href": null
             },
             {
                 "text": "TablePlus のライセンスは、1 年間のアップデート期間が終わった後も使えます。TablePro の買い切りには有効期限がなく、すべてのアップデートが含まれます。TablePro のサブスクリプションが終了すると有料機能はロックされますが、無料アプリは引き続き使えます。",
@@ -140,14 +134,14 @@
     "switching": {
         "intro": "Setapp エディションを含む TablePlus 接続をインポートします。 TablePlus は閉じたままにすることができ、そのファイルは変更されません。",
         "steps": [
-            "TablePro で <ui>File > Import > Import from Other App…</ui> を選びます。",
+            "TablePro で <ui>File > Import > Import from Another App…</ui> を選びます。",
             "TablePlus を選び、<ui>Include passwords</ui> をオンにして macOS キーチェーンの保存済みパスワードを読み取ります。",
             "macOS は保存されたパスワードごとに一度、ログインパスワードを求めます。各ダイアログで <ui>Always Allow</ui> を選びます。",
-            "一覧を確認し、重複の扱いを決めて <ui>Import</ui> をクリックします。グループ、SSH トンネル、接続の色も引き継がれます。TablePro 非対応のエンジンへの接続はチェックされていません。",
+            "一覧を確認し、重複の扱いを決めて <ui>Import</ui> をクリックします。グループ、SSH トンネル、接続の色、保存済みクエリも引き継がれます。TablePro 非対応のエンジンへの接続はチェックされていません。",
             "TablePlus を削除する前に、パスワード付きだった接続を開き、引き継がれたことを確認します。"
         ],
         "after": [
-            "保存済みクエリ、クエリ履歴、キーボードショートカットは TablePlus に残ります。",
+            "クエリ履歴は TablePlus に残ります。",
             "毎回パスワードを尋ねる設定の接続は、インポート後もパスワードを尋ねる設定になります。"
         ],
         "docs": "/mac/switch"

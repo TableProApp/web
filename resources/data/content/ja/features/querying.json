@@ -33,7 +33,7 @@
             "id": "history",
             "title": "パラメーター、履歴と保存済みクエリ",
             "text": [
-                "<code>:customer_id</code> と書くと、TablePro は実行前に値を尋ねます。テキスト、実行元、失敗、期間で履歴を検索できます。履歴は {historyEntries} 件を {historyDays} 日間保持し、同期しません。",
+                "<code>:customer_id</code> と書くと、TablePro は実行前に値を尋ねます。テキスト、実行元、失敗、期間で履歴を検索できます。履歴は {historyEntries} 件を {historyDays} 日間保持します。iCloud では同期されず、TablePro Sync ではエンドツーエンドで暗号化して同期します。",
                 "よく使うクエリを保存するか、<code>.sql</code> ファイルのフォルダーをサイドバーにリンクできます。双方向の更新と Git 状態に対応します。"
             ],
             "notes": [

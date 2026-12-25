@@ -86,7 +86,7 @@
                 "href": null
             },
             {
-                "text": "L’<link>assistant IA</link> de TablePro est gratuit dans l’app Mac ; vous choisissez un fournisseur cloud ou un modèle local. Des frais du fournisseur peuvent s’appliquer. JetBrains AI dispose d’un quota de crédits et accepte votre propre clé de fournisseur ou un modèle local.",
+                "text": "L’<link>assistant IA</link> de TablePro est gratuit ; vous choisissez un fournisseur cloud ou un modèle local. Des frais du fournisseur peuvent s’appliquer. JetBrains AI dispose d’un quota de crédits et accepte votre propre clé de fournisseur ou un modèle local.",
                 "cite": [
                     "cells.ai"
                 ],
@@ -94,7 +94,7 @@
                 "href": "/features/ai-mcp"
             },
             {
-                "text": "Les deux ont un serveur MCP. <link>Celui de TablePro</link> est gratuit, écoute uniquement sur votre Mac et laisse chaque connexion définir les droits des apps externes : Blocked, Read Only ou Read & Write.",
+                "text": "Les deux ont un serveur MCP. <link>Celui de TablePro</link> est gratuit, écoute uniquement sur votre ordinateur et laisse chaque connexion définir les droits des apps externes : Blocked, Read Only ou Read & Write.",
                 "cite": [
                     "cells.mcp"
                 ],
@@ -144,7 +144,7 @@
             "Avant de supprimer DataGrip, ouvrez une connexion qui avait un mot de passe pour vérifier son transfert."
         ],
         "after": [
-            "Les consoles, fichiers temporaires, historique de requêtes et raccourcis clavier restent dans DataGrip.",
+            "Les requêtes enregistrées sont reprises. L’historique des requêtes et les fichiers temporaires restent dans DataGrip.",
             "Les mots de passe protégés par un mot de passe principal DataGrip ne peuvent pas être lus. Ces connexions arrivent sans eux ; vous les définissez dans TablePro."
         ],
         "docs": "/mac/switch"

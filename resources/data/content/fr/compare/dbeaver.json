@@ -32,7 +32,7 @@
         },
         "queryBuilder": {
             "label": "Générateur visuel de requêtes",
-            "tablepro": "Indisponible"
+            "tablepro": "Sur Mac, Build Join Query permet de choisir tables et colonnes et écrit les jointures à partir des clés étrangères. Pas de concepteur de requêtes complet"
         },
         "scheduler": {
             "label": "Tâches planifiées",
@@ -83,7 +83,7 @@
                 "href": null
             },
             {
-                "text": "L’<link>assistant IA et le serveur MCP</link> sont gratuits dans l’app Mac. Vous choisissez le fournisseur d’IA, et le serveur MCP permet à des clients comme Claude Code ou Cursor d’utiliser vos connexions enregistrées sans voir de mot de passe.",
+                "text": "L’<link>assistant IA et le serveur MCP</link> sont gratuits. Vous choisissez le fournisseur d’IA, et le serveur MCP permet à des clients comme Claude Code ou Cursor d’utiliser vos connexions enregistrées sans voir de mot de passe.",
                 "cite": [],
                 "feature": null,
                 "href": "/features/ai-mcp"
@@ -112,7 +112,7 @@
                 "href": "/databases"
             },
             {
-                "text": "Il n’y a ni générateur visuel de requêtes ni planificateur de tâches.",
+                "text": "Il n’y a ni concepteur visuel de requêtes complet ni planificateur de tâches.",
                 "cite": [],
                 "feature": null,
                 "href": null
@@ -128,7 +128,7 @@
             "Avant de retirer DBeaver, ouvrez une connexion qui avait un mot de passe pour vérifier qu’il a bien été repris."
         ],
         "after": [
-            "Les scripts SQL, l’historique des requêtes et les raccourcis clavier restent dans DBeaver."
+            "Les requêtes enregistrées sont reprises. L’historique des requêtes reste dans DBeaver."
         ],
         "docs": "/mac/switch"
     },

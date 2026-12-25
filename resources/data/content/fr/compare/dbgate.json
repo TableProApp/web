@@ -19,7 +19,7 @@
         ],
         "competitor": [
             "Un client sur un serveur web.",
-            "Des connexions à Firebird, Azure Cosmos DB ou Firestore.",
+            "Des connexions à Firebird ou Azure Cosmos DB.",
             "Un éditeur visuel de requêtes dans {cells.queryDesigner.edition}, ou la synchronisation DbGate Cloud."
         ]
     },
@@ -108,7 +108,7 @@
                 "href": null
             },
             {
-                "text": "L’<link>assistant IA</link> est gratuit dans l’app Mac, avec le fournisseur d’IA de votre choix, dans le cloud ou sur votre Mac. Le chat de base de données de DbGate fait partie des éditions payantes et passe par la passerelle de DbGate vers OpenAI.",
+                "text": "L’<link>assistant IA</link> est gratuit, avec le fournisseur d’IA de votre choix, dans le cloud ou sur votre ordinateur. Le chat de base de données de DbGate fait partie des éditions payantes et passe par la passerelle de DbGate vers OpenAI.",
                 "cite": [
                     "cells.ai"
                 ],
@@ -161,7 +161,7 @@
                 "href": null
             },
             {
-                "text": "Il n’y a pas de concepteur visuel de requêtes.",
+                "text": "Il n’y a pas de concepteur visuel de requêtes complet. Sur Mac, <ui>Créer une requête de jointure…</ui> (Build Join Query…) écrit les jointures à partir des clés étrangères.",
                 "cite": [],
                 "feature": null,
                 "href": null

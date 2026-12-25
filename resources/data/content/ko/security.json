@@ -60,7 +60,7 @@
             "nav": "기기 밖으로 나가는 것",
             "title": "데이터베이스 트래픽은 TablePro를 거치지 않습니다",
             "text": [
-                "데이터베이스 서버와 SSH 호스트를 제외하면, 앱이 보내는 것은 이것이 전부입니다."
+                "데이터베이스 서버와 SSH 호스트를 제외하면, 앱이 보내는 것은 다음과 같습니다."
             ],
             "table": {
                 "caption": "앱이 보내는 것, 보내는 시점, 끄는 방법",
@@ -72,7 +72,7 @@
                 ],
                 "rows": [
                     [
-                        "PostHog(Mac 및 Linux에서)",
+                        "PostHog(Mac, Windows 및 Linux에서)",
                         "사용 이벤트. 호스트 이름, 사용자 이름, 비밀번호, 쿼리, 행은 보내지 않음",
                         "기본으로 켜짐",
                         "앱 개인정보 보호 설정의 <ui>사용 데이터 공유</ui> (Share Usage Data)"
@@ -97,7 +97,7 @@
                     ],
                     [
                         "내 AI 제공업체",
-                        "질문, 스키마, 작업 중인 쿼리",
+                        "질문, 스키마, 작업 중인 쿼리. 행은 허용하거나 쿼리 실행을 맡긴 경우에만",
                         "어시스턴트에게 물을 때",
                         "제공업체를 추가하지 않기"
                     ],
@@ -118,6 +118,18 @@
                         "게시한 연결과 저장된 쿼리. 서버가 읽을 수 있으며, 비밀번호는 종단 간 암호화됨",
                         "게시할 때",
                         "아무것도 게시하지 않기"
+                    ],
+                    [
+                        "공유 링크(TablePro 서버)",
+                        "공유하기로 선택한 쿼리, 제목, 행. 숨긴 열은 보내지 않고, 마스킹한 열은 마스킹된 값만 보냄",
+                        "링크를 만들 때",
+                        "링크 취소하기"
+                    ],
+                    [
+                        "updates.tablepro.app",
+                        "Mac의 플러그인 목록과 AI 모델 목록을 가져오기 위한 IP 주소",
+                        "Mac 앱 실행 시와 Claude, OpenAI, Gemini, xAI, Meta 사용 시",
+                        "AI 제공업체 제거하기. 플러그인 목록은 조직에서 끌 수 있음"
                     ]
                 ]
             },
@@ -160,7 +172,7 @@
                     [
                         "클라우드 제공업체를 쓰는 어시스턴트",
                         "제공업체(해당 약관 적용)",
-                        "결과 행은 허용한 경우에만 보냅니다."
+                        "결과 행은 허용하거나 어시스턴트가 쿼리를 실행하도록 한 경우에만 보냅니다."
                     ],
                     [
                         "로컬 모델을 쓰는 어시스턴트",
@@ -233,7 +245,7 @@
             "nav": "Safe Mode",
             "title": "연결마다 Safe Mode 수준이 따로 있습니다",
             "text": [
-                "Mac의 수준은 {macSafeModeLevels}입니다. Ask First는 쓰기 전에 확인하고, Ask with Touch ID or Password는 본인인지도 확인하며, Read-Only는 쓰기를 거부합니다. 스위치를 켜면 두 Ask 수준이 읽기까지 확인합니다. 모든 수준에서 DROP, TRUNCATE와 WHERE 없는 DELETE는 먼저 확인합니다.",
+                "Mac의 수준은 {macSafeModeLevels}입니다. Ask First는 쓰기 전에 확인하고, Ask with Touch ID or Password는 본인인지도 확인하며, Read-Only는 쓰기를 거부합니다. 스위치를 켜면 두 Ask 수준이 읽기까지 확인합니다. 모든 수준에서 DROP, TRUNCATE와 WHERE 없는 DELETE는 먼저 확인하며, Windows와 Linux에서는 WHERE 없는 UPDATE도 확인합니다.",
                 "Windows에는 {windowsSafeModeLevels}, Linux에는 {linuxSafeModeLevels}, iPhone 및 iPad에는 {iosSafeModeLevels} 수준이 있습니다. 조직은 소속 Mac에 최소 수준을 강제할 수 있습니다."
             ],
             "notes": [

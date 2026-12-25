@@ -1,7 +1,7 @@
 {
     "seo": {
         "title": "TablePro vs phpMyAdmin: escritorio o navegador",
-        "description": "phpMyAdmin funciona en un servidor web y se abre en el navegador. TablePro conecta desde tu Mac directamente o por SSH. Compara motores y acceso."
+        "description": "phpMyAdmin funciona en un servidor web y se abre en el navegador. TablePro conecta desde tu ordenador directamente o por SSH. Compara motores y acceso."
     },
     "og": {
         "kicker": "Comparar",
@@ -29,7 +29,7 @@
     "rows": {
         "cpanel": {
             "label": "Incluido en cPanel",
-            "tablepro": "No. Se ejecuta en tu Mac y se conecta al servidor"
+            "tablepro": "No. Se ejecuta en tu ordenador y se conecta al servidor"
         },
         "languages": {
             "label": "Idiomas de la interfaz",
@@ -103,7 +103,7 @@
         "intro": "",
         "items": [
             {
-                "text": "No se instala nada en el servidor. TablePro se ejecuta en tu Mac y se conecta a MySQL directamente o mediante un <link>túnel SSH</link>, con hosts de salto en el Mac.",
+                "text": "No se instala nada en el servidor. TablePro se ejecuta en tu ordenador y se conecta a MySQL directamente o mediante un <link>túnel SSH</link>, con hosts de salto en el Mac.",
                 "cite": [],
                 "feature": null,
                 "href": "/features/connections#network"
@@ -140,7 +140,7 @@
         "intro": "",
         "items": [
             {
-                "text": "TablePro necesita una vía de acceso a la base de datos: su puerto abierto para tu Mac o acceso SSH al servidor. Si tu plan de alojamiento no ofrece ninguna, phpMyAdmin es la vía de entrada.",
+                "text": "TablePro necesita una vía de acceso a la base de datos: su puerto abierto para tu ordenador o acceso SSH al servidor. Si tu plan de alojamiento no ofrece ninguna, phpMyAdmin es la vía de entrada.",
                 "cite": [],
                 "feature": null,
                 "href": null

@@ -60,7 +60,7 @@
             "nav": "Cosa esce dal tuo dispositivo",
             "title": "Il traffico dei tuoi database non passa mai da TablePro",
             "text": [
-                "A parte i tuoi server di database e host SSH, questo è tutto ciò che inviano le app."
+                "A parte i tuoi server di database e host SSH, questo è ciò che inviano le app."
             ],
             "table": {
                 "caption": "Cosa inviano le app, quando e come disattivarlo",
@@ -72,7 +72,7 @@
                 ],
                 "rows": [
                     [
-                        "PostHog, da Mac e Linux",
+                        "PostHog, da Mac, Windows e Linux",
                         "Eventi di utilizzo, mai nomi host, nomi utente, password, query o righe",
                         "Attivo per impostazione predefinita",
                         "<ui>Share Usage Data</ui> nelle impostazioni Privacy dell’app"
@@ -97,7 +97,7 @@
                     ],
                     [
                         "Il tuo provider di IA",
-                        "La tua domanda, lo schema e la query in uso",
+                        "La tua domanda, lo schema e la query in uso. Le righe solo se le consenti o se gli lasci eseguire query",
                         "Quando chiedi all’assistente",
                         "Non aggiungere alcun provider"
                     ],
@@ -118,6 +118,18 @@
                         "Connessioni e query salvate che pubblichi, leggibili dal server, con le password cifrate end-to-end",
                         "Quando pubblichi",
                         "Non pubblicare nulla"
+                    ],
+                    [
+                        "Link condivisi, sul server di TablePro",
+                        "La query, il titolo e le righe che scegli di condividere. Le colonne nascoste non vengono mai inviate, e quelle mascherate solo come le lascia la maschera",
+                        "Quando crei un link",
+                        "Revoca il link"
+                    ],
+                    [
+                        "updates.tablepro.app",
+                        "Il tuo indirizzo IP, per scaricare l’elenco dei plugin sul Mac e l’elenco dei modelli di IA",
+                        "All’avvio dell’app per Mac e quando usi Claude, OpenAI, Gemini, xAI o Meta",
+                        "Rimuovi il provider di IA; un’organizzazione può disattivare l’elenco dei plugin"
                     ]
                 ]
             },
@@ -160,7 +172,7 @@
                     [
                         "L’assistente, con un provider cloud",
                         "Il tuo provider, secondo i suoi termini",
-                        "Le righe dei risultati vengono inviate solo se lo consenti."
+                        "Le righe dei risultati vengono inviate solo se lo consenti o se lasci che l’assistente esegua query."
                     ],
                     [
                         "L’assistente, con un modello locale",
@@ -233,7 +245,7 @@
             "nav": "Safe Mode",
             "title": "Ogni connessione ha il proprio livello di Safe Mode",
             "text": [
-                "Sul Mac i livelli sono {macSafeModeLevels}: Ask First chiede conferma prima di una scrittura, Ask with Touch ID or Password verifica anche che sia tu e Read-Only rifiuta le scritture. Un interruttore estende i due livelli Ask alle letture. A ogni livello, DROP, TRUNCATE e un DELETE senza WHERE chiedono prima conferma.",
+                "Sul Mac i livelli sono {macSafeModeLevels}: Ask First chiede conferma prima di una scrittura, Ask with Touch ID or Password verifica anche che sia tu e Read-Only rifiuta le scritture. Un interruttore estende i due livelli Ask alle letture. A ogni livello, DROP, TRUNCATE e un DELETE senza WHERE chiedono prima conferma, e su Windows e Linux anche un UPDATE senza WHERE.",
                 "Windows ha {windowsSafeModeLevels}, Linux {linuxSafeModeLevels}, iPhone e iPad {iosSafeModeLevels}. Un’organizzazione può imporre un livello minimo sui propri Mac."
             ],
             "notes": [

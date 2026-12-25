@@ -1,7 +1,7 @@
 {
     "seo": {
         "title": "TablePro と phpMyAdmin: デスクトップまたはブラウザー",
-        "description": "phpMyAdmin は Web サーバーで動きブラウザーで開きます。TablePro は Mac から直接か SSH で接続。対応データベース、設定とアクセスを比較します。"
+        "description": "phpMyAdmin は Web サーバーで動きブラウザーで開きます。TablePro は コンピューターから直接か SSH で接続。対応データベース、設定とアクセスを比較します。"
     },
     "og": {
         "kicker": "比較",
@@ -29,7 +29,7 @@
     "rows": {
         "cpanel": {
             "label": "cPanel に同梱",
-            "tablepro": "いいえ。Mac で動きサーバーに接続"
+            "tablepro": "いいえ。コンピューターで動きサーバーに接続"
         },
         "languages": {
             "label": "インターフェイス言語",
@@ -103,7 +103,7 @@
         "intro": "",
         "items": [
             {
-                "text": "サーバーには何もインストールしません。TablePro は Mac から MySQL に直接か <link>SSH トンネル</link>で接続し、Mac は踏み台も使えます。",
+                "text": "サーバーには何もインストールしません。TablePro はコンピューターから MySQL に直接か <link>SSH トンネル</link>で接続し、Mac は踏み台も使えます。",
                 "cite": [],
                 "feature": null,
                 "href": "/features/connections#network"
@@ -140,7 +140,7 @@
         "intro": "",
         "items": [
             {
-                "text": "TablePro がデータベースに接続するには、Mac からデータベースのポートへアクセスできるか、サーバーへ SSH 接続できる必要があります。ホスティングプランがどちらも提供しない場合は、phpMyAdmin を使います。",
+                "text": "TablePro がデータベースに接続するには、コンピューターからデータベースのポートへアクセスできるか、サーバーへ SSH 接続できる必要があります。ホスティングプランがどちらも提供しない場合は、phpMyAdmin を使います。",
                 "cite": [],
                 "feature": null,
                 "href": null

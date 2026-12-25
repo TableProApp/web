@@ -32,7 +32,7 @@
         },
         "queryBuilder": {
             "label": "Visual query builder",
-            "tablepro": "Không có"
+            "tablepro": "Trên Mac, Build Join Query cho bạn chọn table và cột rồi viết các phép join từ khóa ngoại. Không có công cụ thiết kế query đầy đủ"
         },
         "scheduler": {
             "label": "Lập lịch tác vụ",
@@ -83,7 +83,7 @@
                 "href": null
             },
             {
-                "text": "<link>Trợ lý AI và MCP server</link> đều miễn phí trong ứng dụng Mac. Bạn tự chọn nhà cung cấp AI, còn MCP server cho phép các client như Claude Code hay Cursor dùng connection đã lưu mà không thấy mật khẩu.",
+                "text": "<link>Trợ lý AI và MCP server</link> đều miễn phí. Bạn tự chọn nhà cung cấp AI, còn MCP server cho phép các client như Claude Code hay Cursor dùng connection đã lưu mà không thấy mật khẩu.",
                 "cite": [],
                 "feature": null,
                 "href": "/features/ai-mcp"
@@ -112,7 +112,7 @@
                 "href": "/databases"
             },
             {
-                "text": "Không có visual query builder hoặc task scheduler.",
+                "text": "Không có công cụ thiết kế query trực quan đầy đủ hoặc task scheduler.",
                 "cite": [],
                 "feature": null,
                 "href": null
@@ -128,7 +128,7 @@
             "Trước khi gỡ DBeaver, hãy mở thử một connection có mật khẩu để chắc rằng mật khẩu đã được chuyển sang."
         ],
         "after": [
-            "Các SQL script, lịch sử query và phím tắt vẫn nằm lại trong DBeaver."
+            "Query đã lưu được chuyển sang. Lịch sử query vẫn nằm lại trong DBeaver."
         ],
         "docs": "/mac/switch"
     },

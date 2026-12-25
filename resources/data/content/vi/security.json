@@ -60,7 +60,7 @@
             "nav": "Những gì rời khỏi thiết bị",
             "title": "Traffic tới database của bạn không bao giờ đi qua TablePro",
             "text": [
-                "Ngoài server cơ sở dữ liệu và SSH host của bạn, đây là mọi thứ ứng dụng gửi đi."
+                "Ngoài server cơ sở dữ liệu và SSH host của bạn, đây là những gì ứng dụng gửi đi."
             ],
             "table": {
                 "caption": "Ứng dụng gửi gì, khi nào, và cách tắt",
@@ -72,7 +72,7 @@
                 ],
                 "rows": [
                     [
-                        "PostHog, từ Mac và Linux",
+                        "PostHog, từ Mac, Windows và Linux",
                         "Sự kiện sử dụng, không bao giờ gồm hostname, username, mật khẩu, query hay dòng dữ liệu",
                         "Bật mặc định",
                         "<ui>Chia sẻ dữ liệu sử dụng</ui> (Share Usage Data) trong phần cài đặt Quyền riêng tư của ứng dụng"
@@ -97,7 +97,7 @@
                     ],
                     [
                         "Nhà cung cấp AI của bạn",
-                        "Câu hỏi của bạn, schema và query đang dùng",
+                        "Câu hỏi của bạn, schema và query đang dùng. Dòng dữ liệu chỉ được gửi nếu bạn cho phép hoặc để trợ lý chạy query",
                         "Khi bạn hỏi trợ lý AI",
                         "Không thêm nhà cung cấp nào"
                     ],
@@ -118,6 +118,18 @@
                         "Connection và query đã lưu mà bạn xuất bản, server đọc được, còn mật khẩu được mã hóa đầu cuối",
                         "Khi bạn xuất bản",
                         "Không xuất bản gì"
+                    ],
+                    [
+                        "Link chia sẻ, trên server của TablePro",
+                        "Query, tiêu đề và các dòng bạn chọn chia sẻ. Cột bị ẩn không bao giờ được gửi, còn cột được che chỉ gửi phần còn lại sau khi che",
+                        "Khi bạn tạo link",
+                        "Thu hồi link"
+                    ],
+                    [
+                        "updates.tablepro.app",
+                        "Địa chỉ IP của bạn, để tải danh sách plugin trên Mac và danh sách model AI",
+                        "Khi ứng dụng Mac khởi động, và khi bạn dùng Claude, OpenAI, Gemini, xAI hoặc Meta",
+                        "Xóa nhà cung cấp AI; tổ chức có thể tắt danh sách plugin"
                     ]
                 ]
             },
@@ -160,7 +172,7 @@
                     [
                         "Trợ lý AI, với nhà cung cấp cloud",
                         "Nhà cung cấp của bạn, theo điều khoản của họ",
-                        "Dòng kết quả chỉ được gửi nếu bạn cho phép."
+                        "Dòng kết quả chỉ được gửi nếu bạn cho phép, hoặc nếu bạn để trợ lý chạy query."
                     ],
                     [
                         "Trợ lý AI, với model chạy trên máy",
@@ -233,7 +245,7 @@
             "nav": "Safe Mode",
             "title": "Mỗi connection có mức Safe Mode riêng",
             "text": [
-                "Trên Mac, các mức là {macSafeModeLevels}: Ask First hỏi trước câu lệnh ghi, Ask with Touch ID or Password còn kiểm tra đúng là bạn, còn Read-Only từ chối câu lệnh ghi. Một công tắc khiến cả hai mức Ask hỏi cả khi đọc. Ở mọi mức, DROP, TRUNCATE và DELETE không có WHERE đều hỏi trước.",
+                "Trên Mac, các mức là {macSafeModeLevels}: Ask First hỏi trước câu lệnh ghi, Ask with Touch ID or Password còn kiểm tra đúng là bạn, còn Read-Only từ chối câu lệnh ghi. Một công tắc khiến cả hai mức Ask hỏi cả khi đọc. Ở mọi mức, DROP, TRUNCATE và DELETE không có WHERE đều hỏi trước, và trên Windows và Linux, UPDATE không có WHERE cũng vậy.",
                 "Windows có {windowsSafeModeLevels}, Linux có {linuxSafeModeLevels}, còn iPhone và iPad có {iosSafeModeLevels}. Một tổ chức có thể áp mức tối thiểu cho các máy Mac của mình."
             ],
             "notes": [

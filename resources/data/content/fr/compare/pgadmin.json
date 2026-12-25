@@ -125,7 +125,7 @@
                 "href": "/features/data-editing#safe-mode"
             },
             {
-                "text": "Le <link>serveur MCP</link> permet à des clients IA comme Claude Code ou Cursor d’utiliser vos connexions enregistrées sans voir de mot de passe. Il est gratuit dans l’app Mac.",
+                "text": "Le <link>serveur MCP</link> permet à des clients IA comme Claude Code ou Cursor d’utiliser vos connexions enregistrées sans voir de mot de passe. Il est gratuit.",
                 "cite": [],
                 "feature": null,
                 "href": "/features/ai-mcp"
@@ -183,13 +183,13 @@
         {
             "id": "ai",
             "question": "Les deux ont-ils un assistant IA ?",
-            "answer": "Oui. Le Query Tool de pgAdmin écrit du SQL à partir du langage courant, et ses AI Reports examinent la sécurité, les performances et la conception, avec Anthropic, OpenAI ou un modèle local via Ollama ou Docker Model Runner. L’assistant IA de TablePro est gratuit dans l’app Mac, avec le fournisseur de votre choix, et TablePro ajoute un serveur MCP pour les clients IA externes. <link>Découvrez l’IA dans TablePro</link>.",
+            "answer": "Oui. Le Query Tool de pgAdmin écrit du SQL à partir du langage courant, et ses AI Reports examinent la sécurité, les performances et la conception, avec Anthropic, OpenAI ou un modèle local via Ollama ou Docker Model Runner. L’assistant IA de TablePro est gratuit, avec le fournisseur de votre choix, et TablePro ajoute un serveur MCP pour les clients IA externes. <link>Découvrez l’IA dans TablePro</link>.",
             "href": "/features/ai-mcp"
         },
         {
             "id": "web",
             "question": "Mon équipe peut-elle partager TablePro comme un serveur pgAdmin ?",
-            "answer": "Pas dans un navigateur : TablePro s’exécute sur chaque Mac. Les connexions se partagent par des fichiers de connexion, ou par Team Catalog et Team Library avec une offre Team. <link>Découvrez le partage</link>.",
+            "answer": "Pas dans un navigateur : TablePro s’exécute sur l’ordinateur de chacun. Les connexions se partagent par des fichiers de connexion, ou par Team Catalog et Team Library avec une offre Team. <link>Découvrez le partage</link>.",
             "href": "/features/sync-and-teams"
         }
     ],

@@ -125,7 +125,7 @@
                 "href": "/features/data-editing#safe-mode"
             },
             {
-                "text": "El <link>servidor MCP</link> permite que clientes de IA como Claude Code o Cursor usen tus conexiones guardadas sin ver ninguna contraseña. Es gratuito en la app para Mac.",
+                "text": "El <link>servidor MCP</link> permite que clientes de IA como Claude Code o Cursor usen tus conexiones guardadas sin ver ninguna contraseña. Es gratuito.",
                 "cite": [],
                 "feature": null,
                 "href": "/features/ai-mcp"
@@ -183,13 +183,13 @@
         {
             "id": "ai",
             "question": "¿Ambos tienen un asistente de IA?",
-            "answer": "Sí. La Query Tool de pgAdmin escribe SQL a partir de lenguaje natural, y sus AI Reports revisan seguridad, rendimiento y diseño, con Anthropic, OpenAI o un modelo local mediante Ollama o Docker Model Runner. El asistente de IA de TablePro es gratuito en la app para Mac, con el proveedor que elijas, y TablePro añade un servidor MCP para clientes de IA externos. <link>Consulta la IA en TablePro</link>.",
+            "answer": "Sí. La Query Tool de pgAdmin escribe SQL a partir de lenguaje natural, y sus AI Reports revisan seguridad, rendimiento y diseño, con Anthropic, OpenAI o un modelo local mediante Ollama o Docker Model Runner. El asistente de IA de TablePro es gratuito, con el proveedor que elijas, y TablePro añade un servidor MCP para clientes de IA externos. <link>Consulta la IA en TablePro</link>.",
             "href": "/features/ai-mcp"
         },
         {
             "id": "web",
             "question": "¿Puede mi equipo compartir TablePro como comparte un servidor pgAdmin?",
-            "answer": "No desde un navegador: TablePro se ejecuta en cada Mac. Las conexiones se comparten mediante archivos de conexión, o con Team Catalog y Team Library en un plan Team. <link>Consulta cómo compartir</link>.",
+            "answer": "No desde un navegador: TablePro se ejecuta en el ordenador de cada persona. Las conexiones se comparten mediante archivos de conexión, o con Team Catalog y Team Library en un plan Team. <link>Consulta cómo compartir</link>.",
             "href": "/features/sync-and-teams"
         }
     ],

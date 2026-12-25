@@ -1,7 +1,7 @@
 {
     "seo": {
         "title": "TablePro vs phpMyAdmin: Desktop oder Browser",
-        "description": "phpMyAdmin läuft auf einem Webserver im Browser. TablePro verbindet sich vom Mac direkt oder über SSH. Datenbanken, Einrichtung und Zugriff im Vergleich."
+        "description": "phpMyAdmin läuft auf einem Webserver im Browser. TablePro läuft auf deinem Computer und verbindet sich direkt oder über SSH. Datenbanken, Einrichtung und Zugriff im Vergleich."
     },
     "og": {
         "kicker": "Vergleichen",
@@ -29,7 +29,7 @@
     "rows": {
         "cpanel": {
             "label": "In cPanel enthalten",
-            "tablepro": "Nein. Läuft auf deinem Mac und verbindet sich mit dem Server"
+            "tablepro": "Nein. Läuft auf deinem Computer und verbindet sich mit dem Server"
         },
         "languages": {
             "label": "Oberflächensprachen",
@@ -103,7 +103,7 @@
         "intro": "",
         "items": [
             {
-                "text": "Auf dem Server wird nichts installiert. TablePro läuft auf deinem Mac und verbindet sich direkt oder über einen <link>SSH-Tunnel</link> mit MySQL, mit Jump-Hosts auf dem Mac.",
+                "text": "Auf dem Server wird nichts installiert. TablePro läuft auf deinem Computer und verbindet sich direkt oder über einen <link>SSH-Tunnel</link> mit MySQL, mit Jump-Hosts auf dem Mac.",
                 "cite": [],
                 "feature": null,
                 "href": "/features/connections#network"
@@ -140,7 +140,7 @@
         "intro": "",
         "items": [
             {
-                "text": "TablePro benötigt einen Weg zur Datenbank: einen für deinen Mac offenen Port oder SSH-Zugriff auf den Server. Bietet dein Hosting-Tarif beides nicht, bleibt phpMyAdmin der Zugang.",
+                "text": "TablePro benötigt einen Weg zur Datenbank: einen für deinen Computer offenen Port oder SSH-Zugriff auf den Server. Bietet dein Hosting-Tarif beides nicht, bleibt phpMyAdmin der Zugang.",
                 "cite": [],
                 "feature": null,
                 "href": null

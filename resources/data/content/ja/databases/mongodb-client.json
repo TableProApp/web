@@ -30,7 +30,7 @@
             "title": "接続",
             "text": [
                 "ホストかレプリカセットの <code>host:port</code> 一覧を入力するか、<code>mongodb://</code>・<code>mongodb+srv://</code> URL を貼り付けます。SCRAM-SHA-1、SCRAM-SHA-256、X.509、AWS IAM でログインでき、<ui>Auth Database</ui> にはユーザーを定義したデータベースを設定します。",
-                "<code>.mongodb.net</code> で終わるホストは、MongoDB Atlas が要求する SRV と TLS を有効にします。先に IP アドレスをクラスターのアクセスリストに追加してください。追加しないと接続はタイムアウトします。新しい接続の TLS は無効で、Preferred は Required と同じ動作です。Read Preference と Write Concern は接続ごとに設定します。"
+                "<code>.mongodb.net</code> で終わるホストは、MongoDB Atlas が要求する SRV と TLS を有効にします。先に IP アドレスをクラスターのアクセスリストに追加してください。追加しないと接続はタイムアウトします。Windows では単一のサーバーに接続してください。Atlas、SRV アドレス、レプリカセットにはまだ対応していません。新しい接続の TLS は無効で、Preferred は Required と同じ動作です。Read Preference と Write Concern は接続ごとに設定します。"
             ],
             "notes": [
                 "SSH トンネル経由では一覧の最初のホストだけを使うため、そのセッションではレプリカセットの検出とフェイルオーバーは無効です。"

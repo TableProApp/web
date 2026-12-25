@@ -109,7 +109,7 @@
                 "href": null
             },
             {
-                "text": "<link>Asisten AI</link> bekerja dengan penyedia AI pilihan Anda, di cloud atau di Mac Anda, dan server MCP memungkinkan klien AI eksternal menggunakan koneksi tersimpan Anda. Keduanya gratis. Fitur AI Compass menggunakan Azure OpenAI.",
+                "text": "<link>Asisten AI</link> bekerja dengan penyedia AI pilihan Anda, di cloud atau di komputer Anda, dan server MCP memungkinkan klien AI eksternal menggunakan koneksi tersimpan Anda. Keduanya gratis. Fitur AI Compass menggunakan Azure OpenAI.",
                 "cite": [
                     "cells.ai"
                 ],
@@ -117,7 +117,7 @@
                 "href": "/features/ai-mcp"
             },
             {
-                "text": "Setiap koneksi memiliki tingkat <link>Safe Mode</link>. Pada MongoDB, setiap pernyataan dihitung sebagai penulisan, jadi tingkat yang lebih ketat meminta konfirmasi atau memblokir setiap pernyataan.",
+                "text": "Setiap koneksi memiliki tingkat <link>Safe Mode</link>. Satu panggilan biasa seperti db.orders.find() dihitung sebagai pembacaan. Skrip dengan variabel atau loop dihitung sebagai penulisan, jadi tingkat yang lebih ketat meminta konfirmasi atau memblokirnya.",
                 "cite": [],
                 "feature": null,
                 "href": "/features/data-editing#safe-mode"
@@ -167,7 +167,7 @@
         {
             "id": "ai",
             "question": "AI apa yang digunakan masing-masing?",
-            "answer": "Kueri bahasa alami dan asisten Compass menggunakan Azure OpenAI, dan Anda dapat mematikan fitur AI di pengaturannya. Asisten AI TablePro menggunakan penyedia pilihan Anda, termasuk model di Mac Anda, dan gratis dalam aplikasi Mac. <link>Baca tentang AI di TablePro</link>.",
+            "answer": "Kueri bahasa alami dan asisten Compass menggunakan Azure OpenAI, dan Anda dapat mematikan fitur AI di pengaturannya. Asisten AI TablePro menggunakan penyedia pilihan Anda, termasuk model di komputer Anda, dan gratis. <link>Baca tentang AI di TablePro</link>.",
             "href": "/features/ai-mcp"
         }
     ],

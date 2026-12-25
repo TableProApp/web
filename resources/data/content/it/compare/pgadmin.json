@@ -125,7 +125,7 @@
                 "href": "/features/data-editing#safe-mode"
             },
             {
-                "text": "Il <link>server MCP</link> permette a client IA come Claude Code o Cursor di usare le connessioni salvate senza vedere una password. È gratuito nell’app per Mac.",
+                "text": "Il <link>server MCP</link> permette a client IA come Claude Code o Cursor di usare le connessioni salvate senza vedere una password. È gratuito.",
                 "cite": [],
                 "feature": null,
                 "href": "/features/ai-mcp"
@@ -183,13 +183,13 @@
         {
             "id": "ai",
             "question": "Entrambi hanno un assistente IA?",
-            "answer": "Sì. La Query Tool di pgAdmin scrive SQL a partire dal linguaggio naturale e i suoi IA Reports valutano sicurezza, prestazioni e design, con Anthropic, OpenAI o un modello locale tramite Ollama o Docker Model Runner. L’assistente IA di TablePro è gratuito nell’app per Mac, con il fornitore che scegli, e TablePro aggiunge un server MCP per i client IA esterni. <link>Leggi dell’IA in TablePro</link>.",
+            "answer": "Sì. La Query Tool di pgAdmin scrive SQL a partire dal linguaggio naturale e i suoi AI Reports valutano sicurezza, prestazioni e design, con Anthropic, OpenAI o un modello locale tramite Ollama o Docker Model Runner. L’assistente IA di TablePro è gratuito, con il fornitore che scegli, e TablePro aggiunge un server MCP per i client IA esterni. <link>Leggi dell’IA in TablePro</link>.",
             "href": "/features/ai-mcp"
         },
         {
             "id": "web",
             "question": "Il mio team può condividere TablePro come condivide un server pgAdmin?",
-            "answer": "Non tramite browser: TablePro gira su ogni Mac. Le connessioni si condividono con i file di connessione oppure con Team Catalog e Team Library in un piano Team. <link>Leggi della condivisione</link>.",
+            "answer": "Non tramite browser: TablePro gira sul computer di ogni persona. Le connessioni si condividono con i file di connessione oppure con Team Catalog e Team Library in un piano Team. <link>Leggi della condivisione</link>.",
             "href": "/features/sync-and-teams"
         }
     ],

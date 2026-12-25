@@ -1,7 +1,7 @@
 {
     "seo": {
         "title": "TablePro vs phpMyAdmin: desktop o browser",
-        "description": "phpMyAdmin funziona sul server web e si apre nel browser. TablePro funziona sul Mac e si connette direttamente o via SSH. Confronta database e accesso."
+        "description": "phpMyAdmin funziona sul server web e si apre nel browser. TablePro funziona sul tuo computer e si connette direttamente o via SSH. Confronta database e accesso."
     },
     "og": {
         "kicker": "Confronto",
@@ -29,7 +29,7 @@
     "rows": {
         "cpanel": {
             "label": "Incluso in cPanel",
-            "tablepro": "No. Funziona sul Mac e si connette al server"
+            "tablepro": "No. Funziona sul tuo computer e si connette al server"
         },
         "languages": {
             "label": "Lingue dell’interfaccia",
@@ -103,7 +103,7 @@
         "intro": "",
         "items": [
             {
-                "text": "Sul server non si installa nulla. TablePro funziona sul Mac e si connette a MySQL direttamente o tramite un <link>tunnel SSH</link>, con jump host sul Mac.",
+                "text": "Sul server non si installa nulla. TablePro funziona sul tuo computer e si connette a MySQL direttamente o tramite un <link>tunnel SSH</link>, con jump host sul Mac.",
                 "cite": [],
                 "feature": null,
                 "href": "/features/connections#network"
@@ -140,7 +140,7 @@
         "intro": "",
         "items": [
             {
-                "text": "TablePro deve poter raggiungere il database: una porta accessibile dal Mac o accesso SSH al server. Se il piano hosting non offre nessuno dei due, phpMyAdmin è il modo per accedere.",
+                "text": "TablePro deve poter raggiungere il database: una porta accessibile dal tuo computer o accesso SSH al server. Se il piano hosting non offre nessuno dei due, phpMyAdmin è il modo per accedere.",
                 "cite": [],
                 "feature": null,
                 "href": null

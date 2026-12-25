@@ -28,7 +28,7 @@
     "rows": {
         "diagram": {
             "label": "스키마 다이어그램",
-            "tablepro": "PNG 또는 SQL로 내보낼 수 있는 읽기 전용 ER 다이어그램"
+            "tablepro": "편집할 수 있는 ER 다이어그램. PNG, SVG, PDF, Mermaid, Graphviz DOT로 내보내기, 무료"
         },
         "excelExport": {
             "label": "Excel로 내보내기",
@@ -36,7 +36,7 @@
         },
         "safeMode": {
             "label": "Safe Mode",
-            "tablepro": "연결별로 Silent부터 Read-Only까지 설정하며 엄격한 수준에서는 Touch ID 사용"
+            "tablepro": "연결별로 Off부터 Read-Only까지 설정하며 엄격한 수준에서는 Touch ID 사용"
         },
         "setapp": {
             "label": "Setapp",
@@ -118,16 +118,10 @@
         "intro": "",
         "items": [
             {
-                "text": "TablePro의 별도 <link>iPhone 및 iPad 앱</link>는 Mac 앱보다 기능이 적습니다. AI 보조자, MCP 서버 또는 자동 완성 기능이 없습니다.",
+                "text": "TablePro의 별도 <link>iPhone 및 iPad 앱</link>는 Mac 앱보다 기능이 적습니다. AI 어시스턴트, MCP 서버, ER 다이어그램이 없습니다.",
                 "cite": [],
                 "feature": null,
                 "href": "/ios"
-            },
-            {
-                "text": "TablePro는 스키마 설계 도구가 아닙니다. ER 다이어그램은 현재 스키마의 읽기 전용 스냅샷입니다.",
-                "cite": [],
-                "feature": null,
-                "href": null
             },
             {
                 "text": "TablePlus 라이선스는 1년 업데이트 기간이 끝난 뒤에도 계속 작동합니다. TablePro 일회성 구매는 만료되지 않고 모든 업데이트가 포함됩니다. TablePro 구독은 종료되면 유료 기능이 잠기며, 무료 앱은 계속 작동합니다.",
@@ -140,14 +134,14 @@
     "switching": {
         "intro": "Setapp 에디션을 포함하여 TablePlus 연결을 가져옵니다. TablePlus는 닫힌 상태로 유지될 수 있으며 해당 파일은 변경되지 않습니다.",
         "steps": [
-            "TablePro에서 <ui>파일 > 가져오기 > 다른 앱에서 가져오기…</ui>(File > Import > Import from Other App…)를 선택합니다.",
+            "TablePro에서 <ui>파일 > 가져오기 > 다른 앱에서 가져오기…</ui>(File > Import > Import from Another App…)를 선택합니다.",
             "TablePlus를 선택합니다. <ui>암호 포함</ui>(Include passwords)을 켜서 macOS 키체인에 저장된 암호를 읽습니다.",
             "macOS는 저장된 암호마다 한 번씩 로그인 암호를 요청합니다. 각 메시지에서 <ui>항상 허용</ui>(Always Allow)을 선택합니다.",
-            "목록을 검토하고 중복 처리 방식을 정한 뒤 <ui>가져오기</ui>(Import)를 클릭합니다. 그룹, SSH 터널, 연결 색상이 함께 이전됩니다. TablePro가 지원하지 않는 엔진의 연결은 체크되지 않은 상태로 표시됩니다.",
+            "목록을 검토하고 중복 처리 방식을 정한 뒤 <ui>가져오기</ui>(Import)를 클릭합니다. 그룹, SSH 터널, 연결 색상, 저장된 쿼리가 함께 이전됩니다. TablePro가 지원하지 않는 엔진의 연결은 체크되지 않은 상태로 표시됩니다.",
             "TablePlus를 삭제하기 전에 암호가 있던 연결을 열어 암호가 이전되었는지 확인합니다."
         ],
         "after": [
-            "저장된 쿼리, 쿼리 기록, 키보드 단축키는 TablePlus에 남습니다.",
+            "쿼리 기록은 TablePlus에 남습니다.",
             "매번 암호를 묻도록 설정된 연결은 가져온 뒤에도 암호를 묻도록 설정됩니다."
         ],
         "docs": "/mac/switch"
