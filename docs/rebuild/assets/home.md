@@ -44,7 +44,7 @@ One window per feature tab and platform, so a reader sees the feature as it look
 - data-editing: three edited prices in `products`, not yet saved (Windows: with a filter on `category`).
 - schema: a new `verified boolean NOT NULL DEFAULT false` column on `reviews`, staged (the Mac and Windows show the SQL
   preview).
-- import-export: the Export dialog (Mac: three tables, CSV; Linux: Export Rows, CSV; Windows: Export
+- import-export: the Export dialog (Mac: three tables, CSV; Linux: Export Rows, the format list open; Windows: Export
   results, Excel).
 - ai-mcp: the AI chat answering with SQL, through a local model (Ollama), so the model name shows in the panel.
 - connections: Mac, the connection switcher with five saved connections; Linux and Windows, the connection form
