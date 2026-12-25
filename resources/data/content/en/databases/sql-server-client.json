@@ -53,7 +53,7 @@
             "title": "Monitor and back up",
             "text": [
                 "The <dashboard>Server Dashboard</dashboard> shows sessions, uptime, database size and the queries running longer than a second, and ends a session with <ui>Terminate Session</ui>. There is no Cancel Query on SQL Server.",
-                "<backup>Backup Dump</backup> writes a <code>.bacpac</code> with {dumpTool}, which you download from Microsoft, and Restore Dump loads one into an empty database. SqlPackage takes a password only on its command line, so TablePro asks before it starts; Windows or Entra authentication passes none."
+                "<backup>Back Up Database</backup> writes a <code>.bacpac</code> with {dumpTool}, which you download from Microsoft, and Restore Database loads one into an empty database. SqlPackage takes a password only on its command line, so TablePro asks before it starts; Windows or Entra authentication passes none."
             ]
         }
     ],
@@ -78,7 +78,7 @@
         {
             "id": "freetds",
             "question": "Do I need FreeTDS or an ODBC driver?",
-            "answer": "No. The driver carries its own FreeTDS, so nothing else is installed and your <code>freetds.conf</code> is not read. Only Backup Dump and Restore Dump need a tool of your own: {dumpTool}."
+            "answer": "No. The driver carries its own FreeTDS, so nothing else is installed and your <code>freetds.conf</code> is not read. Only Back Up Database and Restore Database need a tool of your own: {dumpTool}."
         }
     ],
     "otherTools": {

@@ -58,7 +58,7 @@
         {
             "id": "binary-values",
             "question": "Can I edit binary values?",
-            "answer": "No. A value that is not valid UTF-8 shows in the grid as its base64, marked as such, and text you type is sent as UTF-8. Write binary values with <code>etcdctl</code>."
+            "answer": "With commands, yes. A key or value that is not valid UTF-8 shows as hex, and a quoted <code>\\xHH</code> in a command writes that byte."
         }
     ],
     "otherTools": null

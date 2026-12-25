@@ -58,7 +58,7 @@
         {
             "id": "binary-values",
             "question": "Tôi có sửa được value nhị phân không?",
-            "answer": "Không. Value không phải UTF-8 hợp lệ hiển thị trong data grid dưới dạng base64 có đánh dấu, và text bạn gõ được gửi đi dưới dạng UTF-8. Hãy ghi value nhị phân bằng <code>etcdctl</code>."
+            "answer": "Được, bằng lệnh. Key hoặc value không phải UTF-8 hợp lệ hiển thị dưới dạng hex, và <code>\\xHH</code> đặt trong dấu nháy trong một lệnh sẽ ghi byte đó."
         }
     ],
     "otherTools": null

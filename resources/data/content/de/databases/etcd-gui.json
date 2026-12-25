@@ -58,7 +58,7 @@
         {
             "id": "binary-values",
             "question": "Kann ich Binärwerte bearbeiten?",
-            "answer": "Nein. Ein ungültiger UTF-8-Wert wird im Raster als entsprechend markiertes base64 angezeigt; eingegebener Text wird als UTF-8 gesendet. Schreibe Binärwerte mit <code>etcdctl</code>."
+            "answer": "Mit Befehlen ja. Schlüssel und Werte, die kein gültiges UTF-8 sind, werden als Hex angezeigt, und <code>\\xHH</code> in Anführungszeichen schreibt in einem Befehl dieses Byte."
         }
     ],
     "otherTools": null

@@ -1,6 +1,6 @@
 {
     "seo": {
-        "title": "Redis GUI para {macDevices}",
+        "title": "Redis GUI para {devices}",
         "description": "Explore chaves Redis em árvore, edite nomes, TTLs e strings e execute comandos com a sintaxe redis-cli em Standalone, Sentinel e Cluster."
     },
     "og": {
@@ -45,7 +45,7 @@
         "<export>Exporte</export> chaves ou resultados de comandos como {exportFormats}. Para carregar dados, execute comandos no editor."
     ],
     "iphone": [
-        "Execute comandos Redis na aba Query de uma conexão Standalone, com senha, por TLS com certificado de CA ou de cliente, ou por um túnel SSH com senha ou chave."
+        "Navegue pelas chaves, leia os valores e execute comandos Redis na aba Query. O app se conecta a um servidor Standalone, com senha, por TLS com certificado de CA ou de cliente, ou por um túnel SSH com senha ou chave."
     ],
     "faq": [
         {

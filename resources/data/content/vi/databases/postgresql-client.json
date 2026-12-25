@@ -56,7 +56,7 @@
             "title": "Quản trị",
             "text": [
                 "<administer>Users & Roles</administer> cho biết từng quyền đến từ đâu. Server Dashboard hiển thị session, tỷ lệ cache hit, dung lượng cơ sở dữ liệu và các query chậm; từ đây bạn hủy query bằng <code>pg_cancel_backend</code> hoặc kết thúc session bằng <code>pg_terminate_backend</code>. Role không phải superuser và không thuộc <code>pg_monitor</code> sẽ thấy session của người khác nhưng không thấy query của họ.",
-                "Xem câu lệnh VACUUM, ANALYZE, REINDEX và CLUSTER trước khi chạy. <backup>Backup Dump và Restore Dump</backup> chạy {dumpTool} và pg_restore cài trên máy bạn, qua SSH tunnel của connection; với server PostgreSQL 9.1, hãy dùng pg_dump 14 trở xuống."
+                "Xem câu lệnh VACUUM, ANALYZE, REINDEX và CLUSTER trước khi chạy. <backup>Back Up Database và Restore Database</backup> chạy {dumpTool} và pg_restore cài trên máy bạn, qua SSH tunnel của connection; với server PostgreSQL 9.1, hãy dùng pg_dump 14 trở xuống."
             ]
         }
     ],

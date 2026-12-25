@@ -34,7 +34,7 @@
             "id": "work",
             "title": "Explora y ejecuta CQL",
             "text": [
-                "La cuadrícula muestra colecciones, tipos definidos por el usuario, duraciones, vectores y blobs; los resultados del editor son de solo lectura, así que edita las filas en la tabla abierta desde la barra lateral. Como CQL no tiene OFFSET, las páginas se leen hacia delante desde la primera fila y saltar a una página lejana lee todas las anteriores. Las filas llegan en orden de token, y un encabezado de columna no las reordena. <ui>Count Exactly</ui> ejecuta <code>SELECT COUNT(*)</code>, que lee todas las particiones.",
+                "La cuadrícula muestra colecciones, tipos definidos por el usuario, duraciones, vectores y blobs; los resultados del editor son de solo lectura, así que edita las filas en la tabla abierta desde la barra lateral. Como CQL no tiene OFFSET, las páginas se leen hacia delante desde la primera fila y saltar a una página lejana lee todas las anteriores. Las filas llegan en orden de token, y un encabezado de columna no las reordena. <ui>Count Rows Exactly</ui> ejecuta <code>SELECT COUNT(*)</code>, que lee todas las particiones.",
                 "Los <filters>filtros</filters> añaden <code>ALLOW FILTERING</code>, por lo que el servidor lee todas las particiones salvo que el filtro fije la clave de partición completa. Contiene, empieza por y termina en necesitan un índice SASI o SAI, y las condiciones solo se unen con AND, porque CQL no tiene OR. Las ediciones se validan según los tipos CQL y se escriben con la clave primaria completa, <ui>Add Row</ui> usa <code>INSERT … IF NOT EXISTS</code>, y una clave se cambia eliminando y reinsertando la fila. Las columnas de contador necesitan <code>UPDATE … SET c = c + 1</code> en el editor."
             ]
         },
@@ -69,7 +69,7 @@
         {
             "id": "views-and-types",
             "question": "¿Cómo veo las vistas materializadas y los tipos definidos por el usuario?",
-            "answer": "Consulta el espacio de claves <code>system_schema</code> en el editor CQL, por ejemplo <code>SELECT * FROM system_schema.views</code> o <code>system_schema.types</code>."
+            "answer": "Los tipos definidos por el usuario aparecen en Types, en la barra lateral. Para las vistas materializadas, consulta el espacio de claves <code>system_schema</code>, por ejemplo <code>SELECT * FROM system_schema.views</code>."
         },
         {
             "id": "cassandra-2",

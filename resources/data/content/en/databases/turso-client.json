@@ -53,7 +53,7 @@
             "engine": "libsql",
             "title": "libSQL",
             "text": [
-                "Choose libSQL for a self-hosted sqld server, reached through its Hrana v2 pipeline endpoint, or for a file on this Mac in <ui>Local File</ui> mode. A local file runs transactions, loads SQLite extensions and runs rebuild scripts once you confirm them, and <backup>Backup Dump and Restore Dump</backup> run {dumpTool} on it.",
+                "Choose libSQL for a self-hosted sqld server, reached through its Hrana v2 pipeline endpoint, or for a file on this Mac in <ui>Local File</ui> mode. A local file runs transactions, loads SQLite extensions and runs rebuild scripts once you confirm them, and <backup>Back Up Database and Restore Database</backup> run {dumpTool} on it.",
                 "Never open a file that a running app syncs as a Turso embedded replica: access from two programs at once can corrupt it."
             ]
         }

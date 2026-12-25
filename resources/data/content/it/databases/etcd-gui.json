@@ -58,7 +58,7 @@
         {
             "id": "binary-values",
             "question": "Posso modificare valori binari?",
-            "answer": "No. Un valore che non è UTF-8 valido compare nella griglia in base64, contrassegnato come tale, e il testo che digiti viene inviato come UTF-8. Scrivi i valori binari con <code>etcdctl</code>."
+            "answer": "Con i comandi, sì. Una chiave o un valore che non è UTF-8 valido compare in esadecimale, e <code>\\xHH</code> tra virgolette in un comando scrive quel byte."
         }
     ],
     "otherTools": null

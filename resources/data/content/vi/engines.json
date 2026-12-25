@@ -15,8 +15,7 @@
         "tagline": "T-SQL, batch GO và PRINT; Kerberos và Entra ID.",
         "limits": {
             "no-named-instances": "Không hỗ trợ named instance. Hãy kết nối tới port TCP của instance.",
-            "no-ntlm": "Không hỗ trợ NTLM. Hãy đăng nhập bằng SQL Server login, Kerberos hoặc Microsoft Entra ID.",
-            "no-explain": "SQL Server không có EXPLAIN hay màn hình execution plan.",
+            "no-ntlm": "Trên Mac, không hỗ trợ NTLM. Hãy đăng nhập bằng SQL Server login, Kerberos hoặc Microsoft Entra ID.",
             "scripts-not-in-transaction": "Script chạy ngoài mọi transaction do TablePro mở, giống SQL Server Management Studio, nên các câu lệnh đã chạy trước khi gặp lỗi vẫn được giữ.",
             "ios-tls-not-verified": "Trên iPhone và iPad, bạn có thể bắt buộc dùng TLS, nhưng chứng chỉ của server không được xác minh."
         }
@@ -27,8 +26,7 @@
             "no-encryption": "Không mở được cơ sở dữ liệu đã mã hóa, chẳng hạn file SQLCipher hay SEE. Hãy giải mã file trước.",
             "no-primary-key-changes": "Không thể thêm, xóa hay di chuyển khóa chính.",
             "ios-file-copied": "Trên iPhone và iPad, file bạn chọn được sao chép vào ứng dụng, và mọi chỉnh sửa diễn ra trên bản sao đó.",
-            "extensions-local-file-only": "Extension chỉ được nạp cho file đọc trên máy Mac này. Cơ sở dữ liệu mở trên server SSH không nạp được extension, còn bản sao chỉ đọc của nó thì được.",
-            "attached-files-not-listed": "File bạn ATTACH trong editor vẫn query được, nhưng không hiện trong sidebar."
+            "extensions-local-file-only": "Extension chỉ được nạp cho file đọc trên máy Mac này. Cơ sở dữ liệu mở trên server SSH không nạp được extension, còn bản sao chỉ đọc của nó thì được."
         }
     },
     "mongodb": {
@@ -43,11 +41,9 @@
         "tagline": "Key và TTL; Standalone, Sentinel và Cluster.",
         "limits": {
             "string-values-only": "Chỉ sửa được giá trị kiểu string trong data grid. List, set, hash, sorted set và stream được thay đổi bằng lệnh.",
-            "no-pubsub": "Không có màn hình pub/sub. PUBLISH chạy như một lệnh, và không có gì subscribe.",
             "key-tree-cap": "Cây key trong sidebar nạp tối đa {value} key.",
-            "filter-match-cap": "Bộ lọc key dừng sau {value} kết quả khớp.",
             "cluster-db0-only": "Connection Cluster dùng cơ sở dữ liệu 0, trừ cluster Valkey được cấu hình nhiều cơ sở dữ liệu.",
-            "ios-query-tab-only": "Trên iPhone và iPad, key không mở được trong màn hình xem table. Hãy chạy lệnh trong tab Truy vấn (Query)."
+            "ios-keys-read-only": "Trên iPhone và iPad, bạn xem được key, nhưng chỉ đổi được bằng lệnh."
         }
     },
     "mariadb": {
@@ -61,7 +57,7 @@
         "tagline": "TiDB và TiDB Cloud qua driver MySQL.",
         "limits": {
             "no-triggers-or-routines": "Không có trigger, stored routine hay event.",
-            "no-dashboard-or-dump": "Không có Server Dashboard và Backup Dump. Hãy export bằng Dumpling của TiDB.",
+            "no-dashboard-or-dump": "Không có Server Dashboard và Back Up Database. Hãy export bằng Dumpling của TiDB.",
             "structure-sync-same-engine": "Compare & Sync chỉ tạo script cấu trúc giữa các cơ sở dữ liệu TiDB, không tạo giữa TiDB với MySQL hay MariaDB."
         }
     },
@@ -69,7 +65,7 @@
         "tagline": "Tenant MySQL-mode, trực tiếp hoặc qua OBProxy.",
         "limits": {
             "mysql-mode-only": "Chỉ tenant chế độ MySQL kết nối được. Tenant chế độ Oracle bị từ chối.",
-            "no-dashboard-or-dump": "Không có Server Dashboard và Backup Dump.",
+            "no-dashboard-or-dump": "Không có Server Dashboard và Back Up Database.",
             "structure-sync-same-engine": "Compare & Sync chỉ tạo script cấu trúc giữa các cơ sở dữ liệu OceanBase, không tạo giữa OceanBase với MySQL hay MariaDB."
         }
     },
@@ -85,7 +81,6 @@
     "redshift": {
         "tagline": "Cluster Redshift và Serverless; distribution/sort key.",
         "limits": {
-            "no-aws-iam": "Redshift không có đăng nhập bằng AWS IAM. Hãy đăng nhập bằng user của cơ sở dữ liệu.",
             "structure-read-only": "Tab Structure ở chế độ chỉ đọc. Hãy chạy DDL trong editor.",
             "ios-synced-only": "Trên iPhone và iPad, connection Redshift chỉ mở được khi đã được đồng bộ hoặc import từ máy Mac."
         }
@@ -94,7 +89,7 @@
         "tagline": "CockroachDB và CockroachDB Cloud qua driver PostgreSQL.",
         "limits": {
             "structure-read-only": "Tab Structure ở chế độ chỉ đọc. Hãy thay đổi schema bằng SQL trong editor.",
-            "no-dump-or-maintenance": "Không có Backup Dump, Restore Dump hay bảo trì table. Hãy dùng câu lệnh BACKUP và RESTORE của CockroachDB."
+            "no-dump-or-maintenance": "Không có Back Up Database, Restore Database hay bảo trì table. Hãy dùng câu lệnh BACKUP và RESTORE của CockroachDB."
         }
     },
     "pglite": {
@@ -109,8 +104,6 @@
         "tagline": "SQL và PL/SQL; không cần Oracle Instant Client.",
         "limits": {
             "no-wallet-os-auth-kerberos-ldap": "Không hỗ trợ Oracle wallet, xác thực OS, Kerberos và LDAP. Hãy kết nối bằng service name hoặc SID cùng mật khẩu.",
-            "no-explain": "Oracle không có EXPLAIN hay màn hình execution plan.",
-            "no-users-roles": "Không có Users & Roles. Hãy quản lý tài khoản bằng CREATE USER và GRANT trong editor.",
             "no-packages": "Package không được liệt kê trong sidebar. Procedure và function độc lập thì có."
         }
     },
@@ -127,6 +120,7 @@
         "tagline": "Cơ sở dữ liệu DuckDB; SQL trên Parquet, CSV và JSON.",
         "limits": {
             "one-writer-per-file": "Mỗi lúc chỉ một tiến trình được ghi vào một file DuckDB, trong suốt thời gian connection mở.",
+            "file-access-off-by-default": "Query không đọc được file khác cho đến khi bạn bật Allow File Access cho connection.",
             "extensions-download-on-first-use": "Driver có sẵn các extension core functions, JSON, Parquet, ICU và autocomplete. Các extension khác, như httpfs, được tải từ DuckDB ở lần đầu một query cần tới.",
             "remote-quack-experimental": "Kết nối từ xa qua Quack đang ở giai đoạn thử nghiệm."
         }
@@ -135,20 +129,31 @@
         "tagline": "Keyspace CQL; đăng nhập IAM Amazon Keyspaces.",
         "limits": {
             "scalar-edits-only": "Chỉ sửa được cột kiểu đơn trong data grid. Collection, tuple, user-defined type và duration cần câu UPDATE trong editor.",
-            "no-consistency-level": "Không có thiết lập consistency level. Câu lệnh chạy ở mức mặc định của driver là LOCAL_ONE.",
             "no-astra-bundle": "DataStax Astra DB không kết nối được, vì không nạp được secure connect bundle của nó.",
-            "no-views-or-types-in-sidebar": "Materialized view và user-defined type không được liệt kê trong sidebar."
+            "no-views-in-sidebar": "Materialized view không được liệt kê trong sidebar."
         }
     },
     "scylladb": {
         "tagline": "CQL qua driver Cassandra.",
         "limits": {}
     },
+    "bigtable": {
+        "tagline": "Row và column family qua API của Google.",
+        "limits": {
+            "row-key-fixed": "Không đổi được row key. Hãy nhân bản row với key mới rồi xóa row cũ."
+        }
+    },
     "dynamodb": {
         "tagline": "PartiQL, đọc theo key và capacity đã dùng.",
         "limits": {
             "one-account-and-region": "Mỗi connection ứng với một tài khoản AWS trong một region.",
             "no-dax-or-truncate": "Không hỗ trợ endpoint DAX, và không có Truncate."
+        }
+    },
+    "memcached": {
+        "tagline": "Key và giá trị, kèm số liệu server.",
+        "limits": {
+            "keys-may-be-missing": "Memcached không được thiết kế để liệt kê key, nên có thể thiếu một số key."
         }
     },
     "bigquery": {
@@ -180,7 +185,7 @@
     "libsql": {
         "tagline": "File libSQL local và server sqld remote.",
         "limits": {
-            "dump-local-file-only": "Backup Dump chỉ dùng được cho file libSQL cục bộ, không dùng cho cơ sở dữ liệu từ xa."
+            "dump-local-file-only": "Back Up Database chỉ dùng được cho file libSQL cục bộ, không dùng cho cơ sở dữ liệu từ xa."
         }
     },
     "elasticsearch": {
@@ -201,7 +206,6 @@
     "kafka": {
         "tagline": "Message topic, consumer lag và KafkaQL.",
         "limits": {
-            "no-schema-registry": "Schema Registry không được đọc, nên giá trị Avro và Protobuf hiển thị dưới dạng byte thô.",
             "no-topic-create-or-offset-reset": "Không hỗ trợ tạo topic, sửa cấu hình topic và đặt lại offset của consumer group.",
             "approximate-counts": "Số lượng message chỉ là ước tính."
         }
@@ -211,6 +215,24 @@
         "limits": {
             "no-syntax-highlighting": "SurrealQL không được tô sáng cú pháp trong editor.",
             "no-live-queries": "Không hỗ trợ live query. Hãy chạy lại query để thấy record mới."
+        }
+    },
+    "firestore": {
+        "tagline": "Collection và document qua API của Google.",
+        "limits": {
+            "no-text-search": "Firestore không tìm được bên trong văn bản: bộ lọc chứa chỉ dùng được với danh sách."
+        }
+    },
+    "firebase-realtime-database": {
+        "tagline": "Đường dẫn và giá trị qua API của Google.",
+        "limits": {
+            "one-column-filter": "Chỉ lọc theo một cột, và chỉ sắp xếp theo chính cột đó."
+        }
+    },
+    "neo4j": {
+        "tagline": "Query Cypher qua Bolt.",
+        "limits": {
+            "table-read-only": "Row trong bảng chỉ đọc. Hãy đổi dữ liệu bằng Cypher."
         }
     },
     "teradata": {
@@ -223,8 +245,25 @@
     "trino": {
         "tagline": "SQL xuyên catalog qua REST API Trino.",
         "limits": {
-            "no-presto": "Không hỗ trợ server Presto.",
             "no-kerberos-or-oauth": "Không hỗ trợ đăng nhập bằng Kerberos và OAuth."
+        }
+    },
+    "presto": {
+        "tagline": "SQL xuyên catalog qua driver Trino.",
+        "limits": {
+            "first-page-only": "Chỉ hiển thị trang đầu của table. Hãy lọc, hoặc query các row còn lại."
+        }
+    },
+    "starrocks": {
+        "tagline": "SQL phân tích qua giao thức MySQL, có EXPLAIN.",
+        "limits": {
+            "structure-read-only": "Tab Structure chỉ đọc. Hãy đổi table bằng SQL."
+        }
+    },
+    "influxdb": {
+        "tagline": "Chuỗi thời gian bằng SQL, cho InfluxDB 2 và 3.",
+        "limits": {
+            "table-read-only": "Row trong bảng chỉ đọc. Không hỗ trợ InfluxDB 1."
         }
     },
     "beancount": {
@@ -252,6 +291,12 @@
             "graphql-reads-rest-writes": "GraphQL chỉ dùng để đọc. Duyệt dữ liệu và sửa dòng đi qua các endpoint REST của Weaviate."
         }
     },
+    "qdrant": {
+        "tagline": "Point, payload và vector qua REST.",
+        "limits": {
+            "whole-word-filter": "Bộ lọc chứa chỉ khớp nguyên từ."
+        }
+    },
     "cloudflare-r2-sql": {
         "tagline": "SQL chỉ đọc trên table Iceberg trong R2.",
         "limits": {
@@ -263,7 +308,13 @@
     "dameng": {
         "tagline": "Query giao thức native DM8, EXPLAIN và SSH tunnel.",
         "limits": {
-            "no-tls": "Không hỗ trợ TLS. Hãy kết nối tới server nằm ngoài mạng nội bộ qua SSH tunnel."
+            "verify-needs-own-certificate": "Verify Identity cần chứng chỉ riêng của server. Chứng chỉ đi kèm DM8 không qua được bước kiểm tra."
+        }
+    },
+    "kingbasees": {
+        "tagline": "Soạn SQL, sơ đồ EXPLAIN, user và session.",
+        "limits": {
+            "compatibility-modes": "Kết nối được database ở chế độ PostgreSQL hoặc Oracle, không phải chế độ MySQL hay SQL Server."
         }
     },
     "sap-hana": {

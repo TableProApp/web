@@ -52,7 +52,7 @@
             "title": "Collezioni, indici e validatori",
             "text": [
                 "La <structure>scheda Structure</structure> elenca gli indici con le loro opzioni, e Show DDL li scrive come chiamate <code>createIndex</code>. Rinomina o rimuovi un campo in tutta una collezione con un <code>updateMany</code> in anteprima che aggiorna anche il validatore, e <ui>New Table</ui> trasforma i campi in un validatore <code>$jsonSchema</code>.",
-                "<backup>Backup Dump</backup> scrive i database che selezioni, o singole collezioni, in archivi gzip con {dumpTool}, e Restore Dump esegue mongorestore nel database che scegli. Installa prima MongoDB Database Tools."
+                "<backup>Back Up Database</backup> scrive i database che selezioni, o singole collezioni, in archivi gzip con {dumpTool}, e Restore Database esegue mongorestore nel database che scegli. Installa prima MongoDB Database Tools."
             ]
         }
     ],

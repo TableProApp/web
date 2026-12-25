@@ -34,7 +34,7 @@
             "id": "work",
             "title": "Duyệt dữ liệu và chạy CQL",
             "text": [
-                "Data grid hiển thị collection, user-defined type, duration, vector và blob; kết quả trong editor chỉ đọc, nên hãy sửa dòng trong table mở từ sidebar. CQL không có OFFSET, nên các trang được đọc lần lượt từ dòng đầu tiên, và nhảy tới một trang ở xa sẽ đọc mọi trang đứng trước nó. Các dòng đến theo thứ tự token, và bấm vào tiêu đề cột không sắp xếp lại chúng. <ui>Đếm chính xác</ui> (Count Exactly) chạy <code>SELECT COUNT(*)</code>, câu lệnh này đọc mọi partition.",
+                "Data grid hiển thị collection, user-defined type, duration, vector và blob; kết quả trong editor chỉ đọc, nên hãy sửa dòng trong table mở từ sidebar. CQL không có OFFSET, nên các trang được đọc lần lượt từ dòng đầu tiên, và nhảy tới một trang ở xa sẽ đọc mọi trang đứng trước nó. Các dòng đến theo thứ tự token, và bấm vào tiêu đề cột không sắp xếp lại chúng. <ui>Đếm chính xác số dòng</ui> (Count Rows Exactly) chạy <code>SELECT COUNT(*)</code>, câu lệnh này đọc mọi partition.",
                 "<filters>Bộ lọc</filters> thêm <code>ALLOW FILTERING</code>, nên server đọc mọi partition trừ khi bộ lọc cố định toàn bộ partition key. Contains, starts with và ends with cần index SASI hoặc SAI, và các điều kiện chỉ nối được bằng AND, vì CQL không có OR. Thay đổi được kiểm tra theo kiểu CQL và ghi theo toàn bộ khóa chính, <ui>Thêm dòng</ui> (Add Row) dùng <code>INSERT … IF NOT EXISTS</code>, còn key được đổi bằng cách xóa rồi thêm lại dòng. Cột counter cần <code>UPDATE … SET c = c + 1</code> trong editor."
             ]
         },
@@ -69,7 +69,7 @@
         {
             "id": "views-and-types",
             "question": "Làm sao để xem materialized view và user-defined type?",
-            "answer": "Hãy query keyspace <code>system_schema</code> trong CQL editor, ví dụ <code>SELECT * FROM system_schema.views</code> hoặc <code>system_schema.types</code>."
+            "answer": "Kiểu do người dùng định nghĩa nằm trong mục Types ở sidebar. Với materialized view, hãy query keyspace <code>system_schema</code>, ví dụ <code>SELECT * FROM system_schema.views</code>."
         },
         {
             "id": "cassandra-2",

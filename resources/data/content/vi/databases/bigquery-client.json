@@ -1,7 +1,7 @@
 {
     "seo": {
         "title": "Client Google BigQuery cho {devices}",
-        "description": "Query BigQuery bằng service account, ADC hoặc OAuth. Xem số byte và chi phí bằng Dry Run, giới hạn chi tiêu bằng Max Bytes Billed và export ra Cloud Storage."
+        "description": "Query BigQuery bằng service account, ADC hoặc OAuth. Xem số byte và chi phí bằng Dry Run, và giới hạn chi tiêu bằng Max Bytes Billed."
     },
     "og": {
         "kicker": "Cơ sở dữ liệu",
@@ -17,8 +17,7 @@
     "links": {
         "cloudAuth": "/features/connections#cloud-auth",
         "explain": "/features/querying#explain",
-        "export": "/features/import-export#export",
-        "backup": "/features/import-export#backup"
+        "export": "/features/import-export#export"
     },
     "bands": [
         {
@@ -47,7 +46,7 @@
     ],
     "family": [],
     "moveData": [
-        "<export>Export</export> table hoặc kết quả query về máy Mac ra {exportFormats}. <backup>Server-Side Export</backup> dùng <code>EXPORT DATA</code> để ghi CSV, Parquet hoặc JSON phân tách bằng dòng mới ra một prefix <code>gs://</code>, nên file không bao giờ đi qua máy Mac."
+        "<export>Export</export> table hoặc kết quả query về máy Mac ra {exportFormats}."
     ],
     "iphone": [],
     "faq": [

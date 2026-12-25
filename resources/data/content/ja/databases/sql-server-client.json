@@ -53,7 +53,7 @@
             "title": "監視とバックアップ",
             "text": [
                 "<dashboard>Server Dashboard</dashboard> はセッション、稼働時間、データベースサイズ、一秒以上実行しているクエリを表示し、<ui>Terminate Session</ui> でセッションを終了します。SQL Server には Cancel Query はありません。",
-                "<backup>Backup Dump</backup> は Microsoft からダウンロードする {dumpTool} で <code>.bacpac</code> を書き出し、Restore Dump はそれを空のデータベースに読み込みます。SqlPackage はパスワードをコマンドラインでしか受け取らないため、TablePro は開始前に確認します。Windows 認証や Entra 認証ではパスワードを渡しません。"
+                "<backup>Back Up Database</backup> は Microsoft からダウンロードする {dumpTool} で <code>.bacpac</code> を書き出し、Restore Database はそれを空のデータベースに読み込みます。SqlPackage はパスワードをコマンドラインでしか受け取らないため、TablePro は開始前に確認します。Windows 認証や Entra 認証ではパスワードを渡しません。"
             ]
         }
     ],
@@ -78,7 +78,7 @@
         {
             "id": "freetds",
             "question": "FreeTDS や ODBC ドライバーは必要ですか？",
-            "answer": "不要です。ドライバーは独自の FreeTDS を同梱しているため、追加のインストールは不要で、<code>freetds.conf</code> も読みません。自分で用意するツールが必要なのは Backup Dump と Restore Dump の {dumpTool} だけです。"
+            "answer": "不要です。ドライバーは独自の FreeTDS を同梱しているため、追加のインストールは不要で、<code>freetds.conf</code> も読みません。自分で用意するツールが必要なのは Back Up Database と Restore Database の {dumpTool} だけです。"
         }
     ],
     "otherTools": {

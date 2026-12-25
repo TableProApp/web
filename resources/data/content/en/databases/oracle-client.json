@@ -1,7 +1,7 @@
 {
     "seo": {
         "title": "Oracle Database client for {devices}",
-        "description": "Connect to Oracle Database without Instant Client, run SQL and PL/SQL scripts, read DBMS_OUTPUT, and start Data Pump exports on the server."
+        "description": "Connect to Oracle Database without Instant Client, run SQL and PL/SQL scripts, read DBMS_OUTPUT, and switch schemas without reconnecting."
     },
     "og": {
         "kicker": "Databases",
@@ -17,7 +17,6 @@
     "links": {
         "structure": "/features/schema#structure",
         "compareSync": "/features/schema#compare-sync",
-        "serverExport": "/features/import-export#backup",
         "importData": "/features/import-export#import"
     },
     "bands": [
@@ -43,10 +42,9 @@
             "also": [
                 "operate"
             ],
-            "title": "Schema and Data Pump",
+            "title": "Schema",
             "text": [
-                "Add, rename, modify and drop columns or create indexes in the <structure>Structure tab</structure>, with case-sensitive names quoted. Partitioned tables list their partitions, and subpartitions nest under them. <compareSync>Compare & Sync</compareSync> ({compareSyncTier}) compares Oracle schemas or data and writes <code>/</code> separators for SQL*Plus or SQLcl.",
-                "<serverExport>Server-Side Export</serverExport> starts a Data Pump job that writes a table to a <code>DIRECTORY</code> object on the server under your own privileges, so nothing lands on your Mac. Follow the job in <code>DBA_DATAPUMP_JOBS</code>."
+                "Add, rename, modify and drop columns or create indexes in the <structure>Structure tab</structure>, with case-sensitive names quoted. Partitioned tables list their partitions, and subpartitions nest under them. <compareSync>Compare & Sync</compareSync> ({compareSyncTier}) compares Oracle schemas or data and writes <code>/</code> separators for SQL*Plus or SQLcl."
             ]
         }
     ],

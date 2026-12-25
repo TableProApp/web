@@ -35,8 +35,8 @@
             "title": "카탈로그 간 쿼리",
             "text": [
                 "<code>catalog.schema.table</code> 같은 전체 이름으로 카탈로그 간 조인을 하고, <code>SHOW STATS</code>의 추정 행 수와 함께 카탈로그, 스키마, 테이블, 구체화된 뷰를 살펴보세요. <code>bigint</code>와 <code>decimal</code>은 부동소수점이 아닌 정확한 텍스트로 읽습니다. <code>varbinary</code>는 16진수로, <code>array</code>, <code>map</code>, <code>row</code>는 JSON으로 표시되며, 타임스탬프는 서버가 반환한 값을 유지합니다.",
-                "<explain>Explain</explain>은 Logical, Distributed, IO, Validate, Analyze를 원시 텍스트로 제공합니다. Validate는 쿼리를 실행하지 않고 검사하며, Analyze는 실행해 실제 시간을 보고합니다. <code>SET SESSION</code>은 연결이 끝날 때까지 유지됩니다. 연결의 쿼리 제한 시간은 Trino에 전달되지 않으므로 쿼리는 <ui>쿼리 > 쿼리 취소</ui> (Query > Cancel Query)로 중단하세요.",
-                "Trino는 기본 키를 보고하지 않으므로 <editing>셀 편집</editing>은 원래의 모든 열로 행을 매칭하며, 동일한 행은 함께 바뀌고 되돌릴 트랜잭션도 없습니다. 편집 전에 중복을 확인하세요."
+                "<explain>Explain</explain>은 Logical, Distributed, IO, Validate, Analyze를 원시 텍스트로 제공합니다. Validate는 쿼리를 실행하지 않고 검사하며, Analyze는 실행해 실제 시간을 보고합니다. <code>SET SESSION</code>은 연결이 끝날 때까지 유지됩니다. 연결의 쿼리 제한 시간은 Trino에 전달되지 않으므로 쿼리는 <ui>쿼리 > 중지</ui> (Query > Stop)로 중단하세요.",
+                "Trino는 기본 키를 보고하지 않으므로 <editing>셀 편집</editing>은 원래의 모든 열로 행을 매칭하며, 동일한 행이 둘이면 어느 쪽도 변경하지 않습니다. 편집기에서 구문을 작성하세요."
             ]
         },
         {

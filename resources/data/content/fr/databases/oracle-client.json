@@ -1,7 +1,7 @@
 {
     "seo": {
         "title": "Client Oracle pour {devices}",
-        "description": "Connectez Oracle Database sans Instant Client, exécutez SQL et PL/SQL, lisez DBMS_OUTPUT et lancez des exports Data Pump sur le serveur."
+        "description": "Connectez Oracle Database sans Instant Client, exécutez SQL et PL/SQL, lisez DBMS_OUTPUT et changez de schéma sans reconnexion."
     },
     "og": {
         "kicker": "Bases de données",
@@ -17,7 +17,6 @@
     "links": {
         "structure": "/features/schema#structure",
         "compareSync": "/features/schema#compare-sync",
-        "serverExport": "/features/import-export#backup",
         "importData": "/features/import-export#import"
     },
     "bands": [
@@ -43,10 +42,9 @@
             "also": [
                 "operate"
             ],
-            "title": "Schéma et Data Pump",
+            "title": "Schéma",
             "text": [
-                "Ajoutez, renommez, modifiez ou supprimez des colonnes, ou créez des index dans l’<structure>onglet Structure</structure>, avec les noms sensibles à la casse entre guillemets. Les tables partitionnées listent leurs partitions, et les sous-partitions sont imbriquées dessous. <compareSync>Compare & Sync</compareSync> ({compareSyncTier}) compare schémas ou données Oracle et écrit des séparateurs <code>/</code> pour SQL*Plus ou SQLcl.",
-                "<serverExport>Server-Side Export</serverExport> lance un job Data Pump qui écrit une table dans un objet <code>DIRECTORY</code> du serveur avec vos propres privilèges : rien n’arrive sur votre Mac. Suivez le job dans <code>DBA_DATAPUMP_JOBS</code>."
+                "Ajoutez, renommez, modifiez ou supprimez des colonnes, ou créez des index dans l’<structure>onglet Structure</structure>, avec les noms sensibles à la casse entre guillemets. Les tables partitionnées listent leurs partitions, et les sous-partitions sont imbriquées dessous. <compareSync>Compare & Sync</compareSync> ({compareSyncTier}) compare schémas ou données Oracle et écrit des séparateurs <code>/</code> pour SQL*Plus ou SQLcl."
             ]
         }
     ],

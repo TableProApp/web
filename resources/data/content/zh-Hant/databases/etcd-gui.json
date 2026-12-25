@@ -58,7 +58,7 @@
         {
             "id": "binary-values",
             "question": "可以編輯二進位值嗎？",
-            "answer": "不可以。不是有效 UTF-8 的值會在格線中以 base64 顯示並加上標示，您輸入的文字會以 UTF-8 傳送。請用 <code>etcdctl</code> 寫入二進位值。"
+            "answer": "可以，透過指令。不是有效 UTF-8 的鍵或值會以十六進位顯示，指令中加上引號的 <code>\\xHH</code> 會寫入該位元組。"
         }
     ],
     "otherTools": null

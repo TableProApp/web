@@ -52,7 +52,7 @@
             "title": "컬렉션, 인덱스 및 검증기",
             "text": [
                 "<structure>Structure 탭</structure>은 인덱스와 옵션을 나열하며, Show DDL은 이를 <code>createIndex</code> 호출로 작성합니다. 미리 확인하는 <code>updateMany</code>로 컬렉션 전체에서 필드 이름을 바꾸거나 제거하면 검증기도 함께 갱신됩니다. <ui>새 테이블</ui> (New Table)은 필드를 <code>$jsonSchema</code> 검증기로 만듭니다.",
-                "<backup>Backup Dump</backup>는 선택한 데이터베이스나 단일 컬렉션을 {dumpTool}로 gzip 아카이브에 기록하며, Restore Dump는 선택한 데이터베이스에 mongorestore를 실행합니다. 먼저 MongoDB Database Tools를 설치하세요."
+                "<backup>Back Up Database</backup>는 선택한 데이터베이스나 단일 컬렉션을 {dumpTool}로 gzip 아카이브에 기록하며, Restore Database는 선택한 데이터베이스에 mongorestore를 실행합니다. 먼저 MongoDB Database Tools를 설치하세요."
             ]
         }
     ],

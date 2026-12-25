@@ -1,7 +1,7 @@
 {
     "seo": {
         "title": "Klien Google BigQuery untuk {devices}",
-        "description": "Kueri BigQuery dengan akun layanan, ADC, atau OAuth. Periksa byte dan biaya via Dry Run, batasi Max Bytes Billed, lalu ekspor ke Cloud Storage."
+        "description": "Kueri BigQuery dengan akun layanan, ADC, atau OAuth. Periksa byte dan biaya via Dry Run, dan batasi Max Bytes Billed."
     },
     "og": {
         "kicker": "Database",
@@ -17,8 +17,7 @@
     "links": {
         "cloudAuth": "/features/connections#cloud-auth",
         "explain": "/features/querying#explain",
-        "export": "/features/import-export#export",
-        "backup": "/features/import-export#backup"
+        "export": "/features/import-export#export"
     },
     "bands": [
         {
@@ -47,7 +46,7 @@
     ],
     "family": [],
     "moveData": [
-        "<export>Ekspor</export> tabel atau hasil kueri ke Mac Anda sebagai {exportFormats}. <backup>Server-Side Export</backup> mengeluarkan CSV, Parquet, atau JSON per baris ke awalan <code>gs://</code> dengan <code>EXPORT DATA</code>, sehingga file tidak pernah melewati Mac Anda."
+        "<export>Ekspor</export> tabel atau hasil kueri ke Mac Anda sebagai {exportFormats}."
     ],
     "iphone": [],
     "faq": [

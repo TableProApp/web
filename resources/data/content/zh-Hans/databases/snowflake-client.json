@@ -1,7 +1,7 @@
 {
     "seo": {
         "title": "适用于 {devices} 的 Snowflake 客户端",
-        "description": "使用密钥对、浏览器 SSO、OAuth 或密码加验证码登录 Snowflake，无需重连切换仓库和角色，并卸载到 stage。"
+        "description": "使用密钥对、浏览器 SSO、OAuth 或密码加验证码登录 Snowflake，无需重连切换仓库和角色。"
     },
     "og": {
         "kicker": "数据库",
@@ -11,15 +11,14 @@
     "breadcrumb": "Snowflake",
     "header": {
         "title": "Snowflake 客户端",
-        "lead": "查询和编辑 Snowflake 表，无需重新连接即可切换仓库和角色，并直接导出到暂存区。",
+        "lead": "查询和编辑 Snowflake 表，无需重新连接即可切换仓库和角色。",
         "asset": "databases-snowflake"
     },
     "links": {
         "credentials": "/features/connections#credentials",
         "explain": "/features/querying#explain",
         "structure": "/features/schema#structure",
-        "importData": "/features/import-export#import",
-        "backup": "/features/import-export#backup"
+        "importData": "/features/import-export#import"
     },
     "bands": [
         {
@@ -35,8 +34,8 @@
             "id": "work",
             "title": "仓库、角色和查询",
             "text": [
-                "通过 <ui>数据库 > Session Context</ui> (Database > Session Context) 更改仓库和角色。连接在空闲时保留一个会话，其他数据库的标签页会在其语句前运行 <code>USE DATABASE</code>。对象列表来自不需要仓库的 <code>SHOW</code> 命令；列详情来自需要仓库的 <code>INFORMATION_SCHEMA</code>。<explain>Explain</explain> 以原始文本返回 Snowflake 的计划。",
-                "网格编辑在服务器端绑定值，VARIANT、OBJECT 和 ARRAY 单元格通过 <code>PARSE_JSON</code> 发送。编辑按已声明的主键定位，没有主键时则匹配所有列。标准表不强制执行键约束，因此编辑或删除会影响共享同一重复键的所有行：请先检查重复值。混合表会强制执行其键约束。"
+                "通过 <ui>数据库 > 服务器 > 会话上下文</ui> (Database > Server > Session Context) 更改仓库和角色。连接在空闲时保留一个会话，其他数据库的标签页会在其语句前运行 <code>USE DATABASE</code>。加载对象列表和列详情无需运行中的仓库。<explain>Explain</explain> 以原始文本返回 Snowflake 的计划。",
+                "网格编辑在服务器端绑定值，VARIANT、OBJECT 和 ARRAY 单元格通过 <code>PARSE_JSON</code> 发送。编辑按已声明的主键定位，没有主键时则匹配所有列。标准表不强制执行键约束，因此如果有两行匹配，则两行都不会更改：请在编辑器中编写语句。混合表会强制执行其键约束。"
             ]
         },
         {
@@ -50,14 +49,14 @@
     ],
     "family": [],
     "moveData": [
-        "<importData>导入</importData> {importFormats} 文件，并将表或结果以 {exportFormats} 导出到您的 Mac。<backup>Server-Side Export</backup> 位于 <ui>文件 > Server-Side Export…</ui> (File > Server-Side Export…)，它以您的权限运行 <code>COPY INTO</code> 到暂存区，写入 gzip 压缩的 CSV、Parquet 或 JSON，数据不经过您的 Mac。"
+        "<importData>导入</importData> {importFormats} 文件，并将表或结果以 {exportFormats} 导出到您的 Mac。"
     ],
     "iphone": [],
     "faq": [
         {
             "id": "no-columns",
-            "question": "为什么侧边栏显示表，但不显示列？",
-            "answer": "列详情来自需要运行中仓库的 <code>INFORMATION_SCHEMA</code>：请在连接或 Session Context 中设置 <ui>仓库</ui> (Warehouse)。如果数据库的对象完全不显示，则需要向连接所用角色授予 <code>USAGE</code>。"
+            "question": "为什么数据库不显示任何对象？",
+            "answer": "需要向连接所用角色授予该数据库的 <code>USAGE</code>。"
         },
         {
             "id": "timestamp-ltz",

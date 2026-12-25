@@ -48,7 +48,7 @@
             "title": "구조",
             "text": [
                 "테이블·열 이름 변경, 열 추가·삭제, 그리고 SQLite 3.53부터 CHECK 추가·삭제는 ALTER TABLE로 실행됩니다. 그 밖의 <structure>Structure 탭</structure> 변경은 테이블을 재구성합니다. TablePro가 스크립트를 작성해 rowid와 함께 행을 복사하고 인덱스와 트리거를 복원하며, 확인한 뒤에만 실행합니다.",
-                "열 유형 변경은 새 형식 친화성으로 값을 다시 읽으므로 INTEGER 열에서 <code>'007'</code>이 <code>7</code>이 되며, 검토 화면에서 먼저 이를 알립니다. FTS5 테이블 같은 가상 테이블은 재구성할 수 없습니다. 테이블 유지 관리는 VACUUM, ANALYZE, REINDEX와 무결성 검사를 실행 전에 보여 주며, <backup>Backup Dump</backup>는 {dumpTool}로 .sql 파일을 작성합니다."
+                "열 유형 변경은 새 형식 친화성으로 값을 다시 읽으므로 INTEGER 열에서 <code>'007'</code>이 <code>7</code>이 되며, 검토 화면에서 먼저 이를 알립니다. FTS5 테이블 같은 가상 테이블은 재구성할 수 없습니다. 테이블 유지 관리는 VACUUM, ANALYZE, REINDEX와 무결성 검사를 실행 전에 보여 주며, <backup>Back Up Database</backup>는 {dumpTool}로 .sql 파일을 작성합니다."
             ]
         }
     ],

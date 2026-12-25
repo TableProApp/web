@@ -34,7 +34,7 @@
             "id": "work",
             "title": "Query and edit",
             "text": [
-                "Query files directly, such as <code>SELECT * FROM 'data.csv'</code>. <code>ATTACH</code> adds another DuckDB file to the sidebar and <code>⌘K</code> switches between them, until the next reconnect. <explain>EXPLAIN</explain> is drawn as a plan diagram.",
+                "Query files directly, such as <code>SELECT * FROM 'data.csv'</code>, once <ui>Allow File Access</ui> is on for the connection. <code>ATTACH</code> adds another DuckDB file to the sidebar and <code>⌘K</code> switches between them, until the next reconnect. <explain>EXPLAIN</explain> is drawn as a plan diagram.",
                 "Rows in a table can be edited, while the views over a data file stay read-only: create a table in a DuckDB database to edit its data. There is no create or drop database action; enter a new path when connecting to create a file."
             ]
         },
@@ -43,7 +43,7 @@
             "title": "Share the file and back it up",
             "text": [
                 "While TablePro holds a file, the <code>duckdb</code> CLI, a notebook or a dbt run cannot open it. <ui>Release the File Lock After</ui> hands the file back after some idle minutes and takes it again on the next query, <ui>Open the File Read-Only</ui> lets several readers share it, and <ui>Database > Release File Lock</ui> hands it back at once. A release is refused, with the reason, while the session holds a transaction, a temporary table, an attached database or a changed setting.",
-                "<backup>Backup Dump</backup> needs nothing installed, because {dumpTool} writes it over the open connection: a <code>.duckdb</code> file to restore later, or a folder with <code>schema.sql</code>, <code>load.sql</code> and one Parquet file per table, which pandas, Spark and BigQuery read directly."
+                "<backup>Back Up Database</backup> needs nothing installed, because {dumpTool} writes it over the open connection: a <code>.duckdb</code> file to restore later, or a folder with <code>schema.sql</code>, <code>load.sql</code> and one Parquet file per table, which pandas, Spark and BigQuery read directly."
             ]
         }
     ],

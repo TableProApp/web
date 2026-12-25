@@ -36,7 +36,7 @@
             "title": "Connect",
             "text": [
                 "Enter a host, port and user, or paste a <code>mysql://</code> URL; MySQL 8 <code>caching_sha2_password</code> accounts are supported. The database is optional, and switching databases keeps the same connection.",
-                "New connections start with SSL set to Preferred, which falls back to plain text only after a failed TLS handshake. Choose Verify CA or Verify Identity with your provider’s certificate for strict checking. Amazon RDS and Aurora sign in with <cloudAuth>AWS IAM</cloudAuth>, with a fresh token on each connection, and <importApps>Import from Other App</importApps> reads Sequel Ace favorites."
+                "New connections start with SSL set to Preferred, which falls back to plain text only after a failed TLS handshake. Choose Verify CA or Verify Identity with your provider’s certificate for strict checking. Amazon RDS and Aurora sign in with <cloudAuth>AWS IAM</cloudAuth>, with a fresh token on each connection, and <importApps>Import from Another App</importApps> reads Sequel Ace favorites."
             ]
         },
         {
@@ -60,7 +60,7 @@
             "title": "Administer",
             "text": [
                 "<administer>Users & Roles</administer> lists privileges down to single columns. The Server Dashboard lists sessions, server metrics and slow queries, and cancels a query with <code>KILL QUERY</code> or ends a session with <code>KILL</code>; an account without the PROCESS privilege sees only its own sessions. Table maintenance shows OPTIMIZE, ANALYZE, CHECK and REPAIR TABLE before they run.",
-                "<backup>Backup Dump</backup> runs {dumpTool} and Restore Dump runs the mysql client through the connection’s SSH tunnel, once the MySQL client tools are on your Mac. A restore replaces the objects the dump names."
+                "<backup>Back Up Database</backup> runs {dumpTool} and Restore Database runs the mysql client through the connection’s SSH tunnel, once the MySQL client tools are on your Mac. A restore replaces the objects the dump names."
             ]
         }
     ],
@@ -108,17 +108,17 @@
         {
             "id": "socket",
             "question": "Can TablePro connect through a local MySQL socket?",
-            "answer": "Yes, for a server on this Mac. Set <ui>Connect Using</ui> to <ui>Socket</ui> and enter the path of its socket file. Host and port leave the form, and an SSH tunnel cannot reach a socket file."
+            "answer": "Yes, for a server on this Mac. Set <ui>Address</ui> to <ui>Unix Socket</ui> and enter the path of its socket file. Host and port leave the form, and an SSH tunnel cannot reach a socket file."
         },
         {
             "id": "mysqldump",
             "question": "Do I need the MySQL client tools installed?",
-            "answer": "Only for Backup Dump and Restore Dump, which run {dumpTool} and mysql. Connecting, querying and editing use the driver that comes with the app."
+            "answer": "Only for Back Up Database and Restore Database, which run {dumpTool} and mysql. Connecting, querying and editing use the driver that comes with the app."
         },
         {
             "id": "er-diagram",
             "question": "Can I design a schema in the ER diagram?",
-            "answer": "No. The <erDiagram>ER diagram</erDiagram> is a read-only picture of the schema that you can export as PNG or SQL. Change tables in the Structure tab or with SQL."
+            "answer": "Yes. In the <erDiagram>ER diagram</erDiagram> you add tables, change columns and draw foreign keys, then review the SQL before it runs."
         }
     ],
     "otherTools": {

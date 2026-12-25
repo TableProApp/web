@@ -36,7 +36,7 @@
             "title": "Kết nối",
             "text": [
                 "Nhập host, port và user, hoặc dán URL <code>mysql://</code>; hỗ trợ tài khoản MySQL 8 dùng <code>caching_sha2_password</code>. Cơ sở dữ liệu là tùy chọn, và chuyển cơ sở dữ liệu vẫn giữ cùng connection.",
-                "Connection mới để SSL ở chế độ Ưu tiên (Preferred), chỉ chuyển sang kết nối không mã hóa sau khi bắt tay TLS thất bại. Hãy chọn Xác minh CA (Verify CA) hoặc Xác minh danh tính (Verify Identity) cùng chứng chỉ của nhà cung cấp để kiểm tra chặt chẽ. Amazon RDS và Aurora đăng nhập bằng <cloudAuth>AWS IAM</cloudAuth>, với token mới mỗi lần kết nối, còn <importApps>Import from Other App</importApps> đọc favorite của Sequel Ace."
+                "Connection mới để SSL ở chế độ Ưu tiên (Preferred), chỉ chuyển sang kết nối không mã hóa sau khi bắt tay TLS thất bại. Hãy chọn Xác minh CA (Verify CA) hoặc Xác minh danh tính (Verify Identity) cùng chứng chỉ của nhà cung cấp để kiểm tra chặt chẽ. Amazon RDS và Aurora đăng nhập bằng <cloudAuth>AWS IAM</cloudAuth>, với token mới mỗi lần kết nối, còn <importApps>Import from Another App</importApps> đọc favorite của Sequel Ace."
             ]
         },
         {
@@ -60,7 +60,7 @@
             "title": "Quản trị",
             "text": [
                 "<administer>Users & Roles</administer> liệt kê quyền tới từng cột. Server Dashboard liệt kê session, chỉ số của server và các query chậm, và hủy query bằng <code>KILL QUERY</code> hoặc kết thúc session bằng <code>KILL</code>; tài khoản không có quyền PROCESS chỉ thấy session của chính mình. Phần bảo trì table hiển thị OPTIMIZE, ANALYZE, CHECK và REPAIR TABLE trước khi chạy.",
-                "<backup>Backup Dump</backup> chạy {dumpTool} còn Restore Dump chạy mysql client qua SSH tunnel của connection, khi bộ công cụ client của MySQL đã có trên máy Mac của bạn. Khi khôi phục, các đối tượng có trong file dump sẽ được thay thế."
+                "<backup>Back Up Database</backup> chạy {dumpTool} còn Restore Database chạy mysql client qua SSH tunnel của connection, khi bộ công cụ client của MySQL đã có trên máy Mac của bạn. Khi khôi phục, các đối tượng có trong file dump sẽ được thay thế."
             ]
         }
     ],
@@ -108,17 +108,17 @@
         {
             "id": "socket",
             "question": "TablePro có kết nối được qua socket MySQL cục bộ không?",
-            "answer": "Có, với server trên chính máy Mac này. Đặt <ui>Connect Using</ui> thành <ui>Socket</ui> rồi nhập đường dẫn tới file socket. Host và port không còn trong form, và SSH tunnel không đi tới được file socket."
+            "answer": "Có, với server trên chính máy Mac này. Đặt <ui>Địa chỉ</ui> (Address) thành <ui>Unix socket</ui> (Unix Socket) rồi nhập đường dẫn tới file socket. Host và port không còn trong form, và SSH tunnel không đi tới được file socket."
         },
         {
             "id": "mysqldump",
             "question": "Tôi có cần cài bộ công cụ client của MySQL không?",
-            "answer": "Chỉ khi dùng Backup Dump và Restore Dump, vốn chạy {dumpTool} và mysql. Kết nối, query và chỉnh sửa đều dùng driver có sẵn trong ứng dụng."
+            "answer": "Chỉ khi dùng Back Up Database và Restore Database, vốn chạy {dumpTool} và mysql. Kết nối, query và chỉnh sửa đều dùng driver có sẵn trong ứng dụng."
         },
         {
             "id": "er-diagram",
             "question": "Tôi có thiết kế schema trong ER diagram được không?",
-            "answer": "Không. <erDiagram>ER diagram</erDiagram> là hình chỉ đọc của schema, export được ra PNG hoặc SQL. Hãy thay đổi table trong tab Structure hoặc bằng SQL."
+            "answer": "Được. Trong <erDiagram>ER diagram</erDiagram>, bạn thêm table, sửa cột và kéo khóa ngoại, rồi xem lại SQL trước khi chạy."
         }
     ],
     "otherTools": {

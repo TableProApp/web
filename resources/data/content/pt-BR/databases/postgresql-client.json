@@ -56,7 +56,7 @@
             "title": "Administre",
             "text": [
                 "<administer>Users & Roles</administer> mostra de onde vem cada privilégio. O Server Dashboard mostra sessões, taxa de acertos de cache, tamanho do banco e consultas lentas, e cancela uma consulta com <code>pg_cancel_backend</code> ou encerra uma sessão com <code>pg_terminate_backend</code>. Uma função que não é superusuário nem membro de <code>pg_monitor</code> vê as outras sessões sem as consultas delas.",
-                "Revise VACUUM, ANALYZE, REINDEX e CLUSTER antes de executá-los. <backup>Backup Dump e Restore Dump</backup> executam o seu próprio {dumpTool} e o pg_restore pelo túnel SSH da conexão; para um servidor PostgreSQL 9.1, use pg_dump 14 ou anterior."
+                "Revise VACUUM, ANALYZE, REINDEX e CLUSTER antes de executá-los. <backup>Back Up Database e Restore Database</backup> executam o seu próprio {dumpTool} e o pg_restore pelo túnel SSH da conexão; para um servidor PostgreSQL 9.1, use pg_dump 14 ou anterior."
             ]
         }
     ],

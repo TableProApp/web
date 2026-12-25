@@ -34,7 +34,7 @@
             "id": "work",
             "title": "Explore e execute CQL",
             "text": [
-                "A grade mostra coleções, tipos definidos pelo usuário, durações, vetores e blobs; os resultados do editor são somente leitura, então edite as linhas na tabela aberta pela barra lateral. CQL não tem OFFSET, então as páginas são lidas a partir da primeira linha, e saltar para uma página distante lê todas as anteriores. As linhas chegam na ordem dos tokens, e um cabeçalho de coluna não as reordena. <ui>Count Exactly</ui> executa <code>SELECT COUNT(*)</code>, que lê todas as partições.",
+                "A grade mostra coleções, tipos definidos pelo usuário, durações, vetores e blobs; os resultados do editor são somente leitura, então edite as linhas na tabela aberta pela barra lateral. CQL não tem OFFSET, então as páginas são lidas a partir da primeira linha, e saltar para uma página distante lê todas as anteriores. As linhas chegam na ordem dos tokens, e um cabeçalho de coluna não as reordena. <ui>Count Rows Exactly</ui> executa <code>SELECT COUNT(*)</code>, que lê todas as partições.",
                 "Os <filters>filtros</filters> adicionam <code>ALLOW FILTERING</code>, então o servidor lê todas as partições, a menos que o filtro fixe a chave de partição inteira. Contém, começa com e termina com exigem um índice SASI ou SAI, e as condições se unem só com AND, porque CQL não tem OR. As edições são validadas como tipos CQL e gravadas pela chave primária completa, <ui>Add Row</ui> usa <code>INSERT … IF NOT EXISTS</code>, e uma chave muda excluindo e inserindo de novo a linha. Colunas contador precisam de <code>UPDATE … SET c = c + 1</code> no editor."
             ]
         },
@@ -69,7 +69,7 @@
         {
             "id": "views-and-types",
             "question": "Como vejo views materializadas e tipos definidos pelo usuário?",
-            "answer": "Consulte o keyspace <code>system_schema</code> no editor CQL, por exemplo <code>SELECT * FROM system_schema.views</code> ou <code>system_schema.types</code>."
+            "answer": "Os tipos definidos pelo usuário aparecem em Types, na barra lateral. Para views materializadas, consulte o keyspace <code>system_schema</code>, por exemplo <code>SELECT * FROM system_schema.views</code>."
         },
         {
             "id": "cassandra-2",

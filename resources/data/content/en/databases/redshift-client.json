@@ -52,7 +52,7 @@
             "title": "Monitor and back up",
             "text": [
                 "The <dashboard>Server Dashboard</dashboard> lists sessions and slow queries, cancels a query with <code>pg_cancel_backend</code> and ends a session with <code>pg_terminate_backend</code>, each after you confirm. Run VACUUM, ANALYZE and GRANT in the SQL editor.",
-                "<backup>Backup Dump and Restore Dump</backup> run {dumpTool} and pg_restore from your Mac, through the connection’s SSH tunnel when it has one. Install them first with Homebrew’s libpq."
+                "<backup>Back Up Database and Restore Database</backup> run {dumpTool} and pg_restore from your Mac, through the connection’s SSH tunnel when it has one. Install them first with Homebrew’s libpq."
             ]
         }
     ],

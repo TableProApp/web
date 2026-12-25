@@ -53,7 +53,7 @@
             "title": "Pemantauan dan pencadangan",
             "text": [
                 "<dashboard>Server Dashboard</dashboard> menampilkan sesi, uptime, ukuran database, dan kueri yang berjalan lebih dari satu detik, serta mengakhiri sesi dengan <ui>Terminate Session</ui>. Cancel Query tidak tersedia di SQL Server.",
-                "<backup>Backup Dump</backup> menulis <code>.bacpac</code> dengan {dumpTool}, yang Anda unduh dari Microsoft, dan Restore Dump memuatnya ke database kosong. SqlPackage hanya menerima kata sandi di baris perintahnya, sehingga TablePro bertanya sebelum memulai; autentikasi Windows atau Entra tidak mengirim kata sandi."
+                "<backup>Back Up Database</backup> menulis <code>.bacpac</code> dengan {dumpTool}, yang Anda unduh dari Microsoft, dan Restore Database memuatnya ke database kosong. SqlPackage hanya menerima kata sandi di baris perintahnya, sehingga TablePro bertanya sebelum memulai; autentikasi Windows atau Entra tidak mengirim kata sandi."
             ]
         }
     ],
@@ -78,7 +78,7 @@
         {
             "id": "freetds",
             "question": "Apakah saya memerlukan FreeTDS atau driver ODBC?",
-            "answer": "Tidak. Driver membawa FreeTDS-nya sendiri, sehingga tidak ada yang perlu dipasang dan <code>freetds.conf</code> Anda tidak dibaca. Hanya Backup Dump dan Restore Dump yang memerlukan alat Anda sendiri: {dumpTool}."
+            "answer": "Tidak. Driver membawa FreeTDS-nya sendiri, sehingga tidak ada yang perlu dipasang dan <code>freetds.conf</code> Anda tidak dibaca. Hanya Back Up Database dan Restore Database yang memerlukan alat Anda sendiri: {dumpTool}."
         }
     ],
     "otherTools": {

@@ -37,9 +37,7 @@ export default function DatabaseShow({ content, labels, engine, family, copy, pl
     useRevealOnScroll('main > section:not(#top), main > [data-reveal]');
 
     const devices = joinList(deviceNamesFor(engine, platforms), m.common.list);
-    // The Mac alone, for a page whose title must not promise the iPhone app (Redis: no key browsing there).
-    const macDevices = joinList(platforms.mac?.deviceNames ?? [], m.common.list);
-    const title = fmt(content.seo.title, { devices, macDevices });
+    const title = fmt(content.seo.title, { devices });
     const tiers = Object.fromEntries(PAID_FEATURES.map((feature) => [tierToken(feature.id), m.pricing.tiers[feature.tier].name]));
     const values = { ...tiers, ...engineValues(engine, m.common.list) };
     const hero = shown(content.header.asset);

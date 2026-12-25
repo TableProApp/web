@@ -35,8 +35,8 @@
             "title": "Consulta entre catálogos",
             "text": [
                 "Une catálogos con nombres completos <code>catalog.schema.table</code>, y explora catálogos, esquemas, tablas y vistas materializadas, con estimaciones de filas de <code>SHOW STATS</code>. <code>bigint</code> y <code>decimal</code> se leen como texto exacto, no como coma flotante; <code>varbinary</code> aparece en hexadecimal, <code>array</code>, <code>map</code> y <code>row</code> como JSON, y las marcas de tiempo conservan el valor que devolvió el servidor.",
-                "<explain>Explain</explain> ofrece Logical, Distributed, IO, Validate y Analyze, todos como texto sin procesar: Validate comprueba una consulta sin ejecutarla, y Analyze la ejecuta e informa de los tiempos reales. <code>SET SESSION</code> dura el resto de la conexión, y <ui>Query > Cancel Query</ui> es la forma de detener una consulta, porque el tiempo de espera de consulta de la conexión no llega a Trino.",
-                "Trino no informa de claves primarias, así que las <editing>ediciones de celdas</editing> comparan todas las columnas originales, y las filas idénticas cambian juntas sin transacción para deshacerlo. Comprueba si hay duplicados antes de editar."
+                "<explain>Explain</explain> ofrece Logical, Distributed, IO, Validate y Analyze, todos como texto sin procesar: Validate comprueba una consulta sin ejecutarla, y Analyze la ejecuta e informa de los tiempos reales. <code>SET SESSION</code> dura el resto de la conexión, y <ui>Query > Stop</ui> es la forma de detener una consulta, porque el tiempo de espera de consulta de la conexión no llega a Trino.",
+                "Trino no informa de claves primarias, así que las <editing>ediciones de celdas</editing> comparan todas las columnas originales, y si dos filas son idénticas, no se cambia ninguna. Escribe la sentencia en el editor."
             ]
         },
         {

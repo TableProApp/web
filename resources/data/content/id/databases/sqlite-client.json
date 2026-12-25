@@ -48,7 +48,7 @@
             "title": "Struktur",
             "text": [
                 "Mengganti nama tabel atau kolom, menambah atau menghapus kolom, dan sejak SQLite 3.53, menambah atau menghapus CHECK dijalankan sebagai ALTER TABLE. Perubahan lain di <structure>tab Structure</structure> membangun ulang tabel: TablePro menulis skrip, menyalin baris beserta rowid-nya, memulihkan indeks dan trigger, dan menjalankannya hanya setelah Anda mengonfirmasi.",
-                "Perubahan tipe membaca ulang nilai melalui afinitas baru, sehingga <code>'007'</code> menjadi <code>7</code> di kolom INTEGER, dan peninjauan memberitahukannya lebih dulu. Tabel virtual, seperti tabel FTS5, tidak dapat dibangun ulang. Pemeliharaan tabel menampilkan VACUUM, ANALYZE, REINDEX, dan pemeriksaan integritas sebelum dijalankan, dan <backup>Backup Dump</backup> menulis file .sql dengan {dumpTool}."
+                "Perubahan tipe membaca ulang nilai melalui afinitas baru, sehingga <code>'007'</code> menjadi <code>7</code> di kolom INTEGER, dan peninjauan memberitahukannya lebih dulu. Tabel virtual, seperti tabel FTS5, tidak dapat dibangun ulang. Pemeliharaan tabel menampilkan VACUUM, ANALYZE, REINDEX, dan pemeriksaan integritas sebelum dijalankan, dan <backup>Back Up Database</backup> menulis file .sql dengan {dumpTool}."
             ]
         }
     ],

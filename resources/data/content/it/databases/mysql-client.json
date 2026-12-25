@@ -36,7 +36,7 @@
             "title": "Connetti",
             "text": [
                 "Inserisci un host, una porta e un utente, oppure incolla un URL <code>mysql://</code>; gli account MySQL 8 <code>caching_sha2_password</code> sono supportati. Il database è facoltativo, e cambiare database mantiene la stessa connessione.",
-                "Le nuove connessioni iniziano con SSL su Preferred, che ripiega sul traffico in chiaro solo dopo un handshake TLS fallito. Scegli Verify CA o Verify Identity con il certificato del tuo provider per una verifica rigorosa. Amazon RDS e Aurora accedono con <cloudAuth>AWS IAM</cloudAuth>, con un nuovo token a ogni connessione, e <importApps>Import from Other App</importApps> legge i preferiti di Sequel Ace."
+                "Le nuove connessioni iniziano con SSL su Preferred, che ripiega sul traffico in chiaro solo dopo un handshake TLS fallito. Scegli Verify CA o Verify Identity con il certificato del tuo provider per una verifica rigorosa. Amazon RDS e Aurora accedono con <cloudAuth>AWS IAM</cloudAuth>, con un nuovo token a ogni connessione, e <importApps>Import from Another App</importApps> legge i preferiti di Sequel Ace."
             ]
         },
         {
@@ -60,7 +60,7 @@
             "title": "Amministra",
             "text": [
                 "<administer>Users & Roles</administer> elenca i privilegi fino alle singole colonne. Il Server Dashboard elenca sessioni, metriche del server e query lente, e annulla una query con <code>KILL QUERY</code> o termina una sessione con <code>KILL</code>; un account senza il privilegio PROCESS vede solo le proprie sessioni. La manutenzione delle tabelle mostra OPTIMIZE, ANALYZE, CHECK e REPAIR TABLE prima dell’esecuzione.",
-                "<backup>Backup Dump</backup> esegue {dumpTool} e Restore Dump esegue il client mysql tramite il tunnel SSH della connessione, una volta installati gli strumenti client MySQL sul tuo Mac. Un ripristino sostituisce gli oggetti indicati dal dump."
+                "<backup>Back Up Database</backup> esegue {dumpTool} e Restore Database esegue il client mysql tramite il tunnel SSH della connessione, una volta installati gli strumenti client MySQL sul tuo Mac. Un ripristino sostituisce gli oggetti indicati dal dump."
             ]
         }
     ],
@@ -108,17 +108,17 @@
         {
             "id": "socket",
             "question": "TablePro può connettersi tramite un socket MySQL locale?",
-            "answer": "Sì, per un server su questo Mac. Imposta <ui>Connect Using</ui> su <ui>Socket</ui> e inserisci il percorso del suo file socket. Host e porta escono dal modulo, e un tunnel SSH non può raggiungere un file socket."
+            "answer": "Sì, per un server su questo Mac. Imposta <ui>Address</ui> su <ui>Unix Socket</ui> e inserisci il percorso del suo file socket. Host e porta escono dal modulo, e un tunnel SSH non può raggiungere un file socket."
         },
         {
             "id": "mysqldump",
             "question": "Devo installare gli strumenti client MySQL?",
-            "answer": "Solo per Backup Dump e Restore Dump, che eseguono {dumpTool} e mysql. Connessione, query e modifica usano il driver incluso nell’app."
+            "answer": "Solo per Back Up Database e Restore Database, che eseguono {dumpTool} e mysql. Connessione, query e modifica usano il driver incluso nell’app."
         },
         {
             "id": "er-diagram",
             "question": "Posso progettare uno schema nel diagramma ER?",
-            "answer": "No. Il <erDiagram>diagramma ER</erDiagram> è un’immagine in sola lettura dello schema che puoi esportare in PNG o SQL. Modifica le tabelle nella scheda Structure o con SQL."
+            "answer": "Sì. Nel <erDiagram>diagramma ER</erDiagram> aggiungi tabelle, modifichi colonne e tracci chiavi esterne, poi rivedi l’SQL prima che venga eseguito."
         }
     ],
     "otherTools": {

@@ -56,7 +56,7 @@
         {
             "id": "transactions",
             "question": "可以运行事务吗？",
-            "answer": "在单个查询内可以。HTTP RPC 不会在请求之间保留事务，因此请将 <code>BEGIN TRANSACTION; … COMMIT TRANSACTION;</code> 作为一条编辑器查询发送。"
+            "answer": "不能。每条语句单独发送并立即保存，即使在 <code>BEGIN</code> 与 <code>COMMIT</code> 之间也是如此。如果其中一条失败，之前的语句仍然生效。"
         },
         {
             "id": "relations",

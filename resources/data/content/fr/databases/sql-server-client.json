@@ -53,7 +53,7 @@
             "title": "Surveillez et sauvegardez",
             "text": [
                 "<dashboard>Server Dashboard</dashboard> montre les sessions, la durée de fonctionnement, la taille de la base et les requêtes qui tournent depuis plus d’une seconde, et met fin à une session avec <ui>Mettre fin à la session</ui> (Terminate Session). SQL Server n’a pas de Cancel Query.",
-                "<backup>Backup Dump</backup> écrit un <code>.bacpac</code> avec {dumpTool}, que vous téléchargez chez Microsoft, et Restore Dump en charge un dans une base vide. SqlPackage ne prend le mot de passe qu’en ligne de commande ; TablePro vous demande donc avant de le lancer. L’authentification Windows ou Entra n’en transmet aucun."
+                "<backup>Back Up Database</backup> écrit un <code>.bacpac</code> avec {dumpTool}, que vous téléchargez chez Microsoft, et Restore Database en charge un dans une base vide. SqlPackage ne prend le mot de passe qu’en ligne de commande ; TablePro vous demande donc avant de le lancer. L’authentification Windows ou Entra n’en transmet aucun."
             ]
         }
     ],
@@ -78,7 +78,7 @@
         {
             "id": "freetds",
             "question": "Ai-je besoin de FreeTDS ou d’un pilote ODBC ?",
-            "answer": "Non. Le pilote embarque son propre FreeTDS : rien d’autre n’est installé et votre <code>freetds.conf</code> n’est pas lu. Seuls Backup Dump et Restore Dump nécessitent un outil à vous : {dumpTool}."
+            "answer": "Non. Le pilote embarque son propre FreeTDS : rien d’autre n’est installé et votre <code>freetds.conf</code> n’est pas lu. Seuls Back Up Database et Restore Database nécessitent un outil à vous : {dumpTool}."
         }
     ],
     "otherTools": {

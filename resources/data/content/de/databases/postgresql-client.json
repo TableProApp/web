@@ -56,7 +56,7 @@
             "title": "Verwalten",
             "text": [
                 "<administer>Users & Roles</administer> zeigt, woher jede Berechtigung kommt. Das Server Dashboard zeigt Sitzungen, Cache-Trefferquote, Datenbankgröße und langsame Abfragen, bricht eine Abfrage mit <code>pg_cancel_backend</code> ab oder beendet eine Sitzung mit <code>pg_terminate_backend</code>. Eine Rolle, die weder Superuser noch Mitglied von <code>pg_monitor</code> ist, sieht andere Sitzungen ohne deren Abfragen.",
-                "Prüfe VACUUM, ANALYZE, REINDEX und CLUSTER in der Vorschau, bevor sie laufen. <backup>Backup Dump und Restore Dump</backup> führen dein eigenes {dumpTool} und pg_restore über den SSH-Tunnel der Verbindung aus; für einen PostgreSQL-9.1-Server nutze pg_dump 14 oder älter."
+                "Prüfe VACUUM, ANALYZE, REINDEX und CLUSTER in der Vorschau, bevor sie laufen. <backup>Back Up Database und Restore Database</backup> führen dein eigenes {dumpTool} und pg_restore über den SSH-Tunnel der Verbindung aus; für einen PostgreSQL-9.1-Server nutze pg_dump 14 oder älter."
             ]
         }
     ],

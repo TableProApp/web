@@ -1,7 +1,7 @@
 {
     "seo": {
         "title": "Snowflake per {devices}",
-        "description": "Accedi a Snowflake con coppia di chiavi, SSO, OAuth o password e codice MFA. Cambia warehouse e ruolo senza riconnetterti ed esporta in uno stage."
+        "description": "Accedi a Snowflake con coppia di chiavi, SSO, OAuth o password e codice MFA. Cambia warehouse e ruolo senza riconnetterti."
     },
     "og": {
         "kicker": "Database",
@@ -11,15 +11,14 @@
     "breadcrumb": "Snowflake",
     "header": {
         "title": "Client Snowflake",
-        "lead": "Interroga e modifica le tabelle Snowflake, cambia warehouse e ruoli senza riconnetterti ed esporta direttamente in uno stage.",
+        "lead": "Interroga e modifica le tabelle Snowflake, e cambia warehouse e ruoli senza riconnetterti.",
         "asset": "databases-snowflake"
     },
     "links": {
         "credentials": "/features/connections#credentials",
         "explain": "/features/querying#explain",
         "structure": "/features/schema#structure",
-        "importData": "/features/import-export#import",
-        "backup": "/features/import-export#backup"
+        "importData": "/features/import-export#import"
     },
     "bands": [
         {
@@ -35,8 +34,8 @@
             "id": "work",
             "title": "Warehouse, ruoli e query",
             "text": [
-                "Cambia warehouse e ruoli con <ui>Database > Session Context</ui>. La connessione mantiene una sessione anche quando è inattiva, e le schede su un altro database eseguono <code>USE DATABASE</code> prima delle loro istruzioni. Gli elenchi degli oggetti provengono dai comandi <code>SHOW</code>, che non richiedono un warehouse; i dettagli delle colonne provengono da <code>INFORMATION_SCHEMA</code>, che invece lo richiede. <explain>Explain</explain> restituisce il piano di Snowflake come testo grezzo.",
-                "Le modifiche nella griglia associano i loro valori sul server, con le celle VARIANT, OBJECT e ARRAY inviate tramite <code>PARSE_JSON</code>. Una modifica identifica la riga con la chiave primaria dichiarata, o con tutte le colonne se non ce n’è una. Le tabelle standard non applicano i vincoli di chiave, quindi una modifica o un’eliminazione raggiunge ogni riga che condivide una chiave duplicata: controlla prima i duplicati. Le tabelle ibride applicano le proprie chiavi."
+                "Cambia warehouse e ruoli con <ui>Database > Server > Session Context</ui>. La connessione mantiene una sessione anche quando è inattiva, e le schede su un altro database eseguono <code>USE DATABASE</code> prima delle loro istruzioni. Gli elenchi degli oggetti e i dettagli delle colonne si caricano senza un warehouse attivo. <explain>Explain</explain> restituisce il piano di Snowflake come testo grezzo.",
+                "Le modifiche nella griglia associano i loro valori sul server, con le celle VARIANT, OBJECT e ARRAY inviate tramite <code>PARSE_JSON</code>. Una modifica identifica la riga con la chiave primaria dichiarata, o con tutte le colonne se non ce n’è una. Le tabelle standard non applicano i vincoli di chiave, quindi, se due righe corrispondono, nessuna viene modificata: scrivi l’istruzione nell’editor. Le tabelle ibride applicano le proprie chiavi."
             ]
         },
         {
@@ -50,14 +49,14 @@
     ],
     "family": [],
     "moveData": [
-        "<importData>Importa</importData> file {importFormats} ed esporta una tabella o un risultato sul tuo Mac in {exportFormats}. <backup>Server-Side Export</backup>, in <ui>File > Server-Side Export…</ui>, esegue <code>COPY INTO</code> verso uno stage con i tuoi privilegi e scrive CSV gzip, Parquet o JSON che non passano mai dal tuo Mac."
+        "<importData>Importa</importData> file {importFormats} ed esporta una tabella o un risultato sul tuo Mac in {exportFormats}."
     ],
     "iphone": [],
     "faq": [
         {
             "id": "no-columns",
-            "question": "Perché la barra laterale mostra le tabelle ma non le colonne?",
-            "answer": "I dettagli delle colonne provengono da <code>INFORMATION_SCHEMA</code>, che richiede un warehouse attivo: imposta <ui>Warehouse</ui> nella connessione o in Session Context. Un database i cui oggetti non compaiono affatto richiede che al ruolo della connessione sia concesso <code>USAGE</code>."
+            "question": "Perché un database non mostra oggetti?",
+            "answer": "Il ruolo della connessione ha bisogno di <code>USAGE</code> su quel database."
         },
         {
             "id": "timestamp-ltz",

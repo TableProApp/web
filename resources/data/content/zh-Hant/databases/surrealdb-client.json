@@ -56,7 +56,7 @@
         {
             "id": "transactions",
             "question": "可以執行交易嗎？",
-            "answer": "在同一個查詢內可以。HTTP RPC 不會在請求之間保留交易，因此請將 <code>BEGIN TRANSACTION; … COMMIT TRANSACTION;</code> 作為單一編輯器查詢傳送。"
+            "answer": "不能。每個陳述式會個別傳送並立即儲存，即使在 <code>BEGIN</code> 與 <code>COMMIT</code> 之間也一樣。若其中一個失敗，先前的陳述式仍會保留。"
         },
         {
             "id": "relations",

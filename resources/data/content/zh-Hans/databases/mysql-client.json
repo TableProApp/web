@@ -36,7 +36,7 @@
             "title": "连接",
             "text": [
                 "输入主机、端口和用户，或粘贴 <code>mysql://</code> URL；支持 MySQL 8 的 <code>caching_sha2_password</code> 账户。数据库可选，切换数据库时保留同一连接。",
-                "新连接的 SSL 默认为 Preferred，仅在 TLS 握手失败后才退回明文。如需严格验证，请选择 Verify CA 或 Verify Identity 并使用提供商的证书。Amazon RDS 和 Aurora 通过 <cloudAuth>AWS IAM</cloudAuth> 登录，每次连接使用新令牌；<importApps>Import from Other App</importApps> 可读取 Sequel Ace 收藏。"
+                "新连接的 SSL 默认为 Preferred，仅在 TLS 握手失败后才退回明文。如需严格验证，请选择 Verify CA 或 Verify Identity 并使用提供商的证书。Amazon RDS 和 Aurora 通过 <cloudAuth>AWS IAM</cloudAuth> 登录，每次连接使用新令牌；<importApps>Import from Another App</importApps> 可读取 Sequel Ace 收藏。"
             ]
         },
         {
@@ -60,7 +60,7 @@
             "title": "管理",
             "text": [
                 "<administer>Users & Roles</administer> 列出细至单列的权限。Server Dashboard 列出会话、服务器指标和慢查询，可用 <code>KILL QUERY</code> 取消查询，或用 <code>KILL</code> 终止会话；没有 PROCESS 权限的账户仅能看到自己的会话。表维护会在运行前显示 OPTIMIZE、ANALYZE、CHECK 和 REPAIR TABLE 语句。",
-                "在 Mac 上安装 MySQL 客户端工具后，<backup>Backup Dump</backup> 会运行 {dumpTool}，Restore Dump 会运行 mysql 客户端，两者均通过连接的 SSH 隧道。还原会替换转储中指定的对象。"
+                "在 Mac 上安装 MySQL 客户端工具后，<backup>Back Up Database</backup> 会运行 {dumpTool}，Restore Database 会运行 mysql 客户端，两者均通过连接的 SSH 隧道。还原会替换转储中指定的对象。"
             ]
         }
     ],
@@ -108,17 +108,17 @@
         {
             "id": "socket",
             "question": "TablePro 能通过本地 MySQL socket 连接吗？",
-            "answer": "可以，限本机上的服务器。将 <ui>Connect Using</ui> 设为 <ui>Socket</ui>，然后输入其 socket 文件路径。主机和端口会从表单中消失，SSH 隧道也无法到达 socket 文件。"
+            "answer": "可以，限本机上的服务器。将 <ui>地址</ui> (Address) 设为 <ui>Unix Socket</ui>，然后输入其 socket 文件路径。主机和端口会从表单中消失，SSH 隧道也无法到达 socket 文件。"
         },
         {
             "id": "mysqldump",
             "question": "需要安装 MySQL 客户端工具吗？",
-            "answer": "仅 Backup Dump 和 Restore Dump 需要，它们运行 {dumpTool} 和 mysql。连接、查询和编辑使用应用内置的驱动。"
+            "answer": "仅 Back Up Database 和 Restore Database 需要，它们运行 {dumpTool} 和 mysql。连接、查询和编辑使用应用内置的驱动。"
         },
         {
             "id": "er-diagram",
             "question": "能在 ER 图中设计结构吗？",
-            "answer": "不能。<erDiagram>ER 图</erDiagram> 是只读的结构图，可导出为 PNG 或 SQL。请在 Structure 标签页或用 SQL 修改表。"
+            "answer": "可以。在 <erDiagram>ER 图</erDiagram>中可添加表、更改列、绘制外键，并在运行前检查 SQL。"
         }
     ],
     "otherTools": {

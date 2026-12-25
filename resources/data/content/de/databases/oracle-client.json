@@ -1,7 +1,7 @@
 {
     "seo": {
         "title": "Oracle-Client für {devices}",
-        "description": "Verbinde Oracle Database ohne Instant Client, führe SQL und PL/SQL aus, lies DBMS_OUTPUT und starte Data-Pump-Exporte auf dem Server."
+        "description": "Verbinde Oracle Database ohne Instant Client, führe SQL und PL/SQL aus, lies DBMS_OUTPUT und wechsle Schemas ohne Neuverbinden."
     },
     "og": {
         "kicker": "Datenbanken",
@@ -17,7 +17,6 @@
     "links": {
         "structure": "/features/schema#structure",
         "compareSync": "/features/schema#compare-sync",
-        "serverExport": "/features/import-export#backup",
         "importData": "/features/import-export#import"
     },
     "bands": [
@@ -43,10 +42,9 @@
             "also": [
                 "operate"
             ],
-            "title": "Schema und Data Pump",
+            "title": "Schema",
             "text": [
-                "Ergänze, benenne um, ändere oder lösche Spalten oder erstelle Indizes im <structure>Structure-Tab</structure>, mit quotierten Namen, wo die Groß-/Kleinschreibung zählt. Partitionierte Tabellen listen ihre Partitionen, und Unterpartitionen liegen darunter. <compareSync>Compare & Sync</compareSync> ({compareSyncTier}) vergleicht Oracle-Schemas oder Daten und schreibt <code>/</code>-Trennzeichen für SQL*Plus oder SQLcl.",
-                "<serverExport>Server-Side Export</serverExport> startet einen Data-Pump-Job, der mit deinen eigenen Rechten eine Tabelle in ein <code>DIRECTORY</code>-Objekt auf dem Server schreibt, sodass nichts auf deinem Mac landet. Verfolge den Job in <code>DBA_DATAPUMP_JOBS</code>."
+                "Ergänze, benenne um, ändere oder lösche Spalten oder erstelle Indizes im <structure>Structure-Tab</structure>, mit quotierten Namen, wo die Groß-/Kleinschreibung zählt. Partitionierte Tabellen listen ihre Partitionen, und Unterpartitionen liegen darunter. <compareSync>Compare & Sync</compareSync> ({compareSyncTier}) vergleicht Oracle-Schemas oder Daten und schreibt <code>/</code>-Trennzeichen für SQL*Plus oder SQLcl."
             ]
         }
     ],

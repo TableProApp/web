@@ -56,7 +56,7 @@
         {
             "id": "transactions",
             "question": "Tôi có chạy transaction được không?",
-            "answer": "Được, trong phạm vi một query. HTTP RPC không mang transaction từ request này sang request khác, nên hãy gửi <code>BEGIN TRANSACTION; … COMMIT TRANSACTION;</code> trong cùng một query của editor."
+            "answer": "Không. Mỗi câu lệnh được gửi riêng và lưu ngay, kể cả giữa <code>BEGIN</code> và <code>COMMIT</code>. Nếu một câu lệnh lỗi, các câu trước đó vẫn giữ nguyên."
         },
         {
             "id": "relations",

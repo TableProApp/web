@@ -1,7 +1,7 @@
 {
     "seo": {
         "title": "Client Snowflake pour {devices}",
-        "description": "Accédez à Snowflake par clés, SSO, OAuth ou mot de passe et code, changez d’entrepôt et rôle sans reconnexion et exportez vers un stage."
+        "description": "Accédez à Snowflake par clés, SSO, OAuth ou mot de passe et code, et changez d’entrepôt et rôle sans reconnexion."
     },
     "og": {
         "kicker": "Bases de données",
@@ -11,15 +11,14 @@
     "breadcrumb": "Snowflake",
     "header": {
         "title": "Client Snowflake",
-        "lead": "Interrogez et modifiez les tables Snowflake, changez de warehouse et de rôle sans reconnexion, et exportez directement vers un stage.",
+        "lead": "Interrogez et modifiez les tables Snowflake, et changez de warehouse et de rôle sans reconnexion.",
         "asset": "databases-snowflake"
     },
     "links": {
         "credentials": "/features/connections#credentials",
         "explain": "/features/querying#explain",
         "structure": "/features/schema#structure",
-        "importData": "/features/import-export#import",
-        "backup": "/features/import-export#backup"
+        "importData": "/features/import-export#import"
     },
     "bands": [
         {
@@ -35,8 +34,8 @@
             "id": "work",
             "title": "Entrepôts, rôles et requêtes",
             "text": [
-                "Changez de warehouse et de rôle via <ui>Base de données > Contexte de session</ui> (Database > Session Context). La connexion conserve une session au repos, et les onglets sur une autre base exécutent <code>USE DATABASE</code> avant leurs instructions. Les listes d’objets viennent des commandes <code>SHOW</code>, qui n’ont pas besoin de warehouse ; les détails de colonnes viennent d’<code>INFORMATION_SCHEMA</code>, qui en a besoin. <explain>Explain</explain> retourne le plan Snowflake en texte brut.",
-                "Les modifications de grille lient leurs valeurs sur le serveur, et les cellules VARIANT, OBJECT et ARRAY passent par <code>PARSE_JSON</code>. Une modification s’appuie sur la clé primaire déclarée, ou sur toutes les colonnes en l’absence de clé. Les tables standard n’imposent pas les contraintes de clé : une modification ou une suppression atteint donc toutes les lignes qui partagent une clé en double. Vérifiez d’abord les doublons. Les tables hybrides imposent leurs clés."
+                "Changez de warehouse et de rôle via <ui>Base de données > Serveur > Contexte de session</ui> (Database > Server > Session Context). La connexion conserve une session au repos, et les onglets sur une autre base exécutent <code>USE DATABASE</code> avant leurs instructions. Les listes d’objets et les détails de colonnes se chargent sans warehouse actif. <explain>Explain</explain> retourne le plan Snowflake en texte brut.",
+                "Les modifications de grille lient leurs valeurs sur le serveur, et les cellules VARIANT, OBJECT et ARRAY passent par <code>PARSE_JSON</code>. Une modification s’appuie sur la clé primaire déclarée, ou sur toutes les colonnes en l’absence de clé. Les tables standard n’imposent pas les contraintes de clé : si deux lignes correspondent, aucune n’est donc modifiée. Écrivez alors l’instruction dans l’éditeur. Les tables hybrides imposent leurs clés."
             ]
         },
         {
@@ -50,14 +49,14 @@
     ],
     "family": [],
     "moveData": [
-        "<importData>Importez</importData> des fichiers {importFormats}, et exportez une table ou un résultat sur votre Mac en {exportFormats}. <backup>Server-Side Export</backup>, sous <ui>Fichier > Exportation côté serveur…</ui> (File > Server-Side Export…), exécute <code>COPY INTO</code> vers un stage avec vos droits et écrit du CSV compressé avec gzip, du Parquet ou du JSON qui ne passe jamais par votre Mac."
+        "<importData>Importez</importData> des fichiers {importFormats}, et exportez une table ou un résultat sur votre Mac en {exportFormats}."
     ],
     "iphone": [],
     "faq": [
         {
             "id": "no-columns",
-            "question": "Pourquoi la barre latérale affiche-t-elle des tables sans colonnes ?",
-            "answer": "Les détails de colonnes viennent d’<code>INFORMATION_SCHEMA</code>, qui nécessite un warehouse actif : définissez <ui>Entrepôt</ui> (Warehouse) sur la connexion ou dans Session Context. Une base dont aucun objet n’apparaît nécessite <code>USAGE</code> accordé au rôle de connexion."
+            "question": "Pourquoi une base n’affiche-t-elle aucun objet ?",
+            "answer": "Le rôle de connexion a besoin de <code>USAGE</code> sur cette base."
         },
         {
             "id": "timestamp-ltz",

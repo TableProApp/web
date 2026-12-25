@@ -1,7 +1,7 @@
 {
     "seo": {
         "title": "Klien Oracle Database untuk {devices}",
-        "description": "Hubungkan ke Oracle Database tanpa Instant Client, jalankan skrip SQL dan PL/SQL, baca DBMS_OUTPUT, dan mulai ekspor Data Pump di server."
+        "description": "Hubungkan ke Oracle Database tanpa Instant Client, jalankan skrip SQL dan PL/SQL, baca DBMS_OUTPUT, dan ganti skema tanpa koneksi ulang."
     },
     "og": {
         "kicker": "Database",
@@ -17,7 +17,6 @@
     "links": {
         "structure": "/features/schema#structure",
         "compareSync": "/features/schema#compare-sync",
-        "serverExport": "/features/import-export#backup",
         "importData": "/features/import-export#import"
     },
     "bands": [
@@ -43,10 +42,9 @@
             "also": [
                 "operate"
             ],
-            "title": "Skema dan Data Pump",
+            "title": "Skema",
             "text": [
-                "Tambahkan, ganti nama, ubah, dan hapus kolom atau buat indeks di <structure>tab Structure</structure>, dengan nama yang peka huruf besar-kecil dikutip. Tabel berpartisi mencantumkan partisinya, dan subpartisi bersarang di bawahnya. <compareSync>Compare & Sync</compareSync> ({compareSyncTier}) membandingkan skema atau data Oracle dan menulis pemisah <code>/</code> untuk SQL*Plus atau SQLcl.",
-                "<serverExport>Server-Side Export</serverExport> memulai job Data Pump yang menulis tabel ke objek <code>DIRECTORY</code> di server dengan hak akses Anda sendiri, sehingga tidak ada yang tersimpan di Mac Anda. Pantau job di <code>DBA_DATAPUMP_JOBS</code>."
+                "Tambahkan, ganti nama, ubah, dan hapus kolom atau buat indeks di <structure>tab Structure</structure>, dengan nama yang peka huruf besar-kecil dikutip. Tabel berpartisi mencantumkan partisinya, dan subpartisi bersarang di bawahnya. <compareSync>Compare & Sync</compareSync> ({compareSyncTier}) membandingkan skema atau data Oracle dan menulis pemisah <code>/</code> untuk SQL*Plus atau SQLcl."
             ]
         }
     ],

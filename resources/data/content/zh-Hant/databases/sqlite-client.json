@@ -48,7 +48,7 @@
             "title": "結構",
             "text": [
                 "重新命名資料表或欄位、新增或刪除欄位，以及自 SQLite 3.53 起新增或刪除 CHECK，都以 ALTER TABLE 執行。其他 <structure>Structure 分頁</structure>變更會重建資料表：TablePro 產生指令碼，連同 rowid 複製列，還原索引和觸發程序，並只在您確認後執行。",
-                "變更型別會依新的型別親和性重新讀取值，因此 INTEGER 欄位中的 <code>'007'</code> 會變成 <code>7</code>，檢閱時會先說明。FTS5 等虛擬資料表無法重建。資料表維護會在執行前顯示 VACUUM、ANALYZE、REINDEX 和完整性檢查，<backup>Backup Dump</backup> 使用 {dumpTool} 寫入 .sql 檔案。"
+                "變更型別會依新的型別親和性重新讀取值，因此 INTEGER 欄位中的 <code>'007'</code> 會變成 <code>7</code>，檢閱時會先說明。FTS5 等虛擬資料表無法重建。資料表維護會在執行前顯示 VACUUM、ANALYZE、REINDEX 和完整性檢查，<backup>Back Up Database</backup> 使用 {dumpTool} 寫入 .sql 檔案。"
             ]
         }
     ],

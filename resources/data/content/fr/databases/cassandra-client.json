@@ -34,7 +34,7 @@
             "id": "work",
             "title": "Parcourez et exécutez du CQL",
             "text": [
-                "La grille affiche collections, types utilisateur, durées, vecteurs et blobs ; les résultats de l’éditeur sont en lecture seule, modifiez donc les lignes dans la table ouverte depuis la barre latérale. CQL n’a pas d’OFFSET : les pages se lisent depuis la première ligne, et un saut vers une page lointaine lit toutes les pages précédentes. Les lignes arrivent dans l’ordre des tokens, et un en-tête de colonne ne les retrie pas. <ui>Compter exactement</ui> (Count Exactly) exécute <code>SELECT COUNT(*)</code>, qui lit toutes les partitions.",
+                "La grille affiche collections, types utilisateur, durées, vecteurs et blobs ; les résultats de l’éditeur sont en lecture seule, modifiez donc les lignes dans la table ouverte depuis la barre latérale. CQL n’a pas d’OFFSET : les pages se lisent depuis la première ligne, et un saut vers une page lointaine lit toutes les pages précédentes. Les lignes arrivent dans l’ordre des tokens, et un en-tête de colonne ne les retrie pas. <ui>Compter les lignes exactement</ui> (Count Rows Exactly) exécute <code>SELECT COUNT(*)</code>, qui lit toutes les partitions.",
                 "Les <filters>filtres</filters> ajoutent <code>ALLOW FILTERING</code> ; le serveur lit donc toutes les partitions sauf si le filtre fixe toute la clé de partition. Contient, Commence par et Se termine par nécessitent un index SASI ou SAI, et les conditions ne sont reliées que par AND, car CQL n’a pas d’OR. Les modifications sont validées selon les types CQL et écrites avec la clé primaire complète, <ui>Ajouter une ligne</ui> (Add Row) utilise <code>INSERT … IF NOT EXISTS</code>, et changer une clé supprime puis réinsère la ligne. Les colonnes compteurs nécessitent <code>UPDATE … SET c = c + 1</code> dans l’éditeur."
             ]
         },
@@ -69,7 +69,7 @@
         {
             "id": "views-and-types",
             "question": "Comment voir les vues matérialisées et les types utilisateur ?",
-            "answer": "Interrogez l’espace de clés <code>system_schema</code> dans l’éditeur CQL, par exemple <code>SELECT * FROM system_schema.views</code> ou <code>system_schema.types</code>."
+            "answer": "Les types définis par l’utilisateur sont listés sous Types dans la barre latérale. Pour les vues matérialisées, interrogez l’espace de clés <code>system_schema</code>, par exemple <code>SELECT * FROM system_schema.views</code>."
         },
         {
             "id": "cassandra-2",

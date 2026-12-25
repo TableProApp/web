@@ -56,7 +56,7 @@
             "title": "관리",
             "text": [
                 "<administer>Users & Roles</administer>에서 각 권한의 출처를 확인하세요. Server Dashboard는 세션, 캐시 적중률, 데이터베이스 크기와 느린 쿼리를 보여 주며, <code>pg_cancel_backend</code>로 쿼리를 취소하거나 <code>pg_terminate_backend</code>로 세션을 종료합니다. 슈퍼유저도 <code>pg_monitor</code> 멤버도 아닌 역할은 다른 세션을 보지만 그 쿼리는 보지 못합니다.",
-                "VACUUM, ANALYZE, REINDEX, CLUSTER를 실행하기 전에 미리 확인하세요. <backup>Backup Dump와 Restore Dump</backup>는 직접 설치한 {dumpTool}와 pg_restore를 연결의 SSH 터널로 실행합니다. PostgreSQL 9.1 서버에는 pg_dump 14 이하를 사용하세요."
+                "VACUUM, ANALYZE, REINDEX, CLUSTER를 실행하기 전에 미리 확인하세요. <backup>Back Up Database와 Restore Database</backup>는 직접 설치한 {dumpTool}와 pg_restore를 연결의 SSH 터널로 실행합니다. PostgreSQL 9.1 서버에는 pg_dump 14 이하를 사용하세요."
             ]
         }
     ],

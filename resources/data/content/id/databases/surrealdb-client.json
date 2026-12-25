@@ -56,7 +56,7 @@
         {
             "id": "transactions",
             "question": "Apakah saya dapat menjalankan transaksi?",
-            "answer": "Dalam satu kueri, ya. HTTP RPC tidak membawa transaksi dari satu permintaan ke permintaan berikutnya, jadi kirim <code>BEGIN TRANSACTION; … COMMIT TRANSACTION;</code> sebagai satu kueri di editor."
+            "answer": "Tidak. Setiap pernyataan dikirim sendiri dan langsung disimpan, bahkan di antara <code>BEGIN</code> dan <code>COMMIT</code>. Jika satu gagal, yang sebelumnya tetap tersimpan."
         },
         {
             "id": "relations",

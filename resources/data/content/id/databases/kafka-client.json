@@ -24,7 +24,7 @@
             "id": "connect",
             "title": "Hubungkan",
             "text": [
-                "Masukkan host dan port broker bootstrap, lalu tambahkan broker cadangan di <ui>Additional Bootstrap Servers</ui>. Setiap koneksi menjangkau satu cluster, dengan topic-nya di sidebar.",
+                "Masukkan broker bootstrap Anda di <ui>Bootstrap Servers</ui>, dipisahkan dengan koma. Setiap koneksi menjangkau satu cluster, dengan topic-nya di sidebar.",
                 "<ui>Security Protocol</ui> adalah PLAINTEXT, SSL, SASL_PLAINTEXT, atau SASL_SSL, dan <ui>SASL Mechanism</ui> adalah PLAIN, SCRAM-SHA-256, atau SCRAM-SHA-512: PLAIN cocok untuk Confluent Cloud, SCRAM cocok untuk Amazon MSK dan broker yang di-hosting sendiri. Dengan SSL atau SASL_SSL tanpa mode SSL yang dipilih, rantai sertifikat dan nama host diverifikasi. CA pribadi dimasukkan ke <ui>CA Certificate</ui>, dan sertifikat serta kunci klien menambahkan TLS timbal balik.",
                 "Melalui <network>tunnel SSH</network>, koneksi tetap pada broker bootstrap, sehingga hanya membaca partisi yang dipimpin broker tersebut. <ui>Import from URL…</ui> menerima URL <code>kafka://</code>, yang tidak dibuka macOS sebagai tautan."
             ]

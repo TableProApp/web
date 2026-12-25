@@ -52,7 +52,7 @@
             "title": "Surveillez et sauvegardez",
             "text": [
                 "<dashboard>Server Dashboard</dashboard> liste les sessions et les requêtes lentes, annule une requête avec <code>pg_cancel_backend</code> et met fin à une session avec <code>pg_terminate_backend</code>, chaque fois après confirmation. Exécutez VACUUM, ANALYZE et GRANT dans l’éditeur SQL.",
-                "<backup>Backup Dump et Restore Dump</backup> exécutent {dumpTool} et pg_restore depuis le Mac, via le tunnel SSH s’il existe. Installez-les d’abord avec libpq de Homebrew."
+                "<backup>Back Up Database et Restore Database</backup> exécutent {dumpTool} et pg_restore depuis le Mac, via le tunnel SSH s’il existe. Installez-les d’abord avec libpq de Homebrew."
             ]
         }
     ],

@@ -1,7 +1,7 @@
 {
     "seo": {
         "title": "適用於 {devices} 的 Google BigQuery 用戶端",
-        "description": "透過服務帳戶、ADC 或 OAuth 查詢 BigQuery，Dry Run 檢查位元組數和成本，Max Bytes Billed 限制支出，並匯出至 Cloud Storage。"
+        "description": "透過服務帳戶、ADC 或 OAuth 查詢 BigQuery，Dry Run 檢查位元組數和成本，Max Bytes Billed 限制支出。"
     },
     "og": {
         "kicker": "資料庫",
@@ -17,8 +17,7 @@
     "links": {
         "cloudAuth": "/features/connections#cloud-auth",
         "explain": "/features/querying#explain",
-        "export": "/features/import-export#export",
-        "backup": "/features/import-export#backup"
+        "export": "/features/import-export#export"
     },
     "bands": [
         {
@@ -47,7 +46,7 @@
     ],
     "family": [],
     "moveData": [
-        "將資料表或查詢結果以 {exportFormats} <export>匯出</export>到您的 Mac。<backup>Server-Side Export</backup> 以 <code>EXPORT DATA</code> 將 CSV、Parquet 或換行分隔的 JSON 卸載到 <code>gs://</code> 前綴，檔案不經過您的 Mac。"
+        "將資料表或查詢結果以 {exportFormats} <export>匯出</export>到您的 Mac。"
     ],
     "iphone": [],
     "faq": [

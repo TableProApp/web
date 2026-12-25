@@ -35,8 +35,8 @@
             "title": "Esegui query su più cataloghi",
             "text": [
                 "Unisci tabelle tra cataloghi con nomi completi <code>catalog.schema.table</code>, e sfoglia cataloghi, schemi, tabelle e viste materializzate, con le stime del numero di righe da <code>SHOW STATS</code>. <code>bigint</code> e <code>decimal</code> vengono letti come testo esatto, non in virgola mobile; <code>varbinary</code> appare in esadecimale, <code>array</code>, <code>map</code> e <code>row</code> come JSON, e i timestamp mantengono il valore restituito dal server.",
-                "<explain>Explain</explain> offre Logical, Distributed, IO, Validate e Analyze, ciascuno come testo grezzo: Validate verifica una query senza eseguirla, e Analyze la esegue e riporta i tempi effettivi. <code>SET SESSION</code> resta valido per il resto della connessione, e <ui>Query > Cancel Query</ui> è il modo per fermare una query, perché il timeout delle query della connessione non raggiunge Trino.",
-                "Trino non riporta chiavi primarie, quindi le <editing>modifiche alle celle</editing> corrispondono a ogni colonna originale, e le righe identiche cambiano insieme senza alcuna transazione per annullarle. Verifica la presenza di duplicati prima di modificare."
+                "<explain>Explain</explain> offre Logical, Distributed, IO, Validate e Analyze, ciascuno come testo grezzo: Validate verifica una query senza eseguirla, e Analyze la esegue e riporta i tempi effettivi. <code>SET SESSION</code> resta valido per il resto della connessione, e <ui>Query > Stop</ui> è il modo per fermare una query, perché il timeout delle query della connessione non raggiunge Trino.",
+                "Trino non riporta chiavi primarie, quindi le <editing>modifiche alle celle</editing> corrispondono a ogni colonna originale, e se due righe sono identiche, nessuna viene modificata. Scrivi l’istruzione nell’editor."
             ]
         },
         {

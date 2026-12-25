@@ -58,7 +58,7 @@
         {
             "id": "binary-values",
             "question": "¿Puedo editar valores binarios?",
-            "answer": "No. Un valor que no sea UTF-8 válido se muestra como base64 en la cuadrícula, identificado como tal; el texto que escribas se envía como UTF-8. Escribe valores binarios con <code>etcdctl</code>."
+            "answer": "Con comandos, sí. Una clave o un valor que no sea UTF-8 válido se muestra en hexadecimal, y <code>\\xHH</code> entre comillas en un comando escribe ese byte."
         }
     ],
     "otherTools": null

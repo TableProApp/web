@@ -1,6 +1,6 @@
 {
     "seo": {
-        "title": "GUI Redis untuk {macDevices}",
+        "title": "GUI Redis untuk {devices}",
         "description": "Telusuri kunci Redis dalam pohon, edit nama, TTL, dan string, serta jalankan perintah dengan sintaks redis-cli pada Standalone, Sentinel, dan Cluster."
     },
     "og": {
@@ -45,7 +45,7 @@
         "<export>Ekspor</export> kunci atau hasil perintah sebagai {exportFormats}. Untuk memuat data, jalankan perintah di editor."
     ],
     "iphone": [
-        "Jalankan perintah Redis di tab Query pada koneksi Standalone, masuk dengan kata sandi, melalui TLS dengan sertifikat CA atau klien, atau melalui tunnel SSH dengan kata sandi atau key."
+        "Telusuri key dan baca nilainya, serta jalankan perintah Redis di tab Query. Aplikasi terhubung ke server Standalone, masuk dengan kata sandi, melalui TLS dengan sertifikat CA atau klien, atau melalui tunnel SSH dengan kata sandi atau key."
     ],
     "faq": [
         {

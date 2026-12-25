@@ -52,7 +52,7 @@
             "title": "集合、索引與驗證器",
             "text": [
                 "<structure>Structure 分頁</structure>列出索引及其選項，Show DDL 會將其寫成 <code>createIndex</code> 呼叫。以預覽過的 <code>updateMany</code> 在整個集合中重新命名或移除欄位，驗證器也會一併更新；<ui>新增資料表</ui> (New Table) 會將欄位轉為 <code>$jsonSchema</code> 驗證器。",
-                "<backup>Backup Dump</backup> 使用 {dumpTool} 將您勾選的資料庫或單一集合寫入 gzip 封存，Restore Dump 會對您選擇的資料庫執行 mongorestore。請先安裝 MongoDB Database Tools。"
+                "<backup>Back Up Database</backup> 使用 {dumpTool} 將您勾選的資料庫或單一集合寫入 gzip 封存，Restore Database 會對您選擇的資料庫執行 mongorestore。請先安裝 MongoDB Database Tools。"
             ]
         }
     ],

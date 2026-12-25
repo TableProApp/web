@@ -1,7 +1,7 @@
 {
     "seo": {
         "title": "{devices} 用 Snowflake クライアント",
-        "description": "鍵ペア、ブラウザー SSO、OAuth、パスワードとコードで Snowflake に認証。再接続せずウェアハウスやロールを切り替え、ステージにアンロードできます。"
+        "description": "鍵ペア、ブラウザー SSO、OAuth、パスワードとコードで Snowflake に認証。再接続せずウェアハウスやロールを切り替えられます。"
     },
     "og": {
         "kicker": "データベース",
@@ -11,15 +11,14 @@
     "breadcrumb": "Snowflake",
     "header": {
         "title": "Snowflake クライアント",
-        "lead": "Snowflake のテーブルをクエリ・編集し、再接続せずにウェアハウスとロールを切り替え、ステージに直接エクスポートできます。",
+        "lead": "Snowflake のテーブルをクエリ・編集し、再接続せずにウェアハウスとロールを切り替えられます。",
         "asset": "databases-snowflake"
     },
     "links": {
         "credentials": "/features/connections#credentials",
         "explain": "/features/querying#explain",
         "structure": "/features/schema#structure",
-        "importData": "/features/import-export#import",
-        "backup": "/features/import-export#backup"
+        "importData": "/features/import-export#import"
     },
     "bands": [
         {
@@ -35,8 +34,8 @@
             "id": "work",
             "title": "ウェアハウス、ロール、クエリ",
             "text": [
-                "ウェアハウスとロールは <ui>Database > Session Context</ui> で切り替えます。接続はアイドル中も一つのセッションを保持し、別のデータベースのタブは文の前に <code>USE DATABASE</code> を実行します。オブジェクトの一覧はウェアハウス不要の <code>SHOW</code> コマンドから、列の詳細はウェアハウスが必要な <code>INFORMATION_SCHEMA</code> から取得します。<explain>Explain</explain> は Snowflake のプランを生のテキストで返します。",
-                "グリッドの編集はサーバー側で値をバインドし、VARIANT、OBJECT、ARRAY のセルは <code>PARSE_JSON</code> を通して送ります。編集は宣言された主キー、なければすべての列で行を特定します。通常のテーブルはキー制約を強制しないため、重複したキーを持つすべての行が編集や削除の対象になります。先に重複を確認してください。ハイブリッドテーブルはキーを強制します。"
+                "ウェアハウスとロールは <ui>Database > Server > Session Context</ui> で切り替えます。接続はアイドル中も一つのセッションを保持し、別のデータベースのタブは文の前に <code>USE DATABASE</code> を実行します。オブジェクトの一覧と列の詳細は、稼働中のウェアハウスがなくても読み込めます。<explain>Explain</explain> は Snowflake のプランを生のテキストで返します。",
+                "グリッドの編集はサーバー側で値をバインドし、VARIANT、OBJECT、ARRAY のセルは <code>PARSE_JSON</code> を通して送ります。編集は宣言された主キー、なければすべての列で行を特定します。通常のテーブルはキー制約を強制しないため、二つの行が一致した場合はどちらも変更しません。エディターで文を書いてください。ハイブリッドテーブルはキーを強制します。"
             ]
         },
         {
@@ -50,14 +49,14 @@
     ],
     "family": [],
     "moveData": [
-        "{importFormats} ファイルを<importData>インポート</importData>し、テーブルや結果を Mac に {exportFormats} でエクスポートできます。<ui>File > Server-Side Export…</ui> の <backup>Server-Side Export</backup> は、自分の権限でステージへの <code>COPY INTO</code> を実行し、gzip 圧縮した CSV、Parquet、JSON を書き出します。ファイルは Mac を経由しません。"
+        "{importFormats} ファイルを<importData>インポート</importData>し、テーブルや結果を Mac に {exportFormats} でエクスポートできます。"
     ],
     "iphone": [],
     "faq": [
         {
             "id": "no-columns",
-            "question": "サイドバーにテーブルはあるのに列がないのはなぜですか？",
-            "answer": "列の詳細は、稼働中のウェアハウスが必要な <code>INFORMATION_SCHEMA</code> から取得します。接続か Session Context で <ui>Warehouse</ui> を設定してください。オブジェクトがまったく表示されないデータベースには、接続するロールへの <code>USAGE</code> の付与が必要です。"
+            "question": "データベースにオブジェクトが表示されないのはなぜですか？",
+            "answer": "接続するロールに、そのデータベースの <code>USAGE</code> を付与する必要があります。"
         },
         {
             "id": "timestamp-ltz",

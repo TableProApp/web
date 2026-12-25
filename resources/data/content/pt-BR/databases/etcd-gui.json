@@ -58,7 +58,7 @@
         {
             "id": "binary-values",
             "question": "Posso editar valores binários?",
-            "answer": "Não. Um valor que não é UTF-8 válido aparece na grade em base64, identificado como tal, e o texto digitado é enviado como UTF-8. Grave valores binários com <code>etcdctl</code>."
+            "answer": "Com comandos, sim. Uma chave ou valor que não é UTF-8 válido aparece em hexadecimal, e <code>\\xHH</code> entre aspas em um comando grava esse byte."
         }
     ],
     "otherTools": null

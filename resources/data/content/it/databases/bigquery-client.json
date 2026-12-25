@@ -1,7 +1,7 @@
 {
     "seo": {
         "title": "Google BigQuery per {devices}",
-        "description": "Interroga BigQuery con account di servizio, ADC o OAuth. Controlla byte e costi con Dry Run, limita Max Bytes Billed ed esporta su Cloud Storage."
+        "description": "Interroga BigQuery con account di servizio, ADC o OAuth. Controlla byte e costi con Dry Run e limita Max Bytes Billed."
     },
     "og": {
         "kicker": "Database",
@@ -17,8 +17,7 @@
     "links": {
         "cloudAuth": "/features/connections#cloud-auth",
         "explain": "/features/querying#explain",
-        "export": "/features/import-export#export",
-        "backup": "/features/import-export#backup"
+        "export": "/features/import-export#export"
     },
     "bands": [
         {
@@ -47,7 +46,7 @@
     ],
     "family": [],
     "moveData": [
-        "<export>Esporta</export> una tabella o il risultato di una query sul tuo Mac in {exportFormats}. <backup>Server-Side Export</backup> scarica CSV, Parquet o JSON delimitato da newline in un prefisso <code>gs://</code> con <code>EXPORT DATA</code>, così i file non passano mai dal tuo Mac."
+        "<export>Esporta</export> una tabella o il risultato di una query sul tuo Mac in {exportFormats}."
     ],
     "iphone": [],
     "faq": [

@@ -34,7 +34,7 @@
             "id": "work",
             "title": "Interrogez et modifiez",
             "text": [
-                "Interrogez directement des fichiers, par exemple avec <code>SELECT * FROM 'data.csv'</code>. <code>ATTACH</code> ajoute un autre fichier DuckDB dans la barre latérale et <code>⌘K</code> passe de l’un à l’autre, jusqu’à la prochaine reconnexion. <explain>EXPLAIN</explain> est représenté en diagramme de plan.",
+                "Interrogez directement des fichiers, par exemple avec <code>SELECT * FROM 'data.csv'</code>, une fois <ui>Autoriser l’accès aux fichiers</ui> (Allow File Access) activé sur la connexion. <code>ATTACH</code> ajoute un autre fichier DuckDB dans la barre latérale et <code>⌘K</code> passe de l’un à l’autre, jusqu’à la prochaine reconnexion. <explain>EXPLAIN</explain> est représenté en diagramme de plan.",
                 "Les lignes d’une table se modifient, tandis que les vues sur un fichier de données restent en lecture seule : créez une table dans une base DuckDB pour modifier ses données. Aucune action ne crée ni ne supprime de base ; saisissez un nouveau chemin à la connexion pour créer un fichier."
             ]
         },
@@ -43,7 +43,7 @@
             "title": "Partagez le fichier et sauvegardez-le",
             "text": [
                 "Tant que TablePro tient un fichier, la CLI <code>duckdb</code>, un notebook ou une exécution dbt ne peuvent pas l’ouvrir. <ui>Libérer le verrou du fichier après</ui> (Release the File Lock After) rend le fichier après quelques minutes d’inactivité et le reprend à la prochaine requête, <ui>Ouvrir le fichier en lecture seule</ui> (Open the File Read-Only) permet à plusieurs lecteurs de le partager, et <ui>Base de données > Libérer le verrou du fichier</ui> (Database > Release File Lock) le rend immédiatement. La libération est refusée, avec sa raison, tant que la session conserve une transaction, une table temporaire, une base attachée ou un paramètre modifié.",
-                "<backup>Backup Dump</backup> ne nécessite aucune installation, car {dumpTool} l’écrit via la connexion ouverte : un fichier <code>.duckdb</code> à restaurer plus tard, ou un dossier contenant <code>schema.sql</code>, <code>load.sql</code> et un fichier Parquet par table, que pandas, Spark et BigQuery lisent directement."
+                "<backup>Back Up Database</backup> ne nécessite aucune installation, car {dumpTool} l’écrit via la connexion ouverte : un fichier <code>.duckdb</code> à restaurer plus tard, ou un dossier contenant <code>schema.sql</code>, <code>load.sql</code> et un fichier Parquet par table, que pandas, Spark et BigQuery lisent directement."
             ]
         }
     ],

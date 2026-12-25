@@ -2,7 +2,7 @@
 // loads it directly (tests/js/database-model.test.ts).
 import { interpolate } from '../../i18n/core.ts';
 import { joinList, type ListStyle } from '../../i18n/format.ts';
-import type { EngineDetail, EngineSummary, PlatformSummary } from './types.ts';
+import type { EngineDetail, EnginePlatforms, EngineSummary } from './types.ts';
 
 export type IosStatus = 'picker' | 'synced' | 'none';
 
@@ -16,9 +16,14 @@ export function iosStatus(engine: Pick<EngineSummary, 'ios'>): IosStatus {
     return engine.ios.openable ? 'synced' : 'none';
 }
 
-// Device names for the search title: the Mac's, plus the iPhone and iPad app's when that app offers the engine.
-export function deviceNamesFor(engine: Pick<EngineSummary, 'ios'>, platforms: { mac: PlatformSummary | null; ios: PlatformSummary | null }): string[] {
-    return [...(platforms.mac?.deviceNames ?? []), ...(iosStatus(engine) === 'picker' ? (platforms.ios?.deviceNames ?? []) : [])];
+// Device names for the search title: the Mac's, then each other app's when it offers the engine.
+export function deviceNamesFor(engine: Pick<EngineSummary, 'windows' | 'linux' | 'ios'>, platforms: EnginePlatforms): string[] {
+    return [
+        ...(platforms.mac?.deviceNames ?? []),
+        ...(engine.windows ? (platforms.windows?.deviceNames ?? []) : []),
+        ...(engine.linux === 'tested' ? (platforms.linux?.deviceNames ?? []) : []),
+        ...(iosStatus(engine) === 'picker' ? (platforms.ios?.deviceNames ?? []) : []),
+    ];
 }
 
 // The "Connect with" row: how a connection reaches the engine, from its capability flags.

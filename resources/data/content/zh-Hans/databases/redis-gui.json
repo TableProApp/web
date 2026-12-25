@@ -1,6 +1,6 @@
 {
     "seo": {
-        "title": "适用于 {macDevices} 的 Redis GUI",
+        "title": "适用于 {devices} 的 Redis GUI",
         "description": "以冒号分层的树浏览 Redis 键，编辑名称、TTL、字符串值，在 Standalone、Sentinel、Cluster 用 redis-cli 引号规则执行命令。"
     },
     "og": {
@@ -45,7 +45,7 @@
         "将键或命令结果<export>导出</export>为 {exportFormats}。要加载数据，请在编辑器中运行命令。"
     ],
     "iphone": [
-        "在 Standalone 连接的 Query 标签页中运行 Redis 命令，可用密码登录，通过带 CA 或客户端证书的 TLS 连接，或通过使用密码或密钥的 SSH 隧道连接。"
+        "浏览键并查看其值，在 Query 标签页中运行 Redis 命令。应用连接 Standalone 服务器，可用密码登录，通过带 CA 或客户端证书的 TLS 连接，或通过使用密码或密钥的 SSH 隧道连接。"
     ],
     "faq": [
         {

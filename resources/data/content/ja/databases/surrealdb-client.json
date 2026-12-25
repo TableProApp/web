@@ -56,7 +56,7 @@
         {
             "id": "transactions",
             "question": "トランザクションは実行できますか？",
-            "answer": "一つのクエリ内なら実行できます。HTTP RPC はリクエスト間でトランザクションを引き継がないため、<code>BEGIN TRANSACTION; … COMMIT TRANSACTION;</code> を一つのエディタークエリとして送ってください。"
+            "answer": "できません。各文は個別に送られ、<code>BEGIN</code> と <code>COMMIT</code> の間でもすぐに保存されます。途中で失敗しても、それより前の文は残ります。"
         },
         {
             "id": "relations",

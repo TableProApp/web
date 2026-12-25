@@ -35,8 +35,8 @@
             "title": "跨 catalog 查询",
             "text": [
                 "使用完全限定的 <code>catalog.schema.table</code> 名称跨 catalog 联接，并浏览 catalog、schema、表和物化视图，行数估计来自 <code>SHOW STATS</code>。<code>bigint</code> 和 <code>decimal</code> 以精确文本而非浮点数读取；<code>varbinary</code> 显示为十六进制，<code>array</code>、<code>map</code> 和 <code>row</code> 显示为 JSON，时间戳保留服务器返回的值。",
-                "<explain>Explain</explain> 提供 Logical、Distributed、IO、Validate 和 Analyze，均为原始文本：Validate 检查查询但不运行，Analyze 运行查询并报告实际耗时。<code>SET SESSION</code> 在连接的剩余时间内保持有效；要停止查询，请使用 <ui>查询 > 取消查询</ui> (Query > Cancel Query)，因为连接的查询超时不会传到 Trino。",
-                "Trino 不报告主键，因此<editing>单元格编辑</editing>会匹配所有原始列，相同的行会一起更改，且没有事务可撤销。编辑前请检查重复行。"
+                "<explain>Explain</explain> 提供 Logical、Distributed、IO、Validate 和 Analyze，均为原始文本：Validate 检查查询但不运行，Analyze 运行查询并报告实际耗时。<code>SET SESSION</code> 在连接的剩余时间内保持有效；要停止查询，请使用 <ui>查询 > 停止</ui> (Query > Stop)，因为连接的查询超时不会传到 Trino。",
+                "Trino 不报告主键，因此<editing>单元格编辑</editing>会匹配所有原始列，如果有两行相同，则两行都不会更改。请在编辑器中编写语句。"
             ]
         },
         {

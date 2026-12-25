@@ -34,7 +34,7 @@
             "id": "work",
             "title": "Esegui query e modifica",
             "text": [
-                "Interroga direttamente i file, per esempio <code>SELECT * FROM 'data.csv'</code>. <code>ATTACH</code> aggiunge un altro file DuckDB alla barra laterale e <code>⌘K</code> passa dall’uno all’altro, fino alla riconnessione successiva. <explain>EXPLAIN</explain> viene disegnato come diagramma del piano.",
+                "Interroga direttamente i file, per esempio <code>SELECT * FROM 'data.csv'</code>, dopo aver attivato <ui>Allow File Access</ui> nella connessione. <code>ATTACH</code> aggiunge un altro file DuckDB alla barra laterale e <code>⌘K</code> passa dall’uno all’altro, fino alla riconnessione successiva. <explain>EXPLAIN</explain> viene disegnato come diagramma del piano.",
                 "Le righe di una tabella si possono modificare, mentre le viste su un file di dati restano in sola lettura: crea una tabella in un database DuckDB per modificarne i dati. Non esiste un’azione per creare o eliminare un database; inserisci un nuovo percorso durante la connessione per creare un file."
             ]
         },
@@ -43,7 +43,7 @@
             "title": "Condividi il file e crea un backup",
             "text": [
                 "Mentre TablePro tiene aperto un file, la CLI <code>duckdb</code>, un notebook o un’esecuzione di dbt non possono aprirlo. <ui>Release the File Lock After</ui> libera il file dopo qualche minuto di inattività e lo riprende alla query successiva, <ui>Open the File Read-Only</ui> consente a più lettori di condividerlo, e <ui>Database > Release File Lock</ui> lo libera subito. Il rilascio viene rifiutato, con il motivo, se la sessione ha una transazione aperta, una tabella temporanea, un database collegato o un’impostazione modificata.",
-                "<backup>Backup Dump</backup> non richiede installazioni, perché {dumpTool} lo scrive tramite la connessione aperta: un file <code>.duckdb</code> da ripristinare in seguito, oppure una cartella con <code>schema.sql</code>, <code>load.sql</code> e un file Parquet per tabella, che pandas, Spark e BigQuery leggono direttamente."
+                "<backup>Back Up Database</backup> non richiede installazioni, perché {dumpTool} lo scrive tramite la connessione aperta: un file <code>.duckdb</code> da ripristinare in seguito, oppure una cartella con <code>schema.sql</code>, <code>load.sql</code> e un file Parquet per tabella, che pandas, Spark e BigQuery leggono direttamente."
             ]
         }
     ],

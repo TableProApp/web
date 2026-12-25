@@ -52,7 +52,7 @@
             "title": "Theo dõi và sao lưu",
             "text": [
                 "<dashboard>Server Dashboard</dashboard> liệt kê session và query chậm, hủy query bằng <code>pg_cancel_backend</code> và kết thúc session bằng <code>pg_terminate_backend</code>, đều sau khi bạn xác nhận. Hãy chạy VACUUM, ANALYZE và GRANT trong SQL editor.",
-                "<backup>Backup Dump và Restore Dump</backup> chạy {dumpTool} và pg_restore từ máy Mac của bạn, qua SSH tunnel của connection nếu có. Hãy cài chúng trước bằng gói libpq của Homebrew."
+                "<backup>Back Up Database và Restore Database</backup> chạy {dumpTool} và pg_restore từ máy Mac của bạn, qua SSH tunnel của connection nếu có. Hãy cài chúng trước bằng gói libpq của Homebrew."
             ]
         }
     ],

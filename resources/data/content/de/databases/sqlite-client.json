@@ -48,7 +48,7 @@
             "title": "Structure",
             "text": [
                 "Tabellen oder Spalten umbenennen, Spalten hinzufügen oder entfernen und ab SQLite 3.53 CHECK hinzufügen oder entfernen laufen als ALTER TABLE. Andere Änderungen im <structure>Structure-Tab</structure> bauen die Tabelle neu auf: TablePro schreibt das Skript, kopiert die Zeilen mit ihren rowids, stellt Indizes und Trigger wieder her und führt es erst nach deiner Bestätigung aus.",
-                "Eine Typänderung liest die Werte mit der neuen Affinität neu, sodass <code>'007'</code> in einer INTEGER-Spalte zu <code>7</code> wird, und die Prüfung weist vorher darauf hin. Eine virtuelle Tabelle wie eine FTS5-Tabelle lässt sich nicht neu aufbauen. Die Tabellenwartung zeigt VACUUM, ANALYZE, REINDEX und eine Integritätsprüfung, bevor sie laufen, und <backup>Backup Dump</backup> schreibt mit {dumpTool} eine .sql-Datei."
+                "Eine Typänderung liest die Werte mit der neuen Affinität neu, sodass <code>'007'</code> in einer INTEGER-Spalte zu <code>7</code> wird, und die Prüfung weist vorher darauf hin. Eine virtuelle Tabelle wie eine FTS5-Tabelle lässt sich nicht neu aufbauen. Die Tabellenwartung zeigt VACUUM, ANALYZE, REINDEX und eine Integritätsprüfung, bevor sie laufen, und <backup>Back Up Database</backup> schreibt mit {dumpTool} eine .sql-Datei."
             ]
         }
     ],

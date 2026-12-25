@@ -53,7 +53,7 @@
             "title": "Überwachen und sichern",
             "text": [
                 "Das <dashboard>Server Dashboard</dashboard> zeigt Sitzungen, Laufzeit, Datenbankgröße und die Abfragen, die länger als eine Sekunde laufen, und beendet eine Sitzung mit <ui>Terminate Session</ui>. Unter SQL Server gibt es kein Cancel Query.",
-                "<backup>Backup Dump</backup> schreibt eine <code>.bacpac</code>-Datei mit {dumpTool}, das du von Microsoft herunterlädst, und Restore Dump lädt sie in eine leere Datenbank. SqlPackage nimmt ein Passwort nur in der Kommandozeile an, daher fragt TablePro vor dem Start; Windows- oder Entra-Anmeldung übergibt keins."
+                "<backup>Back Up Database</backup> schreibt eine <code>.bacpac</code>-Datei mit {dumpTool}, das du von Microsoft herunterlädst, und Restore Database lädt sie in eine leere Datenbank. SqlPackage nimmt ein Passwort nur in der Kommandozeile an, daher fragt TablePro vor dem Start; Windows- oder Entra-Anmeldung übergibt keins."
             ]
         }
     ],
@@ -78,7 +78,7 @@
         {
             "id": "freetds",
             "question": "Brauche ich FreeTDS oder einen ODBC-Treiber?",
-            "answer": "Nein. Der Treiber bringt sein eigenes FreeTDS mit, daher wird nichts weiter installiert und deine <code>freetds.conf</code> wird nicht gelesen. Nur Backup Dump und Restore Dump brauchen ein eigenes Werkzeug: {dumpTool}."
+            "answer": "Nein. Der Treiber bringt sein eigenes FreeTDS mit, daher wird nichts weiter installiert und deine <code>freetds.conf</code> wird nicht gelesen. Nur Back Up Database und Restore Database brauchen ein eigenes Werkzeug: {dumpTool}."
         }
     ],
     "otherTools": {

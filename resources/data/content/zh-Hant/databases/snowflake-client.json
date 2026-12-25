@@ -1,7 +1,7 @@
 {
     "seo": {
         "title": "適用於 {devices} 的 Snowflake 用戶端",
-        "description": "使用金鑰對、瀏覽器 SSO、OAuth 或密碼加驗證碼登入 Snowflake，無須重新連線切換倉儲和角色，並卸載至 stage。"
+        "description": "使用金鑰對、瀏覽器 SSO、OAuth 或密碼加驗證碼登入 Snowflake，無須重新連線切換倉儲和角色。"
     },
     "og": {
         "kicker": "資料庫",
@@ -11,15 +11,14 @@
     "breadcrumb": "Snowflake",
     "header": {
         "title": "Snowflake 用戶端",
-        "lead": "查詢和編輯 Snowflake 資料表，無須重新連線即可切換倉儲和角色，並直接匯出到暫存區。",
+        "lead": "查詢和編輯 Snowflake 資料表，無須重新連線即可切換倉儲和角色。",
         "asset": "databases-snowflake"
     },
     "links": {
         "credentials": "/features/connections#credentials",
         "explain": "/features/querying#explain",
         "structure": "/features/schema#structure",
-        "importData": "/features/import-export#import",
-        "backup": "/features/import-export#backup"
+        "importData": "/features/import-export#import"
     },
     "bands": [
         {
@@ -35,8 +34,8 @@
             "id": "work",
             "title": "倉儲、角色與查詢",
             "text": [
-                "透過 <ui>資料庫 > Session Context</ui> (Database > Session Context) 變更倉儲和角色。連線在閒置時保留一個工作階段，其他資料庫的分頁會在其陳述式前執行 <code>USE DATABASE</code>。物件清單來自不需倉儲的 <code>SHOW</code> 指令；欄位詳情來自需要倉儲的 <code>INFORMATION_SCHEMA</code>。<explain>Explain</explain> 以原始文字傳回 Snowflake 的計畫。",
-                "格線編輯會在伺服器端繫結值，VARIANT、OBJECT 和 ARRAY 儲存格透過 <code>PARSE_JSON</code> 傳送。編輯依已宣告的主索引鍵定位，沒有主索引鍵時比對所有欄位。標準資料表不強制鍵條件約束，因此編輯或刪除會影響共用重複鍵的每一列：請先檢查重複值。混合資料表會強制執行其鍵。"
+                "透過 <ui>資料庫 > 伺服器 > 工作階段情境</ui> (Database > Server > Session Context) 變更倉儲和角色。連線在閒置時保留一個工作階段，其他資料庫的分頁會在其陳述式前執行 <code>USE DATABASE</code>。載入物件清單和欄位詳情無須執行中的倉儲。<explain>Explain</explain> 以原始文字傳回 Snowflake 的計畫。",
+                "格線編輯會在伺服器端繫結值，VARIANT、OBJECT 和 ARRAY 儲存格透過 <code>PARSE_JSON</code> 傳送。編輯依已宣告的主索引鍵定位，沒有主索引鍵時比對所有欄位。標準資料表不強制鍵條件約束，因此有兩列相符時，兩列都不會變更：請在編輯器中撰寫陳述式。混合資料表會強制執行其鍵。"
             ]
         },
         {
@@ -50,14 +49,14 @@
     ],
     "family": [],
     "moveData": [
-        "<importData>匯入</importData> {importFormats} 檔案，並將資料表或結果以 {exportFormats} 匯出到您的 Mac。<ui>檔案 > Server-Side Export…</ui> (File > Server-Side Export…) 下的 <backup>Server-Side Export</backup> 會以您的權限執行 <code>COPY INTO</code> 暫存區，寫入 gzip 壓縮的 CSV、Parquet 或 JSON，檔案不經過您的 Mac。"
+        "<importData>匯入</importData> {importFormats} 檔案，並將資料表或結果以 {exportFormats} 匯出到您的 Mac。"
     ],
     "iphone": [],
     "faq": [
         {
             "id": "no-columns",
-            "question": "為什麼側邊欄顯示資料表，卻沒有欄位？",
-            "answer": "欄位詳情來自需要執行中倉儲的 <code>INFORMATION_SCHEMA</code>：請在連線或 Session Context 中設定 <ui>倉儲</ui> (Warehouse)。資料庫的物件完全沒有出現時，需要將 <code>USAGE</code> 授予連線所用的角色。"
+            "question": "為什麼資料庫沒有顯示任何物件？",
+            "answer": "需要將該資料庫的 <code>USAGE</code> 授予連線所用的角色。"
         },
         {
             "id": "timestamp-ltz",

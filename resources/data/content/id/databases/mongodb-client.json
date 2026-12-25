@@ -52,7 +52,7 @@
             "title": "Koleksi, indeks, dan validator",
             "text": [
                 "<structure>Tab Structure</structure> mencantumkan indeks beserta opsinya, dan Show DDL menuliskannya sebagai panggilan <code>createIndex</code>. Ganti nama atau hapus field di seluruh koleksi dengan <code>updateMany</code> yang dipratinjau dan juga memperbarui validator, dan <ui>New Table</ui> mengubah field menjadi validator <code>$jsonSchema</code>.",
-                "<backup>Backup Dump</backup> menulis database yang Anda centang, atau koleksi tertentu, ke arsip gzip dengan {dumpTool}, dan Restore Dump menjalankan mongorestore ke database yang Anda pilih. Pasang MongoDB Database Tools terlebih dahulu."
+                "<backup>Back Up Database</backup> menulis database yang Anda centang, atau koleksi tertentu, ke arsip gzip dengan {dumpTool}, dan Restore Database menjalankan mongorestore ke database yang Anda pilih. Pasang MongoDB Database Tools terlebih dahulu."
             ]
         }
     ],

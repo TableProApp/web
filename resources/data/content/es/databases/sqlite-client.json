@@ -48,7 +48,7 @@
             "title": "Structure",
             "text": [
                 "Renombrar una tabla o una columna, añadir o eliminar una columna y, desde SQLite 3.53, añadir o eliminar una restricción CHECK se ejecutan como ALTER TABLE. Los demás cambios en la <structure>pestaña Structure</structure> reconstruyen la tabla: TablePro escribe el script, copia las filas con sus rowid, restaura los índices y triggers, y solo lo ejecuta después de que confirmes.",
-                "Un cambio de tipo vuelve a leer los valores con la nueva afinidad, así que <code>'007'</code> pasa a ser <code>7</code> en una columna INTEGER, y la revisión lo indica antes. Una tabla virtual, como una tabla FTS5, no puede reconstruirse. El mantenimiento de tablas muestra VACUUM, ANALYZE, REINDEX y una comprobación de integridad antes de ejecutarlos, y <backup>Backup Dump</backup> escribe un archivo .sql con {dumpTool}."
+                "Un cambio de tipo vuelve a leer los valores con la nueva afinidad, así que <code>'007'</code> pasa a ser <code>7</code> en una columna INTEGER, y la revisión lo indica antes. Una tabla virtual, como una tabla FTS5, no puede reconstruirse. El mantenimiento de tablas muestra VACUUM, ANALYZE, REINDEX y una comprobación de integridad antes de ejecutarlos, y <backup>Back Up Database</backup> escribe un archivo .sql con {dumpTool}."
             ]
         }
     ],

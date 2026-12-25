@@ -56,7 +56,7 @@
         {
             "id": "transactions",
             "question": "Puis-je exécuter une transaction ?",
-            "answer": "Dans une requête, oui. HTTP RPC ne conserve pas de transaction entre requêtes ; envoyez <code>BEGIN TRANSACTION; … COMMIT TRANSACTION;</code> comme une seule requête d’éditeur."
+            "answer": "Non. Chaque instruction est envoyée séparément et enregistrée aussitôt, même entre <code>BEGIN</code> et <code>COMMIT</code>. Si l’une échoue, les précédentes restent."
         },
         {
             "id": "relations",

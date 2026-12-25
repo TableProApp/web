@@ -34,7 +34,7 @@
             "id": "work",
             "title": "瀏覽與執行 CQL",
             "text": [
-                "格線會顯示集合、使用者定義型別、期間、向量和 blob；編輯器結果為唯讀，請在從側邊欄開啟的資料表中編輯列。CQL 沒有 OFFSET，因此分頁從第一列向前讀取，跳到遠處的頁面會讀取之前的每一頁。列依權杖順序傳回，點選欄位標題不會重新排序。<ui>精確計算</ui> (Count Exactly) 會執行讀取所有分割區的 <code>SELECT COUNT(*)</code>。",
+                "格線會顯示集合、使用者定義型別、期間、向量和 blob；編輯器結果為唯讀，請在從側邊欄開啟的資料表中編輯列。CQL 沒有 OFFSET，因此分頁從第一列向前讀取，跳到遠處的頁面會讀取之前的每一頁。列依權杖順序傳回，點選欄位標題不會重新排序。<ui>精確計算列數</ui> (Count Rows Exactly) 會執行讀取所有分割區的 <code>SELECT COUNT(*)</code>。",
                 "<filters>篩選</filters>會加入 <code>ALLOW FILTERING</code>，因此除非篩選固定了完整的分割區索引鍵，否則伺服器會讀取所有分割區。包含、開頭為和結尾為需要 SASI 或 SAI 索引；CQL 沒有 OR，條件只能以 AND 連接。編輯會依 CQL 型別檢查，並以完整主索引鍵寫入，<ui>新增列</ui> (Add Row) 使用 <code>INSERT … IF NOT EXISTS</code>，變更鍵需刪除並重新插入該列。計數器欄位需在編輯器中執行 <code>UPDATE … SET c = c + 1</code>。"
             ]
         },
@@ -69,7 +69,7 @@
         {
             "id": "views-and-types",
             "question": "如何查看具體化檢視表和使用者定義型別？",
-            "answer": "在 CQL 編輯器中查詢 <code>system_schema</code> 鍵空間，例如 <code>SELECT * FROM system_schema.views</code> 或 <code>system_schema.types</code>。"
+            "answer": "使用者定義型別列在側邊欄的 Types 下。具體化檢視請查詢 <code>system_schema</code> 鍵空間，例如 <code>SELECT * FROM system_schema.views</code>。"
         },
         {
             "id": "cassandra-2",

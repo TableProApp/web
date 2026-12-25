@@ -1,4 +1,5 @@
 // The props DatabaseController sends and the shape of the database pages' copy (README.md).
+import type { LinuxSupport } from '@/lib/data/engines';
 import type { Requirements } from '@/lib/data/platforms';
 
 // The hub file: its own copy plus the `labels` every engine page shares.
@@ -84,7 +85,8 @@ export interface EngineSummary {
     queryLanguage: string;
     docsSlug: string | null;
     ios: { inPicker: boolean; openable: boolean };
-    linux: 'tested' | 'untested' | 'blocked' | 'none';
+    windows: boolean;
+    linux: LinuxSupport;
 }
 
 // An engine page's own engine and its family members.
@@ -98,6 +100,8 @@ export interface EngineDetail {
     icon: string | null;
     docsSlug: string | null;
     distribution: 'bundled' | 'registry';
+    windows: boolean;
+    linux: LinuxSupport;
     ios: { inPicker: boolean; openable: boolean };
     limits: { id: string; value: number | null }[];
     defaultPort: number | null;
@@ -121,6 +125,13 @@ export interface PlatformSummary {
     requirements: Requirements;
 }
 
+export interface EnginePlatforms {
+    mac: PlatformSummary | null;
+    windows: { deviceNames: string[] } | null;
+    linux: { deviceNames: string[] } | null;
+    ios: PlatformSummary | null;
+}
+
 export interface EnginePageProps {
     slug: string;
     content: EnginePageContent;
@@ -129,7 +140,7 @@ export interface EnginePageProps {
     family: EngineDetail[];
     copy: Record<string, EngineCopy>;
     // Null for an app that is not released.
-    platforms: { mac: PlatformSummary | null; ios: PlatformSummary | null };
+    platforms: EnginePlatforms;
     heroSizes: string;
 }
 

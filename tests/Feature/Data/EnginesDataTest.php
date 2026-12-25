@@ -23,7 +23,7 @@ it('gives every engine the documented fields', function (): void {
         expect($engine)->toHaveKeys([
             'id', 'appTypeId', 'name', 'page', 'slug', 'parent', 'anchor', 'category', 'featured', 'meta',
             'distribution', 'driverPlugin', 'sinceAppVersion', 'minAppVersion', 'state', 'queryLanguage', 'defaultPort',
-            'connectionMode', 'icon', 'monogram', 'docsSlug', 'capabilities', 'versionFloor', 'limits', 'ios', 'linux',
+            'connectionMode', 'icon', 'monogram', 'docsSlug', 'capabilities', 'versionFloor', 'limits', 'ios', 'windows', 'linux',
         ])
             ->and($id)->toMatch('/^[a-z0-9]+(-[a-z0-9]+)*$/')
             ->and($engine['name'])->toBeString()->not->toBeEmpty()
@@ -109,6 +109,29 @@ it('offers on iOS exactly the engines platforms.json lists', function (): void {
     $inPicker = collect(enginesJson())->filter(fn(array $engine): bool => $engine['ios']['inPicker'])->pluck('id')->all();
 
     expect($inPicker)->toEqualCanonicalizing(collect($platforms)->firstWhere('id', 'ios')['iosEngines']);
+});
+
+it('lists the 47 engines the Mac app connects to', function (): void {
+    expect(enginesJson())->toHaveCount(47);
+});
+
+it('states which engines Windows opens, with evidence from the app', function (): void {
+    foreach (enginesJson() as $engine) {
+        $windows = $engine['windows'];
+
+        expect($windows)->toHaveKeys(['support', 'variants', 'evidence'])
+            ->and($windows['support'])->toBeIn(['supported', 'none'], "{$engine['id']}.windows.support")
+            ->and($windows['evidence'])->toMatch('/^TableProApp\/TablePro:\S+:\d+/', "{$engine['id']}.windows.evidence");
+
+        if ($windows['support'] === 'none') {
+            expect($windows['variants'])->toBe([], "{$engine['id']}.windows.variants");
+        }
+    }
+
+    $supported = collect(enginesJson())->where('windows.support', 'supported');
+
+    // The Windows picker lists Valkey as an entry of its own; the site covers it under Redis.
+    expect($supported->count() + $supported->pluck('windows.variants')->flatten()->count())->toBe(13);
 });
 
 it('states where each engine runs on Linux, with evidence from the app', function (): void {

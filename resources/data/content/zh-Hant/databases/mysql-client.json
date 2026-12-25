@@ -36,7 +36,7 @@
             "title": "連線",
             "text": [
                 "輸入主機、連接埠和使用者，或貼上 <code>mysql://</code> URL；支援 MySQL 8 的 <code>caching_sha2_password</code> 帳戶。資料庫為選用，切換資料庫時保留同一連線。",
-                "新連線的 SSL 預設為 Preferred，僅在 TLS 交握失敗後才退回明文。嚴格驗證請選擇 Verify CA 或 Verify Identity，並使用供應商的憑證。Amazon RDS 和 Aurora 以 <cloudAuth>AWS IAM</cloudAuth> 登入，每次連線使用新權杖；<importApps>Import from Other App</importApps> 可讀取 Sequel Ace 收藏。"
+                "新連線的 SSL 預設為 Preferred，僅在 TLS 交握失敗後才退回明文。嚴格驗證請選擇 Verify CA 或 Verify Identity，並使用供應商的憑證。Amazon RDS 和 Aurora 以 <cloudAuth>AWS IAM</cloudAuth> 登入，每次連線使用新權杖；<importApps>Import from Another App</importApps> 可讀取 Sequel Ace 收藏。"
             ]
         },
         {
@@ -60,7 +60,7 @@
             "title": "管理",
             "text": [
                 "<administer>Users & Roles</administer> 列出細至單一欄位的權限。Server Dashboard 列出工作階段、伺服器指標和慢查詢，可使用 <code>KILL QUERY</code> 取消查詢，或使用 <code>KILL</code> 終止工作階段；沒有 PROCESS 權限的帳戶只看得到自己的工作階段。資料表維護會在執行前顯示 OPTIMIZE、ANALYZE、CHECK 和 REPAIR TABLE。",
-                "在 Mac 上安裝 MySQL 用戶端工具後，<backup>Backup Dump</backup> 會執行 {dumpTool}，Restore Dump 會執行 mysql 用戶端，兩者均透過連線的 SSH 通道。還原會取代傾印中指定的物件。"
+                "在 Mac 上安裝 MySQL 用戶端工具後，<backup>Back Up Database</backup> 會執行 {dumpTool}，Restore Database 會執行 mysql 用戶端，兩者均透過連線的 SSH 通道。還原會取代傾印中指定的物件。"
             ]
         }
     ],
@@ -108,17 +108,17 @@
         {
             "id": "socket",
             "question": "TablePro 能透過本機 MySQL socket 連線嗎？",
-            "answer": "可以，限這台 Mac 上的伺服器。將 <ui>Connect Using</ui> 設為 <ui>Socket</ui>，然後輸入其 socket 檔案路徑。主機和連接埠會從表單中移除，SSH 通道也無法到達 socket 檔案。"
+            "answer": "可以，限這台 Mac 上的伺服器。將 <ui>位址</ui> (Address) 設為 <ui>Unix Socket</ui>，然後輸入其 socket 檔案路徑。主機和連接埠會從表單中移除，SSH 通道也無法到達 socket 檔案。"
         },
         {
             "id": "mysqldump",
             "question": "需要安裝 MySQL 用戶端工具嗎？",
-            "answer": "只有 Backup Dump 和 Restore Dump 需要，它們會執行 {dumpTool} 和 mysql。連線、查詢和編輯使用 App 內建的驅動程式。"
+            "answer": "只有 Back Up Database 和 Restore Database 需要，它們會執行 {dumpTool} 和 mysql。連線、查詢和編輯使用 App 內建的驅動程式。"
         },
         {
             "id": "er-diagram",
             "question": "能在 ER 圖中設計綱要嗎？",
-            "answer": "不能。<erDiagram>ER 圖</erDiagram>是綱要的唯讀圖，可匯出為 PNG 或 SQL。請在 Structure 分頁或用 SQL 修改資料表。"
+            "answer": "可以。在 <erDiagram>ER 圖</erDiagram>中可新增資料表、變更欄位、繪製外部索引鍵，並在執行前檢查 SQL。"
         }
     ],
     "otherTools": {

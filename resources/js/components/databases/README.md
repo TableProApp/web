@@ -40,7 +40,7 @@ Keys in this order, in every locale. `engine`, `header.asset`, band ids, `also`,
 
 ```jsonc
 {
-  "seo": { "title": "PostgreSQL client for {devices}", "description": "…" },   // {devices} or {macDevices}, from data
+  "seo": { "title": "PostgreSQL client for {devices}", "description": "…" },   // {devices}, from data
   "og": { "kicker": "Databases", "title": "PostgreSQL client" },             // the OG card; changing it means new cards
   "engine": "postgresql",
   "breadcrumb": "PostgreSQL",

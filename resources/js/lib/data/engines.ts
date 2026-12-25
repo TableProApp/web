@@ -16,6 +16,7 @@ export type EngineCategory =
     | 'analytical'
     | 'cloud'
     | 'document'
+    | 'graph'
     | 'key-value'
     | 'wide-column'
     | 'search'
@@ -57,7 +58,7 @@ export interface EngineCapabilities {
      */
     awsSignIn: boolean;
     cloudSqlProxy: boolean;
-    /** A tool id from `facts.backup.tools`, or null when Backup Dump is not offered. */
+    /** A tool id from `facts.backup.tools`, or null when Back Up Database is not offered. */
     nativeDump: string | null;
     /** False: Safe Mode counts every statement as a write on this engine. */
     readOnlyMode: boolean;
@@ -100,6 +101,13 @@ export interface EngineLinux {
     evidence: string;
 }
 
+export interface EngineWindows {
+    support: 'supported' | 'none';
+    // Databases the same entry covers there, such as Valkey under Redis.
+    variants: string[];
+    evidence: string;
+}
+
 export interface Engine {
     id: string;
     /** The app's `DatabaseType` raw value, spaces included. */
@@ -139,5 +147,6 @@ export interface Engine {
     limits: EngineLimit[];
     ios: EngineIos;
     linux: EngineLinux;
+    windows: EngineWindows;
     verified: { macTag: string; iosCommit: string; docsCommit: string; date: string };
 }

@@ -53,7 +53,7 @@
             "engine": "libsql",
             "title": "libSQL",
             "text": [
-                "Pilih libSQL untuk server sqld yang Anda hosting sendiri, yang dijangkau melalui endpoint pipeline Hrana v2-nya, atau untuk file di Mac ini dalam mode <ui>Local File</ui>. File lokal menjalankan transaksi, memuat ekstensi SQLite, dan menjalankan skrip pembangunan ulang setelah Anda mengonfirmasinya, dan <backup>Backup Dump dan Restore Dump</backup> menjalankan {dumpTool} pada file tersebut.",
+                "Pilih libSQL untuk server sqld yang Anda hosting sendiri, yang dijangkau melalui endpoint pipeline Hrana v2-nya, atau untuk file di Mac ini dalam mode <ui>Local File</ui>. File lokal menjalankan transaksi, memuat ekstensi SQLite, dan menjalankan skrip pembangunan ulang setelah Anda mengonfirmasinya, dan <backup>Back Up Database dan Restore Database</backup> menjalankan {dumpTool} pada file tersebut.",
                 "Jangan pernah membuka file yang sedang disinkronkan aplikasi aktif sebagai embedded replica Turso: akses dari dua program sekaligus dapat merusaknya."
             ]
         }

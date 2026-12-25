@@ -56,7 +56,7 @@
             "title": "管理",
             "text": [
                 "<administer>Users & Roles</administer> 显示每项权限的来源。Server Dashboard 显示会话、缓存命中率、数据库大小和慢查询，可用 <code>pg_cancel_backend</code> 取消查询，或用 <code>pg_terminate_backend</code> 终止会话。既非超级用户又非 <code>pg_monitor</code> 成员的角色，能看到其他会话，但看不到其查询。",
-                "运行前预览 VACUUM、ANALYZE、REINDEX 和 CLUSTER。<backup>Backup Dump 和 Restore Dump</backup> 通过连接的 SSH 隧道运行您自己的 {dumpTool} 和 pg_restore；备份 PostgreSQL 9.1 服务器需使用 pg_dump 14 或更早版本。"
+                "运行前预览 VACUUM、ANALYZE、REINDEX 和 CLUSTER。<backup>Back Up Database 和 Restore Database</backup> 通过连接的 SSH 隧道运行您自己的 {dumpTool} 和 pg_restore；备份 PostgreSQL 9.1 服务器需使用 pg_dump 14 或更早版本。"
             ]
         }
     ],

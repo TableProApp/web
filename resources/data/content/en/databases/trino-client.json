@@ -35,8 +35,8 @@
             "title": "Query across catalogs",
             "text": [
                 "Join across catalogs with fully qualified <code>catalog.schema.table</code> names, and browse catalogs, schemas, tables and materialized views, with row-count estimates from <code>SHOW STATS</code>. <code>bigint</code> and <code>decimal</code> are read as exact text, not floating point; <code>varbinary</code> shows as hex, <code>array</code>, <code>map</code> and <code>row</code> as JSON, and timestamps keep the value the server returned.",
-                "<explain>Explain</explain> offers Logical, Distributed, IO, Validate and Analyze, each as raw text: Validate checks a query without running it, and Analyze runs it and reports actual timings. <code>SET SESSION</code> holds for the rest of the connection, and <ui>Query > Cancel Query</ui> is the way to stop a query, since the connection’s query timeout does not reach Trino.",
-                "Trino reports no primary keys, so <editing>cell edits</editing> match every original column, and identical rows change together with no transaction to undo them. Check for duplicates before editing."
+                "<explain>Explain</explain> offers Logical, Distributed, IO, Validate and Analyze, each as raw text: Validate checks a query without running it, and Analyze runs it and reports actual timings. <code>SET SESSION</code> holds for the rest of the connection, and <ui>Query > Stop</ui> is the way to stop a query, since the connection’s query timeout does not reach Trino.",
+                "Trino reports no primary keys, so <editing>cell edits</editing> match every original column, and when two rows are identical, neither is changed. Write the statement in the editor."
             ]
         },
         {

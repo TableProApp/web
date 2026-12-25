@@ -24,7 +24,7 @@
             "id": "connect",
             "title": "連線",
             "text": [
-                "輸入啟動代理的主機和連接埠，並在 <ui>額外的 Bootstrap 伺服器</ui> (Additional Bootstrap Servers) 中加入備援代理。每個連線存取一個叢集，側邊欄顯示其主題。",
+                "在 <ui>Bootstrap Servers</ui> 中輸入啟動代理，以逗號分隔。每個連線存取一個叢集，側邊欄顯示其主題。",
                 "<ui>安全性協定</ui> (Security Protocol) 可選 PLAINTEXT、SSL、SASL_PLAINTEXT 或 SASL_SSL，<ui>SASL 機制</ui> (SASL Mechanism) 可選 PLAIN、SCRAM-SHA-256 或 SCRAM-SHA-512：PLAIN 適合 Confluent Cloud，SCRAM 適合 Amazon MSK 和自行託管的代理。使用 SSL 或 SASL_SSL 且未選擇 SSL 模式時，會驗證憑證鏈和主機名稱。私有 CA 填入 <ui>CA 憑證</ui> (CA Certificate)，用戶端憑證和金鑰可加上雙向 TLS。",
                 "透過 <network>SSH 通道</network>時，連線會停留在啟動代理，因此只讀取該代理領導的分割區。<ui>從 URL 匯入…</ui> (Import from URL…) 接受 <code>kafka://</code> URL，macOS 不會將其作為連結開啟。"
             ]

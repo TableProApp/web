@@ -35,8 +35,8 @@
             "title": "カタログをまたいでクエリ",
             "text": [
                 "完全修飾した <code>catalog.schema.table</code> 名でカタログをまたいで結合し、カタログ、スキーマ、テーブル、マテリアライズドビューを <code>SHOW STATS</code> による推定行数とともに参照できます。<code>bigint</code> と <code>decimal</code> は浮動小数点ではなく正確なテキストとして読み取ります。<code>varbinary</code> は 16 進、<code>array</code>、<code>map</code>、<code>row</code> は JSON で表示し、タイムスタンプはサーバーが返した値を保持します。",
-                "<explain>Explain</explain> は Logical、Distributed、IO、Validate、Analyze を提供し、いずれも生のテキストで返します。Validate はクエリを実行せずに検査し、Analyze は実行して実測時間を報告します。<code>SET SESSION</code> は接続中ずっと有効です。接続のクエリタイムアウトは Trino に伝わらないため、クエリを止めるには <ui>Query > Cancel Query</ui> を使います。",
-                "Trino は主キーを報告しないため、<editing>セルの編集</editing>は元のすべての列で行を照合し、同一の行はまとめて変更されます。取り消せるトランザクションはありません。編集前に重複を確認してください。"
+                "<explain>Explain</explain> は Logical、Distributed、IO、Validate、Analyze を提供し、いずれも生のテキストで返します。Validate はクエリを実行せずに検査し、Analyze は実行して実測時間を報告します。<code>SET SESSION</code> は接続中ずっと有効です。接続のクエリタイムアウトは Trino に伝わらないため、クエリを止めるには <ui>Query > Stop</ui> を使います。",
+                "Trino は主キーを報告しないため、<editing>セルの編集</editing>は元のすべての列で行を照合し、同一の行が二つあるときはどちらも変更しません。エディターで文を書いてください。"
             ]
         },
         {

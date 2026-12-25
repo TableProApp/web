@@ -52,7 +52,7 @@
             "title": "Überwachen und sichern",
             "text": [
                 "Das <dashboard>Server Dashboard</dashboard> listet Sitzungen und langsame Abfragen, bricht eine Abfrage mit <code>pg_cancel_backend</code> ab und beendet eine Sitzung mit <code>pg_terminate_backend</code>, jeweils nach deiner Bestätigung. Führe VACUUM, ANALYZE und GRANT im SQL-Editor aus.",
-                "<backup>Backup Dump und Restore Dump</backup> führen {dumpTool} und pg_restore auf deinem Mac über den vorhandenen SSH-Tunnel aus. Installiere sie zuerst mit Homebrews libpq."
+                "<backup>Back Up Database und Restore Database</backup> führen {dumpTool} und pg_restore auf deinem Mac über den vorhandenen SSH-Tunnel aus. Installiere sie zuerst mit Homebrews libpq."
             ]
         }
     ],
