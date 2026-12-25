@@ -145,7 +145,7 @@
     },
     "features-data-editing-edit": {
         "alt": {
-            "vi": "Table products với bốn thay đổi giá đang chờ lưu, và hộp thoại Preview SQL liệt kê các câu UPDATE tương ứng."
+            "vi": "Hộp thoại Review Changes trên table products: bốn thay đổi giá, mỗi thay đổi có giá trị cũ và mới, cùng các câu UPDATE sẽ lưu chúng."
         },
         "caption": null
     },
@@ -163,7 +163,7 @@
     },
     "features-schema-dashboard": {
         "alt": {
-            "vi": "Server Dashboard của một server PostgreSQL liệt kê các session đang chạy, một câu SELECT chạy lâu đang được chọn và có nút Terminate."
+            "vi": "Server Dashboard của một server PostgreSQL: các session đang mở với trạng thái, thời gian chạy và query, các chỉ số của server, và query chậm ở bên dưới."
         },
         "caption": null
     },
@@ -175,7 +175,7 @@
     },
     "features-import-export-data-files": {
         "alt": {
-            "vi": "Cửa sổ Data Files mở file orders.csv, đang tìm Hanoi, thanh trạng thái hiển thị 2.498 trên 20.000 dòng."
+            "vi": "Cửa sổ Data Files mở file shop-orders.csv, đang tìm Hanoi, thanh trạng thái hiển thị 2.420 trên 20.000 dòng."
         },
         "caption": null
     },
@@ -198,9 +198,10 @@
         "caption": null
     },
     "features-data-editing-safe-mode": {
-        "description": {
-            "vi": "Lưu một thay đổi trên connection đặt mức Safe Mode: hộp thoại Touch ID hoặc mật khẩu hiện trên data grid, kèm câu lệnh đang chờ chạy."
-        }
+        "alt": {
+            "vi": "TablePro trên Mac với Safe Mode đặt là Ask First: trước khi lưu một thay đổi giá, hộp thoại hiện câu UPDATE và chờ bạn bấm Run."
+        },
+        "caption": null
     },
     "features-data-editing-rewind": {
         "alt": {
@@ -228,30 +229,31 @@
     },
     "features-import-export-backup": {
         "alt": {
-            "vi": "Sheet Backup Dump trong TablePro trên Mac, thiết lập để dump một cơ sở dữ liệu PostgreSQL bằng pg_dump."
+            "vi": "Hộp thoại Back Up Database trong TablePro trên Mac: cơ sở dữ liệu shop với mọi table được chọn, và thư mục lưu file."
         },
         "caption": null
     },
     "features-ai-mcp-agent": {
-        "description": {
-            "vi": "Agent mode toàn cửa sổ trên shop: một yêu cầu trong chat, các câu lệnh agent đề xuất, và nút Run đang chờ duyệt."
-        }
+        "alt": {
+            "vi": "Trợ lý trong TablePro trên Mac, đặt quyền Read & Write: được yêu cầu đổi một mức giá, trợ lý đề xuất câu UPDATE và chờ bạn bấm Run hoặc Reject."
+        },
+        "caption": null
     },
     "features-ai-mcp-mcp": {
         "alt": {
-            "vi": "Cài đặt MCP trong TablePro trên Mac, với server đang bật và mức truy cập của từng connection."
+            "vi": "Cài đặt AI trong TablePro trên Mac: MCP server đang chạy, và quyền truy cập đặt là hỏi một lần cho mỗi connection."
         },
         "caption": null
     },
     "features-connections-import": {
         "alt": {
-            "vi": "Sheet Nhập từ ứng dụng khác (Import from Other App) trong TablePro trên Mac, liệt kê các connection tìm thấy trong một database client khác."
+            "vi": "Hộp thoại Import from DBeaver trong TablePro trên Mac, với năm connection tìm thấy trong DBeaver, tất cả đều được chọn."
         },
         "caption": null
     },
     "features-connections-network": {
         "alt": {
-            "vi": "Form connection trong TablePro trên Mac, thiết lập để kết nối qua SSH jump host bằng key."
+            "vi": "Form connection trong TablePro trên Mac, ở tab Network: một SSH server, tên người dùng và private key."
         },
         "caption": null
     },

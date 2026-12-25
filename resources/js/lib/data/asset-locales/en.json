@@ -145,7 +145,7 @@
     },
     "features-data-editing-edit": {
         "alt": {
-            "en": "The products table with four price edits waiting to be saved, and the Preview SQL sheet listing the matching UPDATE statements."
+            "en": "The Review Changes sheet over the products table: four price edits, each with its old and new value, and the UPDATE statements that will save them."
         },
         "caption": null
     },
@@ -163,7 +163,7 @@
     },
     "features-schema-dashboard": {
         "alt": {
-            "en": "The Server Dashboard for a PostgreSQL server, listing active sessions with a long-running SELECT selected and the Terminate button visible."
+            "en": "The Server Dashboard for a PostgreSQL server: active sessions with their state, duration and query, server metrics, and slow queries below."
         },
         "caption": null
     },
@@ -175,7 +175,7 @@
     },
     "features-import-export-data-files": {
         "alt": {
-            "en": "The Data Files window with orders.csv open and searched for Hanoi, the status bar reading 2,498 of 20,000 rows."
+            "en": "The Data Files window with shop-orders.csv open and searched for Hanoi, the status bar reading 2,420 of 20,000 rows."
         },
         "caption": null
     },
@@ -198,9 +198,10 @@
         "caption": null
     },
     "features-data-editing-safe-mode": {
-        "description": {
-            "en": "Saving an edit on a connection at the Safe Mode level: the Touch ID or password prompt over the grid, with the pending statement shown."
-        }
+        "alt": {
+            "en": "TablePro on a Mac with Safe Mode set to Ask First: before a price edit is saved, a sheet shows the UPDATE statement and waits for Run."
+        },
+        "caption": null
     },
     "features-data-editing-rewind": {
         "alt": {
@@ -228,30 +229,31 @@
     },
     "features-import-export-backup": {
         "alt": {
-            "en": "The Backup Dump sheet in TablePro on a Mac, set to dump a PostgreSQL database with pg_dump."
+            "en": "The Back Up Database sheet in TablePro on a Mac: the shop database with every table selected, and the folder the file is saved to."
         },
         "caption": null
     },
     "features-ai-mcp-agent": {
-        "description": {
-            "en": "Full-window Agent mode on shop: a request in the chat, the statements the agent proposes, and the Run button waiting for approval."
-        }
+        "alt": {
+            "en": "The assistant in TablePro on a Mac, set to Read & Write: asked to change a price, it proposes an UPDATE statement and waits for Run or Reject."
+        },
+        "caption": null
     },
     "features-ai-mcp-mcp": {
         "alt": {
-            "en": "The MCP settings in TablePro on a Mac, with the server on and the access level of each connection."
+            "en": "The AI settings in TablePro on a Mac: the MCP server running, and access set to ask once for each connection."
         },
         "caption": null
     },
     "features-connections-import": {
         "alt": {
-            "en": "The Import from Other App sheet in TablePro on a Mac, listing connections found in another database client."
+            "en": "The Import from DBeaver sheet in TablePro on a Mac, with five connections found in DBeaver, all selected."
         },
         "caption": null
     },
     "features-connections-network": {
         "alt": {
-            "en": "The connection form in TablePro on a Mac, set to connect through an SSH jump host with a key."
+            "en": "The connection form in TablePro on a Mac, on its Network tab: an SSH server, the user name and a private key."
         },
         "caption": null
     },

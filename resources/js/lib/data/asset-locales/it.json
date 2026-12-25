@@ -145,7 +145,7 @@
     },
     "features-data-editing-edit": {
         "alt": {
-            "it": "La tabella products con quattro modifiche ai prezzi in attesa di salvataggio, e il foglio Preview SQL che elenca le istruzioni UPDATE corrispondenti."
+            "it": "Il foglio Review Changes sopra la tabella products: quattro modifiche ai prezzi, ognuna con il valore vecchio e quello nuovo, e le istruzioni UPDATE che le salveranno."
         },
         "caption": null
     },
@@ -163,7 +163,7 @@
     },
     "features-schema-dashboard": {
         "alt": {
-            "it": "Server Dashboard per un server PostgreSQL, con sessioni attive, un SELECT di lunga durata selezionato e il pulsante Terminate visibile."
+            "it": "Il Server Dashboard di un server PostgreSQL: sessioni attive con stato, durata e query, metriche del server e, sotto, le query lente."
         },
         "caption": null
     },
@@ -175,7 +175,7 @@
     },
     "features-import-export-data-files": {
         "alt": {
-            "it": "La finestra Data Files con orders.csv aperto e ricerca di Hanoi, con la barra di stato che indica 2.498 di 20.000 righe."
+            "it": "La finestra Data Files con shop-orders.csv aperto e la ricerca di Hanoi; la barra di stato indica 2.420 righe su 20.000."
         },
         "caption": null
     },
@@ -198,9 +198,10 @@
         "caption": null
     },
     "features-data-editing-safe-mode": {
-        "description": {
-            "it": "Salvataggio di una modifica su una connessione al livello Safe Mode: la richiesta di Touch ID o password sopra la griglia, con l’istruzione in attesa visibile."
-        }
+        "alt": {
+            "it": "TablePro su un Mac con Safe Mode impostato su Ask First: prima di salvare una modifica di prezzo, un foglio mostra l’istruzione UPDATE e attende Run."
+        },
+        "caption": null
     },
     "features-data-editing-rewind": {
         "alt": {
@@ -228,30 +229,31 @@
     },
     "features-import-export-backup": {
         "alt": {
-            "it": "Il foglio Backup Dump in TablePro su un Mac, impostato per il dump di un database PostgreSQL con pg_dump."
+            "it": "Il foglio Back Up Database in TablePro su un Mac: il database shop con tutte le tabelle selezionate e la cartella in cui viene salvato il file."
         },
         "caption": null
     },
     "features-ai-mcp-agent": {
-        "description": {
-            "it": "Agent mode a finestra intera su shop: una richiesta nella chat, le istruzioni proposte dall’agente e il pulsante Run in attesa di approvazione."
-        }
+        "alt": {
+            "it": "L’assistente di TablePro su un Mac, impostato su Read & Write: alla richiesta di cambiare un prezzo propone un’istruzione UPDATE e attende Run o Reject."
+        },
+        "caption": null
     },
     "features-ai-mcp-mcp": {
         "alt": {
-            "it": "Le impostazioni MCP in TablePro su un Mac, con il server attivo e il livello di accesso di ogni connessione."
+            "it": "Le impostazioni AI di TablePro su un Mac: il server MCP in esecuzione e l’accesso impostato per chiedere una volta per ogni connessione."
         },
         "caption": null
     },
     "features-connections-import": {
         "alt": {
-            "it": "Il foglio Import from Other App in TablePro su un Mac, con l’elenco delle connessioni trovate in un altro client di database."
+            "it": "Il foglio Import from DBeaver in TablePro su un Mac, con cinque connessioni trovate in DBeaver, tutte selezionate."
         },
         "caption": null
     },
     "features-connections-network": {
         "alt": {
-            "it": "Il modulo di connessione in TablePro su un Mac, impostato per connettersi tramite un jump host SSH con una chiave."
+            "it": "Il modulo di connessione di TablePro su un Mac, nella scheda Network: un server SSH, il nome utente e una chiave privata."
         },
         "caption": null
     },

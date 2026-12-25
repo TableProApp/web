@@ -145,7 +145,7 @@
     },
     "features-data-editing-edit": {
         "alt": {
-            "zh-Hant": "products 資料表內有四處等待儲存的價格修改，Preview SQL 面板列出對應的 UPDATE 陳述式。"
+            "zh-Hant": "products 資料表上的 Review Changes 面板：四處價格修改，各自列出舊值和新值，以及用來儲存的 UPDATE 陳述式。"
         },
         "caption": null
     },
@@ -163,7 +163,7 @@
     },
     "features-schema-dashboard": {
         "alt": {
-            "zh-Hant": "PostgreSQL 伺服器的 Server Dashboard 列出作用中的工作階段，選取了一項執行時間較長的 SELECT，並顯示 Terminate 按鈕。"
+            "zh-Hant": "PostgreSQL 伺服器的 Server Dashboard：作用中的工作階段及其狀態、持續時間和查詢，伺服器指標，下方是慢查詢。"
         },
         "caption": null
     },
@@ -175,7 +175,7 @@
     },
     "features-import-export-data-files": {
         "alt": {
-            "zh-Hant": "Data Files 視窗開啟 orders.csv 並搜尋 Hanoi，狀態列顯示 20,000 列中的 2,498 列。"
+            "zh-Hant": "Data Files 視窗開啟 shop-orders.csv 並搜尋 Hanoi，狀態列顯示 20,000 列中的 2,420 列。"
         },
         "caption": null
     },
@@ -198,9 +198,10 @@
         "caption": null
     },
     "features-data-editing-safe-mode": {
-        "description": {
-            "zh-Hant": "在 Safe Mode 層級的連線上儲存編輯：表格上方顯示 Touch ID 或密碼提示，以及待執行的陳述式。"
-        }
+        "alt": {
+            "zh-Hant": "Mac 上的 TablePro，Safe Mode 設為 Ask First：儲存價格修改前，面板顯示 UPDATE 陳述式並等待點選 Run。"
+        },
+        "caption": null
     },
     "features-data-editing-rewind": {
         "alt": {
@@ -228,30 +229,31 @@
     },
     "features-import-export-backup": {
         "alt": {
-            "zh-Hant": "Mac 上 TablePro 的 Backup Dump 面板，設定為使用 pg_dump 傾印 PostgreSQL 資料庫。"
+            "zh-Hant": "Mac 上 TablePro 的 Back Up Database 面板：shop 資料庫的所有資料表均已選取，並顯示檔案的儲存資料夾。"
         },
         "caption": null
     },
     "features-ai-mcp-agent": {
-        "description": {
-            "zh-Hant": "shop 上的全視窗 Agent mode：聊天中的請求、Agent 提出的陳述式，以及等待核准的 Run 按鈕。"
-        }
+        "alt": {
+            "zh-Hant": "Mac 上 TablePro 的助理，權限為 Read & Write：收到修改價格的請求後，它提出一條 UPDATE 陳述式，並等待點選 Run 或 Reject。"
+        },
+        "caption": null
     },
     "features-ai-mcp-mcp": {
         "alt": {
-            "zh-Hant": "Mac 上 TablePro 的 MCP 設定，伺服器已開啟，並顯示各連線的存取層級。"
+            "zh-Hant": "Mac 上 TablePro 的 AI 設定：MCP 伺服器正在執行，存取權限設為每個連線詢問一次。"
         },
         "caption": null
     },
     "features-connections-import": {
         "alt": {
-            "zh-Hant": "Mac 上 TablePro 的 Import from Other App 面板，列出在另一個資料庫用戶端中找到的連線。"
+            "zh-Hant": "Mac 上 TablePro 的 Import from DBeaver 面板，列出在 DBeaver 中找到的五個連線，均已選取。"
         },
         "caption": null
     },
     "features-connections-network": {
         "alt": {
-            "zh-Hant": "Mac 上 TablePro 的連線表單，設定為使用金鑰透過 SSH 跳板主機連線。"
+            "zh-Hant": "Mac 上 TablePro 連線表單的 Network 分頁：SSH 伺服器、使用者名稱和私密金鑰。"
         },
         "caption": null
     },

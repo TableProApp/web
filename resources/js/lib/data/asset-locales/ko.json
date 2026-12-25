@@ -145,7 +145,7 @@
     },
     "features-data-editing-edit": {
         "alt": {
-            "ko": "네 건의 가격 변경이 저장을 기다리는 products 테이블과 해당 UPDATE 문을 나열하는 Preview SQL 시트."
+            "ko": "products 테이블 위의 Review Changes 시트. 네 건의 가격 변경마다 이전 값과 새 값이 있고, 이를 저장할 UPDATE 문이 표시됩니다."
         },
         "caption": null
     },
@@ -163,7 +163,7 @@
     },
     "features-schema-dashboard": {
         "alt": {
-            "ko": "PostgreSQL 서버의 Server Dashboard. 활성 세션 목록에서 오래 실행 중인 SELECT가 선택되어 있고 Terminate 버튼이 표시됩니다."
+            "ko": "PostgreSQL 서버의 Server Dashboard. 활성 세션의 상태, 지속 시간, 쿼리와 서버 지표가 있고 그 아래에 느린 쿼리가 있습니다."
         },
         "caption": null
     },
@@ -175,7 +175,7 @@
     },
     "features-import-export-data-files": {
         "alt": {
-            "ko": "orders.csv를 열어 Hanoi를 검색한 Data Files 창. 상태 표시줄에 20,000행 중 2,498행이 표시됩니다."
+            "ko": "shop-orders.csv를 열고 Hanoi를 검색한 Data Files 창. 상태 막대에 20,000행 중 2,420행이 표시됩니다."
         },
         "caption": null
     },
@@ -198,9 +198,10 @@
         "caption": null
     },
     "features-data-editing-safe-mode": {
-        "description": {
-            "ko": "Safe Mode 수준의 연결에서 편집을 저장하는 화면. 그리드 위에 Touch ID 또는 암호 프롬프트와 대기 중인 구문이 표시됩니다."
-        }
+        "alt": {
+            "ko": "Safe Mode를 Ask First로 설정한 Mac의 TablePro. 가격 변경을 저장하기 전에 시트가 UPDATE 문을 보여 주고 Run을 기다립니다."
+        },
+        "caption": null
     },
     "features-data-editing-rewind": {
         "alt": {
@@ -228,30 +229,31 @@
     },
     "features-import-export-backup": {
         "alt": {
-            "ko": "Mac의 TablePro Backup Dump 시트. pg_dump로 PostgreSQL 데이터베이스를 덤프하도록 설정되어 있습니다."
+            "ko": "Mac의 TablePro에 있는 Back Up Database 시트. 모든 테이블이 선택된 shop 데이터베이스와 파일을 저장할 폴더가 표시됩니다."
         },
         "caption": null
     },
     "features-ai-mcp-agent": {
-        "description": {
-            "ko": "shop의 전체 창 Agent mode. 채팅의 요청, 에이전트가 제안한 구문, 승인을 기다리는 Run 버튼이 있습니다."
-        }
+        "alt": {
+            "ko": "Mac의 TablePro 어시스턴트. 권한은 Read & Write입니다. 가격 변경을 요청하면 UPDATE 문을 제안하고 Run 또는 Reject를 기다립니다."
+        },
+        "caption": null
     },
     "features-ai-mcp-mcp": {
         "alt": {
-            "ko": "Mac의 TablePro MCP 설정. 서버가 켜져 있고 연결별 접근 수준이 표시됩니다."
+            "ko": "Mac의 TablePro AI 설정. MCP 서버가 실행 중이고, 접근은 연결마다 한 번씩 묻도록 설정되어 있습니다."
         },
         "caption": null
     },
     "features-connections-import": {
         "alt": {
-            "ko": "Mac의 TablePro에 있는 Import from Other App 시트. 다른 데이터베이스 클라이언트에서 찾은 연결이 나열됩니다."
+            "ko": "Mac의 TablePro에 있는 Import from DBeaver 시트. DBeaver에서 찾은 연결 다섯 개가 모두 선택되어 있습니다."
         },
         "caption": null
     },
     "features-connections-network": {
         "alt": {
-            "ko": "Mac의 TablePro 연결 양식. 키를 사용해 SSH 점프 호스트를 거쳐 연결하도록 설정되어 있습니다."
+            "ko": "Mac의 TablePro 연결 양식의 Network 탭. SSH 서버, 사용자 이름, 개인 키가 설정되어 있습니다."
         },
         "caption": null
     },

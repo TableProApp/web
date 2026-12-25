@@ -145,7 +145,7 @@
     },
     "features-data-editing-edit": {
         "alt": {
-            "zh-Hans": "products 表中有四处等待保存的价格修改，Preview SQL 面板列出对应的 UPDATE 语句。"
+            "zh-Hans": "products 表上的 Review Changes 面板：四处价格修改，各自列出旧值和新值，以及用于保存的 UPDATE 语句。"
         },
         "caption": null
     },
@@ -163,7 +163,7 @@
     },
     "features-schema-dashboard": {
         "alt": {
-            "zh-Hans": "PostgreSQL 服务器的 Server Dashboard 列出活动会话，选中了一条运行时间较长的 SELECT，并显示 Terminate 按钮。"
+            "zh-Hans": "PostgreSQL 服务器的 Server Dashboard：活动会话及其状态、持续时间和查询，服务器指标，下方是慢查询。"
         },
         "caption": null
     },
@@ -175,7 +175,7 @@
     },
     "features-import-export-data-files": {
         "alt": {
-            "zh-Hans": "Data Files 窗口打开 orders.csv 并搜索 Hanoi，状态栏显示 20,000 行中的 2,498 行。"
+            "zh-Hans": "Data Files 窗口打开 shop-orders.csv 并搜索 Hanoi，状态栏显示 20,000 行中的 2,420 行。"
         },
         "caption": null
     },
@@ -198,9 +198,10 @@
         "caption": null
     },
     "features-data-editing-safe-mode": {
-        "description": {
-            "zh-Hans": "在 Safe Mode 级别的连接上保存编辑：表格上方显示 Touch ID 或密码提示，并显示待执行语句。"
-        }
+        "alt": {
+            "zh-Hans": "Mac 上的 TablePro，Safe Mode 设为 Ask First：保存价格修改前，面板显示 UPDATE 语句并等待点击 Run。"
+        },
+        "caption": null
     },
     "features-data-editing-rewind": {
         "alt": {
@@ -228,30 +229,31 @@
     },
     "features-import-export-backup": {
         "alt": {
-            "zh-Hans": "Mac 上 TablePro 的 Backup Dump 面板，设置为用 pg_dump 转储 PostgreSQL 数据库。"
+            "zh-Hans": "Mac 上 TablePro 的 Back Up Database 面板：shop 数据库的所有表均已选中，并显示文件的保存文件夹。"
         },
         "caption": null
     },
     "features-ai-mcp-agent": {
-        "description": {
-            "zh-Hans": "shop 上的全窗口 Agent mode：聊天中的请求、Agent 提出的语句，以及等待批准的 Run 按钮。"
-        }
+        "alt": {
+            "zh-Hans": "Mac 上 TablePro 的助手，权限为 Read & Write：收到修改价格的请求后，它提出一条 UPDATE 语句，并等待点击 Run 或 Reject。"
+        },
+        "caption": null
     },
     "features-ai-mcp-mcp": {
         "alt": {
-            "zh-Hans": "Mac 上 TablePro 的 MCP 设置，服务器已开启，并显示每个连接的访问级别。"
+            "zh-Hans": "Mac 上 TablePro 的 AI 设置：MCP 服务器正在运行，访问权限设为每个连接询问一次。"
         },
         "caption": null
     },
     "features-connections-import": {
         "alt": {
-            "zh-Hans": "Mac 上 TablePro 的 Import from Other App 面板，列出在另一个数据库客户端中找到的连接。"
+            "zh-Hans": "Mac 上 TablePro 的 Import from DBeaver 面板，列出在 DBeaver 中找到的五个连接，均已选中。"
         },
         "caption": null
     },
     "features-connections-network": {
         "alt": {
-            "zh-Hans": "Mac 上 TablePro 的连接表单，设置为使用密钥通过 SSH 跳板主机连接。"
+            "zh-Hans": "Mac 上 TablePro 连接表单的 Network 标签页：SSH 服务器、用户名和私钥。"
         },
         "caption": null
     },

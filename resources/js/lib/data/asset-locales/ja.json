@@ -145,7 +145,7 @@
     },
     "features-data-editing-edit": {
         "alt": {
-            "ja": "products テーブルで四つの価格変更が保存を待ち、Preview SQL シートには対応する UPDATE 文が表示されています。"
+            "ja": "products テーブル上の Review Changes シート。四つの価格変更の変更前と変更後の値と、保存時に実行される UPDATE 文が表示されています。"
         },
         "caption": null
     },
@@ -163,7 +163,7 @@
     },
     "features-schema-dashboard": {
         "alt": {
-            "ja": "PostgreSQL サーバーの Server Dashboard。アクティブなセッションの一覧で長時間実行中の SELECT が選択され、Terminate ボタンが表示されています。"
+            "ja": "PostgreSQL サーバーの Server Dashboard。アクティブなセッションの状態、経過時間、クエリと、サーバーのメトリクス、その下に遅いクエリが表示されています。"
         },
         "caption": null
     },
@@ -175,7 +175,7 @@
     },
     "features-import-export-data-files": {
         "alt": {
-            "ja": "Data Files ウインドウで orders.csv を開き、Hanoi を検索しています。ステータスバーは 20,000 行中 2,498 行を示しています。"
+            "ja": "shop-orders.csv を開いて Hanoi で検索した Data Files ウインドウ。ステータスバーには 20,000 行中 2,420 行と表示されています。"
         },
         "caption": null
     },
@@ -198,9 +198,10 @@
         "caption": null
     },
     "features-data-editing-safe-mode": {
-        "description": {
-            "ja": "Safe Mode レベルの接続で編集を保存する場面。グリッドの上に Touch ID またはパスワードの確認が表示され、保留中の文も見えます。"
-        }
+        "alt": {
+            "ja": "Safe Mode を Ask First にした Mac の TablePro。価格の変更を保存する前に、シートが UPDATE 文を表示し、Run を待っています。"
+        },
+        "caption": null
     },
     "features-data-editing-rewind": {
         "alt": {
@@ -228,30 +229,31 @@
     },
     "features-import-export-backup": {
         "alt": {
-            "ja": "Mac の TablePro の Backup Dump シート。pg_dump で PostgreSQL データベースをダンプする設定です。"
+            "ja": "Mac の TablePro の Back Up Database シート。すべてのテーブルを選択した shop データベースと、ファイルの保存先フォルダーが表示されています。"
         },
         "caption": null
     },
     "features-ai-mcp-agent": {
-        "description": {
-            "ja": "shop での全画面 Agent mode。チャットの依頼、エージェントが提案した文、承認を待つ Run ボタン。"
-        }
+        "alt": {
+            "ja": "Mac の TablePro のアシスタント。権限は Read & Write です。価格の変更を頼むと UPDATE 文を提案し、Run か Reject を待ちます。"
+        },
+        "caption": null
     },
     "features-ai-mcp-mcp": {
         "alt": {
-            "ja": "Mac の TablePro の MCP 設定。サーバーが有効で、接続ごとのアクセスレベルが表示されています。"
+            "ja": "Mac の TablePro の AI 設定。MCP サーバーが実行中で、アクセスは接続ごとに一度確認する設定です。"
         },
         "caption": null
     },
     "features-connections-import": {
         "alt": {
-            "ja": "Mac の TablePro の Import from Other App シート。別のデータベースクライアントで見つかった接続を一覧表示しています。"
+            "ja": "Mac の TablePro の Import from DBeaver シート。DBeaver で見つかった五つの接続がすべて選択されています。"
         },
         "caption": null
     },
     "features-connections-network": {
         "alt": {
-            "ja": "Mac の TablePro の接続フォーム。キーを使い、SSH 踏み台ホスト経由で接続する設定です。"
+            "ja": "Mac の TablePro の接続フォームの Network タブ。SSH サーバー、ユーザー名、秘密鍵が設定されています。"
         },
         "caption": null
     },
