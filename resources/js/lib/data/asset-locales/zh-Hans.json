@@ -5,6 +5,12 @@
         },
         "caption": null
     },
+    "home-hero-windows": {
+        "alt": {
+            "zh-Hans": "笔记本电脑上的 Windows 版 TablePro，已打开一张表。"
+        },
+        "caption": null
+    },
     "home-hero-linux": {
         "alt": {
             "zh-Hans": "Framework 笔记本电脑上的 Linux 版 TablePro，显示经过筛选的 orders 表。"
@@ -55,7 +61,7 @@
     },
     "mac-home-connections": {
         "alt": {
-            "zh-Hans": "Mac 上的 TablePro 连接切换器，列出已保存的数据库连接。"
+            "zh-Hans": "Mac 上的 TablePro 连接表单，设置为通过 SSH 隧道连接 PostgreSQL 数据库。"
         },
         "caption": null
     },
@@ -92,6 +98,42 @@
     "linux-home-connections": {
         "alt": {
             "zh-Hans": "Linux 版 TablePro 的连接表单，配置了经由堡垒主机的 SSH 隧道。"
+        },
+        "caption": null
+    },
+    "windows-home-querying": {
+        "alt": {
+            "zh-Hans": "Windows 版 TablePro 的 SQL 编辑器，查询上打开了列自动补全列表，下方显示结果。"
+        },
+        "caption": null
+    },
+    "windows-home-data-editing": {
+        "alt": {
+            "zh-Hans": "Windows 版 TablePro 的数据网格，已按 category 筛选，有三处未保存的价格修改。"
+        },
+        "caption": null
+    },
+    "windows-home-schema": {
+        "alt": {
+            "zh-Hans": "Windows 版 TablePro 的结构编辑器，在执行前显示新增列的 SQL。"
+        },
+        "caption": null
+    },
+    "windows-home-import-export": {
+        "alt": {
+            "zh-Hans": "Windows 版 TablePro 的导出对话框，已选择 Excel。"
+        },
+        "caption": null
+    },
+    "windows-home-ai-mcp": {
+        "alt": {
+            "zh-Hans": "Windows 版 TablePro 的助手，用一条按订单状态汇总收入的 SQL 查询作答。"
+        },
+        "caption": null
+    },
+    "windows-home-connections": {
+        "alt": {
+            "zh-Hans": "Windows 版 TablePro 的连接表单，设置了经由跳板机的 SSH 隧道，并开启 Safe Mode。"
         },
         "caption": null
     },

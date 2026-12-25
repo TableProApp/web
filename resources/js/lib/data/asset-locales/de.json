@@ -5,6 +5,12 @@
         },
         "caption": null
     },
+    "home-hero-windows": {
+        "alt": {
+            "de": "TablePro für Windows auf einem Laptop mit geöffneter Tabelle."
+        },
+        "caption": null
+    },
     "home-hero-linux": {
         "alt": {
             "de": "TablePro für Linux auf einem Framework-Laptop mit gefilterter Tabelle orders."
@@ -55,7 +61,7 @@
     },
     "mac-home-connections": {
         "alt": {
-            "de": "Die TablePro-Verbindungsauswahl auf dem Mac mit einer Liste gespeicherter Datenbankverbindungen."
+            "de": "Das TablePro-Verbindungsformular auf dem Mac, eingerichtet für eine PostgreSQL-Datenbank hinter einem SSH-Tunnel."
         },
         "caption": null
     },
@@ -92,6 +98,42 @@
     "linux-home-connections": {
         "alt": {
             "de": "Das Verbindungsformular von TablePro für Linux mit einem SSH-Tunnel über einen Bastion-Host."
+        },
+        "caption": null
+    },
+    "windows-home-querying": {
+        "alt": {
+            "de": "Der SQL-Editor von TablePro für Windows mit geöffneter Autovervollständigungsliste für Spalten über einer Abfrage und den Ergebnissen darunter."
+        },
+        "caption": null
+    },
+    "windows-home-data-editing": {
+        "alt": {
+            "de": "Das Datenraster von TablePro für Windows, nach category gefiltert, mit drei nicht gespeicherten Preisänderungen."
+        },
+        "caption": null
+    },
+    "windows-home-schema": {
+        "alt": {
+            "de": "Der Struktureditor von TablePro für Windows zeigt das SQL für eine neue Spalte, bevor es ausgeführt wird."
+        },
+        "caption": null
+    },
+    "windows-home-import-export": {
+        "alt": {
+            "de": "Der Exportdialog von TablePro für Windows, auf Excel eingestellt."
+        },
+        "caption": null
+    },
+    "windows-home-ai-mcp": {
+        "alt": {
+            "de": "Der Assistent von TablePro für Windows antwortet mit einer SQL-Abfrage, die den Umsatz pro Bestellstatus summiert."
+        },
+        "caption": null
+    },
+    "windows-home-connections": {
+        "alt": {
+            "de": "Das Verbindungsformular von TablePro für Windows mit einem SSH-Tunnel über einen Jump-Host und aktivem Safe Mode."
         },
         "caption": null
     },

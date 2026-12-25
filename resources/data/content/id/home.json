@@ -6,17 +6,17 @@
     },
     "og": {
         "kicker": "",
-        "title": "Klien database native."
+        "title": "Klien database untuk pekerjaan sehari-hari."
     },
     "hero": {
-        "title": "Klien database native.",
-        "subtitle": "Dibuat dengan toolkit UI bawaan setiap platform, sehingga TablePro berperilaku seperti aplikasi Anda yang lain.",
+        "title": "Klien database untuk pekerjaan sehari-hari.",
+        "subtitle": "Cari satu baris, perbaiki satu nilai, jalankan satu query. TablePro adalah aplikasi native di komputer, tablet, dan ponsel Anda.",
         "download": "Unduh",
         "docs": "Dokumentasi"
     },
     "databases": {
         "title": "Database yang didukung",
-        "more": "dan lainnya"
+        "more": "Semua database"
     },
     "sponsors": {
         "title": "Sponsor",
@@ -29,21 +29,21 @@
         }
     },
     "features": {
-        "title": "Bekerja dengan database Anda",
+        "title": "Pekerjaan sehari-hari, di sistem Anda",
         "platform": "Tampilkan aplikasi di",
         "tabs": "Fitur",
         "more": "Selengkapnya tentang {feature}",
         "items": {
-            "querying": "Tulis SQL dengan pelengkapan otomatis dari skema Anda, lalu jalankan dan baca hasilnya di bawah.",
-            "dataEditing": "Edit sel di grid. Perubahan menunggu sampai Anda menyimpan, dan Anda bisa membuangnya.",
-            "schema": "Tambah dan ubah kolom, indeks, dan kunci asing. Tidak ada yang berubah sampai Anda menyimpan.",
-            "importExport": "Ekspor tabel dan hasil kueri ke file, serta impor file CSV dan SQL.",
-            "aiMcp": "Tanyakan tentang database Anda lewat chat, atau biarkan coding agent Anda bekerja dengannya melalui MCP.",
-            "connections": "Hubungkan lewat SSH dan TLS, dan simpan server Anda sebagai koneksi."
+            "querying": "Tulis SQL dengan pelengkapan dari skema Anda, jalankan, dan baca rencana query saat lambat.",
+            "dataEditing": "Filter baris yang Anda perlukan, edit di grid, pratinjau SQL-nya, lalu simpan atau buang.",
+            "schema": "Ubah kolom, indeks, dan foreign key, dan baca SQL-nya sebelum dijalankan.",
+            "importExport": "Ekspor ke CSV, Excel, JSON, Markdown, atau SQL, dan impor file CSV dan SQL.",
+            "aiMcp": "Pakai penyedia AI Anda sendiri atau model lokal, dan biarkan agen coding Anda bekerja dengan database lewat MCP.",
+            "connections": "Jangkau server privat lewat SSH, termasuk jump host, dan atur koneksi agar bertanya sebelum setiap perubahan atau tetap hanya baca."
         }
     },
     "testimonials": {
-        "title": "Kata para developer",
+        "title": "Kata para pengguna",
         "lead": "Kutipan dari unggahan publik, masing-masing dengan tautan ke aslinya.",
         "postOn": "{name} di {platform}",
         "translatedFrom": {
@@ -52,14 +52,14 @@
             "zh": "Diterjemahkan dari bahasa Mandarin"
         },
         "more": {
-            "one": "{count} kutipan lagi dari developer",
-            "other": "{count} kutipan lagi dari developer"
+            "one": "{count} kutipan lagi",
+            "other": "{count} kutipan lagi"
         },
         "fewer": "Tampilkan lebih sedikit"
     },
     "pricing": {
         "title": "Harga",
-        "lead": "Gratis digunakan, tanpa masa uji coba. Pro dan Team menambahkan fitur, dan satu lisensi mencakup {deviceLimit} komputer, Mac, Windows, atau Linux."
+        "lead": "Gratis digunakan, tanpa masa uji coba. Pro dan Team menambahkan fitur."
     },
     "openSource": {
         "title": "Sumber terbuka",
