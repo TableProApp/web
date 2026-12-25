@@ -29,7 +29,7 @@
     "rows": {
         "debugger": {
             "label": "手続き型言語デバッガー",
-            "tablepro": "なし"
+            "tablepro": "PL/pgSQL。Mac アプリで Routine Debugger モジュールをオンにすると使用可能。無料"
         },
         "schemaDiff": {
             "label": "スキーマ差分",
@@ -37,11 +37,11 @@
         },
         "diagram": {
             "label": "ER 図",
-            "tablepro": "無料の読み取り専用 ER 図。PNG または SQL に書き出せる"
+            "tablepro": "編集できる ER 図。PNG、SVG、PDF、Mermaid、Graphviz DOT で書き出し、無料"
         },
         "backupRestore": {
             "label": "バックアップと復元",
-            "tablepro": "無料：Backup Dump と Restore Dump が、別途インストールした pg_dump と pg_restore を実行"
+            "tablepro": "無料：Back Up Database と Restore Database が、別途インストールした pg_dump と pg_restore を実行"
         },
         "jobScheduler": {
             "label": "ジョブのスケジュール",
@@ -119,7 +119,7 @@
                 "href": "/features/querying#performance"
             },
             {
-                "text": "各接続に Silent から Read-Only までの <link>Safe Mode</link> レベルがあり、厳しいレベルでは Touch ID を求めます。",
+                "text": "各接続に Off から Read-Only までの <link>Safe Mode</link> レベルがあり、厳しいレベルでは Touch ID を求めます。",
                 "cite": [],
                 "feature": null,
                 "href": "/features/data-editing#safe-mode"
@@ -148,13 +148,7 @@
                 "href": null
             },
             {
-                "text": "手続き型言語のデバッガーとジョブスケジューラーはありません。",
-                "cite": [],
-                "feature": null,
-                "href": null
-            },
-            {
-                "text": "ER 図は読み取り専用です。テーブルは図を描いてではなく Structure タブで変更します。",
+                "text": "ジョブスケジューラーはありません。",
                 "cite": [],
                 "feature": null,
                 "href": null

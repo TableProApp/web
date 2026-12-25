@@ -116,12 +116,6 @@
                 "href": null
             },
             {
-                "text": "MySQL·MariaDB에는 TCP로만 연결하며 로컬 소켓 파일은 지원하지 않습니다.",
-                "cite": [],
-                "feature": null,
-                "href": null
-            },
-            {
                 "text": "일부 기능은 유료입니다. Pro는 {starterExamples} 등을 추가합니다.",
                 "cite": [],
                 "feature": null,
@@ -134,7 +128,7 @@
         "steps": [],
         "after": [
             "Sequel Ace의 “Migrating from Sequel Pro” 가이드로 즐겨찾기 파일·설정을 복사하세요. 가이드는 비밀번호가 자동 이전되지 않으며 스크립트를 제공하고 SSH 키는 다시 선택해야 한다고 설명합니다.",
-            "TablePro에서 <ui>파일 > 가져오기 > 다른 앱에서 가져오기…</ui>(File > Import > Import from Other App…)를 고르고 Sequel Ace 선택 후 <ui>암호 포함</ui>(Include passwords)을 켜세요.",
+            "TablePro에서 <ui>파일 > 가져오기 > 다른 앱에서 가져오기…</ui>(File > Import > Import from Another App…)를 고르고 Sequel Ace 선택 후 <ui>암호 포함</ui>(Include passwords)을 켜세요.",
             "어느 앱이든 제거하기 전에 비밀번호 있던 연결을 열어 이전됐는지 확인하세요."
         ],
         "docs": "/mac/switch"

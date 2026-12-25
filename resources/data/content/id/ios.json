@@ -25,7 +25,7 @@
             ],
             "title": "Terhubung dengan aman",
             "text": [
-                "Buat terowongan SSH dengan kata sandi atau kunci pribadi, dan percayai kunci host server saat pertama kali terhubung. Atur TLS per koneksi, dengan pemeriksaan sertifikat dan sertifikat klien jika database mendukungnya. Kata sandi dan kunci yang ditempel tetap berada di Rantai Kunci."
+                "Buat terowongan SSH dengan kata sandi atau kunci pribadi, lewat jump host bila perlu, dan percayai kunci host server saat pertama kali terhubung. Atur TLS per koneksi, dengan pemeriksaan sertifikat dan sertifikat klien jika database mendukungnya. Kata sandi dan kunci yang ditempel tetap berada di Rantai Kunci."
             ],
             "asset": "ios-connect"
         },
@@ -33,7 +33,7 @@
             "id": "browse",
             "title": "Telusuri dan edit",
             "text": [
-                "Baca baris sebagai kartu, urutkan, cari, dan filter dengan AND atau OR, lalu ketuk kunci asing untuk melihat baris yang dirujuknya. Edit nilai atau atur ke NULL, lalu konfirmasi penyimpanan. Sisipkan dan hapus baris, atau kosongkan dan hapus tabel. Mengedit atau menghapus baris memerlukan kunci utama."
+                "Baca baris sebagai kartu atau dalam grid, urutkan, cari, dan filter dengan AND atau OR, lalu ketuk kunci asing untuk melihat baris yang dirujuknya. Edit nilai atau atur ke NULL, lalu konfirmasi penyimpanan. Sisipkan dan hapus baris, atau kosongkan dan hapus tabel. Mengedit atau menghapus baris memerlukan kunci utama."
             ],
             "asset": "ios-browse"
         },
@@ -41,7 +41,7 @@
             "id": "query",
             "title": "Jalankan kueri",
             "text": [
-                "Tulis SQL dengan penyorotan sintaks, lalu jalankan atau hentikan. Bagikan hasil sebagai JSON, CSV, atau pernyataan INSERT. Hasil menampung hingga {results} baris, dan Riwayat menyimpan {history} kueri terakhir Anda di perangkat. Live Activity mengikuti kueri yang sedang berjalan di Layar Terkunci."
+                "Tulis SQL dengan penyorotan sintaks dan saran, lalu jalankan atau hentikan. Simpan kueri yang Anda pakai lagi, dan ekspor hasil sebagai CSV, Excel, JSON, Markdown, atau SQL. Hasil menampung hingga {results} baris, dan Riwayat menyimpan {history} kueri terakhir Anda di perangkat. Live Activity mengikuti kueri yang sedang berjalan di Layar Terkunci."
             ],
             "asset": "ios-query"
         },
@@ -49,7 +49,7 @@
             "id": "safe-mode",
             "title": "Safe Mode",
             "text": [
-                "Beri setiap koneksi satu level: {levels}. Confirm Writes bertanya sebelum pernyataan mengubah data, dan Read-Only memblokirnya. Pernyataan yang tidak dapat diklasifikasikan aplikasi dihitung sebagai penulisan. Face ID atau Touch ID dapat mengunci aplikasi saat dibuka dan setelah Auto-Lock."
+                "Beri setiap koneksi satu level: {levels}. Ask First bertanya sebelum pernyataan mengubah data, Ask with Face ID or Passcode juga memastikan bahwa itu Anda, dan Read-Only memblokirnya. Pernyataan yang tidak dapat diklasifikasikan aplikasi dihitung sebagai penulisan. Face ID atau Touch ID dapat mengunci aplikasi saat dibuka dan setelah Auto-Lock."
             ],
             "asset": "ios-safe-mode"
         },
@@ -68,7 +68,7 @@
             "id": "mac",
             "title": "Bersama Mac Anda",
             "text": [
-                "Aktifkan iCloud Sync untuk berbagi koneksi, grup, dan tag dengan Mac melalui akun iCloud Anda sendiri. Kata sandi hanya disinkronkan jika Sync Passwords aktif, dan Mac memerlukan Pro atau Team untuk sinkronisasi. Saat sinkronisasi aktif, Handoff melanjutkan tabel yang terbuka di perangkat lain."
+                "Aktifkan iCloud Sync untuk berbagi koneksi, grup, tag, dan kueri tersimpan dengan Mac melalui akun iCloud Anda sendiri. Kata sandi hanya disinkronkan jika Sync Passwords aktif, dan Mac memerlukan Pro atau Team untuk sinkronisasi. Saat sinkronisasi aktif, Handoff melanjutkan tabel yang terbuka di perangkat lain."
             ],
             "asset": "diagram-icloud-sync"
         }
@@ -83,7 +83,7 @@
                 ],
                 "title": "Yang hanya ada di Mac",
                 "text": [
-                    "Asisten AI, server MCP, dan plugin driver ada di TablePro untuk Mac, tidak di aplikasi ini. Begitu pula kueri tersimpan, pelengkapan otomatis, EXPLAIN, dan diagram ER. Compare & Sync, Query Insights, Result Charts, dan Data Rewind juga ada di sana, bersama impor dan ekspor file serta pencadangan. Begitu juga jump host SSH, autentikasi Windows, dan penelusuran kunci Redis."
+                    "Asisten AI, server MCP, dan plugin driver ada di TablePro untuk Mac, tidak di aplikasi ini. Begitu pula EXPLAIN, diagram ER, pencadangan, dan autentikasi Windows. Compare & Sync, Query Insights, Result Charts, dan Data Rewind juga ada di sana."
                 ],
                 "links": [
                     {

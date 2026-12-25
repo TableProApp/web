@@ -37,7 +37,7 @@
         },
         "enterpriseBackup": {
             "label": "バックアップ",
-            "tablepro": "無料：Backup Dump と Restore Dump が、別途インストールした mysqldump と mysql を実行"
+            "tablepro": "無料：Back Up Database と Restore Database が、別途インストールした mysqldump と mysql を実行"
         },
         "migration": {
             "label": "MySQL HeatWave への移行",
@@ -112,7 +112,7 @@
                 "href": null
             },
             {
-                "text": "<link>Backup Dump</link> は mysqldump を、Restore Dump は mysql を実行するため、バックアップに MySQL Enterprise Backup は不要です。どちらも無料です。",
+                "text": "<link>Back Up Database</link> は mysqldump を、Restore Database は mysql を実行するため、バックアップに MySQL Enterprise Backup は不要です。どちらも無料です。",
                 "cite": [
                     "cells.enterpriseBackup"
                 ],
@@ -144,12 +144,6 @@
             },
             {
                 "text": "MySQL Enterprise Backup との連携や、MySQL HeatWave への移行アシスタントはありません。",
-                "cite": [],
-                "feature": null,
-                "href": null
-            },
-            {
-                "text": "MySQL には TCP でのみ接続し、ローカルのソケットファイルには対応しません。",
                 "cite": [],
                 "feature": null,
                 "href": null

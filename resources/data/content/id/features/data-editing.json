@@ -1,6 +1,6 @@
 {
     "seo": {
-        "title": "Edit data dengan Preview SQL dan Safe Mode",
+        "title": "Edit data dengan tinjauan SQL dan Safe Mode",
         "description": "Filter dan edit baris, tinjau SQL sebelum menyimpan, dan atur Safe Mode per koneksi. Data Rewind memulihkan nilai yang diganti saat menyimpan."
     },
     "og": {
@@ -37,11 +37,11 @@
             ],
             "title": "Tinjau hasil edit sebelum menyimpan",
             "text": [
-                "Perubahan, baris baru, dan penghapusan menunggu di tab hingga Anda menekan <kbd>⌘S</kbd>. <ui>Preview SQL</ui> menampilkan pernyataannya terlebih dahulu, urungkan berfungsi hingga Anda menyimpan, dan penyimpanan memeriksa jumlah baris yang terpengaruh, dalam satu transaksi jika mesin mendukungnya.",
+                "Perubahan, baris baru, dan penghapusan menunggu di tab hingga Anda menekan <kbd>⌘S</kbd>. <ui>Review Changes</ui> menampilkan pernyataannya terlebih dahulu, urungkan berfungsi hingga Anda menyimpan, dan penyimpanan memeriksa jumlah baris yang terpengaruh, dalam satu transaksi jika mesin mendukungnya.",
                 "Setiap tipe punya editornya sendiri: tanggal, daftar ENUM dan SET, array, JSON, heksadesimal untuk nilai biner, dan gambar."
             ],
             "notes": [
-                "Di Linux serta di iPhone dan iPad, baris memerlukan primary key agar dapat diedit. Hasil join, CTE, atau UNION hanya-baca di semua platform."
+                "Di Windows, Linux, serta di iPhone dan iPad, baris memerlukan primary key agar dapat diedit. Hasil join, CTE, atau UNION hanya-baca di semua platform."
             ],
             "docs": "/mac/edit",
             "asset": "features-data-editing-edit"
@@ -50,10 +50,10 @@
             "id": "safe-mode",
             "title": "Safe Mode",
             "text": [
-                "Beri setiap koneksi sebuah level. Default-nya, {macSafeModeDefault}, menjalankan pernyataan tanpa bertanya; Alert mengonfirmasi penulisan, Safe Mode menambahkan Touch ID atau kata sandi Anda, level Full juga mengonfirmasi pembacaan, dan Read-Only memblokir penulisan. DROP, TRUNCATE, dan DELETE tanpa WHERE selalu meminta konfirmasi. Safe Mode gratis."
+                "Beri setiap koneksi sebuah level. Default-nya, {macSafeModeDefault}, menjalankan pernyataan tanpa bertanya; Ask First mengonfirmasi perubahan, Ask with Touch ID or Password juga memastikan bahwa itu Anda, dan Read-Only memblokir penulisan. Sebuah sakelar membuat kedua level Ask juga mencakup pembacaan. DROP, TRUNCATE, dan DELETE tanpa WHERE selalu meminta konfirmasi. Safe Mode gratis."
             ],
             "notes": [
-                "Linux menawarkan {linuxSafeModeLevels}. iPhone dan iPad menawarkan {iosSafeModeLevels}."
+                "Windows menawarkan {windowsSafeModeLevels}, dan Linux {linuxSafeModeLevels}. iPhone dan iPad menawarkan {iosSafeModeLevels}."
             ],
             "docs": "/mac/safe-mode",
             "asset": "features-data-editing-safe-mode"
@@ -103,7 +103,7 @@
             "id": "iphone",
             "title": "Di iPhone dan iPad",
             "text": [
-                "Baris tampil sebagai kartu yang dapat Anda urutkan, filter, dan edit. Mengedit dan menghapus memerlukan primary key."
+                "Baris tampil sebagai kartu atau grid yang dapat Anda urutkan, filter, dan edit. Mengedit dan menghapus memerlukan primary key."
             ],
             "links": [
                 {

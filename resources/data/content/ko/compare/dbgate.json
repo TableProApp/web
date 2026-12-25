@@ -29,7 +29,7 @@
     "rows": {
         "diagram": {
             "label": "ER 다이어그램",
-            "tablepro": "PNG 또는 SQL로 내보낼 수 있는 무료 읽기 전용 ER 다이어그램"
+            "tablepro": "편집할 수 있는 ER 다이어그램, PNG, SVG, PDF, Mermaid, Graphviz DOT로 내보내기, 무료"
         },
         "queryDesigner": {
             "label": "시각적 쿼리 디자이너",
@@ -41,7 +41,7 @@
         },
         "backup": {
             "label": "백업과 복원",
-            "tablepro": "Mac 앱에서 무료: 덤프 도구가 있는 엔진은 그 도구로 Backup Dump와 Restore Dump"
+            "tablepro": "Mac 앱에서 무료: 덤프 도구가 있는 엔진은 그 도구로 Back Up Database와 Restore Database"
         },
         "cloudAuth": {
             "label": "클라우드 계정 로그인",
@@ -60,7 +60,7 @@
                 "href": null
             },
             {
-                "text": "Firebird처럼 TablePro가 지원하지 않는 엔진에 연결하며 유료 에디션에서 Azure Cosmos DB와 Firestore를 추가합니다.",
+                "text": "Firebird처럼 TablePro가 지원하지 않는 엔진에 연결하며 유료 에디션에서 Azure Cosmos DB를 추가합니다.",
                 "cite": [
                     "cells.databases"
                 ],
@@ -155,13 +155,13 @@
                 "href": null
             },
             {
-                "text": "Firebird, Azure Cosmos DB, Firestore는 지원하지 않습니다.",
+                "text": "Firebird와 Azure Cosmos DB는 지원하지 않습니다.",
                 "cite": [],
                 "feature": null,
                 "href": null
             },
             {
-                "text": "시각적 쿼리 디자이너가 없고 ER 다이어그램은 읽기 전용입니다.",
+                "text": "시각적 쿼리 디자이너가 없습니다.",
                 "cite": [],
                 "feature": null,
                 "href": null
@@ -178,7 +178,7 @@
         "intro": "TablePro에는 DbGate 가져오기가 없습니다. 연결을 직접 추가해 폼을 채우거나 postgresql://, mysql://·mongodb://로 시작하는 URL을 <ui>파일 > 가져오기 > URL에서 가져오기…</ui>(File > Import > Import from URL…)에 붙여 넣으세요.",
         "steps": [],
         "after": [
-            "연결의 <ui>네트워크</ui>(Network) 탭에서 SSH 터널을 설정합니다. Mac은 점프 호스트도 지원합니다.",
+            "연결의 <ui>네트워크</ui>(Network) 탭에서 SSH 터널을 설정합니다. 점프 호스트도 지원합니다.",
             "프로젝트가 .env 파일에 데이터베이스 설정을 두었다면 <ui>파일 > 가져오기 > 프로젝트 폴더 열기…</ui>(File > Import > Open Project Folder…)가 읽어 채워진 연결 폼을 엽니다.",
             "비밀번호는 macOS 키체인에 저장하며 쿼리 기록은 TablePro에서 새로 시작합니다."
         ],

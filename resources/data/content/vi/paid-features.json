@@ -1,18 +1,18 @@
 {
     "compare-sync": {
-        "detail": "So cơ sở dữ liệu được hỗ trợ và xem script đồng bộ schema hoặc dữ liệu.",
+        "detail": "So cơ sở dữ liệu được hỗ trợ và xem script đồng bộ schema hoặc dữ liệu. Chỉ có trên Mac.",
         "lapse": "Khi mở, ứng dụng hiện thông báo yêu cầu license."
     },
     "query-insights": {
-        "detail": "Tìm query chậm, lỗi và thường chạy trong lịch sử trên máy Mac này.",
+        "detail": "Tìm query chậm, lỗi và thường chạy trong lịch sử trên máy Mac này. Chỉ có trên Mac.",
         "lapse": "Màn hình vẫn còn nhưng bị lời nhắc license che lại."
     },
     "result-charts": {
-        "detail": "Vẽ kết quả query dạng biểu đồ cột, đường, vùng hoặc scatter.",
+        "detail": "Vẽ kết quả query dạng biểu đồ cột, đường, vùng hoặc scatter. Chỉ có trên Mac.",
         "lapse": "Biểu đồ vẫn còn nhưng bị lời nhắc license che lại."
     },
     "data-rewind": {
-        "detail": "Xem và khôi phục giá trị đủ điều kiện từ lần lưu gần đây. Không phải backup.",
+        "detail": "Xem và khôi phục giá trị đủ điều kiện từ lần lưu gần đây. Không phải backup. Chỉ có trên Mac.",
         "lapse": "Các lần lưu không còn được ghi lại, và thao tác khôi phục hiện thông báo yêu cầu license."
     },
     "icloud-sync": {
@@ -20,27 +20,31 @@
         "lapse": "Việc đồng bộ tạm dừng, và phần Cài đặt cho biết lý do."
     },
     "tablepro-sync": {
-        "detail": "Đồng bộ connection, query đã lưu, cài đặt, mật khẩu và lịch sử query giữa các máy Mac qua tài khoản TablePro, tất cả đều được mã hóa đầu cuối.",
-        "lapse": "Việc tải lên tạm dừng, và phần Cài đặt cho biết lý do. Mac vẫn tải các thay đổi về."
+        "detail": "Đồng bộ connection, query đã lưu, cài đặt, mật khẩu và lịch sử query giữa các máy tính qua tài khoản TablePro, tất cả đều được mã hóa đầu cuối. Có trên Mac và Windows.",
+        "lapse": "Việc tải lên tạm dừng, và phần Cài đặt cho biết lý do. Các máy tính vẫn tải các thay đổi về."
     },
     "linked-folders": {
-        "detail": "Đọc file connection từ thư mục chung, repository Git hoặc ổ đĩa nhóm.",
+        "detail": "Đọc file connection từ thư mục chung, repository Git hoặc ổ đĩa nhóm. Chỉ có trên Mac.",
         "lapse": "Các connection từ Linked Folders biến mất khỏi danh sách connection."
     },
     "encrypted-export": {
-        "detail": "Export file .tablepro với mật khẩu mã hóa bằng passphrase.",
+        "detail": "Export file .tablepro với mật khẩu mã hóa bằng passphrase. Chỉ có trên Mac.",
         "lapse": "Hộp thoại export không còn tùy chọn kèm mật khẩu. Export thường và việc import file đã mã hóa vẫn dùng được."
     },
     "environment-variables": {
-        "detail": "Lấy giá trị $VAR trong trường connection được hỗ trợ lúc kết nối.",
+        "detail": "Lấy giá trị $VAR trong trường connection được hỗ trợ lúc kết nối. Chỉ có trên Mac.",
         "lapse": "$VAR không còn được điền giá trị và ứng dụng không báo gì: connection dùng nguyên văn chuỗi bạn đã viết."
     },
+    "shared-links": {
+        "detail": "Nhiều link chia sẻ hơn, nhiều dòng hơn, có mật khẩu và không có ngày hết hạn. Có trên Mac, Windows và Linux.",
+        "lapse": "Link của bạn ngừng hoạt động sau 30 ngày."
+    },
     "team-catalog": {
-        "detail": "Đưa file connection không có mật khẩu vào thư mục chung.",
+        "detail": "Đưa file connection không có mật khẩu vào thư mục chung. Chỉ có trên Mac.",
         "lapse": "Các lệnh xuất bản bị ẩn."
     },
     "team-library": {
-        "detail": "Chia sẻ connection và query đã lưu qua server TablePro, mật khẩu được mã hóa đầu cuối cho nhóm.",
+        "detail": "Chia sẻ connection và query đã lưu qua server TablePro, mật khẩu được mã hóa đầu cuối cho nhóm. Có trên Mac và Windows.",
         "lapse": "Connection và query của nhóm bị ẩn cho tới khi gói Team hoạt động trở lại."
     }
 }

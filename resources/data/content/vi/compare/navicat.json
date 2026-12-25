@@ -32,7 +32,7 @@
         },
         "dataModeling": {
             "label": "Data modeling",
-            "tablepro": "Không có công cụ modeling. ER diagram chỉ đọc, export ra PNG hoặc SQL, miễn phí"
+            "tablepro": "Không có công cụ modeling. ER diagram sửa được, export ra PNG, SVG, PDF, Mermaid hoặc Graphviz DOT, miễn phí"
         },
         "singleEngine": {
             "label": "Bản cho một engine",
@@ -43,7 +43,7 @@
         "intro": "",
         "items": [
             {
-                "text": "Premium Enterprise thêm công cụ data modeling. ER diagram TablePro chỉ hiển thị schema đã có.",
+                "text": "Premium Enterprise thêm công cụ data modeling.",
                 "cite": [
                     "cells.dataModeling"
                 ],
@@ -102,7 +102,7 @@
                 "href": "/ios"
             },
             {
-                "text": "TablePro thêm <link>ClickHouse, DuckDB, Cassandra và Elasticsearch</link> ngoài engine Navicat Premium liệt kê. Ngược lại Premium Enterprise có engine TablePro không hỗ trợ, gồm KingbaseES và openGauss. Bảng liệt kê engine chung.",
+                "text": "TablePro thêm <link>ClickHouse, DuckDB, Cassandra và Elasticsearch</link> ngoài engine Navicat Premium liệt kê. Ngược lại Premium Enterprise có engine TablePro không hỗ trợ, như openGauss. Bảng liệt kê engine chung.",
                 "cite": [
                     "cells.databases"
                 ],
@@ -115,7 +115,7 @@
         "intro": "",
         "items": [
             {
-                "text": "Không có công cụ data modeling. <link>ER diagram</link> là góc nhìn chỉ đọc của schema có sẵn, export được PNG hoặc SQL.",
+                "text": "Không có công cụ data modeling. <link>ER diagram</link> sửa table của cơ sở dữ liệu đang kết nối.",
                 "cite": [],
                 "feature": null,
                 "href": "/features/schema#er-diagram"
@@ -127,7 +127,7 @@
                 "href": null
             },
             {
-                "text": "Ứng dụng iPhone và iPad TablePro hỗ trợ nhiều engine, nhưng không có trợ lý AI, MCP server hay autocomplete.",
+                "text": "Ứng dụng iPhone và iPad TablePro hỗ trợ nhiều engine, nhưng không có trợ lý AI hay MCP server.",
                 "cite": [],
                 "feature": null,
                 "href": null
@@ -144,7 +144,7 @@
         "intro": "Export file connection từ Navicat, rồi import vào TablePro. Cài đặt Navicat không bị thay đổi.",
         "steps": [
             "Trong Navicat, chọn <ui>File > Export Connections…</ui>, chọn các connection, bật <ui>Export Password</ui> rồi lưu file .ncx.",
-            "Trong TablePro, chọn <ui>Tệp > Nhập > Nhập từ ứng dụng khác…</ui> (File > Import > Import from Other App…).",
+            "Trong TablePro, chọn <ui>Tệp > Nhập > Nhập từ ứng dụng khác…</ui> (File > Import > Import from Another App…).",
             "Chọn Navicat, bật <ui>Bao gồm mật khẩu</ui> (Include passwords), bấm <ui>Tiếp tục</ui> (Continue) rồi chọn file .ncx. TablePro tự giải mã các mật khẩu đã lưu, nên bạn không phải cấp quyền gì trong Keychain.",
             "Xem lại danh sách, chọn cách xử lý các connection bị trùng, rồi bấm <ui>Nhập</ui> (Import). Thiết lập SSH tunnel và SSL đều được chuyển sang. Connection tới cơ sở dữ liệu TablePro không hỗ trợ sẽ không được chọn sẵn.",
             "Trước khi gỡ Navicat, hãy mở thử một connection có mật khẩu để chắc rằng mật khẩu đã được chuyển sang."

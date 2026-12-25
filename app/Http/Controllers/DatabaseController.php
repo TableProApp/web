@@ -20,7 +20,7 @@ class DatabaseController extends Controller
         'relational' => ['relational'],
         'analytical' => ['analytical'],
         'cloud' => ['cloud'],
-        'nosql' => ['document', 'key-value', 'wide-column', 'streaming', 'coordination'],
+        'nosql' => ['document', 'graph', 'key-value', 'wide-column', 'streaming', 'coordination'],
         'search' => ['search'],
         'files' => ['files'],
     ];
@@ -80,6 +80,8 @@ class DatabaseController extends Controller
             'copy' => $this->engineCopy($locale, [$engine['id'], ...array_column($family, 'id')]),
             'platforms' => [
                 'mac' => $this->platforms->summary('mac'),
+                'windows' => $this->deviceNames('windows'),
+                'linux' => $this->deviceNames('linux'),
                 'ios' => $this->platforms->summary('ios'),
             ],
             'heroSizes' => FeatureController::HERO_SIZES,
@@ -93,8 +95,6 @@ class DatabaseController extends Controller
      */
     private function summary(array $engine): array
     {
-        $linux = $engine['linux']['support'] ?? null;
-
         return [
             'id' => (string) $engine['id'],
             'name' => (string) $engine['name'],
@@ -108,7 +108,8 @@ class DatabaseController extends Controller
             'queryLanguage' => (string) $engine['queryLanguage'],
             'docsSlug' => $this->docsSlug($engine),
             'ios' => $this->ios($engine),
-            'linux' => in_array($linux, ['tested', 'untested', 'blocked', 'none'], true) ? $linux : 'none',
+            'windows' => $this->onWindows($engine),
+            'linux' => $this->linuxSupport($engine),
         ];
     }
 
@@ -131,6 +132,8 @@ class DatabaseController extends Controller
             'icon' => is_string($engine['icon'] ?? null) ? $engine['icon'] : null,
             'docsSlug' => $this->docsSlug($engine),
             'distribution' => (string) $engine['distribution'],
+            'windows' => $this->onWindows($engine),
+            'linux' => $this->linuxSupport($engine),
             'ios' => $this->ios($engine),
             'limits' => array_map(
                 fn(array $limit): array => ['id' => (string) $limit['id'], 'value' => is_int($limit['value'] ?? null) ? $limit['value'] : null],
@@ -156,6 +159,20 @@ class DatabaseController extends Controller
                 ),
             )),
         ];
+    }
+
+    /** @param  array<string, mixed>  $engine */
+    private function onWindows(array $engine): bool
+    {
+        return ($engine['windows']['support'] ?? null) === 'supported';
+    }
+
+    /** @param  array<string, mixed>  $engine */
+    private function linuxSupport(array $engine): string
+    {
+        $support = $engine['linux']['support'] ?? null;
+
+        return in_array($support, ['tested', 'untested', 'blocked', 'none'], true) ? $support : 'none';
     }
 
     /**
@@ -266,7 +283,7 @@ class DatabaseController extends Controller
 
         if (($capabilities['export'] ?? false) === true) {
             foreach ($facts['export']['formats'] ?? [] as $format) {
-                if (! is_array($format) || ! is_string($format['name'] ?? null) || ($format['via'] ?? null) !== null) {
+                if (! is_array($format) || ! is_string($format['name'] ?? null) || ($format['via'] ?? null) !== null || ! in_array($format['id'] ?? null, $facts['export']['mac']['formats'] ?? [], true)) {
                     continue;
                 }
 

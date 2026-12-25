@@ -20,9 +20,6 @@
             "text": [
                 "Dán một URL, kể cả URL <code>jdbc:</code> và <code>+ssh</code>, form sẽ tự điền. Sắp xếp connection trong nhóm lồng nhau với tag, màu và mục yêu thích, mở nhiều connection trong một cửa sổ hoặc cho một connection cửa sổ riêng, và mỗi connection nhớ tab gần nhất."
             ],
-            "notes": [
-                "Trên iPhone và iPad, mỗi connection có một tag."
-            ],
             "docs": "/mac/connections"
         },
         {
@@ -34,10 +31,10 @@
             ],
             "title": "Mang connection của bạn sang",
             "text": [
-                "<ui>Nhập từ ứng dụng khác</ui> (Import from Other App) đọc {connectionImportApps}, kèm mật khẩu nếu ứng dụng nguồn cho phép. <ui>Mở thư mục dự án</ui> (Open Project Folder) tìm cài đặt cơ sở dữ liệu trong file môi trường, framework và Docker, và <ui>Import from AWS</ui> liệt kê các cơ sở dữ liệu RDS và Aurora mà một profile thấy được."
+                "<ui>Nhập từ ứng dụng khác</ui> (Import from Another App) đọc {connectionImportApps}, kèm mật khẩu nếu ứng dụng nguồn cho phép. <ui>Mở thư mục dự án</ui> (Open Project Folder) tìm cài đặt cơ sở dữ liệu trong file môi trường, framework và Docker, và <ui>Import from AWS</ui> liệt kê các cơ sở dữ liệu RDS và Aurora mà một profile thấy được."
             ],
             "notes": [
-                "Linux import được từ ứng dụng khác."
+                "Windows và Linux cũng import được từ ứng dụng khác."
             ],
             "docs": "/mac/switch",
             "asset": "features-connections-import"
@@ -53,7 +50,7 @@
                 "Kết nối qua SSH bằng mật khẩu, key, agent hoặc prompt, đi qua jump host, và lưu tunnel thành profile để dùng lại. TLS có các mức từ Required tới Verify Identity. SOCKS5, Cloudflare Access, Cloud SQL Auth Proxy và command của riêng bạn, như <code>kubectl port-forward</code>, lo phần còn lại."
             ],
             "notes": [
-                "Linux, iPhone và iPad kết nối qua SSH và TLS."
+                "Windows, Linux, iPhone và iPad kết nối qua SSH, kể cả jump host, và TLS."
             ],
             "engines": [
                 {
@@ -71,7 +68,7 @@
                 "AWS IAM ký một token mới mỗi lần kết nối, từ access key, một profile hoặc IAM Identity Center. SQL Server đăng nhập bằng Microsoft Entra ID hoặc Kerberos, còn BigQuery, Spanner và Cloud SQL Auth Proxy có thể dùng tài khoản Google của bạn."
             ],
             "notes": [
-                "Linux đăng nhập bằng Kerberos. iPhone và iPad dùng Entra ID cho connection được đồng bộ từ Mac."
+                "Trên Windows, SQL Server dùng được tài khoản Windows của bạn. Linux đăng nhập bằng Kerberos. iPhone và iPad dùng AWS IAM, Google Cloud IAM, và Entra ID cho connection đến từ Mac."
             ],
             "engines": [
                 {
@@ -94,7 +91,7 @@
                 "environment-variables"
             ],
             "notes": [
-                "Linux lưu mật khẩu trong keyring của hệ thống."
+                "Windows lưu mật khẩu trong Windows Credential Manager, còn Linux lưu trong keyring của hệ thống."
             ],
             "docs": "/mac/saved-sign-ins"
         }
@@ -120,7 +117,7 @@
             "id": "iphone",
             "title": "Trên iPhone và iPad",
             "text": [
-                "Ứng dụng có form connection riêng, SSH bằng mật khẩu hoặc key, TLS, và mật khẩu lưu trong Keychain."
+                "Ứng dụng có form connection riêng, SSH bằng mật khẩu hoặc key, jump host, TLS, và mật khẩu lưu trong Keychain."
             ],
             "links": [
                 {

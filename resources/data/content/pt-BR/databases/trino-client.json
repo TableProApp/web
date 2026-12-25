@@ -35,8 +35,8 @@
             "title": "Consulte vários catálogos",
             "text": [
                 "Junte dados de vários catálogos com nomes <code>catalog.schema.table</code> totalmente qualificados, e navegue por catálogos, esquemas, tabelas e views materializadas, com estimativas de contagem de linhas de <code>SHOW STATS</code>. <code>bigint</code> e <code>decimal</code> são lidos como texto exato, não como ponto flutuante; <code>varbinary</code> aparece em hexadecimal, <code>array</code>, <code>map</code> e <code>row</code> como JSON, e timestamps mantêm o valor retornado pelo servidor.",
-                "<explain>Explain</explain> oferece Logical, Distributed, IO, Validate e Analyze, todos como texto bruto: Validate verifica uma consulta sem executá-la, e Analyze a executa e informa os tempos reais. <code>SET SESSION</code> vale pelo restante da conexão, e <ui>Query > Cancel Query</ui> é a forma de parar uma consulta, já que o timeout de consulta da conexão não chega ao Trino.",
-                "O Trino não informa chaves primárias, então as <editing>edições de células</editing> identificam a linha por todas as colunas originais, e linhas idênticas mudam juntas, sem transação para desfazer. Verifique duplicatas antes de editar."
+                "<explain>Explain</explain> oferece Logical, Distributed, IO, Validate e Analyze, todos como texto bruto: Validate verifica uma consulta sem executá-la, e Analyze a executa e informa os tempos reais. <code>SET SESSION</code> vale pelo restante da conexão, e <ui>Query > Stop</ui> é a forma de parar uma consulta, já que o timeout de consulta da conexão não chega ao Trino.",
+                "O Trino não informa chaves primárias, então as <editing>edições de células</editing> identificam a linha por todas as colunas originais, e, se duas linhas são idênticas, nenhuma é alterada. Escreva a instrução no editor."
             ]
         },
         {

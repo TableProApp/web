@@ -1,6 +1,6 @@
 {
     "seo": {
-        "title": "Edita datos con Preview SQL y Safe Mode",
+        "title": "Edita datos con revisión del SQL y Safe Mode",
         "description": "Filtra y edita filas, revisa el SQL antes de guardar y asigna un nivel de Safe Mode por conexión. Data Rewind recupera los valores sustituidos."
     },
     "og": {
@@ -37,11 +37,11 @@
             ],
             "title": "Revisa los cambios antes de guardar",
             "text": [
-                "Los cambios, las filas nuevas y las eliminaciones esperan en la pestaña hasta que pulsas <kbd>⌘S</kbd>. <ui>Preview SQL</ui> muestra antes las instrucciones, deshacer funciona hasta que guardas, y el guardado comprueba el número de filas afectadas, en una transacción si el motor la admite.",
+                "Los cambios, las filas nuevas y las eliminaciones esperan en la pestaña hasta que pulsas <kbd>⌘S</kbd>. <ui>Review Changes</ui> muestra antes las instrucciones, deshacer funciona hasta que guardas, y el guardado comprueba el número de filas afectadas, en una transacción si el motor la admite.",
                 "Cada tipo tiene su editor: fechas, listas ENUM y SET, arrays, JSON, hexadecimal para valores binarios e imágenes."
             ],
             "notes": [
-                "En Linux y en iPhone y iPad, una fila necesita clave primaria para poder editarse. Un resultado de join, CTE o UNION es de solo lectura en todas partes."
+                "En Windows, en Linux y en iPhone y iPad, una fila necesita clave primaria para poder editarse. Un resultado de join, CTE o UNION es de solo lectura en todas partes."
             ],
             "docs": "/mac/edit",
             "asset": "features-data-editing-edit"
@@ -50,10 +50,10 @@
             "id": "safe-mode",
             "title": "Safe Mode",
             "text": [
-                "Asigna un nivel a cada conexión. El predeterminado, {macSafeModeDefault}, ejecuta las instrucciones sin preguntar; Alert confirma escrituras, Safe Mode añade Touch ID o tu contraseña, los niveles Full también confirman lecturas y Read-Only bloquea escrituras. DROP, TRUNCATE y DELETE sin WHERE siempre preguntan. Safe Mode es gratis."
+                "Asigna un nivel a cada conexión. El predeterminado, {macSafeModeDefault}, ejecuta las instrucciones sin preguntar; Ask First confirma los cambios, Ask with Touch ID or Password comprueba además que eres tú y Read-Only bloquea escrituras. Un interruptor extiende los dos niveles Ask a las lecturas. DROP, TRUNCATE y DELETE sin WHERE siempre preguntan. Safe Mode es gratis."
             ],
             "notes": [
-                "Linux ofrece {linuxSafeModeLevels}. iPhone y iPad ofrecen {iosSafeModeLevels}."
+                "Windows ofrece {windowsSafeModeLevels}, y Linux, {linuxSafeModeLevels}. iPhone y iPad ofrecen {iosSafeModeLevels}."
             ],
             "docs": "/mac/safe-mode",
             "asset": "features-data-editing-safe-mode"
@@ -103,7 +103,7 @@
             "id": "iphone",
             "title": "En iPhone y iPad",
             "text": [
-                "Las filas se muestran como tarjetas que puedes ordenar, filtrar y editar. Editar y eliminar requiere clave primaria."
+                "Las filas se muestran como tarjetas o en cuadrícula, y puedes ordenar, filtrar y editar. Editar y eliminar requiere clave primaria."
             ],
             "links": [
                 {

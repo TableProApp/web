@@ -36,7 +36,7 @@
             "title": "Hubungkan",
             "text": [
                 "Masukkan host, port, dan pengguna, atau tempel URL <code>mysql://</code>; akun MySQL 8 <code>caching_sha2_password</code> didukung. Database bersifat opsional, dan berpindah database tetap memakai koneksi yang sama.",
-                "Koneksi baru dimulai dengan SSL Preferred, yang hanya beralih ke teks biasa setelah handshake TLS gagal. Pilih Verify CA atau Verify Identity dengan sertifikat penyedia Anda untuk pemeriksaan ketat. Amazon RDS dan Aurora masuk dengan <cloudAuth>AWS IAM</cloudAuth>, dengan token baru di setiap koneksi, dan <importApps>Import from Other App</importApps> membaca favorit Sequel Ace."
+                "Koneksi baru dimulai dengan SSL Preferred, yang hanya beralih ke teks biasa setelah handshake TLS gagal. Pilih Verify CA atau Verify Identity dengan sertifikat penyedia Anda untuk pemeriksaan ketat. Amazon RDS dan Aurora masuk dengan <cloudAuth>AWS IAM</cloudAuth>, dengan token baru di setiap koneksi, dan <importApps>Import from Another App</importApps> membaca favorit Sequel Ace."
             ]
         },
         {
@@ -60,7 +60,7 @@
             "title": "Administrasi",
             "text": [
                 "<administer>Users & Roles</administer> mencantumkan hak istimewa hingga ke kolom individual. Server Dashboard mencantumkan sesi, metrik server, dan kueri lambat, lalu membatalkan kueri dengan <code>KILL QUERY</code> atau mengakhiri sesi dengan <code>KILL</code>; akun tanpa hak PROCESS hanya melihat sesinya sendiri. Pemeliharaan tabel menampilkan OPTIMIZE, ANALYZE, CHECK, dan REPAIR TABLE sebelum dijalankan.",
-                "<backup>Backup Dump</backup> menjalankan {dumpTool} dan Restore Dump menjalankan klien mysql melalui tunnel SSH koneksi, setelah alat klien MySQL terpasang di Mac Anda. Pemulihan mengganti objek yang disebutkan dalam dump."
+                "<backup>Back Up Database</backup> menjalankan {dumpTool} dan Restore Database menjalankan klien mysql melalui tunnel SSH koneksi, setelah alat klien MySQL terpasang di Mac Anda. Pemulihan mengganti objek yang disebutkan dalam dump."
             ]
         }
     ],
@@ -108,17 +108,17 @@
         {
             "id": "socket",
             "question": "Apakah TablePro dapat terhubung melalui socket MySQL lokal?",
-            "answer": "Ya, untuk server di Mac ini. Atur <ui>Connect Using</ui> ke <ui>Socket</ui> lalu masukkan path file socket-nya. Host dan port hilang dari formulir, dan tunnel SSH tidak dapat menjangkau file socket."
+            "answer": "Ya, untuk server di Mac ini. Atur <ui>Address</ui> ke <ui>Unix Socket</ui> lalu masukkan path file socket-nya. Host dan port hilang dari formulir, dan tunnel SSH tidak dapat menjangkau file socket."
         },
         {
             "id": "mysqldump",
             "question": "Apakah saya perlu memasang alat klien MySQL?",
-            "answer": "Hanya untuk Backup Dump dan Restore Dump, yang menjalankan {dumpTool} dan mysql. Koneksi, kueri, dan pengeditan menggunakan driver yang disertakan dalam aplikasi."
+            "answer": "Hanya untuk Back Up Database dan Restore Database, yang menjalankan {dumpTool} dan mysql. Koneksi, kueri, dan pengeditan menggunakan driver yang disertakan dalam aplikasi."
         },
         {
             "id": "er-diagram",
             "question": "Apakah saya dapat mendesain skema di diagram ER?",
-            "answer": "Tidak. <erDiagram>Diagram ER</erDiagram> adalah gambar skema hanya baca yang dapat Anda ekspor sebagai PNG atau SQL. Ubah tabel di tab Structure atau dengan SQL."
+            "answer": "Ya. Di <erDiagram>diagram ER</erDiagram>, Anda menambah tabel, mengubah kolom, dan menggambar kunci asing, lalu meninjau SQL sebelum dijalankan."
         }
     ],
     "otherTools": {

@@ -25,7 +25,7 @@
                 "用 <kbd>⌘⇧L</kbd> 格式化，開啟 Vim mode，或用 Open Quickly（<kbd>⌘⇧O</kbd>）跳到任一資料表、檢視或已儲存查詢。"
             ],
             "notes": [
-                "在 iPhone 與 iPad 上，Query 分頁可執行 SQL，但沒有自動完成。"
+                "在 iPhone 與 iPad 上，建議會顯示在鍵盤上方。"
             ],
             "docs": "/mac/query"
         },
@@ -37,7 +37,7 @@
                 "儲存常用查詢，或將 <code>.sql</code> 檔案資料夾連結到側邊欄，支援雙向更新和 Git 狀態。"
             ],
             "notes": [
-                "Linux 提供歷史與已儲存查詢。iPhone 與 iPad 保留最近 {historyEntriesIos} 筆查詢。"
+                "Windows 與 Linux 提供歷史與已儲存查詢。iPhone 與 iPad 也提供，並保留最近 {historyEntriesIos} 筆查詢。"
             ],
             "docs": "/mac/history",
             "asset": "features-querying-history"
@@ -122,7 +122,7 @@
             "id": "iphone",
             "title": "在 iPhone 與 iPad 上",
             "text": [
-                "Query 分頁提供 SQL 語法醒目提示、執行與停止，並可將結果分享為 JSON、CSV 或 INSERT 陳述式。"
+                "Query 分頁提供 SQL 語法醒目提示與名稱建議，可執行和停止查詢，並可將結果匯出為 CSV、Excel、JSON、Markdown 或 SQL。"
             ],
             "links": [
                 {

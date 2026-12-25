@@ -38,15 +38,15 @@
         },
         "securityManagement": {
             "label": "Logins, usuarios y roles",
-            "tablepro": "No para SQL Server. Users & Roles cubre MySQL, MariaDB y PostgreSQL"
+            "tablepro": "Users & Roles gestiona inicios de sesión, usuarios, roles y privilegios"
         },
         "queryStatistics": {
             "label": "Herramientas de rendimiento",
-            "tablepro": "Sin vista de planes de ejecución ni asistentes de optimización para SQL Server"
+            "tablepro": "Planes de ejecución estimados y reales como diagramas. Sin asistentes de optimización"
         },
         "diagram": {
             "label": "Diagramas de base de datos y diseño de tablas",
-            "tablepro": "La pestaña Structure edita tablas, y el diagrama ER es una imagen de solo lectura"
+            "tablepro": "La pestaña Structure y el diagrama ER editan tablas"
         },
         "microsoftOnMac": {
             "label": "La herramienta de Microsoft en un Mac",
@@ -147,13 +147,13 @@
         "intro": "",
         "items": [
             {
-                "text": "No hay SQL Server Agent, ni gestión de Always On, ni vista de planes de ejecución para SQL Server.",
+                "text": "No hay SQL Server Agent ni gestión de Always On.",
                 "cite": [],
                 "feature": null,
                 "href": null
             },
             {
-                "text": "Users & Roles no está disponible para SQL Server, y no hay asistentes de optimización.",
+                "text": "No hay asistentes de optimización.",
                 "cite": [],
                 "feature": null,
                 "href": null

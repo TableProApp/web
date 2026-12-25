@@ -29,7 +29,7 @@
     "rows": {
         "diagram": {
             "label": "Diagram ER",
-            "tablepro": "Diagram ER hanya baca, dapat diekspor sebagai PNG atau SQL, gratis"
+            "tablepro": "Diagram ER yang dapat diedit, diekspor sebagai PNG, SVG, PDF, Mermaid, atau Graphviz DOT, gratis"
         },
         "queryDesigner": {
             "label": "Perancang kueri visual",
@@ -41,7 +41,7 @@
         },
         "backup": {
             "label": "Pencadangan dan pemulihan",
-            "tablepro": "Gratis dalam aplikasi Mac: Backup Dump dan Restore Dump melalui alat dump milik mesin, jika tersedia"
+            "tablepro": "Gratis dalam aplikasi Mac: Back Up Database dan Restore Database melalui alat dump milik mesin, jika tersedia"
         },
         "cloudAuth": {
             "label": "Masuk dengan akun cloud",
@@ -60,7 +60,7 @@
                 "href": null
             },
             {
-                "text": "DbGate terhubung ke mesin yang tidak didukung TablePro, seperti Firebird, dan edisi berbayarnya menambahkan Azure Cosmos DB dan Firestore.",
+                "text": "DbGate terhubung ke mesin yang tidak didukung TablePro, seperti Firebird, dan edisi berbayarnya menambahkan Azure Cosmos DB.",
                 "cite": [
                     "cells.databases"
                 ],
@@ -155,13 +155,13 @@
                 "href": null
             },
             {
-                "text": "Firebird, Azure Cosmos DB, dan Firestore tidak termasuk mesin yang didukung.",
+                "text": "Firebird dan Azure Cosmos DB tidak termasuk mesin yang didukung.",
                 "cite": [],
                 "feature": null,
                 "href": null
             },
             {
-                "text": "Tidak ada perancang kueri visual, dan diagram ER hanya baca.",
+                "text": "Tidak ada perancang kueri visual.",
                 "cite": [],
                 "feature": null,
                 "href": null
@@ -178,7 +178,7 @@
         "intro": "TablePro tidak memiliki pengimpor untuk DbGate. Tambahkan setiap koneksi secara manual: isi formulir koneksi atau tempel URL yang diawali postgresql://, mysql://, atau mongodb:// pada <ui>File > Import > Import from URL…</ui>",
         "steps": [],
         "after": [
-            "Atur tunnel SSH pada tab <ui>Network</ui> koneksi. Pada Mac, jump host juga didukung.",
+            "Atur tunnel SSH pada tab <ui>Network</ui> koneksi. Jump host juga didukung.",
             "Jika proyek menyimpan pengaturan database dalam file .env, <ui>File > Import > Open Project Folder…</ui> membacanya lalu membuka formulir koneksi yang terisi.",
             "Kata sandi dimasukkan ke Rantai Kunci macOS, dan riwayat kueri dimulai dari awal di TablePro."
         ],

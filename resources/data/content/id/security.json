@@ -33,7 +33,7 @@
             "text": [
                 "Aplikasi Mac menyimpan kata sandi, frasa sandi key, key penyedia AI, dan sesi masuk Anda di Rantai Kunci macOS. iPhone dan iPad juga memakai Rantai Kunci, Windows memakai Credential Manager, dan Linux memakai keyring Secret Service seperti GNOME Keyring atau KWallet.",
                 "iCloud Sync nonaktif hingga Anda mengaktifkannya, dan kata sandi hanya disinkronkan melalui Rantai Kunci iCloud jika Anda juga mengaktifkan <ui>Passwords</ui> di Mac atau <ui>Sync Passwords</ui> di iPhone dan iPad.",
-                "Di Mac, TablePro Sync dan Team Library hanya mengirim kata sandi dalam keadaan terenkripsi end-to-end, dengan kunci yang dipegang perangkat yang Anda setujui dan rekan tim yang sudah dikonfirmasi."
+                "Di Mac dan Windows, TablePro Sync dan Team Library hanya mengirim kata sandi dalam keadaan terenkripsi end-to-end, dengan kunci yang dipegang perangkat yang Anda setujui dan rekan tim yang sudah dikonfirmasi."
             ],
             "notes": [
                 "Di Mac, sinkronisasi kata sandi lewat iCloud juga membawa key penyedia AI, tidak pernah sesi masuk Anda.",
@@ -233,12 +233,12 @@
             "nav": "Safe Mode",
             "title": "Setiap koneksi memiliki level Safe Mode sendiri",
             "text": [
-                "Di Mac, levelnya adalah {macSafeModeLevels}: Alert meminta konfirmasi sebelum penulisan, level Safe Mode menambahkan Touch ID atau kata sandi Anda, level Full juga meminta konfirmasi sebelum membaca, dan Read-Only menolak penulisan. Di setiap level, DROP, TRUNCATE, dan DELETE tanpa WHERE meminta konfirmasi terlebih dahulu.",
-                "Linux memiliki {linuxSafeModeLevels}, dan iPhone dan iPad {iosSafeModeLevels}. Organisasi dapat menerapkan level minimum di Mac miliknya."
+                "Di Mac, levelnya adalah {macSafeModeLevels}: Ask First meminta konfirmasi sebelum penulisan, Ask with Touch ID or Password juga memastikan bahwa itu Anda, dan Read-Only menolak penulisan. Sebuah sakelar membuat kedua level Ask juga mencakup pembacaan. Di setiap level, DROP, TRUNCATE, dan DELETE tanpa WHERE meminta konfirmasi terlebih dahulu.",
+                "Windows memiliki {windowsSafeModeLevels}, Linux {linuxSafeModeLevels}, dan iPhone dan iPad {iosSafeModeLevels}. Organisasi dapat menerapkan level minimum di Mac miliknya."
             ],
             "notes": [
                 "Safe Mode menangkap kesalahan di dalam TablePro; untuk aturan yang wajib berlaku, gunakan hak akses database itu sendiri.",
-                "Koneksi Mac baru dimulai pada {macSafeModeDefault}, yang menjalankan pernyataan sesuai tulisannya, termasuk penulisan oleh asisten AI."
+                "Koneksi Mac baru dimulai pada {macSafeModeDefault}, yang menjalankan pernyataan sesuai tulisannya, dan koneksi Production pada Ask First. Perubahan oleh asisten AI selalu meminta konfirmasi terlebih dahulu."
             ],
             "links": [
                 {
@@ -246,7 +246,7 @@
                     "href": "/features/data-editing#safe-mode"
                 },
                 {
-                    "label": "Mode chat dan Agent mode",
+                    "label": "Izin asisten",
                     "href": "/features/ai-mcp#agent-mode"
                 }
             ]

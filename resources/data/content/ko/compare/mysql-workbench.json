@@ -37,7 +37,7 @@
         },
         "enterpriseBackup": {
             "label": "백업",
-            "tablepro": "무료: Backup Dump와 Restore Dump가 별도로 설치한 mysqldump와 mysql을 실행"
+            "tablepro": "무료: Back Up Database와 Restore Database가 별도로 설치한 mysqldump와 mysql을 실행"
         },
         "migration": {
             "label": "MySQL HeatWave로 마이그레이션",
@@ -112,7 +112,7 @@
                 "href": null
             },
             {
-                "text": "<link>Backup Dump</link>는 mysqldump를, Restore Dump는 mysql을 실행하므로 백업에 MySQL Enterprise Backup이 필요 없습니다. 둘 다 무료입니다.",
+                "text": "<link>Back Up Database</link>는 mysqldump를, Restore Database는 mysql을 실행하므로 백업에 MySQL Enterprise Backup이 필요 없습니다. 둘 다 무료입니다.",
                 "cite": [
                     "cells.enterpriseBackup"
                 ],
@@ -144,12 +144,6 @@
             },
             {
                 "text": "MySQL Enterprise Backup 연동과 MySQL HeatWave 마이그레이션 도우미가 없습니다.",
-                "cite": [],
-                "feature": null,
-                "href": null
-            },
-            {
-                "text": "MySQL에는 TCP로만 연결하며 로컬 소켓 파일은 지원하지 않습니다.",
                 "cite": [],
                 "feature": null,
                 "href": null

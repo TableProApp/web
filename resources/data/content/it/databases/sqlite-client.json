@@ -48,7 +48,7 @@
             "title": "Structure",
             "text": [
                 "Rinominare una tabella o una colonna, aggiungere o eliminare una colonna e, da SQLite 3.53, aggiungere o eliminare un CHECK vengono eseguiti come ALTER TABLE. Le altre modifiche nella <structure>scheda Structure</structure> ricostruiscono la tabella: TablePro scrive lo script, copia le righe con i loro rowid, ripristina indici e trigger e lo esegue solo dopo la tua conferma.",
-                "Un cambio di tipo rilegge i valori tramite la nuova affinità, quindi <code>'007'</code> diventa <code>7</code> in una colonna INTEGER, e la schermata di revisione lo segnala prima. Una tabella virtuale, come una tabella FTS5, non può essere ricostruita. La manutenzione delle tabelle mostra VACUUM, ANALYZE, REINDEX e un controllo di integrità prima dell’esecuzione, e <backup>Backup Dump</backup> scrive un file .sql con {dumpTool}."
+                "Un cambio di tipo rilegge i valori tramite la nuova affinità, quindi <code>'007'</code> diventa <code>7</code> in una colonna INTEGER, e la schermata di revisione lo segnala prima. Una tabella virtuale, come una tabella FTS5, non può essere ricostruita. La manutenzione delle tabelle mostra VACUUM, ANALYZE, REINDEX e un controllo di integrità prima dell’esecuzione, e <backup>Back Up Database</backup> scrive un file .sql con {dumpTool}."
             ]
         }
     ],

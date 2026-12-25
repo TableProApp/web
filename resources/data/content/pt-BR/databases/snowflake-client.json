@@ -1,7 +1,7 @@
 {
     "seo": {
         "title": "Snowflake para {devices}",
-        "description": "Entre no Snowflake com par de chaves, SSO, OAuth ou senha e código MFA. Alterne warehouse e função sem reconectar e exporte para um stage."
+        "description": "Entre no Snowflake com par de chaves, SSO, OAuth ou senha e código MFA. Alterne warehouse e função sem reconectar."
     },
     "og": {
         "kicker": "Bancos de dados",
@@ -11,15 +11,14 @@
     "breadcrumb": "Snowflake",
     "header": {
         "title": "Cliente de Snowflake",
-        "lead": "Consulte e edite tabelas do Snowflake, troque warehouses e funções sem reconectar e exporte direto para um stage.",
+        "lead": "Consulte e edite tabelas do Snowflake, e troque warehouses e funções sem reconectar.",
         "asset": "databases-snowflake"
     },
     "links": {
         "credentials": "/features/connections#credentials",
         "explain": "/features/querying#explain",
         "structure": "/features/schema#structure",
-        "importData": "/features/import-export#import",
-        "backup": "/features/import-export#backup"
+        "importData": "/features/import-export#import"
     },
     "bands": [
         {
@@ -35,8 +34,8 @@
             "id": "work",
             "title": "Warehouses, funções e consultas",
             "text": [
-                "Troque warehouses e funções em <ui>Database > Session Context</ui>. A conexão mantém uma sessão enquanto ociosa, e abas em outro banco executam <code>USE DATABASE</code> antes das instruções. As listas de objetos vêm de comandos <code>SHOW</code>, que não precisam de warehouse; os detalhes das colunas vêm de <code>INFORMATION_SCHEMA</code>, que precisa. <explain>Explain</explain> retorna o plano do Snowflake como texto bruto.",
-                "As edições na grade vinculam os valores no servidor, com células VARIANT, OBJECT e ARRAY enviadas por <code>PARSE_JSON</code>. Uma edição identifica a linha pela chave primária declarada, ou por todas as colunas quando não há chave. Tabelas padrão não aplicam restrições de chave, então uma edição ou exclusão atinge todas as linhas que compartilham uma chave duplicada: verifique duplicatas antes. Tabelas híbridas aplicam suas chaves."
+                "Troque warehouses e funções em <ui>Database > Server > Session Context</ui>. A conexão mantém uma sessão enquanto ociosa, e abas em outro banco executam <code>USE DATABASE</code> antes das instruções. As listas de objetos e os detalhes das colunas carregam sem um warehouse em execução. <explain>Explain</explain> retorna o plano do Snowflake como texto bruto.",
+                "As edições na grade vinculam os valores no servidor, com células VARIANT, OBJECT e ARRAY enviadas por <code>PARSE_JSON</code>. Uma edição identifica a linha pela chave primária declarada, ou por todas as colunas quando não há chave. Tabelas padrão não aplicam restrições de chave, então, se duas linhas coincidem, nenhuma é alterada: escreva a instrução no editor. Tabelas híbridas aplicam suas chaves."
             ]
         },
         {
@@ -50,14 +49,14 @@
     ],
     "family": [],
     "moveData": [
-        "<importData>Importe</importData> arquivos {importFormats} e exporte uma tabela ou um resultado para o seu Mac como {exportFormats}. O <backup>Server-Side Export</backup>, em <ui>File > Server-Side Export…</ui>, executa <code>COPY INTO</code> em um stage com as suas permissões e grava CSV gzip, Parquet ou JSON que nunca passam pelo seu Mac."
+        "<importData>Importe</importData> arquivos {importFormats} e exporte uma tabela ou um resultado para o seu Mac como {exportFormats}."
     ],
     "iphone": [],
     "faq": [
         {
             "id": "no-columns",
-            "question": "Por que a barra lateral mostra tabelas, mas não colunas?",
-            "answer": "Os detalhes das colunas vêm de <code>INFORMATION_SCHEMA</code>, que exige um warehouse em execução: defina <ui>Warehouse</ui> na conexão ou em Session Context. Um banco cujos objetos não aparecem de jeito nenhum precisa de <code>USAGE</code> concedido à função usada na conexão."
+            "question": "Por que um banco não mostra objetos?",
+            "answer": "A função usada na conexão precisa de <code>USAGE</code> concedido nele."
         },
         {
             "id": "timestamp-ltz",

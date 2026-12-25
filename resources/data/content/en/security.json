@@ -33,7 +33,7 @@
             "text": [
                 "The Mac app keeps passwords, key passphrases, AI provider keys and your sign-in in the macOS Keychain. iPhone and iPad use the Keychain too, Windows uses Credential Manager, and Linux a Secret Service keyring such as GNOME Keyring or KWallet.",
                 "iCloud Sync is off until you turn it on, and passwords sync through iCloud Keychain only if you also turn on <ui>Passwords</ui> on the Mac or <ui>Sync Passwords</ui> on iPhone and iPad.",
-                "On the Mac, TablePro Sync and Team Library send passwords only end-to-end encrypted, under keys your approved devices and confirmed teammates hold."
+                "On Mac and Windows, TablePro Sync and Team Library send passwords only end-to-end encrypted, under keys your approved devices and confirmed teammates hold."
             ],
             "notes": [
                 "On the Mac, iCloud password sync also carries AI provider keys, never your sign-in.",
@@ -233,12 +233,12 @@
             "nav": "Safe Mode",
             "title": "Each connection has its own Safe Mode level",
             "text": [
-                "On the Mac the levels are {macSafeModeLevels}: Alert asks before a write, the Safe Mode levels add Touch ID or your password, the Full levels also ask before reads, and Read-Only refuses writes. At every level, DROP, TRUNCATE and a DELETE without WHERE ask first.",
-                "Linux has {linuxSafeModeLevels}, and iPhone and iPad {iosSafeModeLevels}. An organization can enforce a minimum level on its Macs."
+                "On the Mac the levels are {macSafeModeLevels}: Ask First asks before a write, Ask with Touch ID or Password also checks that it is you, and Read-Only refuses writes. A switch makes both Ask levels cover reads too. At every level, DROP, TRUNCATE and a DELETE without WHERE ask first.",
+                "Windows has {windowsSafeModeLevels}, Linux {linuxSafeModeLevels}, and iPhone and iPad {iosSafeModeLevels}. An organization can enforce a minimum level on its Macs."
             ],
             "notes": [
                 "Safe Mode catches mistakes inside TablePro; for a rule that has to hold, use the database’s own privileges.",
-                "New Mac connections start at {macSafeModeDefault}, where statements run as written, the AI assistant’s writes included."
+                "New Mac connections start at {macSafeModeDefault}, where statements run as written, and Production ones at Ask First. The AI assistant’s changes always ask first."
             ],
             "links": [
                 {
@@ -246,7 +246,7 @@
                     "href": "/features/data-editing#safe-mode"
                 },
                 {
-                    "label": "Chat modes and Agent mode",
+                    "label": "Assistant permissions",
                     "href": "/features/ai-mcp#agent-mode"
                 }
             ]

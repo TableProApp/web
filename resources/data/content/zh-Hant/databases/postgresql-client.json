@@ -56,7 +56,7 @@
             "title": "管理",
             "text": [
                 "<administer>Users & Roles</administer> 顯示每項權限的來源。Server Dashboard 顯示工作階段、快取命中率、資料庫大小和慢查詢，並可使用 <code>pg_cancel_backend</code> 取消查詢，或使用 <code>pg_terminate_backend</code> 終止工作階段。既非超級使用者也非 <code>pg_monitor</code> 成員的角色，看得到其他工作階段，但看不到其查詢。",
-                "執行前先預覽 VACUUM、ANALYZE、REINDEX 和 CLUSTER。<backup>Backup Dump 和 Restore Dump</backup> 透過連線的 SSH 通道執行您自行安裝的 {dumpTool} 和 pg_restore；PostgreSQL 9.1 伺服器請使用 pg_dump 14 或更早版本。"
+                "執行前先預覽 VACUUM、ANALYZE、REINDEX 和 CLUSTER。<backup>Back Up Database 和 Restore Database</backup> 透過連線的 SSH 通道執行您自行安裝的 {dumpTool} 和 pg_restore；PostgreSQL 9.1 伺服器請使用 pg_dump 14 或更早版本。"
             ]
         }
     ],

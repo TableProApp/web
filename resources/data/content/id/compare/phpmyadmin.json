@@ -37,7 +37,7 @@
         },
         "designer": {
             "label": "Diagram skema",
-            "tablepro": "Diagram ER hanya baca, diekspor sebagai PNG atau SQL, gratis"
+            "tablepro": "Diagram ER yang dapat diedit, diekspor sebagai PNG, SVG, PDF, Mermaid, atau Graphviz DOT, gratis"
         },
         "queryByExample": {
             "label": "Kueri melalui contoh (QBE)",
@@ -117,7 +117,7 @@
                 "href": null
             },
             {
-                "text": "Setiap koneksi memiliki level <link>Safe Mode</link>, dari Silent hingga Read-Only, dengan Touch ID pada level yang lebih ketat.",
+                "text": "Setiap koneksi memiliki level <link>Safe Mode</link>, dari Off hingga Read-Only, dengan Touch ID pada level yang lebih ketat.",
                 "cite": [],
                 "feature": null,
                 "href": "/features/data-editing#safe-mode"
@@ -129,7 +129,7 @@
                 "href": "/databases"
             },
             {
-                "text": "<link>Impor dan ekspor</link> berjalan pada Mac: CSV, JSON, XLSX, dan SQL masuk, sedangkan CSV, JSON, SQL, XLSX, Markdown, HTML, serta XML keluar.",
+                "text": "<link>Impor dan ekspor</link> berjalan pada Mac: CSV, JSON, XLSX, dan SQL masuk, sedangkan CSV, JSON, SQL, XLSX, serta Markdown keluar.",
                 "cite": [],
                 "feature": null,
                 "href": "/features/import-export"

@@ -29,7 +29,7 @@
     "rows": {
         "diagram": {
             "label": "ER diagram",
-            "tablepro": "ER diagram chỉ đọc, export ra PNG hoặc SQL, miễn phí"
+            "tablepro": "ER diagram sửa được, export ra PNG, SVG, PDF, Mermaid hoặc Graphviz DOT, miễn phí"
         },
         "vim": {
             "label": "Chế độ Vim",
@@ -37,7 +37,7 @@
         },
         "importExport": {
             "label": "Import, export và sao lưu",
-            "tablepro": "Miễn phí trong ứng dụng Mac: import file CSV, JSON, XLSX và SQL, export ra CSV, JSON, SQL, XLSX và các định dạng khác, cùng Backup Dump và Restore Dump với các engine có công cụ dump"
+            "tablepro": "Miễn phí trong ứng dụng Mac: import file CSV, JSON, XLSX và SQL, export ra CSV, JSON, SQL, XLSX và các định dạng khác, cùng Back Up Database và Restore Database với các engine có công cụ dump"
         },
         "lifetimeLicense": {
             "label": "Khi gói thuê bao kết thúc",
@@ -135,12 +135,6 @@
                 "href": "/databases"
             },
             {
-                "text": "ER diagram miễn phí nhưng chỉ đọc: sửa table trong tab Structure, không bằng cách vẽ.",
-                "cite": [],
-                "feature": null,
-                "href": null
-            },
-            {
                 "text": "License Beekeeper Studio bao gồm phiên bản phát hành trong thời gian trả phí; gói tháng đủ điều kiện sau 12 tháng. Subscription TablePro khóa tính năng trả phí khi kết thúc, ứng dụng miễn phí vẫn dùng được. Gói mua một lần của TablePro không có ngày hết hạn và bao gồm mọi bản cập nhật.",
                 "cite": [
                     "cells.lifetimeLicense"
@@ -153,7 +147,7 @@
     "switching": {
         "intro": "Import connection workspace local của Beekeeper Studio. Ứng dụng có thể đóng, file không bị thay đổi.",
         "steps": [
-            "Trong TablePro, chọn <ui>Tệp > Nhập > Nhập từ ứng dụng khác…</ui> (File > Import > Import from Other App…).",
+            "Trong TablePro, chọn <ui>Tệp > Nhập > Nhập từ ứng dụng khác…</ui> (File > Import > Import from Another App…).",
             "Chọn Beekeeper Studio và bật <ui>Bao gồm mật khẩu</ui> (Include passwords). TablePro tự giải mã các mật khẩu Beekeeper Studio đã lưu, kể cả mật khẩu SSH và passphrase của key, nên bạn không phải cấp quyền gì trong Keychain.",
             "Xem lại danh sách, chọn cách xử lý các connection bị trùng, rồi bấm <ui>Nhập</ui> (Import). Thư mục trở thành nhóm, màu connection và thiết lập SSL được chuyển sang, còn SSH bastion host trở thành jump host. Connection tới engine TablePro không hỗ trợ sẽ không được chọn sẵn.",
             "Trước khi gỡ Beekeeper Studio, hãy mở thử một connection có mật khẩu để chắc rằng mật khẩu đã được chuyển sang."
@@ -174,7 +168,7 @@
         {
             "id": "vim",
             "question": "Tôi dùng Vim mode trong Beekeeper Studio. TablePro có không?",
-            "answer": "Có, miễn phí. Bật <ui>Cài đặt > Editor > Vim mode</ui> (Settings > Editor > Vim mode) để dùng motion, register và macro; :w chạy query.",
+            "answer": "Có, miễn phí. Đặt <ui>Cài đặt > Trình soạn thảo > Key binding</ui> (Settings > Editor > Key bindings) thành <ui>Vim</ui> để dùng motion, register và macro; :w chạy query.",
             "href": null
         }
     ],

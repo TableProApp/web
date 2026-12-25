@@ -25,15 +25,18 @@
                 "No editor, revise, explique ou otimize uma instrução, ou corrija uma que falhou. Nada é executado, e uma sugestão só chega ao editor quando você a aplica."
             ],
             "notes": [
-                "As linhas de resultado ficam fora das mensagens, a menos que você as permita em <ui>Settings > AI</ui>. O Linux suporta {aiProvidersLinux}."
+                "As linhas de resultado ficam fora das mensagens, a menos que você as permita em <ui>Settings > AI</ui>. O Windows e o Linux suportam {aiProvidersWindows}."
             ],
             "docs": "/mac/ai"
         },
         {
             "id": "agent-mode",
-            "title": "Modos de chat e Agent mode",
+            "title": "Permissões do assistente",
             "text": [
-                "Ask, o modo padrão, lê o esquema e não executa nada. Edit executa consultas, e Agent também pode propor instruções destrutivas, sob o Safe Mode da conexão: Alert e níveis mais rigorosos confirmam gravações, e Read-Only as recusa. O Agent mode em janela inteira mantém a conexão em Alert ou em um nível mais rigoroso enquanto trabalha."
+                "Schema Only, o nível padrão, lê o esquema e não executa nada. Read & Write também executa consultas e altera linhas, e Full Access pode ainda alterar ou excluir tabelas, sob o Safe Mode da conexão: ele fica pelo menos em Ask First enquanto um chat assim está aberto, e Read-Only recusa gravações."
+            ],
+            "notes": [
+                "O Windows tem Schema only e Full access. No Linux, o assistente escreve SQL e nunca o executa."
             ],
             "docs": "/mac/ai-access#what-it-may-do",
             "asset": "features-ai-mcp-agent"
@@ -50,7 +53,7 @@
                 "Cada chamada passa pelo escopo do token, pelo nível de External Clients da conexão, pela configuração de aprovação e pelo Safe Mode, e o mais rigoroso prevalece."
             ],
             "notes": [
-                "No Linux, o servidor oferece {mcpToolCountLinux} ferramentas, por HTTP."
+                "O servidor oferece {mcpToolCountMac} ferramentas no Mac e {mcpToolCountWindows} no Windows e no Linux."
             ],
             "docs": "/mac/ai-clients",
             "asset": "features-ai-mcp-mcp"

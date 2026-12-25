@@ -53,7 +53,7 @@
             "title": "모니터링 및 백업",
             "text": [
                 "<dashboard>Server Dashboard</dashboard>는 세션, 가동 시간, 데이터베이스 크기와 1초 넘게 실행 중인 쿼리를 보여 주며, <ui>세션 종료</ui> (Terminate Session)로 세션을 종료합니다. SQL Server에는 Cancel Query가 없습니다.",
-                "<backup>Backup Dump</backup>는 Microsoft에서 다운로드한 {dumpTool}로 <code>.bacpac</code>을 작성하며, Restore Dump는 이를 빈 데이터베이스에 불러옵니다. SqlPackage는 명령줄로만 비밀번호를 받으므로 TablePro가 시작 전에 확인합니다. Windows나 Entra 인증은 비밀번호를 전달하지 않습니다."
+                "<backup>Back Up Database</backup>는 Microsoft에서 다운로드한 {dumpTool}로 <code>.bacpac</code>을 작성하며, Restore Database는 이를 빈 데이터베이스에 불러옵니다. SqlPackage는 명령줄로만 비밀번호를 받으므로 TablePro가 시작 전에 확인합니다. Windows나 Entra 인증은 비밀번호를 전달하지 않습니다."
             ]
         }
     ],
@@ -78,7 +78,7 @@
         {
             "id": "freetds",
             "question": "FreeTDS나 ODBC 드라이버가 필요한가요?",
-            "answer": "아니요. 드라이버에 FreeTDS가 포함되어 있어 따로 설치할 것이 없으며, 사용자의 <code>freetds.conf</code>도 읽지 않습니다. 직접 설치한 도구가 필요한 것은 Backup Dump와 Restore Dump뿐이며, 필요한 도구는 {dumpTool}입니다."
+            "answer": "아니요. 드라이버에 FreeTDS가 포함되어 있어 따로 설치할 것이 없으며, 사용자의 <code>freetds.conf</code>도 읽지 않습니다. 직접 설치한 도구가 필요한 것은 Back Up Database와 Restore Database뿐이며, 필요한 도구는 {dumpTool}입니다."
         }
     ],
     "otherTools": {

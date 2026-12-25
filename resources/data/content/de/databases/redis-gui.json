@@ -1,6 +1,6 @@
 {
     "seo": {
-        "title": "Redis-Oberfläche für {macDevices}",
+        "title": "Redis-Oberfläche für {devices}",
         "description": "Redis-Schlüssel als Doppelpunkt-Baum ansehen, Namen, TTL und Strings ändern und Befehle wie redis-cli auf Standalone, Sentinel oder Cluster ausführen."
     },
     "og": {
@@ -45,7 +45,7 @@
         "<export>Exportiere</export> Schlüssel oder Befehlsergebnisse als {exportFormats}. Um Daten zu laden, führe Befehle im Editor aus."
     ],
     "iphone": [
-        "Führe Redis-Befehle im Query-Tab einer Standalone-Verbindung aus, angemeldet mit Passwort, über TLS mit CA- oder Client-Zertifikat oder über einen SSH-Tunnel mit Passwort oder Schlüssel."
+        "Durchsuche Schlüssel, lies ihre Werte und führe Redis-Befehle im Query-Tab aus. Die App verbindet sich mit einem Standalone-Server, angemeldet mit Passwort, über TLS mit CA- oder Client-Zertifikat oder über einen SSH-Tunnel mit Passwort oder Schlüssel."
     ],
     "faq": [
         {

@@ -37,7 +37,7 @@
         },
         "dataModeling": {
             "label": "Data modeling",
-            "tablepro": "No modeling tool. The ER diagram is a read-only picture drawn from foreign keys"
+            "tablepro": "No modeling tool, and no ER diagram for MongoDB"
         },
         "explainPlan": {
             "label": "Visual explain plan",
@@ -45,7 +45,7 @@
         },
         "serverStats": {
             "label": "Live server metrics",
-            "tablepro": "Not for MongoDB. The Server Dashboard covers engines such as PostgreSQL, MySQL and SQL Server"
+            "tablepro": "The Server Dashboard shows sessions, metrics and slow queries"
         }
     },
     "stronger": {
@@ -103,7 +103,7 @@
                 "href": "/mongodb-client"
             },
             {
-                "text": "The Structure tab renames or removes a field across a whole collection, with each change shown first in Preview SQL.",
+                "text": "The Structure tab renames or removes a field across a whole collection, with each change shown first in Review Changes.",
                 "cite": [],
                 "feature": null,
                 "href": null
@@ -134,19 +134,13 @@
                 "href": null
             },
             {
-                "text": "There is no schema analysis, no plan diagram and no server metrics view for MongoDB.",
+                "text": "There is no schema analysis and no plan diagram for MongoDB.",
                 "cite": [],
                 "feature": null,
                 "href": null
             },
             {
                 "text": "Transactions, GridFS and change streams are not supported.",
-                "cite": [],
-                "feature": null,
-                "href": null
-            },
-            {
-                "text": "MongoDB connections cannot be opened in the iPhone and iPad app.",
                 "cite": [],
                 "feature": null,
                 "href": null

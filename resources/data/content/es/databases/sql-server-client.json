@@ -53,7 +53,7 @@
             "title": "Supervisa y haz copias",
             "text": [
                 "El <dashboard>Server Dashboard</dashboard> muestra las sesiones, el tiempo activo, el tamaño de la base de datos y las consultas que llevan más de un segundo en ejecución, y termina una sesión con <ui>Terminate Session</ui>. SQL Server no tiene Cancel Query.",
-                "<backup>Backup Dump</backup> escribe un <code>.bacpac</code> con {dumpTool}, que descargas de Microsoft, y Restore Dump lo carga en una base de datos vacía. SqlPackage solo acepta la contraseña en su línea de comandos, así que TablePro pregunta antes de empezar; con la autenticación de Windows o de Entra no se pasa ninguna."
+                "<backup>Back Up Database</backup> escribe un <code>.bacpac</code> con {dumpTool}, que descargas de Microsoft, y Restore Database lo carga en una base de datos vacía. SqlPackage solo acepta la contraseña en su línea de comandos, así que TablePro pregunta antes de empezar; con la autenticación de Windows o de Entra no se pasa ninguna."
             ]
         }
     ],
@@ -78,7 +78,7 @@
         {
             "id": "freetds",
             "question": "¿Necesito FreeTDS o un controlador ODBC?",
-            "answer": "No. El controlador incluye su propio FreeTDS, así que no hay que instalar nada más y no se lee tu <code>freetds.conf</code>. Solo Backup Dump y Restore Dump necesitan una herramienta propia: {dumpTool}."
+            "answer": "No. El controlador incluye su propio FreeTDS, así que no hay que instalar nada más y no se lee tu <code>freetds.conf</code>. Solo Back Up Database y Restore Database necesitan una herramienta propia: {dumpTool}."
         }
     ],
     "otherTools": {

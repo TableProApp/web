@@ -29,7 +29,7 @@
     "rows": {
         "diagram": {
             "label": "ER 図",
-            "tablepro": "無料の読み取り専用 ER 図。PNG または SQL に書き出せる"
+            "tablepro": "編集できる ER 図。PNG、SVG、PDF、Mermaid、Graphviz DOT で書き出し、無料"
         },
         "vim": {
             "label": "Vim モード",
@@ -37,7 +37,7 @@
         },
         "importExport": {
             "label": "インポート、エクスポート、バックアップ",
-            "tablepro": "Mac アプリで無料：CSV、JSON、XLSX、SQL ファイルのインポート、CSV、JSON、SQL、XLSX などへのエクスポート、ダンプツールのあるエンジンでの Backup Dump と Restore Dump"
+            "tablepro": "Mac アプリで無料：CSV、JSON、XLSX、SQL ファイルのインポート、CSV、JSON、SQL、XLSX などへのエクスポート、ダンプツールのあるエンジンでの Back Up Database と Restore Database"
         },
         "lifetimeLicense": {
             "label": "サブスクリプション終了後",
@@ -135,12 +135,6 @@
                 "href": "/databases"
             },
             {
-                "text": "ER 図は無料ですが読み取り専用です。テーブルの変更は図を描いて行うのではなく、Structure タブで行います。",
-                "cite": [],
-                "feature": null,
-                "href": null
-            },
-            {
                 "text": "Beekeeper Studio のライセンスは、支払い期間中にリリースされたバージョンをカバーします。月額プランでは 12 か月継続後にこの条件の対象になります。TablePro のサブスクリプションが終了すると有料機能はロックされますが、無料アプリは引き続き利用できます。TablePro の買い切り購入には有効期限がなく、すべてのアップデートが含まれます。",
                 "cite": [
                     "cells.lifetimeLicense"
@@ -153,7 +147,7 @@
     "switching": {
         "intro": "Beekeeper Studio のローカル ワークスペース接続をインポートします。アプリは閉じたままにすることができ、そのファイルは変更されません。",
         "steps": [
-            "TablePro で <ui>File > Import > Import from Other App…</ui> を選びます。",
+            "TablePro で <ui>File > Import > Import from Another App…</ui> を選びます。",
             "Beekeeper Studio を選び、<ui>Include passwords</ui> をオンにします。TablePro が保存されたパスワードを復号します。SSH パスワードや鍵のパスフレーズも含むため、キーチェーンでの承認は不要です。",
             "一覧を確認し、重複の扱いを決めて <ui>Import</ui> をクリックします。フォルダーはグループになり、接続の色と SSL 設定も引き継ぎ、SSH 踏み台はジャンプホストになります。TablePro 非対応のエンジンへの接続はチェックされていません。",
             "Beekeeper Studio を削除する前に、パスワード付きだった接続を開き、引き継がれたことを確認します。"
@@ -174,7 +168,7 @@
         {
             "id": "vim",
             "question": "Beekeeper Studio で Vim モードを使っています。TablePro にもありますか？",
-            "answer": "はい、無料です。<ui>Settings > Editor > Vim mode</ui> をオンにすると移動操作、レジスター、マクロが使え、:w でクエリを実行します。",
+            "answer": "はい、無料です。<ui>Settings > Editor > Key bindings</ui> を <ui>Vim</ui> にすると移動操作、レジスター、マクロが使え、:w でクエリを実行します。",
             "href": null
         }
     ],

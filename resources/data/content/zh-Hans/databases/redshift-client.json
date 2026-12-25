@@ -52,7 +52,7 @@
             "title": "监控和备份",
             "text": [
                 "<dashboard>Server Dashboard</dashboard> 列出会话和慢查询，可用 <code>pg_cancel_backend</code> 取消查询，用 <code>pg_terminate_backend</code> 终止会话，每项操作都需您先确认。请在 SQL 编辑器中运行 VACUUM、ANALYZE 和 GRANT。",
-                "<backup>Backup Dump 和 Restore Dump</backup> 在您的 Mac 上运行 {dumpTool} 和 pg_restore，连接有 SSH 隧道时会通过它。请先用 Homebrew 的 libpq 安装它们。"
+                "<backup>Back Up Database 和 Restore Database</backup> 在您的 Mac 上运行 {dumpTool} 和 pg_restore，连接有 SSH 隧道时会通过它。请先用 Homebrew 的 libpq 安装它们。"
             ]
         }
     ],

@@ -114,7 +114,7 @@
         "intro": "TablePro has no importer for HeidiSQL. Add each session as a TablePro connection: fill in the connection form, or paste a URL that starts with mysql://, postgresql:// or sqlserver:// into <ui>File > Import > Import from URL…</ui>",
         "steps": [],
         "after": [
-            "Set up an SSH tunnel on the connection’s <ui>Network</ui> tab. On the Mac, jump hosts are supported too.",
+            "Set up an SSH tunnel on the connection’s <ui>Network</ui> tab. Jump hosts are supported too.",
             "Passwords go into the macOS Keychain.",
             "Query history starts fresh in TablePro."
         ],

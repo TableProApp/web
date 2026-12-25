@@ -29,7 +29,7 @@
     "rows": {
         "debugger": {
             "label": "Procedural language debugger",
-            "tablepro": "Not available"
+            "tablepro": "PL/pgSQL, in the Mac app, once you turn on the Routine Debugger module. Free"
         },
         "schemaDiff": {
             "label": "Schema diff",
@@ -37,11 +37,11 @@
         },
         "diagram": {
             "label": "ER diagram",
-            "tablepro": "A read-only ER diagram, exported as PNG or SQL, free"
+            "tablepro": "An ER diagram you can edit, exported as PNG, SVG, PDF, Mermaid or Graphviz DOT, free"
         },
         "backupRestore": {
             "label": "Backup and restore",
-            "tablepro": "Free: Backup Dump and Restore Dump run pg_dump and pg_restore, which you install"
+            "tablepro": "Free: Back Up Database and Restore Database run pg_dump and pg_restore, which you install"
         },
         "jobScheduler": {
             "label": "Job scheduling",
@@ -119,7 +119,7 @@
                 "href": "/features/querying#performance"
             },
             {
-                "text": "Each connection has a <link>Safe Mode</link> level, from Silent to Read-Only, with Touch ID on the stricter levels.",
+                "text": "Each connection has a <link>Safe Mode</link> level, from Off to Read-Only, with Touch ID on the stricter levels.",
                 "cite": [],
                 "feature": null,
                 "href": "/features/data-editing#safe-mode"
@@ -148,13 +148,7 @@
                 "href": null
             },
             {
-                "text": "There is no procedural language debugger and no job scheduler.",
-                "cite": [],
-                "feature": null,
-                "href": null
-            },
-            {
-                "text": "The ER diagram is read-only: you change tables in the Structure tab, not by drawing them.",
+                "text": "There is no job scheduler.",
                 "cite": [],
                 "feature": null,
                 "href": null

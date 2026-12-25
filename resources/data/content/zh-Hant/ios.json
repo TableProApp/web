@@ -25,7 +25,7 @@
             ],
             "title": "安全連線",
             "text": [
-                "使用密碼或私密金鑰建立 SSH 通道，並在首次連線時信任伺服器的主機金鑰。依連線設定 TLS，在資料庫支援時可驗證憑證並使用用戶端憑證。密碼和貼上的金鑰保留在 Keychain 中。"
+                "使用密碼或私密金鑰建立 SSH 通道，可經由跳板主機，並在首次連線時信任伺服器的主機金鑰。依連線設定 TLS，在資料庫支援時可驗證憑證並使用用戶端憑證。密碼和貼上的金鑰保留在 Keychain 中。"
             ],
             "asset": "ios-connect"
         },
@@ -33,7 +33,7 @@
             "id": "browse",
             "title": "瀏覽和編輯",
             "text": [
-                "以卡片形式檢視列，排序、搜尋並用 AND 或 OR 篩選，點擊外部索引鍵即可查看它指向的列。編輯值或設為 NULL，然後確認儲存。插入和刪除列，或清空和刪除資料表。編輯或刪除列需要主索引鍵。"
+                "以卡片或格線形式檢視列，排序、搜尋並用 AND 或 OR 篩選，點擊外部索引鍵即可查看它指向的列。編輯值或設為 NULL，然後確認儲存。插入和刪除列，或清空和刪除資料表。編輯或刪除列需要主索引鍵。"
             ],
             "asset": "ios-browse"
         },
@@ -41,7 +41,7 @@
             "id": "query",
             "title": "執行查詢",
             "text": [
-                "編寫帶語法醒目提示的 SQL，然後執行或停止。將結果分享為 JSON、CSV 或 INSERT 陳述式。結果最多保留 {results} 列，歷史記錄在裝置上保留最近 {history} 筆查詢。Live Activity 會在鎖定畫面上追蹤執行中的查詢。"
+                "編寫帶語法醒目提示和建議的 SQL，然後執行或停止。可儲存常用查詢，並將結果匯出為 CSV、Excel、JSON、Markdown 或 SQL。結果最多保留 {results} 列，歷史記錄在裝置上保留最近 {history} 筆查詢。Live Activity 會在鎖定畫面上追蹤執行中的查詢。"
             ],
             "asset": "ios-query"
         },
@@ -49,7 +49,7 @@
             "id": "safe-mode",
             "title": "Safe Mode",
             "text": [
-                "為每個連線設定層級：{levels}。Confirm Writes 在陳述式變更資料前詢問，Read-Only 則封鎖它。App 無法分類的陳述式依寫入處理。Face ID 或 Touch ID 可在啟動時和 Auto-Lock 後鎖定 App。"
+                "為每個連線設定層級：{levels}。Ask First 在陳述式變更資料前詢問，Ask with Face ID or Passcode 還會驗證是您本人，Read-Only 則封鎖它。App 無法分類的陳述式依寫入處理。Face ID 或 Touch ID 可在啟動時和 Auto-Lock 後鎖定 App。"
             ],
             "asset": "ios-safe-mode"
         },
@@ -68,7 +68,7 @@
             "id": "mac",
             "title": "與 Mac 搭配使用",
             "text": [
-                "啟用 iCloud Sync，透過您自己的 iCloud 帳戶與 Mac 共用連線、群組和標籤。密碼僅在啟用 Sync Passwords 時同步，Mac 需要 Pro 或 Team 才能同步。啟用同步後，Handoff 可在另一台裝置上接續開啟的資料表。"
+                "啟用 iCloud Sync，透過您自己的 iCloud 帳戶與 Mac 共用連線、群組、標籤和已儲存查詢。密碼僅在啟用 Sync Passwords 時同步，Mac 需要 Pro 或 Team 才能同步。啟用同步後，Handoff 可在另一台裝置上接續開啟的資料表。"
             ],
             "asset": "diagram-icloud-sync"
         }
@@ -83,7 +83,7 @@
                 ],
                 "title": "僅在 Mac 上提供",
                 "text": [
-                    "AI 助理、MCP 伺服器和驅動程式外掛在 Mac 版 TablePro 中，不在此 App 中。已儲存查詢、自動完成、EXPLAIN 和 ER 圖也是如此。Compare & Sync、Query Insights、Result Charts 和 Data Rewind 也在 Mac 版中，檔案匯入匯出和備份同樣如此。SSH 跳板主機、Windows 驗證和 Redis 鍵瀏覽也是如此。"
+                    "AI 助理、MCP 伺服器和驅動程式外掛在 Mac 版 TablePro 中，不在此 App 中。EXPLAIN、ER 圖、備份和 Windows 驗證也是如此。Compare & Sync、Query Insights、Result Charts 和 Data Rewind 也在 Mac 版中。"
                 ],
                 "links": [
                     {

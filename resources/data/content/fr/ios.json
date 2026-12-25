@@ -25,7 +25,7 @@
             ],
             "title": "Connectez-vous de manière sécurisée",
             "text": [
-                "Passez par un tunnel SSH avec un mot de passe ou une clé privée, et approuvez la clé d’hôte du serveur à la première connexion. Réglez TLS pour chaque connexion, avec vérification des certificats et certificats clients lorsque la base de données les prend en charge. Les mots de passe et les clés collées restent dans le trousseau."
+                "Passez par un tunnel SSH avec un mot de passe ou une clé privée, via des hôtes de rebond si besoin, et approuvez la clé d’hôte du serveur à la première connexion. Réglez TLS pour chaque connexion, avec vérification des certificats et certificats clients lorsque la base de données les prend en charge. Les mots de passe et les clés collées restent dans le trousseau."
             ],
             "asset": "ios-connect"
         },
@@ -33,7 +33,7 @@
             "id": "browse",
             "title": "Parcourez et modifiez",
             "text": [
-                "Lisez les lignes sous forme de cartes, triez, recherchez et filtrez avec AND ou OR, et touchez une clé étrangère pour voir la ligne qu’elle désigne. Modifiez une valeur ou passez-la à NULL, puis confirmez l’enregistrement. Insérez et supprimez des lignes, ou videz et supprimez une table. Modifier ou supprimer une ligne nécessite une clé primaire."
+                "Lisez les lignes sous forme de cartes ou en grille, triez, recherchez et filtrez avec AND ou OR, et touchez une clé étrangère pour voir la ligne qu’elle désigne. Modifiez une valeur ou passez-la à NULL, puis confirmez l’enregistrement. Insérez et supprimez des lignes, ou videz et supprimez une table. Modifier ou supprimer une ligne nécessite une clé primaire."
             ],
             "asset": "ios-browse"
         },
@@ -41,7 +41,7 @@
             "id": "query",
             "title": "Exécutez des requêtes",
             "text": [
-                "Écrivez du SQL avec coloration syntaxique, puis exécutez-le ou arrêtez-le. Partagez les résultats en JSON, CSV ou instructions INSERT. Les résultats contiennent jusqu’à {results} lignes, et l’historique garde vos {history} dernières requêtes sur l’appareil. Une Live Activity suit la requête en cours sur l’écran verrouillé."
+                "Écrivez du SQL avec coloration syntaxique et suggestions, puis exécutez-le ou arrêtez-le. Enregistrez les requêtes que vous réutilisez, et exportez les résultats en CSV, Excel, JSON, Markdown ou SQL. Les résultats contiennent jusqu’à {results} lignes, et l’historique garde vos {history} dernières requêtes sur l’appareil. Une Live Activity suit la requête en cours sur l’écran verrouillé."
             ],
             "asset": "ios-query"
         },
@@ -49,7 +49,7 @@
             "id": "safe-mode",
             "title": "Safe Mode",
             "text": [
-                "Attribuez un niveau à chaque connexion : {levels}. Confirm Writes demande confirmation avant qu’une instruction modifie des données, et Read-Only la bloque. Une instruction que l’app ne sait pas classer compte comme une écriture. Face ID ou Touch ID peut verrouiller l’app au lancement et après l’Auto-Lock."
+                "Attribuez un niveau à chaque connexion : {levels}. Ask First demande confirmation avant qu’une instruction modifie des données, Ask with Face ID or Passcode vérifie aussi que c’est bien vous, et Read-Only la bloque. Une instruction que l’app ne sait pas classer compte comme une écriture. Face ID ou Touch ID peut verrouiller l’app au lancement et après l’Auto-Lock."
             ],
             "asset": "ios-safe-mode"
         },
@@ -68,7 +68,7 @@
             "id": "mac",
             "title": "Avec votre Mac",
             "text": [
-                "Activez iCloud Sync pour partager connexions, groupes et tags avec votre Mac via votre propre compte iCloud. Les mots de passe ne se synchronisent que si Sync Passwords est activé, et le Mac nécessite Pro ou Team pour synchroniser. Avec la synchronisation active, Handoff reprend une table ouverte sur l’autre appareil."
+                "Activez iCloud Sync pour partager connexions, groupes, tags et requêtes enregistrées avec votre Mac via votre propre compte iCloud. Les mots de passe ne se synchronisent que si Sync Passwords est activé, et le Mac nécessite Pro ou Team pour synchroniser. Avec la synchronisation active, Handoff reprend une table ouverte sur l’autre appareil."
             ],
             "asset": "diagram-icloud-sync"
         }
@@ -83,7 +83,7 @@
                 ],
                 "title": "Ce qui reste sur Mac",
                 "text": [
-                    "L’assistant IA, le serveur MCP et les plugins de pilotes sont dans TablePro pour Mac, pas dans cette app. Tout comme les requêtes enregistrées, l’autocomplétion, EXPLAIN et les diagrammes ER. Compare & Sync, Query Insights, Result Charts et Data Rewind s’y trouvent aussi, avec l’import et l’export de fichiers et les sauvegardes. De même pour les hôtes de rebond SSH, l’authentification Windows et la navigation dans les clés Redis."
+                    "L’assistant IA, le serveur MCP et les plugins de pilotes sont dans TablePro pour Mac, pas dans cette app. Tout comme EXPLAIN, les diagrammes ER, les sauvegardes et l’authentification Windows. Compare & Sync, Query Insights, Result Charts et Data Rewind s’y trouvent aussi."
                 ],
                 "links": [
                     {

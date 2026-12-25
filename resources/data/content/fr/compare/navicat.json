@@ -32,7 +32,7 @@
         },
         "dataModeling": {
             "label": "Modélisation de données",
-            "tablepro": "Pas d’outil de modélisation. Diagramme ER en lecture seule, exportable en PNG ou SQL, gratuit"
+            "tablepro": "Pas d’outil de modélisation. Un diagramme ER modifiable, exportable en PNG, SVG, PDF, Mermaid ou Graphviz DOT, gratuit"
         },
         "singleEngine": {
             "label": "Éditions pour un seul moteur",
@@ -43,7 +43,7 @@
         "intro": "",
         "items": [
             {
-                "text": "Premium Enterprise ajoute un outil de modélisation de données. Le diagramme ER de TablePro affiche uniquement un schéma existant.",
+                "text": "Premium Enterprise ajoute un outil de modélisation de données.",
                 "cite": [
                     "cells.dataModeling"
                 ],
@@ -102,7 +102,7 @@
                 "href": "/ios"
             },
             {
-                "text": "TablePro ajoute <link>ClickHouse, DuckDB, Cassandra et Elasticsearch</link> aux moteurs listés par Navicat Premium. Premium Enterprise en propose aussi que TablePro ne prend pas en charge, dont KingbaseES et openGauss. Le tableau indique les moteurs communs.",
+                "text": "TablePro ajoute <link>ClickHouse, DuckDB, Cassandra et Elasticsearch</link> aux moteurs listés par Navicat Premium. Premium Enterprise en propose aussi que TablePro ne prend pas en charge, dont openGauss. Le tableau indique les moteurs communs.",
                 "cite": [
                     "cells.databases"
                 ],
@@ -115,7 +115,7 @@
         "intro": "",
         "items": [
             {
-                "text": "Il n’y a pas d’outil de modélisation de données. Le <link>diagramme ER</link> est une vue en lecture seule d’un schéma existant, exportable en PNG ou SQL.",
+                "text": "Il n’y a pas d’outil de modélisation de données. Le <link>diagramme ER</link> modifie les tables de la base connectée.",
                 "cite": [],
                 "feature": null,
                 "href": "/features/schema#er-diagram"
@@ -127,7 +127,7 @@
                 "href": null
             },
             {
-                "text": "L’app TablePro pour iPhone et iPad prend en charge plusieurs moteurs, mais n’a ni assistant IA, ni serveur MCP, ni autocomplétion.",
+                "text": "L’app TablePro pour iPhone et iPad prend en charge plusieurs moteurs, mais n’a ni assistant IA, ni serveur MCP.",
                 "cite": [],
                 "feature": null,
                 "href": null
@@ -144,7 +144,7 @@
         "intro": "Exportez un fichier de connexions depuis Navicat, puis importez-le dans TablePro. Les réglages de Navicat ne sont pas modifiés.",
         "steps": [
             "Dans Navicat, choisissez <ui>File > Export Connections…</ui>, sélectionnez les connexions, activez <ui>Export Password</ui> et enregistrez le fichier .ncx.",
-            "Dans TablePro, choisissez <ui>Fichier > Importer > Importer depuis une autre app…</ui> (File > Import > Import from Other App…)",
+            "Dans TablePro, choisissez <ui>Fichier > Importer > Importer depuis une autre app…</ui> (File > Import > Import from Another App…)",
             "Sélectionnez Navicat, activez <ui>Inclure les mots de passe</ui> (Include passwords), cliquez sur <ui>Continuer</ui> (Continue) et choisissez le fichier .ncx. TablePro déchiffre les mots de passe enregistrés : rien n’est à autoriser dans le trousseau.",
             "Vérifiez la liste, choisissez le traitement des doublons et cliquez sur <ui>Importer</ui> (Import). Les paramètres de tunnel SSH et SSL sont transférés. Une connexion à une base non prise en charge arrive décochée.",
             "Avant de supprimer Navicat, ouvrez une connexion qui avait un mot de passe pour vérifier son transfert."

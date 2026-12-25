@@ -18,7 +18,7 @@
             "id": "structure",
             "title": "編輯資料表結構",
             "text": [
-                "在 Structure 分頁變更欄位、索引、外部索引鍵和 CHECK 條件約束，執行前在 <ui>預覽 SQL</ui> (Preview SQL) 中查看 DDL。型別變更、NOT NULL、主索引鍵和任何破壞性變更都會先詢問，即使在 {macSafeModeDefault} 下也一樣。建立新資料表時可即時預覽 SQL。"
+                "在 Structure 分頁變更欄位、索引、外部索引鍵和 CHECK 條件約束，執行前在 <ui>檢查變更</ui> (Review Changes) 中查看 DDL。型別變更、NOT NULL、主索引鍵和任何破壞性變更都會先詢問，即使在 {macSafeModeDefault} 下也一樣。建立新資料表時可即時預覽 SQL。"
             ],
             "notes": [
                 "SQLite 需要重建資料表時，TablePro 會在您確認後執行；在 Turso、遠端 libSQL 和 Cloudflare D1 上則提供腳本給您。iPhone 與 iPad 以唯讀方式顯示結構。"
@@ -39,7 +39,7 @@
             "id": "er-diagram",
             "title": "ER 圖",
             "text": [
-                "<ui>檢視 ER 圖</ui> (View ER Diagram) 以鳥腳表示法繪製資料表及其外部索引鍵。可匯出為 PNG 或 SQL，或複製為圖片。它只用於檢視，不是設計工具：變更請在 Structure 分頁進行。"
+                "<ui>檢視 ER 圖</ui> (View ER Diagram) 以鳥腳表示法繪製資料表及其外部索引鍵。可在圖中新增、重新命名或刪除欄位，新增資料表，繪製外部索引鍵，並在儲存前檢查 SQL。可匯出為 PNG、SVG、PDF、Mermaid 或 Graphviz DOT。"
             ],
             "docs": "/mac/er-diagram",
             "asset": "features-schema-er-diagram"

@@ -58,7 +58,7 @@
         {
             "id": "binary-values",
             "question": "Apakah saya dapat mengedit nilai biner?",
-            "answer": "Tidak. Nilai yang bukan UTF-8 valid ditampilkan di grid sebagai base64, dengan penanda, dan teks yang Anda ketik dikirim sebagai UTF-8. Tulis nilai biner dengan <code>etcdctl</code>."
+            "answer": "Dengan perintah, ya. Key atau nilai yang bukan UTF-8 valid ditampilkan sebagai hex, dan <code>\\xHH</code> dalam tanda kutip pada perintah menulis byte tersebut."
         }
     ],
     "otherTools": null

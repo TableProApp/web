@@ -1,18 +1,18 @@
 {
     "compare-sync": {
-        "detail": "Confronta i database supportati ed esamina uno schema o uno script di sincronizzazione dei dati.",
+        "detail": "Confronta i database supportati ed esamina uno schema o uno script di sincronizzazione dei dati. Solo Mac.",
         "lapse": "All’apertura compare un avviso che richiede una licenza."
     },
     "query-insights": {
-        "detail": "Trova query lente, con errori ed eseguite frequentemente nella cronologia locale di questo Mac.",
+        "detail": "Trova query lente, con errori ed eseguite frequentemente nella cronologia locale di questo Mac. Solo Mac.",
         "lapse": "La vista rimane, coperta da una richiesta di licenza."
     },
     "result-charts": {
-        "detail": "Traccia i risultati delle query come grafici a barre, a linee, ad area o a dispersione.",
+        "detail": "Traccia i risultati delle query come grafici a barre, a linee, ad area o a dispersione. Solo Mac.",
         "lapse": "Il grafico rimane, coperto da una richiesta di licenza."
     },
     "data-rewind": {
-        "detail": "Rivedi e ripristina i valori idonei da un salvataggio recente. Non un backup.",
+        "detail": "Rivedi e ripristina i valori idonei da un salvataggio recente. Non un backup. Solo Mac.",
         "lapse": "I salvataggi non vengono più registrati e il ripristino mostra un avviso."
     },
     "icloud-sync": {
@@ -20,27 +20,31 @@
         "lapse": "La sincronizzazione si interrompe e Imposti ne indica il motivo."
     },
     "tablepro-sync": {
-        "detail": "Sincronizzare connessioni, query salvate, impostazioni, password e cronologia delle query tra Mac tramite il tuo account TablePro, tutto cifrato end-to-end.",
-        "lapse": "I caricamenti si interrompono e Impostazioni ne indica il motivo. Il Mac continua a scaricare le modifiche."
+        "detail": "Sincronizzare connessioni, query salvate, impostazioni, password e cronologia delle query tra computer tramite il tuo account TablePro, tutto cifrato end-to-end. Mac e Windows.",
+        "lapse": "I caricamenti si interrompono e Impostazioni ne indica il motivo. I tuoi computer continuano a scaricare le modifiche."
     },
     "linked-folders": {
-        "detail": "Leggere i file di connessione da una cartella condivisa, repository Git o unità del team.",
+        "detail": "Leggere i file di connessione da una cartella condivisa, repository Git o unità del team. Solo Mac.",
         "lapse": "Le connessioni di Linked Folders scompaiono dall’elenco delle connessioni."
     },
     "encrypted-export": {
-        "detail": "Esporta file .tablepro con password crittografate da una passphrase.",
+        "detail": "Esporta file .tablepro con password crittografate da una passphrase. Solo Mac.",
         "lapse": "Le esportazioni perdono l’opzione per includere le password. Le esportazioni non cifrate e l’importazione dei file cifrati continuano a funzionare."
     },
     "environment-variables": {
-        "detail": "Risolvi $VAR nei campi di connessione supportati quando ti connetti.",
+        "detail": "Risolvi $VAR nei campi di connessione supportati quando ti connetti. Solo Mac.",
         "lapse": "$VAR non viene più sostituita, senza alcun avviso: la connessione usa il testo così com’è scritto."
     },
+    "shared-links": {
+        "detail": "Più link condivisi, con più righe, una password e nessuna scadenza. Mac, Windows e Linux.",
+        "lapse": "I tuoi link smettono di funzionare dopo 30 giorni."
+    },
     "team-catalog": {
-        "detail": "Pubblica file di connessione senza password in una cartella condivisa.",
+        "detail": "Pubblica file di connessione senza password in una cartella condivisa. Solo Mac.",
         "lapse": "I comandi di pubblicazione vengono nascosti."
     },
     "team-library": {
-        "detail": "Condividere connessioni e query salvate tramite il server di TablePro, con le password cifrate end-to-end per il team.",
+        "detail": "Condividere connessioni e query salvate tramite il server di TablePro, con le password cifrate end-to-end per il team. Mac e Windows.",
         "lapse": "Connessioni e query del team restano nascoste finché non viene riattivato un piano Team."
     }
 }

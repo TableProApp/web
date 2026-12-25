@@ -29,7 +29,7 @@
     "rows": {
         "diagram": {
             "label": "ER diagram",
-            "tablepro": "A read-only ER diagram, exported as PNG or SQL, free"
+            "tablepro": "An ER diagram you can edit, exported as PNG, SVG, PDF, Mermaid or Graphviz DOT, free"
         },
         "queryDesigner": {
             "label": "Visual query designer",
@@ -41,7 +41,7 @@
         },
         "backup": {
             "label": "Backup and restore",
-            "tablepro": "Free in the Mac app: Backup Dump and Restore Dump through the engine’s own dump tool, where it has one"
+            "tablepro": "Free in the Mac app: Back Up Database and Restore Database through the engine’s own dump tool, where it has one"
         },
         "cloudAuth": {
             "label": "Cloud sign-in",
@@ -60,7 +60,7 @@
                 "href": null
             },
             {
-                "text": "It connects to engines TablePro does not support, such as Firebird, and its paid editions add Azure Cosmos DB and Firestore.",
+                "text": "It connects to engines TablePro does not support, such as Firebird, and its paid editions add Azure Cosmos DB.",
                 "cite": [
                     "cells.databases"
                 ],
@@ -155,13 +155,13 @@
                 "href": null
             },
             {
-                "text": "Firebird, Azure Cosmos DB and Firestore are not among the supported engines.",
+                "text": "Firebird and Azure Cosmos DB are not among the supported engines.",
                 "cite": [],
                 "feature": null,
                 "href": null
             },
             {
-                "text": "There is no visual query designer, and the ER diagram is read-only.",
+                "text": "There is no visual query designer.",
                 "cite": [],
                 "feature": null,
                 "href": null
@@ -178,7 +178,7 @@
         "intro": "TablePro has no importer for DbGate. Add each connection by hand: fill in the connection form, or paste a URL that starts with postgresql://, mysql:// or mongodb:// into <ui>File > Import > Import from URL…</ui>",
         "steps": [],
         "after": [
-            "Set up an SSH tunnel on the connection’s <ui>Network</ui> tab. On the Mac, jump hosts are supported too.",
+            "Set up an SSH tunnel on the connection’s <ui>Network</ui> tab. Jump hosts are supported too.",
             "If a project keeps its database settings in a .env file, <ui>File > Import > Open Project Folder…</ui> reads them and opens the connection form filled in.",
             "Passwords go into the macOS Keychain, and query history starts fresh in TablePro."
         ],

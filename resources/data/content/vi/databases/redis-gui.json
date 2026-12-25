@@ -1,6 +1,6 @@
 {
     "seo": {
-        "title": "GUI Redis cho {macDevices}",
+        "title": "GUI Redis cho {devices}",
         "description": "Xem key Redis dạng cây theo dấu hai chấm, sửa tên key, TTL và giá trị string, chạy lệnh theo cú pháp của redis-cli trên Standalone, Sentinel hoặc Cluster."
     },
     "og": {
@@ -45,7 +45,7 @@
         "<export>Export</export> key hoặc kết quả lệnh ra {exportFormats}. Để nạp dữ liệu, hãy chạy lệnh trong editor."
     ],
     "iphone": [
-        "Chạy lệnh Redis trong tab Truy vấn (Query) của một connection Standalone, đăng nhập bằng mật khẩu, qua TLS với chứng chỉ CA hoặc chứng chỉ client, hoặc qua SSH tunnel bằng mật khẩu hoặc key."
+        "Duyệt key và xem value, và chạy lệnh Redis trong tab Truy vấn (Query). Ứng dụng kết nối tới server Standalone, đăng nhập bằng mật khẩu, qua TLS với chứng chỉ CA hoặc chứng chỉ client, hoặc qua SSH tunnel bằng mật khẩu hoặc key."
     ],
     "faq": [
         {

@@ -34,7 +34,7 @@
             "id": "work",
             "title": "Query và chỉnh sửa",
             "text": [
-                "Query file trực tiếp, như <code>SELECT * FROM 'data.csv'</code>. <code>ATTACH</code> thêm một file DuckDB khác vào sidebar và <code>⌘K</code> chuyển giữa chúng, cho tới lần kết nối lại tiếp theo. <explain>EXPLAIN</explain> được vẽ thành sơ đồ plan.",
+                "Query file trực tiếp, như <code>SELECT * FROM 'data.csv'</code>, sau khi bật <ui>Cho phép truy cập tệp</ui> (Allow File Access) cho connection. <code>ATTACH</code> thêm một file DuckDB khác vào sidebar và <code>⌘K</code> chuyển giữa chúng, cho tới lần kết nối lại tiếp theo. <explain>EXPLAIN</explain> được vẽ thành sơ đồ plan.",
                 "Các dòng trong table sửa được, còn view đọc từ file dữ liệu vẫn chỉ đọc: hãy tạo table trong một cơ sở dữ liệu DuckDB để sửa dữ liệu. Không có thao tác tạo hay drop cơ sở dữ liệu; hãy nhập đường dẫn mới khi kết nối để tạo file."
             ]
         },
@@ -43,7 +43,7 @@
             "title": "Chia sẻ file và sao lưu",
             "text": [
                 "Khi TablePro đang giữ một file, CLI <code>duckdb</code>, một notebook hay một lần chạy dbt đều không mở được file đó. <ui>Release the File Lock After</ui> trả file lại sau một số phút không hoạt động và lấy lại ở query tiếp theo, <ui>Open the File Read-Only</ui> cho nhiều tiến trình cùng đọc file, còn <ui>Cơ sở dữ liệu > Release File Lock</ui> (Database > Release File Lock) trả file ngay lập tức. Việc trả file bị từ chối, kèm lý do, khi session còn giữ một transaction, một temporary table, một cơ sở dữ liệu đã attach hoặc một setting đã đổi.",
-                "<backup>Backup Dump</backup> không cần cài gì, vì {dumpTool} ghi bản sao lưu qua connection đang mở: một file <code>.duckdb</code> để khôi phục sau này, hoặc một thư mục gồm <code>schema.sql</code>, <code>load.sql</code> và mỗi table một file Parquet, mà pandas, Spark và BigQuery đọc trực tiếp được."
+                "<backup>Back Up Database</backup> không cần cài gì, vì {dumpTool} ghi bản sao lưu qua connection đang mở: một file <code>.duckdb</code> để khôi phục sau này, hoặc một thư mục gồm <code>schema.sql</code>, <code>load.sql</code> và mỗi table một file Parquet, mà pandas, Spark và BigQuery đọc trực tiếp được."
             ]
         }
     ],

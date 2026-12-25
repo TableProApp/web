@@ -29,7 +29,7 @@
     "rows": {
         "debugger": {
             "label": "Depurador de linguagens procedurais",
-            "tablepro": "Indisponível"
+            "tablepro": "PL/pgSQL, no app para Mac, ao ativar o módulo Routine Debugger. Gratuito"
         },
         "schemaDiff": {
             "label": "Comparação de esquemas",
@@ -37,11 +37,11 @@
         },
         "diagram": {
             "label": "Diagrama ER",
-            "tablepro": "Um diagrama ER somente leitura, exportado como PNG ou SQL, gratuito"
+            "tablepro": "Um diagrama ER editável, exportado como PNG, SVG, PDF, Mermaid ou Graphviz DOT, gratuito"
         },
         "backupRestore": {
             "label": "Backup e restauração",
-            "tablepro": "Gratuitos: Backup Dump e Restore Dump executam pg_dump e pg_restore, que você instala"
+            "tablepro": "Gratuitos: Back Up Database e Restore Database executam pg_dump e pg_restore, que você instala"
         },
         "jobScheduler": {
             "label": "Agendamento de jobs",
@@ -119,7 +119,7 @@
                 "href": "/features/querying#performance"
             },
             {
-                "text": "Cada conexão tem um nível de <link>Safe Mode</link>, de Silent a Read-Only, com Touch ID nos níveis mais rígidos.",
+                "text": "Cada conexão tem um nível de <link>Safe Mode</link>, de Off a Read-Only, com Touch ID nos níveis mais rígidos.",
                 "cite": [],
                 "feature": null,
                 "href": "/features/data-editing#safe-mode"
@@ -148,13 +148,7 @@
                 "href": null
             },
             {
-                "text": "Não há depurador de linguagens procedurais nem agendador de jobs.",
-                "cite": [],
-                "feature": null,
-                "href": null
-            },
-            {
-                "text": "O diagrama ER é somente leitura: você altera tabelas na aba Structure, não desenhando.",
+                "text": "Não há agendador de jobs.",
                 "cite": [],
                 "feature": null,
                 "href": null

@@ -25,15 +25,18 @@
                 "Ngay trong editor, bạn có thể review, giải thích hoặc tối ưu một câu lệnh, hay sửa câu lệnh bị lỗi. Không có câu lệnh nào được chạy, và gợi ý chỉ được đưa vào editor khi bạn áp dụng."
             ],
             "notes": [
-                "Dòng kết quả không được đưa vào tin nhắn trừ khi bạn cho phép trong <ui>Cài đặt > AI</ui> (Settings > AI). Linux hỗ trợ {aiProvidersLinux}."
+                "Dòng kết quả không được đưa vào tin nhắn trừ khi bạn cho phép trong <ui>Cài đặt > AI</ui> (Settings > AI). Windows và Linux hỗ trợ {aiProvidersWindows}."
             ],
             "docs": "/mac/ai"
         },
         {
             "id": "agent-mode",
-            "title": "Chế độ chat và Agent mode",
+            "title": "Quyền của trợ lý",
             "text": [
-                "Ask, chế độ mặc định, đọc schema và không chạy gì. Edit chạy query, và Agent còn có thể đề xuất câu lệnh phá hủy dữ liệu, trong phạm vi Safe Mode của connection: Alert và các mức chặt hơn hỏi xác nhận trước khi ghi, Read-Only từ chối ghi. Agent mode toàn cửa sổ giữ connection ở mức Alert hoặc chặt hơn trong lúc làm việc."
+                "Schema Only, mức mặc định, đọc schema và không chạy gì. Read & Write còn chạy query và sửa dòng, và Full Access còn có thể đổi hoặc xóa table, trong phạm vi Safe Mode của connection: mức này ít nhất là Ask First khi một chat như vậy đang mở, và Read-Only từ chối ghi."
+            ],
+            "notes": [
+                "Windows có Schema only và Full access. Trên Linux, trợ lý chỉ viết SQL, không bao giờ chạy."
             ],
             "docs": "/mac/ai-access#what-it-may-do",
             "asset": "features-ai-mcp-agent"
@@ -50,7 +53,7 @@
                 "Mỗi lời gọi phải qua phạm vi của token, rồi mức External Clients, cài đặt duyệt và Safe Mode của connection; lớp chặt nhất được áp dụng."
             ],
             "notes": [
-                "Trên Linux, server cung cấp {mcpToolCountLinux} tool, qua HTTP."
+                "Server cung cấp {mcpToolCountMac} tool trên Mac, và {mcpToolCountWindows} tool trên Windows và Linux."
             ],
             "docs": "/mac/ai-clients",
             "asset": "features-ai-mcp-mcp"

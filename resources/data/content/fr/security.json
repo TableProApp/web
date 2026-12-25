@@ -33,7 +33,7 @@
             "text": [
                 "L’app Mac conserve les mots de passe, les phrases secrètes des clés, les clés des fournisseurs d’IA et votre connexion dans le Trousseau macOS. iPhone et iPad utilisent aussi le Trousseau, Windows le Gestionnaire d’identification et Linux un trousseau Secret Service comme GNOME Keyring ou KWallet.",
                 "iCloud Sync est désactivé jusqu’à ce que vous l’activiez, et les mots de passe ne se synchronisent par le Trousseau iCloud que si vous activez aussi <ui>Mots de passe</ui> (Passwords) sur Mac ou <ui>Sync Passwords</ui> sur iPhone et iPad.",
-                "Sur Mac, TablePro Sync et Team Library n’envoient les mots de passe que chiffrés de bout en bout, avec des clés que détiennent vos appareils approuvés et vos collègues confirmés."
+                "Sur Mac et Windows, TablePro Sync et Team Library n’envoient les mots de passe que chiffrés de bout en bout, avec des clés que détiennent vos appareils approuvés et vos collègues confirmés."
             ],
             "notes": [
                 "Sur Mac, la synchronisation des mots de passe par iCloud transmet aussi les clés des fournisseurs d’IA, jamais votre connexion.",
@@ -233,12 +233,12 @@
             "nav": "Safe Mode",
             "title": "Chaque connexion a son propre niveau de Safe Mode",
             "text": [
-                "Sur Mac, les niveaux sont {macSafeModeLevels} : Alert demande confirmation avant une écriture, les niveaux Safe Mode ajoutent Touch ID ou votre mot de passe, les niveaux Full demandent aussi avant les lectures, et Read-Only refuse les écritures. À tous les niveaux, DROP, TRUNCATE et un DELETE sans WHERE demandent d’abord confirmation.",
-                "Linux propose {linuxSafeModeLevels}, et iPhone et iPad {iosSafeModeLevels}. Une organisation peut imposer un niveau minimal sur ses Mac."
+                "Sur Mac, les niveaux sont {macSafeModeLevels} : Ask First demande confirmation avant une écriture, Ask with Touch ID or Password vérifie aussi que c’est bien vous, et Read-Only refuse les écritures. Un interrupteur étend les deux niveaux Ask aux lectures. À tous les niveaux, DROP, TRUNCATE et un DELETE sans WHERE demandent d’abord confirmation.",
+                "Windows propose {windowsSafeModeLevels}, Linux {linuxSafeModeLevels}, et iPhone et iPad {iosSafeModeLevels}. Une organisation peut imposer un niveau minimal sur ses Mac."
             ],
             "notes": [
                 "Safe Mode rattrape les erreurs dans TablePro ; pour une règle qui doit tenir, utilisez les privilèges de la base de données elle-même.",
-                "Les nouvelles connexions Mac commencent à {macSafeModeDefault}, où les instructions s’exécutent telles quelles, écritures de l’assistant IA comprises."
+                "Les nouvelles connexions Mac commencent à {macSafeModeDefault}, où les instructions s’exécutent telles quelles, et celles de Production à Ask First. Les modifications de l’assistant IA demandent toujours confirmation."
             ],
             "links": [
                 {
@@ -246,7 +246,7 @@
                     "href": "/features/data-editing#safe-mode"
                 },
                 {
-                    "label": "Modes du chat et Agent mode",
+                    "label": "Autorisations de l’assistant",
                     "href": "/features/ai-mcp#agent-mode"
                 }
             ]

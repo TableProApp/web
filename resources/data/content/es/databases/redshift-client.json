@@ -52,7 +52,7 @@
             "title": "Supervisa y haz copias",
             "text": [
                 "El <dashboard>Server Dashboard</dashboard> enumera sesiones y consultas lentas, cancela una consulta con <code>pg_cancel_backend</code> y termina una sesión con <code>pg_terminate_backend</code>, en ambos casos tras confirmar. Ejecuta VACUUM, ANALYZE y GRANT en el editor SQL.",
-                "<backup>Backup Dump y Restore Dump</backup> ejecutan {dumpTool} y pg_restore desde tu Mac, por el túnel SSH de la conexión cuando lo tiene. Instálalos primero con libpq de Homebrew."
+                "<backup>Back Up Database y Restore Database</backup> ejecutan {dumpTool} y pg_restore desde tu Mac, por el túnel SSH de la conexión cuando lo tiene. Instálalos primero con libpq de Homebrew."
             ]
         }
     ],

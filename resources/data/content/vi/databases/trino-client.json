@@ -35,8 +35,8 @@
             "title": "Query xuyên catalog",
             "text": [
                 "Join xuyên catalog bằng tên đầy đủ <code>catalog.schema.table</code>, và duyệt catalog, schema, table và materialized view, với ước tính số dòng lấy từ <code>SHOW STATS</code>. <code>bigint</code> và <code>decimal</code> được đọc thành text chính xác, không qua số thực dấu phẩy động; <code>varbinary</code> hiển thị dạng hex, <code>array</code>, <code>map</code> và <code>row</code> dạng JSON, còn timestamp giữ nguyên giá trị server trả về.",
-                "<explain>Explain</explain> có Logical, Distributed, IO, Validate và Analyze, đều trả về text thô: Validate kiểm tra query mà không chạy, còn Analyze chạy thật và báo thời gian thực tế. <code>SET SESSION</code> giữ hiệu lực tới hết connection, và <ui>Truy vấn > Hủy truy vấn</ui> (Query > Cancel Query) là cách để dừng một query, vì query timeout của connection không áp dụng cho Trino.",
-                "Trino không báo khóa chính, nên <editing>sửa ô</editing> so khớp mọi cột gốc, và các dòng giống hệt nhau thay đổi cùng lúc, không có transaction để hoàn tác. Hãy kiểm tra dòng trùng trước khi sửa."
+                "<explain>Explain</explain> có Logical, Distributed, IO, Validate và Analyze, đều trả về text thô: Validate kiểm tra query mà không chạy, còn Analyze chạy thật và báo thời gian thực tế. <code>SET SESSION</code> giữ hiệu lực tới hết connection, và <ui>Truy vấn > Dừng</ui> (Query > Stop) là cách để dừng một query, vì query timeout của connection không áp dụng cho Trino.",
+                "Trino không báo khóa chính, nên <editing>sửa ô</editing> so khớp mọi cột gốc, và khi có hai dòng giống hệt nhau, không dòng nào bị thay đổi. Hãy viết câu lệnh trong editor."
             ]
         },
         {

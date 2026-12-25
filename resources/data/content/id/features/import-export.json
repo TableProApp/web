@@ -35,7 +35,7 @@
                 "Impor file {importFormats} ke tabel baru atau yang sudah ada, dengan pemetaan kolom yang dapat Anda simpan untuk lain kali. File SQL dijalankan sebagai pernyataan, termasuk dump <code>.sql.gz</code> dan skrip SQL Server dengan <code>GO</code>. Impor berjalan dalam satu transaksi kecuali Anda menonaktifkannya, saat sebuah baris gagal, Anda bisa membatalkan impor, menyimpan baris yang sudah masuk, atau melewati baris yang gagal lalu mengekspornya."
             ],
             "notes": [
-                "Linux mengimpor CSV ke tabel yang sudah ada, serta file SQL. iPhone dan iPad menambahkan baris melalui Pintasan."
+                "Windows dan Linux mengimpor CSV ke tabel yang sudah ada, serta file SQL. iPhone dan iPad mengimpor file CSV, TSV, JSON, dan Excel, serta menjalankan file SQL."
             ],
             "engines": [
                 {
@@ -63,14 +63,14 @@
             "id": "backup",
             "title": "Pencadangan dan pemulihan",
             "text": [
-                "Backup Dump dan Restore Dump menjalankan {backupTools} dengan pengaturan SSH dan TLS koneksi; Anda menginstal alatnya sendiri, kecuali untuk DuckDB. Server-Side Export pada {serverSideExport} menulis melalui Oracle Data Pump, stage Snowflake, atau Cloud Storage, sehingga data tidak pernah melewati Mac Anda."
+                "Back Up Database dan Restore Database menjalankan {backupTools} dengan pengaturan SSH dan TLS koneksi; Anda menginstal alatnya sendiri, kecuali untuk DuckDB."
             ],
             "notes": [
-                "Linux menulis dump SQL tanpa alat eksternal."
+                "Windows dan Linux menulis dump SQL tanpa alat eksternal."
             ],
             "engines": [
                 {
-                    "label": "Backup Dump:",
+                    "label": "Back Up Database:",
                     "list": "backupEngines"
                 }
             ],
@@ -113,7 +113,7 @@
             "id": "iphone",
             "title": "Di iPhone dan iPad",
             "text": [
-                "Salin atau bagikan baris sebagai JSON, CSV, atau pernyataan INSERT, dan tambahkan baris dengan tindakan Pintasan."
+                "Impor dan ekspor file, salin atau bagikan baris, dan tambahkan baris dengan tindakan Pintasan."
             ],
             "links": [
                 {

@@ -35,8 +35,8 @@
             "title": "Kueri lintas katalog",
             "text": [
                 "Gabungkan data lintas katalog dengan nama <code>catalog.schema.table</code> lengkap, dan telusuri katalog, skema, tabel, dan materialized view, dengan perkiraan jumlah baris dari <code>SHOW STATS</code>. <code>bigint</code> dan <code>decimal</code> dibaca sebagai teks persis, bukan floating point; <code>varbinary</code> ditampilkan sebagai hex, <code>array</code>, <code>map</code>, dan <code>row</code> sebagai JSON, dan timestamp mempertahankan nilai yang dikembalikan server.",
-                "<explain>Explain</explain> menyediakan Logical, Distributed, IO, Validate, dan Analyze, masing-masing sebagai teks mentah: Validate memeriksa kueri tanpa menjalankannya, dan Analyze menjalankannya lalu melaporkan waktu sebenarnya. <code>SET SESSION</code> berlaku selama sisa koneksi, dan <ui>Query > Cancel Query</ui> adalah cara menghentikan kueri, karena batas waktu kueri koneksi tidak diteruskan ke Trino.",
-                "Trino tidak melaporkan primary key, sehingga <editing>pengeditan sel</editing> mencocokkan semua kolom asli, dan baris yang identik berubah bersama tanpa transaksi untuk membatalkannya. Periksa duplikat sebelum mengedit."
+                "<explain>Explain</explain> menyediakan Logical, Distributed, IO, Validate, dan Analyze, masing-masing sebagai teks mentah: Validate memeriksa kueri tanpa menjalankannya, dan Analyze menjalankannya lalu melaporkan waktu sebenarnya. <code>SET SESSION</code> berlaku selama sisa koneksi, dan <ui>Query > Stop</ui> adalah cara menghentikan kueri, karena batas waktu kueri koneksi tidak diteruskan ke Trino.",
+                "Trino tidak melaporkan primary key, sehingga <editing>pengeditan sel</editing> mencocokkan semua kolom asli, dan jika dua baris identik, tidak ada yang diubah. Tulis pernyataannya di editor."
             ]
         },
         {

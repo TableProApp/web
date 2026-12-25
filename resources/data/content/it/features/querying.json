@@ -25,7 +25,7 @@
                 "Formatta con <kbd>⌘⇧L</kbd>, attiva Vim mode o passa a qualsiasi tabella, vista o query salvata con Open Quickly (<kbd>⌘⇧O</kbd>)."
             ],
             "notes": [
-                "Su iPhone e iPad, la scheda Query esegue SQL senza completamento automatico."
+                "Su iPhone e iPad i suggerimenti compaiono sopra la tastiera."
             ],
             "docs": "/mac/query"
         },
@@ -37,7 +37,7 @@
                 "Salva le query che riutilizzi oppure collega alla barra laterale una cartella di file <code>.sql</code>, con aggiornamenti bidirezionali e stato Git."
             ],
             "notes": [
-                "Linux ha la cronologia e le query salvate. iPhone e iPad conservano le ultime {historyEntriesIos} query."
+                "Windows e Linux hanno la cronologia e le query salvate. Anche iPhone e iPad, che conservano le ultime {historyEntriesIos} query."
             ],
             "docs": "/mac/history",
             "asset": "features-querying-history"
@@ -122,7 +122,7 @@
             "id": "iphone",
             "title": "Su iPhone e iPad",
             "text": [
-                "La scheda Query evidenzia l’SQL, lo esegue e lo interrompe, e condivide un risultato come JSON, CSV o istruzioni INSERT."
+                "La scheda Query evidenzia l’SQL, suggerisce i nomi, esegue e interrompe le query, ed esporta un risultato come CSV, Excel, JSON, Markdown o SQL."
             ],
             "links": [
                 {

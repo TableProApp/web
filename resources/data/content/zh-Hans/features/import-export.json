@@ -35,7 +35,7 @@
                 "将 {importFormats} 文件导入新表或已有表，列映射可保存供下次使用。SQL 文件作为语句运行，包括 <code>.sql.gz</code> 转储和使用 <code>GO</code> 的 SQL Server 脚本。除非关闭，导入使用一个事务；出现失败行时，可回滚、保留已导入的行，或跳过失败行并将其导出。"
             ],
             "notes": [
-                "Linux 可将 CSV 导入已有表，并导入 SQL 文件。iPhone 和 iPad 通过快捷指令添加行。"
+                "Windows 和 Linux 可将 CSV 导入已有表，并导入 SQL 文件。iPhone 和 iPad 可导入 CSV、TSV、JSON 和 Excel 文件，并运行 SQL 文件。"
             ],
             "engines": [
                 {
@@ -63,14 +63,14 @@
             "id": "backup",
             "title": "备份和恢复",
             "text": [
-                "Backup Dump 和 Restore Dump 使用连接的 SSH 和 TLS 设置运行 {backupTools}；除 DuckDB 外，工具需自行安装。{serverSideExport} 上的 Server-Side Export 通过 Oracle Data Pump、Snowflake 暂存区或 Cloud Storage 写入，数据不经过您的 Mac。"
+                "Back Up Database 和 Restore Database 使用连接的 SSH 和 TLS 设置运行 {backupTools}；除 DuckDB 外，工具需自行安装。"
             ],
             "notes": [
-                "Linux 无需外部工具即可写出 SQL 转储。"
+                "Windows 和 Linux 无需外部工具即可写出 SQL 转储。"
             ],
             "engines": [
                 {
-                    "label": "Backup Dump：",
+                    "label": "Back Up Database：",
                     "list": "backupEngines"
                 }
             ],
@@ -113,7 +113,7 @@
             "id": "iphone",
             "title": "在 iPhone 和 iPad 上",
             "text": [
-                "将行复制或分享为 JSON、CSV 或 INSERT 语句，并通过快捷指令操作添加行。"
+                "导入和导出文件，复制或分享行，并通过快捷指令操作添加行。"
             ],
             "links": [
                 {

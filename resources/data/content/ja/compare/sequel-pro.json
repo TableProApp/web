@@ -116,12 +116,6 @@
                 "href": null
             },
             {
-                "text": "MySQL と MariaDB は TCP 接続のみで、ローカルソケットファイルでは接続しません。",
-                "cite": [],
-                "feature": null,
-                "href": null
-            },
-            {
                 "text": "一部の機能は有料です。Pro は {starterExamples} などを追加します。",
                 "cite": [],
                 "feature": null,
@@ -134,7 +128,7 @@
         "steps": [],
         "after": [
             "Sequel Ace の「Migrating from Sequel Pro」ガイドに従い、お気に入りファイルと設定をコピーします。ガイドによるとパスワードは自動移行せず、移行スクリプトがあり、SSH 鍵は再選択が必要です。",
-            "TablePro で <ui>File > Import > Import from Other App…</ui> を選び、Sequel Ace を選択して <ui>Include passwords</ui> を有効にします。",
+            "TablePro で <ui>File > Import > Import from Another App…</ui> を選び、Sequel Ace を選択して <ui>Include passwords</ui> を有効にします。",
             "どちらのアプリも削除する前に、パスワードのある接続を開いて移行を確認してください。"
         ],
         "docs": "/mac/switch"

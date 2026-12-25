@@ -1,7 +1,7 @@
 {
     "seo": {
         "title": "{devices}용 Google BigQuery 클라이언트",
-        "description": "서비스 계정·ADC·OAuth로 BigQuery를 쿼리합니다. Dry Run으로 비용을 확인하고 Max Bytes Billed로 지출을 제한하며 Cloud Storage로 내보냅니다."
+        "description": "서비스 계정·ADC·OAuth로 BigQuery를 쿼리합니다. Dry Run으로 비용을 확인하고 Max Bytes Billed로 지출을 제한합니다."
     },
     "og": {
         "kicker": "데이터베이스",
@@ -17,8 +17,7 @@
     "links": {
         "cloudAuth": "/features/connections#cloud-auth",
         "explain": "/features/querying#explain",
-        "export": "/features/import-export#export",
-        "backup": "/features/import-export#backup"
+        "export": "/features/import-export#export"
     },
     "bands": [
         {
@@ -47,7 +46,7 @@
     ],
     "family": [],
     "moveData": [
-        "테이블이나 쿼리 결과를 Mac에 {exportFormats}로 <export>내보내세요</export>. <backup>Server-Side Export</backup>는 <code>EXPORT DATA</code>로 CSV, Parquet, 줄바꿈 구분 JSON을 <code>gs://</code> 경로에 내보내므로 파일이 Mac을 거치지 않습니다."
+        "테이블이나 쿼리 결과를 Mac에 {exportFormats}로 <export>내보내세요</export>."
     ],
     "iphone": [],
     "faq": [

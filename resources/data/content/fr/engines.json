@@ -15,8 +15,7 @@
         "tagline": "T-SQL, lots GO et PRINT ; Kerberos et Entra ID.",
         "limits": {
             "no-named-instances": "Les instances nommées ne sont pas prises en charge. Connectez-vous au port TCP de l’instance.",
-            "no-ntlm": "NTLM n’est pas pris en charge. Utilisez une connexion SQL Server, Kerberos ou Microsoft Entra ID.",
-            "no-explain": "Il n’y a ni EXPLAIN ni vue du plan d’exécution pour SQL Server.",
+            "no-ntlm": "NTLM n’est pas pris en charge sur Mac. Utilisez une connexion SQL Server, Kerberos ou Microsoft Entra ID.",
             "scripts-not-in-transaction": "Un script s’exécute hors des transactions ouvertes par TablePro, comme dans SQL Server Management Studio ; les instructions exécutées avant une erreur restent donc appliquées.",
             "ios-tls-not-verified": "Sur iPhone et iPad, TLS peut être exigé, mais le certificat serveur n’est pas vérifié."
         }
@@ -27,8 +26,7 @@
             "no-encryption": "Les bases chiffrées, comme les fichiers SQLCipher et SEE, ne s’ouvrent pas. Déchiffrez d’abord le fichier.",
             "no-primary-key-changes": "Une clé primaire ne peut être ajoutée, supprimée ni déplacée.",
             "ios-file-copied": "Sur iPhone et iPad, le fichier choisi est copié dans l’application et les modifications affectent cette copie.",
-            "extensions-local-file-only": "Les extensions ne se chargent que pour un fichier lu sur ce Mac. Une base ouverte sur un serveur SSH ne peut pas les charger ; une copie en lecture seule le peut.",
-            "attached-files-not-listed": "Un fichier ajouté avec ATTACH dans l’éditeur peut être interrogé, mais n’apparaît pas dans la barre latérale."
+            "extensions-local-file-only": "Les extensions ne se chargent que pour un fichier lu sur ce Mac. Une base ouverte sur un serveur SSH ne peut pas les charger ; une copie en lecture seule le peut."
         }
     },
     "mongodb": {
@@ -43,11 +41,9 @@
         "tagline": "Clés et TTL ; Standalone, Sentinel et Cluster.",
         "limits": {
             "string-values-only": "Seules les chaînes peuvent être modifiées dans la grille. Modifiez listes, ensembles, hachages, ensembles triés et flux avec des commandes.",
-            "no-pubsub": "Aucune vue pub/sub. PUBLISH s’exécute comme commande, sans abonnement.",
             "key-tree-cap": "L’arborescence de la barre latérale charge au maximum {value} clés.",
-            "filter-match-cap": "Un filtre de clés s’arrête après {value} correspondances.",
             "cluster-db0-only": "Une connexion Cluster utilise la base 0, sauf sur un cluster Valkey configuré avec plusieurs bases.",
-            "ios-query-tab-only": "Sur iPhone et iPad, les clés ne s’ouvrent pas dans le navigateur de tables. Exécutez des commandes dans l’onglet Query."
+            "ios-keys-read-only": "Sur iPhone et iPad, vous pouvez consulter les clés, mais seules des commandes les modifient."
         }
     },
     "mariadb": {
@@ -61,7 +57,7 @@
         "tagline": "TiDB et TiDB Cloud via le pilote MySQL.",
         "limits": {
             "no-triggers-or-routines": "Aucun déclencheur, routine stockée ou événement.",
-            "no-dashboard-or-dump": "Ni Server Dashboard ni Backup Dump. Exportez avec Dumpling de TiDB.",
+            "no-dashboard-or-dump": "Ni Server Dashboard ni Back Up Database. Exportez avec Dumpling de TiDB.",
             "structure-sync-same-engine": "Compare & Sync génère des scripts de structure uniquement entre bases TiDB, pas entre TiDB et MySQL ou MariaDB."
         }
     },
@@ -69,7 +65,7 @@
         "tagline": "Locataires en mode MySQL, directement ou via OBProxy.",
         "limits": {
             "mysql-mode-only": "Seuls les tenants en mode MySQL se connectent. Ceux en mode Oracle sont refusés.",
-            "no-dashboard-or-dump": "Ni Server Dashboard ni Backup Dump.",
+            "no-dashboard-or-dump": "Ni Server Dashboard ni Back Up Database.",
             "structure-sync-same-engine": "Compare & Sync génère des scripts de structure uniquement entre bases OceanBase, pas entre OceanBase et MySQL ou MariaDB."
         }
     },
@@ -85,7 +81,6 @@
     "redshift": {
         "tagline": "Clusters Redshift et Serverless ; clés de distribution et de tri.",
         "limits": {
-            "no-aws-iam": "L’authentification AWS IAM n’est pas disponible pour Redshift. Connectez-vous comme utilisateur de base.",
             "structure-read-only": "L’onglet Structure est en lecture seule. Exécutez du DDL dans l’éditeur.",
             "ios-synced-only": "Sur iPhone et iPad, une connexion Redshift ne s’ouvre que si elle a été synchronisée ou importée depuis un Mac."
         }
@@ -94,7 +89,7 @@
         "tagline": "CockroachDB et CockroachDB Cloud via le pilote PostgreSQL.",
         "limits": {
             "structure-read-only": "L’onglet Structure est en lecture seule. Exécutez les changements de schéma en SQL dans l’éditeur.",
-            "no-dump-or-maintenance": "Ni Backup Dump, ni Restore Dump, ni maintenance de tables. Utilisez BACKUP et RESTORE de CockroachDB."
+            "no-dump-or-maintenance": "Ni Back Up Database, ni Restore Database, ni maintenance de tables. Utilisez BACKUP et RESTORE de CockroachDB."
         }
     },
     "pglite": {
@@ -109,8 +104,6 @@
         "tagline": "SQL et PL/SQL ; sans Oracle Instant Client.",
         "limits": {
             "no-wallet-os-auth-kerberos-ldap": "Les wallets Oracle, l’authentification système, Kerberos et LDAP ne sont pas pris en charge. Utilisez un nom de service ou SID et un mot de passe.",
-            "no-explain": "Il n’y a ni EXPLAIN ni vue du plan d’exécution pour Oracle.",
-            "no-users-roles": "Users & Roles n’est pas disponible. Gérez les comptes avec CREATE USER et GRANT dans l’éditeur.",
             "no-packages": "Les packages ne sont pas listés dans la barre latérale. Les procédures et fonctions autonomes le sont."
         }
     },
@@ -127,6 +120,7 @@
         "tagline": "Bases DuckDB ; SQL sur Parquet, CSV et JSON.",
         "limits": {
             "one-writer-per-file": "Un seul processus écrit dans un fichier DuckDB à la fois tant que la connexion reste ouverte.",
+            "file-access-off-by-default": "Les requêtes ne peuvent pas lire d’autres fichiers tant que vous n’activez pas Allow File Access sur la connexion.",
             "extensions-download-on-first-use": "Le pilote comprend les fonctions de base et extensions JSON, Parquet, ICU et autocomplétion. Les autres, comme httpfs, se téléchargent depuis DuckDB à la première requête en ayant besoin.",
             "remote-quack-experimental": "Les connexions distantes via Quack sont expérimentales."
         }
@@ -135,20 +129,31 @@
         "tagline": "Keyspaces CQL ; connexion IAM à Amazon Keyspaces.",
         "limits": {
             "scalar-edits-only": "Seules les colonnes scalaires sont modifiables dans la grille. Collections, tuples, types utilisateur et durées nécessitent UPDATE dans l’éditeur.",
-            "no-consistency-level": "Aucun réglage de niveau de cohérence. Les instructions utilisent LOCAL_ONE, valeur par défaut du pilote.",
             "no-astra-bundle": "DataStax Astra DB ne se connecte pas, car son paquet de connexion sécurisée ne peut être chargé.",
-            "no-views-or-types-in-sidebar": "Les vues matérialisées et types utilisateur ne sont pas listés dans la barre latérale."
+            "no-views-in-sidebar": "Les vues matérialisées ne sont pas listées dans la barre latérale."
         }
     },
     "scylladb": {
         "tagline": "CQL via le pilote Cassandra.",
         "limits": {}
     },
+    "bigtable": {
+        "tagline": "Lignes et familles de colonnes via l’API de Google.",
+        "limits": {
+            "row-key-fixed": "Une clé de ligne ne peut pas être modifiée. Dupliquez la ligne avec une nouvelle clé, puis supprimez l’ancienne."
+        }
+    },
     "dynamodb": {
         "tagline": "PartiQL, lectures selon les clés et capacité consommée.",
         "limits": {
             "one-account-and-region": "Chaque connexion couvre un compte AWS dans une région.",
             "no-dax-or-truncate": "Les endpoints DAX ne sont pas pris en charge et Tronquer n’est pas proposé."
+        }
+    },
+    "memcached": {
+        "tagline": "Clés et valeurs, avec les métriques du serveur.",
+        "limits": {
+            "keys-may-be-missing": "Memcached n’est pas fait pour lister les clés : certaines peuvent manquer."
         }
     },
     "bigquery": {
@@ -180,7 +185,7 @@
     "libsql": {
         "tagline": "Fichiers libSQL locaux et serveurs sqld distants.",
         "limits": {
-            "dump-local-file-only": "Backup Dump fonctionne uniquement pour un fichier libSQL local, pas une base distante."
+            "dump-local-file-only": "Back Up Database fonctionne uniquement pour un fichier libSQL local, pas une base distante."
         }
     },
     "elasticsearch": {
@@ -201,7 +206,6 @@
     "kafka": {
         "tagline": "Messages des topics, retard des consommateurs et KafkaQL.",
         "limits": {
-            "no-schema-registry": "Schema Registry n’est pas lu ; les valeurs Avro et Protobuf apparaissent donc en octets bruts.",
             "no-topic-create-or-offset-reset": "La création de topics, leur configuration et la réinitialisation des offsets des groupes de consommateurs ne sont pas prises en charge.",
             "approximate-counts": "Les nombres de messages sont approximatifs."
         }
@@ -211,6 +215,24 @@
         "limits": {
             "no-syntax-highlighting": "SurrealQL n’a pas de coloration syntaxique dans l’éditeur.",
             "no-live-queries": "Les requêtes en direct ne sont pas prises en charge. Relancez la requête pour voir les nouveaux enregistrements."
+        }
+    },
+    "firestore": {
+        "tagline": "Collections et documents via l’API de Google.",
+        "limits": {
+            "no-text-search": "Firestore ne cherche pas dans le texte : un filtre « contient » ne fonctionne que sur les listes."
+        }
+    },
+    "firebase-realtime-database": {
+        "tagline": "Chemins et valeurs via l’API de Google.",
+        "limits": {
+            "one-column-filter": "Filtrez sur une colonne, et triez uniquement sur la même."
+        }
+    },
+    "neo4j": {
+        "tagline": "Requêtes Cypher via Bolt.",
+        "limits": {
+            "table-read-only": "Les lignes sont en lecture seule dans la grille. Modifiez les données avec Cypher."
         }
     },
     "teradata": {
@@ -223,8 +245,25 @@
     "trino": {
         "tagline": "SQL entre catalogues via l’API REST de Trino.",
         "limits": {
-            "no-presto": "Les serveurs Presto ne sont pas pris en charge.",
             "no-kerberos-or-oauth": "L’authentification Kerberos et OAuth n’est pas prise en charge."
+        }
+    },
+    "presto": {
+        "tagline": "SQL entre catalogues avec le pilote Trino.",
+        "limits": {
+            "first-page-only": "Seule la première page d’une table s’affiche. Filtrez-la ou interrogez les autres lignes."
+        }
+    },
+    "starrocks": {
+        "tagline": "SQL analytique via le protocole MySQL, avec EXPLAIN.",
+        "limits": {
+            "structure-read-only": "L’onglet Structure est en lecture seule. Modifiez les tables avec SQL."
+        }
+    },
+    "influxdb": {
+        "tagline": "Séries temporelles en SQL, pour InfluxDB 2 et 3.",
+        "limits": {
+            "table-read-only": "Les lignes sont en lecture seule dans la grille. InfluxDB 1 n’est pas pris en charge."
         }
     },
     "beancount": {
@@ -252,6 +291,12 @@
             "graphql-reads-rest-writes": "GraphQL ne fait que lire. Navigation et modifications de lignes passent par les endpoints REST Weaviate."
         }
     },
+    "qdrant": {
+        "tagline": "Points, payloads et vecteurs via REST.",
+        "limits": {
+            "whole-word-filter": "Un filtre « contient » ne trouve que des mots entiers."
+        }
+    },
     "cloudflare-r2-sql": {
         "tagline": "SQL en lecture seule sur les tables Iceberg dans R2.",
         "limits": {
@@ -263,7 +308,13 @@
     "dameng": {
         "tagline": "Requêtes DM8 via le protocole natif, EXPLAIN et tunnels SSH.",
         "limits": {
-            "no-tls": "TLS n’est pas pris en charge. Accédez à un serveur hors d’un réseau privé via un tunnel SSH."
+            "verify-needs-own-certificate": "Verify Identity exige un certificat propre au serveur. Ceux fournis avec DM8 ne passent pas la vérification."
+        }
+    },
+    "kingbasees": {
+        "tagline": "Édition SQL, diagrammes EXPLAIN, utilisateurs et sessions.",
+        "limits": {
+            "compatibility-modes": "Se connecte aux bases en mode PostgreSQL ou Oracle, pas en mode MySQL ou SQL Server."
         }
     },
     "sap-hana": {

@@ -34,7 +34,7 @@
             "id": "work",
             "title": "Telusuri dan jalankan CQL",
             "text": [
-                "Grid menampilkan koleksi, tipe yang ditentukan pengguna, durasi, vektor, dan blob; hasil editor hanya baca, jadi edit baris di tabel yang dibuka dari sidebar. CQL tidak memiliki OFFSET, sehingga halaman dibaca maju dari baris pertama dan melompat ke halaman yang jauh membaca setiap halaman sebelumnya. Baris datang dalam urutan token, dan header kolom tidak mengurutkannya ulang. <ui>Count Exactly</ui> menjalankan <code>SELECT COUNT(*)</code>, yang membaca setiap partisi.",
+                "Grid menampilkan koleksi, tipe yang ditentukan pengguna, durasi, vektor, dan blob; hasil editor hanya baca, jadi edit baris di tabel yang dibuka dari sidebar. CQL tidak memiliki OFFSET, sehingga halaman dibaca maju dari baris pertama dan melompat ke halaman yang jauh membaca setiap halaman sebelumnya. Baris datang dalam urutan token, dan header kolom tidak mengurutkannya ulang. <ui>Count Rows Exactly</ui> menjalankan <code>SELECT COUNT(*)</code>, yang membaca setiap partisi.",
                 "<filters>Filter</filters> menambahkan <code>ALLOW FILTERING</code>, sehingga server membaca setiap partisi kecuali filter menetapkan seluruh partition key. Mengandung, diawali, dan diakhiri memerlukan indeks SASI atau SAI, dan kondisi hanya digabungkan dengan AND, karena CQL tidak memiliki OR. Pengeditan diperiksa sebagai tipe CQL dan ditulis berdasarkan primary key lengkap, <ui>Add Row</ui> menggunakan <code>INSERT … IF NOT EXISTS</code>, dan kunci diubah dengan menghapus lalu memasukkan ulang baris. Kolom counter memerlukan <code>UPDATE … SET c = c + 1</code> di editor."
             ]
         },
@@ -69,7 +69,7 @@
         {
             "id": "views-and-types",
             "question": "Bagaimana cara melihat materialized view dan tipe yang ditentukan pengguna?",
-            "answer": "Jalankan kueri pada keyspace <code>system_schema</code> di editor CQL, misalnya <code>SELECT * FROM system_schema.views</code> atau <code>system_schema.types</code>."
+            "answer": "Tipe buatan pengguna tercantum di bawah Types di sidebar. Untuk materialized view, jalankan kueri pada keyspace <code>system_schema</code>, misalnya <code>SELECT * FROM system_schema.views</code>."
         },
         {
             "id": "cassandra-2",

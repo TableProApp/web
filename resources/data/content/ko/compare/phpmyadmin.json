@@ -37,7 +37,7 @@
         },
         "designer": {
             "label": "스키마 다이어그램",
-            "tablepro": "무료 읽기 전용 ER 다이어그램, PNG·SQL로 내보내기"
+            "tablepro": "편집할 수 있는 ER 다이어그램, PNG, SVG, PDF, Mermaid, Graphviz DOT로 내보내기, 무료"
         },
         "queryByExample": {
             "label": "예제 기반 쿼리(QBE)",
@@ -117,7 +117,7 @@
                 "href": null
             },
             {
-                "text": "연결마다 Silent부터 Read-Only까지 <link>Safe Mode</link>가 있고 엄격한 수준은 Touch ID를 씁니다.",
+                "text": "연결마다 Off부터 Read-Only까지 <link>Safe Mode</link>가 있고 엄격한 수준은 Touch ID를 씁니다.",
                 "cite": [],
                 "feature": null,
                 "href": "/features/data-editing#safe-mode"
@@ -129,7 +129,7 @@
                 "href": "/databases"
             },
             {
-                "text": "<link>가져오기·내보내기</link>는 Mac에서 실행해 CSV·JSON·XLSX·SQL을 넣고 CSV·JSON·SQL·XLSX·Markdown·HTML·XML로 내보냅니다.",
+                "text": "<link>가져오기·내보내기</link>는 Mac에서 실행해 CSV·JSON·XLSX·SQL을 넣고 CSV·JSON·SQL·XLSX·Markdown으로 내보냅니다.",
                 "cite": [],
                 "feature": null,
                 "href": "/features/import-export"

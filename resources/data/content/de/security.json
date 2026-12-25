@@ -33,7 +33,7 @@
             "text": [
                 "Die Mac-App speichert Passwörter, Passphrasen von Schlüsseln, API-Schlüssel von KI-Anbietern und deine Anmeldung im macOS-Schlüsselbund. iPhone und iPad nutzen ebenfalls den Schlüsselbund, Windows die Anmeldeinformationsverwaltung und Linux einen Secret-Service-Schlüsselbund wie GNOME Keyring oder KWallet.",
                 "iCloud Sync ist aus, bis du es einschaltest, und Passwörter werden nur dann über den iCloud-Schlüsselbund synchronisiert, wenn du zusätzlich <ui>Passwords</ui> auf dem Mac oder <ui>Sync Passwords</ui> auf iPhone und iPad einschaltest.",
-                "Auf dem Mac senden TablePro Sync und Team Library Passwörter nur Ende-zu-Ende-verschlüsselt, mit Schlüsseln, die deine freigegebenen Geräte und bestätigten Teammitglieder haben."
+                "Auf Mac und Windows senden TablePro Sync und Team Library Passwörter nur Ende-zu-Ende-verschlüsselt, mit Schlüsseln, die deine freigegebenen Geräte und bestätigten Teammitglieder haben."
             ],
             "notes": [
                 "Auf dem Mac überträgt die Passwortsynchronisierung über iCloud auch die API-Schlüssel von KI-Anbietern, nie deine Anmeldung.",
@@ -233,12 +233,12 @@
             "nav": "Safe Mode",
             "title": "Jede Verbindung hat ihre eigene Safe-Mode-Stufe",
             "text": [
-                "Auf dem Mac gibt es die Stufen {macSafeModeLevels}: Alert fragt vor einem Schreibvorgang, die Safe-Mode-Stufen verlangen zusätzlich Touch ID oder dein Passwort, die Full-Stufen fragen auch vor Lesevorgängen, und Read-Only verweigert Schreibvorgänge. Auf jeder Stufe fragen DROP, TRUNCATE und ein DELETE ohne WHERE zuerst nach.",
-                "Linux hat {linuxSafeModeLevels}, iPhone und iPad haben {iosSafeModeLevels}. Eine Organisation kann auf ihren Macs eine Mindeststufe erzwingen."
+                "Auf dem Mac gibt es die Stufen {macSafeModeLevels}: Ask First fragt vor einem Schreibvorgang, Ask with Touch ID or Password prüft zusätzlich, ob du es bist, und Read-Only verweigert Schreibvorgänge. Ein Schalter erweitert beide Ask-Stufen auf Lesevorgänge. Auf jeder Stufe fragen DROP, TRUNCATE und ein DELETE ohne WHERE zuerst nach.",
+                "Windows hat {windowsSafeModeLevels}, Linux {linuxSafeModeLevels}, iPhone und iPad haben {iosSafeModeLevels}. Eine Organisation kann auf ihren Macs eine Mindeststufe erzwingen."
             ],
             "notes": [
                 "Safe Mode fängt Fehler innerhalb von TablePro ab; für eine Regel, die gelten muss, nutze die Rechte der Datenbank selbst.",
-                "Neue Mac-Verbindungen starten mit {macSafeModeDefault}, wo Anweisungen unverändert laufen, auch die Schreibvorgänge des KI-Assistenten."
+                "Neue Mac-Verbindungen starten mit {macSafeModeDefault}, wo Anweisungen unverändert laufen, Production-Verbindungen mit Ask First. Änderungen des KI-Assistenten fragen immer zuerst nach."
             ],
             "links": [
                 {
@@ -246,7 +246,7 @@
                     "href": "/features/data-editing#safe-mode"
                 },
                 {
-                    "label": "Chat-Modi und Agent mode",
+                    "label": "Berechtigungen des Assistenten",
                     "href": "/features/ai-mcp#agent-mode"
                 }
             ]

@@ -25,7 +25,7 @@
             ],
             "title": "Conecte com segurança",
             "text": [
-                "Crie um túnel SSH com senha ou chave privada e confie na chave de host do servidor na primeira conexão. Configure o TLS por conexão, com verificação de certificados e certificados de cliente quando o banco de dados oferece suporte. Senhas e chaves coladas ficam no Keychain."
+                "Crie um túnel SSH com senha ou chave privada, passando por jump hosts se preciso, e confie na chave de host do servidor na primeira conexão. Configure o TLS por conexão, com verificação de certificados e certificados de cliente quando o banco de dados oferece suporte. Senhas e chaves coladas ficam no Keychain."
             ],
             "asset": "ios-connect"
         },
@@ -33,7 +33,7 @@
             "id": "browse",
             "title": "Explore e edite",
             "text": [
-                "Leia as linhas como cartões, ordene, pesquise e filtre com AND ou OR, e toque em uma chave estrangeira para ver a linha para a qual ela aponta. Edite um valor ou defina-o como NULL e confirme o salvamento. Insira e exclua linhas, ou trunque e elimine uma tabela. Editar ou excluir uma linha exige uma chave primária."
+                "Leia as linhas como cartões ou em grade, ordene, pesquise e filtre com AND ou OR, e toque em uma chave estrangeira para ver a linha para a qual ela aponta. Edite um valor ou defina-o como NULL e confirme o salvamento. Insira e exclua linhas, ou trunque e elimine uma tabela. Editar ou excluir uma linha exige uma chave primária."
             ],
             "asset": "ios-browse"
         },
@@ -41,7 +41,7 @@
             "id": "query",
             "title": "Execute consultas",
             "text": [
-                "Escreva SQL com destaque de sintaxe e execute ou pare a consulta. Compartilhe resultados em JSON, CSV ou instruções INSERT. Os resultados guardam até {results} linhas, e o histórico mantém suas últimas {history} consultas no dispositivo. Uma Live Activity acompanha a consulta em execução na Tela Bloqueada."
+                "Escreva SQL com destaque de sintaxe e sugestões, e execute ou pare a consulta. Salve as consultas que você reutiliza e exporte resultados em CSV, Excel, JSON, Markdown ou SQL. Os resultados guardam até {results} linhas, e o histórico mantém suas últimas {history} consultas no dispositivo. Uma Live Activity acompanha a consulta em execução na Tela Bloqueada."
             ],
             "asset": "ios-query"
         },
@@ -49,7 +49,7 @@
             "id": "safe-mode",
             "title": "Safe Mode",
             "text": [
-                "Dê um nível a cada conexão: {levels}. Confirm Writes pergunta antes que uma instrução altere dados, e Read-Only a bloqueia. Uma instrução que o app não consegue classificar conta como gravação. Face ID ou Touch ID podem bloquear o app ao abrir e após o Auto-Lock."
+                "Dê um nível a cada conexão: {levels}. Ask First pergunta antes que uma instrução altere dados, Ask with Face ID or Passcode também verifica que é você, e Read-Only a bloqueia. Uma instrução que o app não consegue classificar conta como gravação. Face ID ou Touch ID podem bloquear o app ao abrir e após o Auto-Lock."
             ],
             "asset": "ios-safe-mode"
         },
@@ -68,7 +68,7 @@
             "id": "mac",
             "title": "Com seu Mac",
             "text": [
-                "Ative o iCloud Sync para compartilhar conexões, grupos e tags com seu Mac pela sua própria conta do iCloud. As senhas só sincronizam com Sync Passwords ativado, e o Mac precisa de Pro ou Team para sincronizar. Com a sincronização ativada, o Handoff retoma uma tabela aberta no outro dispositivo."
+                "Ative o iCloud Sync para compartilhar conexões, grupos, tags e consultas salvas com seu Mac pela sua própria conta do iCloud. As senhas só sincronizam com Sync Passwords ativado, e o Mac precisa de Pro ou Team para sincronizar. Com a sincronização ativada, o Handoff retoma uma tabela aberta no outro dispositivo."
             ],
             "asset": "diagram-icloud-sync"
         }
@@ -83,7 +83,7 @@
                 ],
                 "title": "O que fica no Mac",
                 "text": [
-                    "O assistente de IA, o servidor MCP e os plugins de drivers estão no TablePro para Mac, não neste app. Assim como consultas salvas, preenchimento automático, EXPLAIN e diagramas ER. Compare & Sync, Query Insights, Result Charts e Data Rewind também estão lá, com importação e exportação de arquivos e backups. O mesmo vale para hosts intermediários SSH, autenticação do Windows e navegação por chaves Redis."
+                    "O assistente de IA, o servidor MCP e os plugins de drivers estão no TablePro para Mac, não neste app. Assim como EXPLAIN, diagramas ER, backups e autenticação do Windows. Compare & Sync, Query Insights, Result Charts e Data Rewind também estão lá."
                 ],
                 "links": [
                     {

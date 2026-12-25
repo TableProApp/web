@@ -36,7 +36,7 @@
             "title": "연결",
             "text": [
                 "호스트, 포트, 사용자를 입력하거나 <code>mysql://</code> URL을 붙여 넣으세요. MySQL 8의 <code>caching_sha2_password</code> 계정을 지원합니다. 데이터베이스는 선택 사항이며, 데이터베이스를 전환해도 같은 연결을 유지합니다.",
-                "새 연결의 SSL은 Preferred로 시작하며, TLS 핸드셰이크가 실패한 경우에만 평문으로 전환합니다. 엄격하게 검증하려면 제공업체 인증서와 함께 Verify CA 또는 Verify Identity를 선택하세요. Amazon RDS와 Aurora는 연결할 때마다 새 토큰으로 <cloudAuth>AWS IAM</cloudAuth> 로그인을 하며, <importApps>Import from Other App</importApps>은 Sequel Ace 즐겨찾기를 읽습니다."
+                "새 연결의 SSL은 Preferred로 시작하며, TLS 핸드셰이크가 실패한 경우에만 평문으로 전환합니다. 엄격하게 검증하려면 제공업체 인증서와 함께 Verify CA 또는 Verify Identity를 선택하세요. Amazon RDS와 Aurora는 연결할 때마다 새 토큰으로 <cloudAuth>AWS IAM</cloudAuth> 로그인을 하며, <importApps>Import from Another App</importApps>은 Sequel Ace 즐겨찾기를 읽습니다."
             ]
         },
         {
@@ -60,7 +60,7 @@
             "title": "관리",
             "text": [
                 "<administer>Users & Roles</administer>는 개별 열 수준까지 권한을 표시합니다. Server Dashboard는 세션, 서버 지표와 느린 쿼리를 나열하며, <code>KILL QUERY</code>로 쿼리를 취소하거나 <code>KILL</code>로 세션을 종료합니다. PROCESS 권한이 없는 계정은 자신의 세션만 볼 수 있습니다. 테이블 유지 관리는 OPTIMIZE, ANALYZE, CHECK, REPAIR TABLE을 실행하기 전에 보여 줍니다.",
-                "Mac에 MySQL 클라이언트 도구가 설치되어 있으면 <backup>Backup Dump</backup>는 {dumpTool}를, Restore Dump는 mysql 클라이언트를 연결의 SSH 터널로 실행합니다. 복원은 덤프가 지정한 객체를 대체합니다."
+                "Mac에 MySQL 클라이언트 도구가 설치되어 있으면 <backup>Back Up Database</backup>는 {dumpTool}를, Restore Database는 mysql 클라이언트를 연결의 SSH 터널로 실행합니다. 복원은 덤프가 지정한 객체를 대체합니다."
             ]
         }
     ],
@@ -108,17 +108,17 @@
         {
             "id": "socket",
             "question": "로컬 MySQL 소켓으로 연결할 수 있나요?",
-            "answer": "이 Mac의 서버라면 가능합니다. <ui>Connect Using</ui>을 <ui>Socket</ui>으로 설정하고 소켓 파일 경로를 입력하세요. 호스트와 포트는 양식에서 사라지며, SSH 터널로는 소켓 파일에 닿을 수 없습니다."
+            "answer": "이 Mac의 서버라면 가능합니다. <ui>주소</ui> (Address)를 <ui>Unix 소켓</ui> (Unix Socket)으로 설정하고 소켓 파일 경로를 입력하세요. 호스트와 포트는 양식에서 사라지며, SSH 터널로는 소켓 파일에 닿을 수 없습니다."
         },
         {
             "id": "mysqldump",
             "question": "MySQL 클라이언트 도구를 설치해야 하나요?",
-            "answer": "{dumpTool}와 mysql을 실행하는 Backup Dump와 Restore Dump에만 필요합니다. 연결, 쿼리, 편집은 앱에 포함된 드라이버를 사용합니다."
+            "answer": "{dumpTool}와 mysql을 실행하는 Back Up Database와 Restore Database에만 필요합니다. 연결, 쿼리, 편집은 앱에 포함된 드라이버를 사용합니다."
         },
         {
             "id": "er-diagram",
             "question": "ER 다이어그램에서 스키마를 설계할 수 있나요?",
-            "answer": "아니요. <erDiagram>ER 다이어그램</erDiagram>은 PNG나 SQL로 내보낼 수 있는 읽기 전용 스키마 그림입니다. 테이블은 Structure 탭이나 SQL로 변경하세요."
+            "answer": "네. <erDiagram>ER 다이어그램</erDiagram>에서 테이블을 추가하고, 열을 변경하고, 외래 키를 연결한 뒤 실행 전에 SQL을 검토합니다."
         }
     ],
     "otherTools": {

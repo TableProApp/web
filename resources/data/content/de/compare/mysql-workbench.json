@@ -37,7 +37,7 @@
         },
         "enterpriseBackup": {
             "label": "Sicherungen",
-            "tablepro": "Kostenlos: Backup Dump und Restore Dump führen mysqldump und mysql aus, die du selbst installierst"
+            "tablepro": "Kostenlos: Back Up Database und Restore Database führen mysqldump und mysql aus, die du selbst installierst"
         },
         "migration": {
             "label": "Migration zu MySQL HeatWave",
@@ -112,7 +112,7 @@
                 "href": null
             },
             {
-                "text": "<link>Backup Dump</link> führt mysqldump aus und Restore Dump mysql, daher brauchen Sicherungen kein MySQL Enterprise Backup. Beide sind kostenlos.",
+                "text": "<link>Back Up Database</link> führt mysqldump aus und Restore Database mysql, daher brauchen Sicherungen kein MySQL Enterprise Backup. Beide sind kostenlos.",
                 "cite": [
                     "cells.enterpriseBackup"
                 ],
@@ -144,12 +144,6 @@
             },
             {
                 "text": "TablePro hat keine Anbindung an MySQL Enterprise Backup und keinen Migrationsassistenten für MySQL HeatWave.",
-                "cite": [],
-                "feature": null,
-                "href": null
-            },
-            {
-                "text": "Es verbindet sich mit MySQL ausschließlich über TCP, nicht über eine lokale Socket-Datei.",
                 "cite": [],
                 "feature": null,
                 "href": null

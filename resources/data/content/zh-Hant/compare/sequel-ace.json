@@ -101,7 +101,7 @@
                 "href": "/features/ai-mcp"
             },
             {
-                "text": "<link>MySQL 工作</link>中 EXPLAIN 圖示，ER 圖匯出 PNG 或 SQL，編輯器有 Vim 模式，全部免費。",
+                "text": "<link>MySQL 工作</link>中 EXPLAIN 圖示，ER 圖可編輯資料表，編輯器有 Vim 模式，全部免費。",
                 "cite": [],
                 "feature": null,
                 "href": "/mysql-client"
@@ -123,12 +123,6 @@
     "limits": {
         "intro": "",
         "items": [
-            {
-                "text": "MySQL、MariaDB 僅經 TCP 連線，不經本機 socket 檔案。",
-                "cite": [],
-                "feature": null,
-                "href": null
-            },
             {
                 "text": "沒有 Sequel Ace Bundles 那樣給 App 加入自訂指令的功能。",
                 "cite": [],
@@ -154,7 +148,7 @@
     "switching": {
         "intro": "匯入Sequel Ace的收藏項目和macOS Keychain密碼。 Sequel Ace 可以保持關閉狀態，其檔案不會變更。",
         "steps": [
-            "TablePro 選擇<ui>檔案 > 匯入 > 從其他 App 匯入…</ui>（File > Import > Import from Other App…）。",
+            "TablePro 選擇<ui>檔案 > 匯入 > 從其他 App 匯入…</ui>（File > Import > Import from Another App…）。",
             "選 Sequel Ace，開啟<ui>包含密碼</ui>（Include passwords）讀取 macOS 鑰匙圈的資料庫和 SSH 密碼。",
             "macOS 為每個已儲存密碼詢問一次登入密碼，每次選<ui>永遠允許</ui>（Always Allow）。取消一次提示會略過剩餘密碼。",
             "檢查清單，決定重複項處理方式，點<ui>匯入</ui>（Import）。群組、連線顏色、SSH 通道和 SSL 設定一起移轉。",
@@ -163,8 +157,7 @@
         "after": [
             "查詢收藏、記錄、Bundles 和鍵盤快速鍵留在 Sequel Ace。",
             "包括 MariaDB 伺服器，所有連線都成為 MySQL 連線。",
-            "SSH 金鑰依檔案路徑關聯，不匯入金鑰密語。",
-            "TablePro 不經 socket 檔案連線，原用它的連線需填主機和連接埠才能開啟。"
+            "SSH 金鑰依檔案路徑關聯，不匯入金鑰密語。"
         ],
         "docs": "/mac/switch"
     },

@@ -38,15 +38,15 @@
         },
         "securityManagement": {
             "label": "Login, pengguna, dan peran",
-            "tablepro": "Tidak untuk SQL Server. Users & Roles mencakup MySQL, MariaDB, dan PostgreSQL"
+            "tablepro": "Users & Roles mengelola login, pengguna, peran, dan hak akses"
         },
         "queryStatistics": {
             "label": "Alat performa",
-            "tablepro": "Tidak ada tampilan execution plan dan tuning advisor untuk SQL Server"
+            "tablepro": "Execution plan perkiraan dan aktual sebagai diagram. Tidak ada tuning advisor"
         },
         "diagram": {
             "label": "Diagram database dan desain tabel",
-            "tablepro": "Tab Structure mengedit tabel, dan diagram ER adalah gambar hanya baca"
+            "tablepro": "Tab Structure dan diagram ER sama-sama mengedit tabel"
         },
         "microsoftOnMac": {
             "label": "Alat Microsoft di Mac",
@@ -147,13 +147,13 @@
         "intro": "",
         "items": [
             {
-                "text": "Tidak ada SQL Server Agent, pengelolaan Always On, atau tampilan execution plan untuk SQL Server.",
+                "text": "Tidak ada SQL Server Agent atau pengelolaan Always On.",
                 "cite": [],
                 "feature": null,
                 "href": null
             },
             {
-                "text": "Users & Roles tidak tersedia untuk SQL Server, dan tidak ada tuning advisor.",
+                "text": "Tidak ada tuning advisor.",
                 "cite": [],
                 "feature": null,
                 "href": null

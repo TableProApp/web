@@ -56,7 +56,7 @@
         {
             "id": "transactions",
             "question": "트랜잭션을 실행할 수 있나요?",
-            "answer": "쿼리 하나 안에서는 가능합니다. HTTP RPC는 요청 간에 트랜잭션을 유지하지 않으므로 <code>BEGIN TRANSACTION; … COMMIT TRANSACTION;</code>을 편집기에서 하나의 쿼리로 보내세요."
+            "answer": "아니요. 각 구문은 따로 전송되어 <code>BEGIN</code>과 <code>COMMIT</code> 사이에서도 바로 저장됩니다. 하나가 실패해도 그 앞의 구문은 그대로 남습니다."
         },
         {
             "id": "relations",

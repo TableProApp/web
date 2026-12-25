@@ -58,7 +58,7 @@
         {
             "id": "binary-values",
             "question": "바이너리 값을 편집할 수 있나요?",
-            "answer": "아니요. 유효한 UTF-8이 아닌 값은 그리드에 base64로 표시되며 그렇게 표시됨을 알리고, 입력한 텍스트는 UTF-8로 전송됩니다. 바이너리 값은 <code>etcdctl</code>로 쓰세요."
+            "answer": "명령으로는 가능합니다. 유효한 UTF-8이 아닌 키나 값은 16진수로 표시되며, 명령에서 따옴표로 묶은 <code>\\xHH</code>는 해당 바이트를 씁니다."
         }
     ],
     "otherTools": null

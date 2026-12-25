@@ -48,7 +48,7 @@
             "title": "Structure",
             "text": [
                 "Renommer une table ou une colonne, ajouter ou supprimer une colonne et, depuis SQLite 3.53, ajouter ou supprimer une contrainte CHECK passent par ALTER TABLE. Les autres changements faits dans l’<structure>onglet Structure</structure> reconstruisent la table : TablePro écrit le script, copie les lignes avec leurs rowids, restaure les index et les déclencheurs, et ne l’exécute qu’après votre confirmation.",
-                "Un changement de type relit les valeurs avec la nouvelle affinité : <code>'007'</code> devient <code>7</code> dans une colonne INTEGER, et la vérification le signale d’abord. Une table virtuelle, comme une table FTS5, ne peut pas être reconstruite. La maintenance des tables montre VACUUM, ANALYZE, REINDEX et un contrôle d’intégrité avant leur exécution, et <backup>Backup Dump</backup> écrit un fichier .sql avec {dumpTool}."
+                "Un changement de type relit les valeurs avec la nouvelle affinité : <code>'007'</code> devient <code>7</code> dans une colonne INTEGER, et la vérification le signale d’abord. Une table virtuelle, comme une table FTS5, ne peut pas être reconstruite. La maintenance des tables montre VACUUM, ANALYZE, REINDEX et un contrôle d’intégrité avant leur exécution, et <backup>Back Up Database</backup> écrit un fichier .sql avec {dumpTool}."
             ]
         }
     ],

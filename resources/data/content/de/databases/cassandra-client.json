@@ -34,7 +34,7 @@
             "id": "work",
             "title": "Durchsuchen und CQL ausführen",
             "text": [
-                "Das Raster zeigt Collections, benutzerdefinierte Typen, Zeitspannen, Vektoren und Blobs; Ergebnisse im Editor sind schreibgeschützt, bearbeite Zeilen daher in der Tabelle, die du aus der Seitenleiste öffnest. CQL kennt kein OFFSET, daher werden Seiten ab der ersten Zeile vorwärts gelesen, und ein Sprung zu einer entfernten Seite liest alle vorherigen Seiten. Zeilen kommen in Token-Reihenfolge, und ein Spaltenkopf sortiert sie nicht neu. <ui>Count Exactly</ui> führt <code>SELECT COUNT(*)</code> aus, das jede Partition liest.",
+                "Das Raster zeigt Collections, benutzerdefinierte Typen, Zeitspannen, Vektoren und Blobs; Ergebnisse im Editor sind schreibgeschützt, bearbeite Zeilen daher in der Tabelle, die du aus der Seitenleiste öffnest. CQL kennt kein OFFSET, daher werden Seiten ab der ersten Zeile vorwärts gelesen, und ein Sprung zu einer entfernten Seite liest alle vorherigen Seiten. Zeilen kommen in Token-Reihenfolge, und ein Spaltenkopf sortiert sie nicht neu. <ui>Count Rows Exactly</ui> führt <code>SELECT COUNT(*)</code> aus, das jede Partition liest.",
                 "<filters>Filter</filters> ergänzen <code>ALLOW FILTERING</code>, sodass der Server jede Partition liest, sofern der Filter nicht den gesamten Partitionsschlüssel festlegt. Enthält, Beginnt mit und Endet mit brauchen einen SASI- oder SAI-Index, und Bedingungen werden nur mit AND verbunden, da CQL kein OR kennt. Änderungen werden gegen die CQL-Typen geprüft und über den vollständigen Primärschlüssel geschrieben, <ui>Add Row</ui> nutzt <code>INSERT … IF NOT EXISTS</code>, und ein Schlüssel ändert sich, indem die Zeile gelöscht und neu eingefügt wird. Zählerspalten brauchen <code>UPDATE … SET c = c + 1</code> im Editor."
             ]
         },
@@ -69,7 +69,7 @@
         {
             "id": "views-and-types",
             "question": "Wie sehe ich materialisierte Sichten und benutzerdefinierte Typen?",
-            "answer": "Frage den Keyspace <code>system_schema</code> im CQL-Editor ab, etwa mit <code>SELECT * FROM system_schema.views</code> oder <code>system_schema.types</code>."
+            "answer": "Benutzerdefinierte Typen stehen in der Seitenleiste unter Types. Für materialisierte Sichten frage den Keyspace <code>system_schema</code> ab, etwa mit <code>SELECT * FROM system_schema.views</code>."
         },
         {
             "id": "cassandra-2",

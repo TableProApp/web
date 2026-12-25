@@ -37,7 +37,7 @@
         },
         "dataModeling": {
             "label": "Modelagem de dados",
-            "tablepro": "Sem ferramenta de modelagem. O diagrama ER é uma imagem somente leitura gerada a partir de chaves estrangeiras"
+            "tablepro": "Sem ferramenta de modelagem nem diagrama ER para MongoDB"
         },
         "explainPlan": {
             "label": "Plano de execução visual",
@@ -45,7 +45,7 @@
         },
         "serverStats": {
             "label": "Métricas do servidor em tempo real",
-            "tablepro": "Não para MongoDB. O Server Dashboard cobre mecanismos como PostgreSQL, MySQL e SQL Server"
+            "tablepro": "O Server Dashboard mostra sessões, métricas e consultas lentas"
         }
     },
     "stronger": {
@@ -103,7 +103,7 @@
                 "href": "/mongodb-client"
             },
             {
-                "text": "A aba Structure renomeia ou remove um campo em uma coleção inteira, mostrando antes cada alteração em Preview SQL.",
+                "text": "A aba Structure renomeia ou remove um campo em uma coleção inteira, mostrando antes cada alteração em Review Changes.",
                 "cite": [],
                 "feature": null,
                 "href": null
@@ -134,19 +134,13 @@
                 "href": null
             },
             {
-                "text": "Não há análise de esquema, diagrama de plano nem visualização de métricas do servidor para MongoDB.",
+                "text": "Não há análise de esquema nem diagrama de plano para MongoDB.",
                 "cite": [],
                 "feature": null,
                 "href": null
             },
             {
                 "text": "Transações, GridFS e change streams não são suportados.",
-                "cite": [],
-                "feature": null,
-                "href": null
-            },
-            {
-                "text": "Conexões MongoDB não podem ser abertas no app para iPhone e iPad.",
                 "cite": [],
                 "feature": null,
                 "href": null

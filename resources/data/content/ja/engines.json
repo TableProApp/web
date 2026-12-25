@@ -15,8 +15,7 @@
         "tagline": "T-SQL、GO バッチ、PRINT。Kerberos と Entra ID。",
         "limits": {
             "no-named-instances": "名前付きインスタンスは非対応です。インスタンスの TCP ポートに接続してください。",
-            "no-ntlm": "NTLM は非対応です。SQL Server ログイン、Kerberos、Microsoft Entra ID を使ってください。",
-            "no-explain": "SQL Server の EXPLAIN や実行計画ビューはありません。",
+            "no-ntlm": "Mac では NTLM に対応していません。SQL Server ログイン、Kerberos、Microsoft Entra ID を使ってください。",
             "scripts-not-in-transaction": "SQL Server Management Studio と同様、スクリプトは TablePro が開始するトランザクションの外で実行されます。エラー前に実行した文の変更は残ります。",
             "ios-tls-not-verified": "iPhone・iPad では TLS を必須にできますが、サーバー証明書は検証しません。"
         }
@@ -27,8 +26,7 @@
             "no-encryption": "SQLCipher や SEE ファイルなど、暗号化したデータベースは開けません。先に復号してください。",
             "no-primary-key-changes": "主キーの追加、削除、移動はできません。",
             "ios-file-copied": "iPhone・iPad で選んだファイルはアプリ内にコピーされ、編集はそのコピーを変更します。",
-            "extensions-local-file-only": "拡張機能はこの Mac で読むファイルにのみ読み込めます。SSH サーバーで開いたデータベースには読み込めませんが、読み取り専用のコピーでは使えます。",
-            "attached-files-not-listed": "エディターで ATTACH したファイルはクエリできますが、サイドバーには表示されません。"
+            "extensions-local-file-only": "拡張機能はこの Mac で読むファイルにのみ読み込めます。SSH サーバーで開いたデータベースには読み込めませんが、読み取り専用のコピーでは使えます。"
         }
     },
     "mongodb": {
@@ -43,11 +41,9 @@
         "tagline": "キーと TTL。Standalone、Sentinel、Cluster。",
         "limits": {
             "string-values-only": "グリッドで編集できるのは文字列値だけです。リスト、集合、ハッシュ、ソート済み集合、ストリームはコマンドで変更してください。",
-            "no-pubsub": "pub/sub ビューはありません。PUBLISH はコマンドとして実行でき、購読はしません。",
             "key-tree-cap": "サイドバーのキーツリーは最大 {value} 件のキーを読み込みます。",
-            "filter-match-cap": "キーフィルターは {value} 件一致すると停止します。",
             "cluster-db0-only": "Cluster 接続はデータベース 0 を使います。複数データベースを設定した Valkey クラスターは例外です。",
-            "ios-query-tab-only": "iPhone・iPad ではテーブルブラウザーでキーを開けません。Query タブでコマンドを実行してください。"
+            "ios-keys-read-only": "iPhone・iPad ではキーを表示できますが、変更はコマンドでのみ行えます。"
         }
     },
     "mariadb": {
@@ -61,7 +57,7 @@
         "tagline": "MySQL ドライバー経由の TiDB・TiDB Cloud。",
         "limits": {
             "no-triggers-or-routines": "トリガー、ストアドルーチン、イベントはありません。",
-            "no-dashboard-or-dump": "Server Dashboard と Backup Dump はありません。TiDB の Dumpling でエクスポートしてください。",
+            "no-dashboard-or-dump": "Server Dashboard と Back Up Database はありません。TiDB の Dumpling でエクスポートしてください。",
             "structure-sync-same-engine": "Compare & Sync は TiDB データベース同士の構造スクリプトのみ生成します。TiDB と MySQL・MariaDB 間では生成しません。"
         }
     },
@@ -69,7 +65,7 @@
         "tagline": "MySQL モードのテナント。直接または OBProxy 経由で接続。",
         "limits": {
             "mysql-mode-only": "MySQL モードのテナントのみ接続できます。Oracle モードは拒否します。",
-            "no-dashboard-or-dump": "Server Dashboard と Backup Dump はありません。",
+            "no-dashboard-or-dump": "Server Dashboard と Back Up Database はありません。",
             "structure-sync-same-engine": "Compare & Sync は OceanBase データベース同士の構造スクリプトのみ生成します。OceanBase と MySQL・MariaDB 間では生成しません。"
         }
     },
@@ -85,7 +81,6 @@
     "redshift": {
         "tagline": "Redshift クラスターと Serverless。分散キーとソートキー。",
         "limits": {
-            "no-aws-iam": "Redshift の AWS IAM 認証は非対応です。データベースユーザーでログインしてください。",
             "structure-read-only": "Structure タブは読み取り専用です。エディターで DDL を実行してください。",
             "ios-synced-only": "iPhone・iPad で Redshift 接続を開けるのは、Mac から同期またはインポートした場合のみです。"
         }
@@ -94,7 +89,7 @@
         "tagline": "PostgreSQL ドライバー経由の CockroachDB・CockroachDB Cloud。",
         "limits": {
             "structure-read-only": "Structure タブは読み取り専用です。スキーマ変更はエディターで SQL として実行してください。",
-            "no-dump-or-maintenance": "Backup Dump、Restore Dump、テーブルメンテナンスはありません。CockroachDB 自身の BACKUP と RESTORE 文を使ってください。"
+            "no-dump-or-maintenance": "Back Up Database、Restore Database、テーブルメンテナンスはありません。CockroachDB 自身の BACKUP と RESTORE 文を使ってください。"
         }
     },
     "pglite": {
@@ -109,8 +104,6 @@
         "tagline": "SQL と PL/SQL。Oracle Instant Client は不要。",
         "limits": {
             "no-wallet-os-auth-kerberos-ldap": "Oracle ウォレット、OS 認証、Kerberos、LDAP は非対応です。サービス名または SID とパスワードで接続してください。",
-            "no-explain": "Oracle の EXPLAIN や実行計画ビューはありません。",
-            "no-users-roles": "Users & Roles は使えません。エディターの CREATE USER と GRANT でアカウントを管理してください。",
             "no-packages": "パッケージはサイドバーに表示しません。独立したプロシージャと関数は表示します。"
         }
     },
@@ -127,6 +120,7 @@
         "tagline": "DuckDB データベース。Parquet、CSV、JSON を SQL でクエリ。",
         "limits": {
             "one-writer-per-file": "接続が開いている間、DuckDB ファイルへの書き込みは同時に 1 プロセスのみです。",
+            "file-access-off-by-default": "接続で Allow File Access をオンにするまで、クエリはほかのファイルを読み取れません。",
             "extensions-download-on-first-use": "ドライバーはコア機能、JSON、Parquet、ICU、自動補完の拡張機能を含みます。httpfs などのその他の拡張機能は、クエリで初めて必要になったときに DuckDB からダウンロードします。",
             "remote-quack-experimental": "Quack 経由のリモート接続は実験的な機能です。"
         }
@@ -135,20 +129,31 @@
         "tagline": "CQL キースペース。Amazon Keyspaces の IAM ログイン。",
         "limits": {
             "scalar-edits-only": "グリッドで編集できるのはスカラーカラムのみです。コレクション、タプル、ユーザー定義型、期間型はエディターの UPDATE で変更してください。",
-            "no-consistency-level": "整合性レベルの設定はありません。文はドライバーの初期設定 LOCAL_ONE で実行します。",
             "no-astra-bundle": "セキュア接続バンドルを読み込めないため、DataStax Astra DB には接続できません。",
-            "no-views-or-types-in-sidebar": "マテリアライズドビューとユーザー定義型はサイドバーに表示しません。"
+            "no-views-in-sidebar": "マテリアライズドビューはサイドバーに表示しません。"
         }
     },
     "scylladb": {
         "tagline": "Cassandra ドライバー経由の CQL。",
         "limits": {}
     },
+    "bigtable": {
+        "tagline": "Google の API 経由で行と列ファミリーを操作。",
+        "limits": {
+            "row-key-fixed": "行キーは変更できません。新しいキーで行を複製し、古い行を削除してください。"
+        }
+    },
     "dynamodb": {
         "tagline": "PartiQL、キーに応じた読み取り、消費キャパシティ。",
         "limits": {
             "one-account-and-region": "各接続は 1 つのリージョンの 1 つの AWS アカウントを対象とします。",
             "no-dax-or-truncate": "DAX エンドポイントは非対応で、Truncate も提供しません。"
+        }
+    },
+    "memcached": {
+        "tagline": "キーと値、サーバーのメトリクス。",
+        "limits": {
+            "keys-may-be-missing": "Memcached はキーの一覧表示に向いていないため、表示されないキーがあります。"
         }
     },
     "bigquery": {
@@ -180,7 +185,7 @@
     "libsql": {
         "tagline": "ローカルの libSQL ファイルとリモートの sqld サーバー。",
         "limits": {
-            "dump-local-file-only": "Backup Dump はローカルの libSQL ファイルのみ対応し、リモートデータベースは非対応です。"
+            "dump-local-file-only": "Back Up Database はローカルの libSQL ファイルのみ対応し、リモートデータベースは非対応です。"
         }
     },
     "elasticsearch": {
@@ -201,7 +206,6 @@
     "kafka": {
         "tagline": "トピックのメッセージ、コンシューマーの遅延、KafkaQL。",
         "limits": {
-            "no-schema-registry": "Schema Registry を読まないため、Avro と Protobuf の値は生のバイトとして表示します。",
             "no-topic-create-or-offset-reset": "トピックの作成、トピック設定の編集、コンシューマーグループのオフセットのリセットは非対応です。",
             "approximate-counts": "メッセージ数は概算です。"
         }
@@ -211,6 +215,24 @@
         "limits": {
             "no-syntax-highlighting": "エディターの SurrealQL は構文ハイライトされません。",
             "no-live-queries": "ライブクエリは非対応です。新しいレコードを見るにはクエリを再実行してください。"
+        }
+    },
+    "firestore": {
+        "tagline": "Google の API 経由でコレクションとドキュメントを操作。",
+        "limits": {
+            "no-text-search": "Firestore はテキスト内を検索できません。「含む」フィルターはリストでのみ使えます。"
+        }
+    },
+    "firebase-realtime-database": {
+        "tagline": "Google の API 経由でパスと値を操作。",
+        "limits": {
+            "one-column-filter": "フィルターは 1 列のみで、並べ替えも同じ列に限られます。"
+        }
+    },
+    "neo4j": {
+        "tagline": "Bolt 経由の Cypher クエリ。",
+        "limits": {
+            "table-read-only": "グリッドの行は読み取り専用です。データは Cypher で変更してください。"
         }
     },
     "teradata": {
@@ -223,8 +245,25 @@
     "trino": {
         "tagline": "Trino の REST API 経由でカタログを横断する SQL。",
         "limits": {
-            "no-presto": "Presto サーバーは非対応です。",
             "no-kerberos-or-oauth": "Kerberos と OAuth 認証は非対応です。"
+        }
+    },
+    "presto": {
+        "tagline": "Trino ドライバーでカタログを横断する SQL。",
+        "limits": {
+            "first-page-only": "表示できるのはテーブルの最初のページだけです。フィルターするか、残りの行をクエリで取得してください。"
+        }
+    },
+    "starrocks": {
+        "tagline": "MySQL プロトコル経由の分析 SQL と EXPLAIN。",
+        "limits": {
+            "structure-read-only": "Structure タブは読み取り専用です。テーブルは SQL で変更してください。"
+        }
+    },
+    "influxdb": {
+        "tagline": "InfluxDB 2 と 3 の時系列データを SQL で。",
+        "limits": {
+            "table-read-only": "グリッドの行は読み取り専用です。InfluxDB 1 には対応していません。"
         }
     },
     "beancount": {
@@ -252,6 +291,12 @@
             "graphql-reads-rest-writes": "GraphQL は読み取りのみです。ブラウズと行編集は Weaviate の REST エンドポイントを使います。"
         }
     },
+    "qdrant": {
+        "tagline": "REST 経由でポイント、ペイロード、ベクトルを操作。",
+        "limits": {
+            "whole-word-filter": "「含む」フィルターは単語全体にのみ一致します。"
+        }
+    },
     "cloudflare-r2-sql": {
         "tagline": "R2 の Iceberg テーブルに読み取り専用 SQL。",
         "limits": {
@@ -263,7 +308,13 @@
     "dameng": {
         "tagline": "ネイティブプロトコルの DM8 クエリ、EXPLAIN、SSH トンネル。",
         "limits": {
-            "no-tls": "TLS は非対応です。非公開ネットワークの外のサーバーへは SSH トンネルで接続してください。"
+            "verify-needs-own-certificate": "Verify Identity にはサーバー独自の証明書が必要です。DM8 付属の証明書は検証を通りません。"
+        }
+    },
+    "kingbasees": {
+        "tagline": "SQL 編集、EXPLAIN 図、ユーザーとセッション。",
+        "limits": {
+            "compatibility-modes": "PostgreSQL モードと Oracle モードのデータベースに接続できます。MySQL モードと SQL Server モードには接続できません。"
         }
     },
     "sap-hana": {

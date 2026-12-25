@@ -34,7 +34,7 @@
             "id": "work",
             "title": "クエリと編集",
             "text": [
-                "<code>SELECT * FROM 'data.csv'</code> のようにファイルを直接クエリできます。<code>ATTACH</code> で別の DuckDB ファイルをサイドバーに追加し、<code>⌘K</code> で切り替えられます。追加は次の再接続まで有効です。<explain>EXPLAIN</explain> はプラン図で表示します。",
+                "接続で <ui>Allow File Access</ui> をオンにすると、<code>SELECT * FROM 'data.csv'</code> のようにファイルを直接クエリできます。<code>ATTACH</code> で別の DuckDB ファイルをサイドバーに追加し、<code>⌘K</code> で切り替えられます。追加は次の再接続まで有効です。<explain>EXPLAIN</explain> はプラン図で表示します。",
                 "テーブルの行は編集できますが、データファイル上のビューは読み取り専用のままです。データを編集するには DuckDB データベースにテーブルを作成してください。データベースの作成・削除操作はありません。ファイルを作るには接続時に新しいパスを入力します。"
             ]
         },
@@ -43,7 +43,7 @@
             "title": "ファイルの共有とバックアップ",
             "text": [
                 "TablePro がファイルを保持している間は、<code>duckdb</code> CLI、ノートブック、dbt 実行からは開けません。<ui>Release the File Lock After</ui> はアイドル数分後にファイルを返し、次のクエリで再取得します。<ui>Open the File Read-Only</ui> なら複数の読み取り側で共有でき、<ui>Database > Release File Lock</ui> はすぐに返します。セッションがトランザクション、一時テーブル、アタッチしたデータベース、変更した設定を保持している間は、理由を示して解放を拒否します。",
-                "<backup>Backup Dump</backup> は {dumpTool} が開いている接続で書き込むため、インストールは不要です。後で復元する <code>.duckdb</code> ファイル、または <code>schema.sql</code>、<code>load.sql</code> とテーブルごとの Parquet ファイルを含むフォルダーを書き出せます。後者は pandas、Spark、BigQuery が直接読み取れます。"
+                "<backup>Back Up Database</backup> は {dumpTool} が開いている接続で書き込むため、インストールは不要です。後で復元する <code>.duckdb</code> ファイル、または <code>schema.sql</code>、<code>load.sql</code> とテーブルごとの Parquet ファイルを含むフォルダーを書き出せます。後者は pandas、Spark、BigQuery が直接読み取れます。"
             ]
         }
     ],

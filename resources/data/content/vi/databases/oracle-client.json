@@ -1,7 +1,7 @@
 {
     "seo": {
         "title": "Client Oracle Database cho {devices}",
-        "description": "Kết nối Oracle Database không cần Instant Client, chạy script SQL và PL/SQL, đọc DBMS_OUTPUT và bắt đầu export Data Pump trên server."
+        "description": "Kết nối Oracle Database không cần Instant Client, chạy script SQL và PL/SQL, đọc DBMS_OUTPUT và đổi schema mà không cần kết nối lại."
     },
     "og": {
         "kicker": "Cơ sở dữ liệu",
@@ -17,7 +17,6 @@
     "links": {
         "structure": "/features/schema#structure",
         "compareSync": "/features/schema#compare-sync",
-        "serverExport": "/features/import-export#backup",
         "importData": "/features/import-export#import"
     },
     "bands": [
@@ -43,10 +42,9 @@
             "also": [
                 "operate"
             ],
-            "title": "Schema và Data Pump",
+            "title": "Schema",
             "text": [
-                "Thêm, đổi tên, sửa và drop cột hoặc tạo index trong <structure>tab Structure</structure>, với tên phân biệt hoa thường được đặt trong dấu nháy. Table có partition liệt kê các partition, và subpartition nằm lồng bên dưới. <compareSync>Compare & Sync</compareSync> ({compareSyncTier}) so sánh schema hoặc dữ liệu Oracle và viết dấu phân tách <code>/</code> cho SQL*Plus hoặc SQLcl.",
-                "<serverExport>Server-Side Export</serverExport> khởi chạy một job Data Pump ghi một table vào một đối tượng <code>DIRECTORY</code> trên server, với chính quyền của bạn, nên không có gì được ghi xuống máy Mac. Hãy theo dõi job trong <code>DBA_DATAPUMP_JOBS</code>."
+                "Thêm, đổi tên, sửa và drop cột hoặc tạo index trong <structure>tab Structure</structure>, với tên phân biệt hoa thường được đặt trong dấu nháy. Table có partition liệt kê các partition, và subpartition nằm lồng bên dưới. <compareSync>Compare & Sync</compareSync> ({compareSyncTier}) so sánh schema hoặc dữ liệu Oracle và viết dấu phân tách <code>/</code> cho SQL*Plus hoặc SQLcl."
             ]
         }
     ],

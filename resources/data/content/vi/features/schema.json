@@ -18,7 +18,7 @@
             "id": "structure",
             "title": "Sửa cấu trúc table",
             "text": [
-                "Sửa cột, index, khóa ngoại và ràng buộc CHECK trong tab Structure, rồi đọc DDL trong <ui>Xem trước SQL</ui> (Preview SQL) trước khi chạy. Đổi kiểu, NOT NULL, khóa chính và mọi thay đổi phá hủy dữ liệu đều hỏi trước, ngay cả ở mức {macSafeModeDefault}. Table mới có SQL preview cập nhật trực tiếp."
+                "Sửa cột, index, khóa ngoại và ràng buộc CHECK trong tab Structure, rồi đọc DDL trong <ui>Xem lại thay đổi</ui> (Review Changes) trước khi chạy. Đổi kiểu, NOT NULL, khóa chính và mọi thay đổi phá hủy dữ liệu đều hỏi trước, ngay cả ở mức {macSafeModeDefault}. Table mới có SQL preview cập nhật trực tiếp."
             ],
             "notes": [
                 "Khi SQLite cần dựng lại table, TablePro chạy bước đó sau khi bạn xác nhận; trên Turso, libSQL remote và Cloudflare D1, TablePro viết sẵn script để bạn tự chạy. iPhone và iPad hiển thị cấu trúc ở chế độ chỉ đọc."
@@ -39,7 +39,7 @@
             "id": "er-diagram",
             "title": "ER diagram",
             "text": [
-                "<ui>Xem sơ đồ ER</ui> (View ER Diagram) vẽ table và khóa ngoại của chúng bằng ký hiệu chân quạ. Export ra PNG hoặc SQL, hoặc sao chép dạng ảnh. Sơ đồ chỉ để xem, không phải công cụ thiết kế: muốn thay đổi thì sửa trong tab Structure."
+                "<ui>Xem sơ đồ ER</ui> (View ER Diagram) vẽ table và khóa ngoại của chúng bằng ký hiệu chân quạ. Ngay trên sơ đồ, bạn thêm, đổi tên hoặc xóa cột, thêm table và kéo khóa ngoại, rồi xem lại SQL trước khi lưu. Export ra PNG, SVG, PDF, Mermaid hoặc Graphviz DOT."
             ],
             "docs": "/mac/er-diagram",
             "asset": "features-schema-er-diagram"

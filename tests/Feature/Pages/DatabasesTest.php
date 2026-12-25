@@ -192,7 +192,7 @@ it('fills each engine page only with tokens, tags and links the data has', funct
         }
 
         $allowed = match (true) {
-            $path === 'seo.title' => ['devices', 'macDevices'],
+            $path === 'seo.title' => ['devices'],
             str_starts_with($path, 'family.') => databasesTokens($engines->get($copy['family'][(int) explode('.', $path)[1]]['engine']), $tiers),
             default => databasesTokens($engine, $tiers),
         };

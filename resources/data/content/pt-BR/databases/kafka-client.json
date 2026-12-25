@@ -24,7 +24,7 @@
             "id": "connect",
             "title": "Conecte-se",
             "text": [
-                "Informe o host e a porta de um broker de bootstrap e adicione brokers de reserva em <ui>Additional Bootstrap Servers</ui>. Cada conexão acessa um cluster, com os tópicos dele na barra lateral.",
+                "Informe seus brokers de bootstrap em <ui>Bootstrap Servers</ui>, separados por vírgulas. Cada conexão acessa um cluster, com os tópicos dele na barra lateral.",
                 "<ui>Security Protocol</ui> é PLAINTEXT, SSL, SASL_PLAINTEXT ou SASL_SSL, e <ui>SASL Mechanism</ui> é PLAIN, SCRAM-SHA-256 ou SCRAM-SHA-512: PLAIN serve para o Confluent Cloud, SCRAM para o Amazon MSK e brokers hospedados por você. Com SSL ou SASL_SSL e nenhum modo SSL escolhido, a cadeia do certificado e o nome do host são verificados. Uma CA privada vai em <ui>CA Certificate</ui>, e um certificado e uma chave de cliente adicionam TLS mútuo.",
                 "Por um <network>túnel SSH</network>, a conexão permanece no broker de bootstrap, portanto lê apenas as partições lideradas por ele. <ui>Import from URL…</ui> aceita URLs <code>kafka://</code>, que o macOS não abre como links."
             ]

@@ -258,7 +258,10 @@
                 "duckdb",
                 "redis",
                 "sqlserver",
-                "oracle"
+                "oracle",
+                "clickhouse",
+                "mongodb",
+                "cloudflare-d1"
             ],
             "storefrontExclusions": [
                 "fr"

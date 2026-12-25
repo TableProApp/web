@@ -24,7 +24,7 @@
             "id": "connect",
             "title": "连接",
             "text": [
-                "输入一个引导代理的主机和端口，并在 <ui>额外的 Bootstrap 服务器</ui> (Additional Bootstrap Servers) 中添加备用代理。每个连接访问一个集群，侧边栏显示其主题。",
+                "在 <ui>Bootstrap 服务器</ui> (Bootstrap Servers) 中输入引导代理，用逗号分隔。每个连接访问一个集群，侧边栏显示其主题。",
                 "<ui>安全协议</ui> (Security Protocol) 可选 PLAINTEXT、SSL、SASL_PLAINTEXT 或 SASL_SSL，<ui>SASL 机制</ui> (SASL Mechanism) 可选 PLAIN、SCRAM-SHA-256 或 SCRAM-SHA-512：PLAIN 适合 Confluent Cloud，SCRAM 适合 Amazon MSK 和自托管代理。使用 SSL 或 SASL_SSL 且未选择 SSL 模式时，会验证证书链和主机名。私有 CA 填入 <ui>CA 证书</ui> (CA Certificate)，客户端证书和密钥提供双向 TLS。",
                 "通过 <network>SSH 隧道</network>连接时，连接停留在引导代理上，因此只读取该代理作为 leader 的分区。<ui>从 URL 导入…</ui> (Import from URL…) 接受 <code>kafka://</code> URL，macOS 不会将其作为链接打开。"
             ]

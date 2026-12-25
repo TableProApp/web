@@ -114,7 +114,7 @@
                 {
                     "id": "iphone-ipad",
                     "question": "Có ứng dụng cho iPhone và iPad không?",
-                    "answer": "Có, một ứng dụng miễn phí trên App Store, cần {iosRequirement} và kết nối tới {iosEngines}. Ứng dụng chạy query qua SSH tunnel, có Safe Mode và Face ID, nhưng không có trợ lý AI, MCP server hay query đã lưu: <ios>xem ứng dụng làm được gì</ios>."
+                    "answer": "Có, một ứng dụng miễn phí trên App Store, cần {iosRequirement} và kết nối tới {iosEngines}. Ứng dụng chạy query qua SSH tunnel, có Safe Mode và Face ID, nhưng không có trợ lý AI hay MCP server: <ios>xem ứng dụng làm được gì</ios>."
                 },
                 {
                     "id": "languages",
@@ -143,7 +143,7 @@
                 {
                     "id": "ssh-ssl",
                     "question": "Tôi có kết nối qua SSH hoặc TLS được không?",
-                    "answer": "Có, nếu engine hỗ trợ: trên Mac có SSH key, mật khẩu, agent và jump host, xác minh chứng chỉ TLS, cùng tunnel hoặc proxy bên ngoài. iPhone và iPad dùng SSH với mật khẩu hoặc private key, không có jump host: <connections>xem các tùy chọn kết nối</connections>."
+                    "answer": "Có, nếu engine hỗ trợ: trên Mac có SSH key, mật khẩu, agent và jump host, xác minh chứng chỉ TLS, cùng tunnel hoặc proxy bên ngoài. Windows, Linux, iPhone và iPad cũng dùng SSH, kể cả jump host: <connections>xem các tùy chọn kết nối</connections>."
                 },
                 {
                     "id": "import-connections",

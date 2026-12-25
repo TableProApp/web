@@ -15,8 +15,7 @@
         "tagline": "T-SQL、GO 批次和 PRINT；Kerberos 与 Entra ID。",
         "limits": {
             "no-named-instances": "不支持命名实例。请连接实例的 TCP 端口。",
-            "no-ntlm": "不支持 NTLM。请使用 SQL Server 登录、Kerberos 或 Microsoft Entra ID。",
-            "no-explain": "SQL Server 没有 EXPLAIN 或执行计划视图。",
+            "no-ntlm": "Mac 上不支持 NTLM。请使用 SQL Server 登录、Kerberos 或 Microsoft Entra ID。",
             "scripts-not-in-transaction": "脚本与 SQL Server Management Studio 一样，在 TablePro 开启的事务之外运行，因此出错前已执行的语句仍保持生效。",
             "ios-tls-not-verified": "iPhone 和 iPad 上可要求 TLS，但不验证服务器证书。"
         }
@@ -27,8 +26,7 @@
             "no-encryption": "无法打开 SQLCipher、SEE 文件等加密数据库。请先解密文件。",
             "no-primary-key-changes": "无法添加、移除或移动主键。",
             "ios-file-copied": "iPhone 和 iPad 上选择的文件会复制到应用中，编辑修改的是副本。",
-            "extensions-local-file-only": "扩展只可在此 Mac 读取的文件上加载。SSH 服务器上打开的数据库无法加载，但其只读副本可以。",
-            "attached-files-not-listed": "编辑器中 ATTACH 的文件可查询，但不会出现在侧边栏。"
+            "extensions-local-file-only": "扩展只可在此 Mac 读取的文件上加载。SSH 服务器上打开的数据库无法加载，但其只读副本可以。"
         }
     },
     "mongodb": {
@@ -43,11 +41,9 @@
         "tagline": "键和 TTL；Standalone、Sentinel 和 Cluster。",
         "limits": {
             "string-values-only": "网格中仅可编辑字符串值。列表、集合、哈希、有序集合和流请用命令修改。",
-            "no-pubsub": "没有 pub/sub 视图。PUBLISH 可作为命令运行，不进行订阅。",
             "key-tree-cap": "侧边栏键树最多加载 {value} 个键。",
-            "filter-match-cap": "键筛选在找到 {value} 个匹配项后停止。",
             "cluster-db0-only": "Cluster 连接使用数据库 0，配置了多个数据库的 Valkey 集群除外。",
-            "ios-query-tab-only": "iPhone 和 iPad 上无法在表浏览器打开键。请在 Query 标签页运行命令。"
+            "ios-keys-read-only": "在 iPhone 和 iPad 上可以查看键，但只能用命令更改。"
         }
     },
     "mariadb": {
@@ -61,7 +57,7 @@
         "tagline": "通过 MySQL 驱动连接 TiDB 和 TiDB Cloud。",
         "limits": {
             "no-triggers-or-routines": "没有触发器、存储例程或事件。",
-            "no-dashboard-or-dump": "没有 Server Dashboard 和 Backup Dump。请改用 TiDB 的 Dumpling 导出。",
+            "no-dashboard-or-dump": "没有 Server Dashboard 和 Back Up Database。请改用 TiDB 的 Dumpling 导出。",
             "structure-sync-same-engine": "Compare & Sync 仅为 TiDB 数据库之间生成结构脚本，不支持 TiDB 与 MySQL 或 MariaDB 之间的结构脚本。"
         }
     },
@@ -69,7 +65,7 @@
         "tagline": "直接或通过 OBProxy 连接 MySQL 模式租户。",
         "limits": {
             "mysql-mode-only": "仅可连接 MySQL 模式租户，拒绝 Oracle 模式租户。",
-            "no-dashboard-or-dump": "没有 Server Dashboard 和 Backup Dump。",
+            "no-dashboard-or-dump": "没有 Server Dashboard 和 Back Up Database。",
             "structure-sync-same-engine": "Compare & Sync 仅为 OceanBase 数据库之间生成结构脚本，不支持 OceanBase 与 MySQL 或 MariaDB 之间的结构脚本。"
         }
     },
@@ -85,7 +81,6 @@
     "redshift": {
         "tagline": "Redshift 集群与 Serverless；分布键和排序键。",
         "limits": {
-            "no-aws-iam": "Redshift 不支持 AWS IAM 登录。请使用数据库用户登录。",
             "structure-read-only": "Structure 标签页只读。请在编辑器中运行 DDL。",
             "ios-synced-only": "iPhone 和 iPad 上仅可打开从 Mac 同步或导入的 Redshift 连接。"
         }
@@ -94,7 +89,7 @@
         "tagline": "通过 PostgreSQL 驱动连接 CockroachDB 和 CockroachDB Cloud。",
         "limits": {
             "structure-read-only": "Structure 标签页只读。请在编辑器中用 SQL 修改结构。",
-            "no-dump-or-maintenance": "没有 Backup Dump、Restore Dump 或表维护。请使用 CockroachDB 自带的 BACKUP 和 RESTORE 语句。"
+            "no-dump-or-maintenance": "没有 Back Up Database、Restore Database 或表维护。请使用 CockroachDB 自带的 BACKUP 和 RESTORE 语句。"
         }
     },
     "pglite": {
@@ -109,8 +104,6 @@
         "tagline": "SQL 和 PL/SQL；无需 Oracle Instant Client。",
         "limits": {
             "no-wallet-os-auth-kerberos-ldap": "不支持 Oracle Wallet、操作系统认证、Kerberos 或 LDAP。请使用服务名或 SID 及密码连接。",
-            "no-explain": "Oracle 没有 EXPLAIN 或执行计划视图。",
-            "no-users-roles": "无法使用 Users & Roles。请在编辑器中用 CREATE USER 和 GRANT 管理账户。",
             "no-packages": "侧边栏不列出包，但会列出独立的过程和函数。"
         }
     },
@@ -127,6 +120,7 @@
         "tagline": "DuckDB 数据库；用 SQL 查询 Parquet、CSV 和 JSON。",
         "limits": {
             "one-writer-per-file": "连接打开期间，一个 DuckDB 文件同时只允许一个进程写入。",
+            "file-access-off-by-default": "为连接打开 Allow File Access 之前，查询无法读取其他文件。",
             "extensions-download-on-first-use": "驱动包含核心功能、JSON、Parquet、ICU 和自动补全扩展。httpfs 等其他扩展会在查询首次需要时从 DuckDB 下载。",
             "remote-quack-experimental": "通过 Quack 的远程连接为实验性功能。"
         }
@@ -135,20 +129,31 @@
         "tagline": "CQL 键空间；Amazon Keyspaces IAM 登录。",
         "limits": {
             "scalar-edits-only": "网格中仅可编辑标量列。集合、元组、用户定义类型和时长类型需在编辑器中使用 UPDATE。",
-            "no-consistency-level": "没有一致性级别设置。语句使用驱动默认值 LOCAL_ONE 运行。",
             "no-astra-bundle": "无法加载安全连接包，因此无法连接 DataStax Astra DB。",
-            "no-views-or-types-in-sidebar": "侧边栏不列出物化视图和用户定义类型。"
+            "no-views-in-sidebar": "侧边栏不列出物化视图。"
         }
     },
     "scylladb": {
         "tagline": "通过 Cassandra 驱动使用 CQL。",
         "limits": {}
     },
+    "bigtable": {
+        "tagline": "通过 Google API 访问行和列族。",
+        "limits": {
+            "row-key-fixed": "行键无法更改。请用新键复制该行，再删除旧行。"
+        }
+    },
     "dynamodb": {
         "tagline": "PartiQL、按键读取和消耗容量。",
         "limits": {
             "one-account-and-region": "每个连接对应一个区域中的一个 AWS 账户。",
             "no-dax-or-truncate": "不支持 DAX 端点，也不提供 Truncate。"
+        }
+    },
+    "memcached": {
+        "tagline": "键和值，以及服务器指标。",
+        "limits": {
+            "keys-may-be-missing": "Memcached 不是为列出键而设计的，因此可能缺少部分键。"
         }
     },
     "bigquery": {
@@ -180,7 +185,7 @@
     "libsql": {
         "tagline": "本地 libSQL 文件和远程 sqld 服务器。",
         "limits": {
-            "dump-local-file-only": "Backup Dump 仅支持本地 libSQL 文件，不支持远程数据库。"
+            "dump-local-file-only": "Back Up Database 仅支持本地 libSQL 文件，不支持远程数据库。"
         }
     },
     "elasticsearch": {
@@ -201,7 +206,6 @@
     "kafka": {
         "tagline": "主题消息、消费者延迟和 KafkaQL。",
         "limits": {
-            "no-schema-registry": "不读取 Schema Registry，因此 Avro 和 Protobuf 值显示为原始字节。",
             "no-topic-create-or-offset-reset": "不支持创建主题、编辑主题配置或重置消费者组偏移量。",
             "approximate-counts": "消息数量为近似值。"
         }
@@ -211,6 +215,24 @@
         "limits": {
             "no-syntax-highlighting": "编辑器不对 SurrealQL 提供语法高亮。",
             "no-live-queries": "不支持实时查询。请重新运行查询查看新记录。"
+        }
+    },
+    "firestore": {
+        "tagline": "通过 Google API 访问集合和文档。",
+        "limits": {
+            "no-text-search": "Firestore 无法搜索文本内容：“包含”筛选仅适用于列表。"
+        }
+    },
+    "firebase-realtime-database": {
+        "tagline": "通过 Google API 访问路径和值。",
+        "limits": {
+            "one-column-filter": "只能按一列筛选，且只能按同一列排序。"
+        }
+    },
+    "neo4j": {
+        "tagline": "通过 Bolt 运行 Cypher 查询。",
+        "limits": {
+            "table-read-only": "网格中的行为只读。请用 Cypher 修改数据。"
         }
     },
     "teradata": {
@@ -223,8 +245,25 @@
     "trino": {
         "tagline": "通过 Trino REST API 跨目录运行 SQL。",
         "limits": {
-            "no-presto": "不支持 Presto 服务器。",
             "no-kerberos-or-oauth": "不支持 Kerberos 或 OAuth 登录。"
+        }
+    },
+    "presto": {
+        "tagline": "通过 Trino 驱动跨目录运行 SQL。",
+        "limits": {
+            "first-page-only": "只显示表的第一页。请使用筛选，或查询其余行。"
+        }
+    },
+    "starrocks": {
+        "tagline": "通过 MySQL 协议运行分析 SQL，支持 EXPLAIN。",
+        "limits": {
+            "structure-read-only": "Structure 标签页为只读。请用 SQL 修改表。"
+        }
+    },
+    "influxdb": {
+        "tagline": "用 SQL 查询 InfluxDB 2 和 3 的时序数据。",
+        "limits": {
+            "table-read-only": "网格中的行为只读。不支持 InfluxDB 1。"
         }
     },
     "beancount": {
@@ -252,6 +291,12 @@
             "graphql-reads-rest-writes": "GraphQL 仅读取。浏览和行编辑通过 Weaviate 的 REST 端点。"
         }
     },
+    "qdrant": {
+        "tagline": "通过 REST 访问点、载荷和向量。",
+        "limits": {
+            "whole-word-filter": "“包含”筛选只匹配完整单词。"
+        }
+    },
     "cloudflare-r2-sql": {
         "tagline": "对 R2 中的 Iceberg 表运行只读 SQL。",
         "limits": {
@@ -263,7 +308,13 @@
     "dameng": {
         "tagline": "原生协议 DM8 查询、EXPLAIN 和 SSH 隧道。",
         "limits": {
-            "no-tls": "不支持 TLS。访问私有网络之外的服务器时，请使用 SSH 隧道。"
+            "verify-needs-own-certificate": "Verify Identity 需要服务器自己的证书。DM8 自带的证书无法通过验证。"
+        }
+    },
+    "kingbasees": {
+        "tagline": "SQL 编辑、EXPLAIN 图、用户和会话。",
+        "limits": {
+            "compatibility-modes": "可连接 PostgreSQL 或 Oracle 模式的数据库，不支持 MySQL 或 SQL Server 模式。"
         }
     },
     "sap-hana": {

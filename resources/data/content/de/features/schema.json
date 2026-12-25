@@ -18,7 +18,7 @@
             "id": "structure",
             "title": "Tabellenstruktur bearbeiten",
             "text": [
-                "Ändere Spalten, Indizes, Fremdschlüssel und CHECK-Bedingungen im Structure-Tab und lies das DDL in <ui>Preview SQL</ui>, bevor es läuft. Typänderungen, NOT NULL, Primärschlüssel und alles Destruktive fragen vorher nach, auch bei {macSafeModeDefault}. Neue Tabellen haben eine laufende SQL-Vorschau."
+                "Ändere Spalten, Indizes, Fremdschlüssel und CHECK-Bedingungen im Structure-Tab und lies das DDL in <ui>Review Changes</ui>, bevor es läuft. Typänderungen, NOT NULL, Primärschlüssel und alles Destruktive fragen vorher nach, auch bei {macSafeModeDefault}. Neue Tabellen haben eine laufende SQL-Vorschau."
             ],
             "notes": [
                 "Wo SQLite einen Neuaufbau der Tabelle braucht, führt TablePro ihn nach deiner Bestätigung aus; bei Turso, Remote-libSQL und Cloudflare D1 bekommst du das Skript. iPhone und iPad zeigen die Struktur schreibgeschützt."
@@ -39,7 +39,7 @@
             "id": "er-diagram",
             "title": "ER-Diagramm",
             "text": [
-                "<ui>View ER Diagram</ui> zeichnet Tabellen und ihre Fremdschlüssel in Krähenfußnotation. Exportiere es als PNG oder SQL oder kopiere es als Bild. Es ist eine Ansicht, kein Designer: Änderungen machst du im Structure-Tab."
+                "<ui>View ER Diagram</ui> zeichnet Tabellen und ihre Fremdschlüssel in Krähenfußnotation. Füge dort Spalten hinzu, benenne sie um oder lösche sie, lege Tabellen an, ziehe Fremdschlüssel und prüfe das SQL vor dem Speichern. Exportiere es als PNG, SVG, PDF, Mermaid oder Graphviz DOT."
             ],
             "docs": "/mac/er-diagram",
             "asset": "features-schema-er-diagram"

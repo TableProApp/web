@@ -116,12 +116,6 @@
                 "href": null
             },
             {
-                "text": "TablePro verbindet sich mit MySQL und MariaDB ausschließlich über TCP, nicht über eine lokale Socket-Datei.",
-                "cite": [],
-                "feature": null,
-                "href": null
-            },
-            {
                 "text": "Einige Funktionen sind kostenpflichtig. Pro ergänzt Funktionen wie {starterExamples}.",
                 "cite": [],
                 "feature": null,
@@ -134,7 +128,7 @@
         "steps": [],
         "after": [
             "Folge in Sequel Ace der Anleitung „Migrating from Sequel Pro“, die Favoritendatei und Einstellungen nach Sequel Ace kopiert. Laut Anleitung werden Passwörter nicht automatisch übertragen; dafür wird ein Skript angeboten. SSH-Schlüssel müssen erneut ausgewählt werden.",
-            "Wähle in TablePro <ui>File > Import > Import from Other App…</ui>, wähle Sequel Ace und aktiviere <ui>Include passwords</ui>.",
+            "Wähle in TablePro <ui>File > Import > Import from Another App…</ui>, wähle Sequel Ace und aktiviere <ui>Include passwords</ui>.",
             "Öffne vor dem Entfernen einer der Apps eine Verbindung mit Passwort, um dessen Übernahme zu prüfen."
         ],
         "docs": "/mac/switch"

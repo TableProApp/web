@@ -35,7 +35,7 @@
                 "Importe arquivos {importFormats} para uma tabela nova ou existente, com um mapeamento de colunas que você pode salvar para a próxima vez. Arquivos SQL rodam como instruções, incluindo dumps <code>.sql.gz</code> e scripts SQL Server com <code>GO</code>. Uma importação é uma única transação, a menos que você desative isso, e, quando linhas falham, você pode reverter, manter o que foi importado ou ignorar e exportar as linhas com falha."
             ],
             "notes": [
-                "O Linux importa CSV para uma tabela existente e arquivos SQL. O iPhone e o iPad adicionam linhas pelos Atalhos."
+                "O Windows e o Linux importam CSV para uma tabela existente e arquivos SQL. O iPhone e o iPad importam arquivos CSV, TSV, JSON e Excel e executam arquivos SQL."
             ],
             "engines": [
                 {
@@ -63,14 +63,14 @@
             "id": "backup",
             "title": "Backup e restauração",
             "text": [
-                "Backup Dump e Restore Dump executam {backupTools} com as configurações SSH e TLS da conexão; você instala a ferramenta, exceto no DuckDB. Server-Side Export em {serverSideExport} grava via Oracle Data Pump, um stage do Snowflake ou Cloud Storage, então os dados nunca passam pelo seu Mac."
+                "Back Up Database e Restore Database executam {backupTools} com as configurações SSH e TLS da conexão; você instala a ferramenta, exceto no DuckDB."
             ],
             "notes": [
-                "O Linux grava dumps SQL sem ferramentas externas."
+                "O Windows e o Linux gravam dumps SQL sem ferramentas externas."
             ],
             "engines": [
                 {
-                    "label": "Backup Dump:",
+                    "label": "Back Up Database:",
                     "list": "backupEngines"
                 }
             ],
@@ -113,7 +113,7 @@
             "id": "iphone",
             "title": "No iPhone e iPad",
             "text": [
-                "Copie ou compartilhe linhas como JSON, CSV ou instruções INSERT e adicione linhas com as ações dos Atalhos."
+                "Importe e exporte arquivos, copie ou compartilhe linhas e adicione linhas com as ações dos Atalhos."
             ],
             "links": [
                 {

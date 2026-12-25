@@ -1,18 +1,18 @@
 {
     "compare-sync": {
-        "detail": "比較支援的資料庫，並檢查結構或資料同步腳本。",
+        "detail": "比較支援的資料庫，並檢查結構或資料同步腳本。僅限 Mac。",
         "lapse": "開啟時會顯示要求授權的提示。"
     },
     "query-insights": {
-        "detail": "在這台 Mac 的本機歷史中尋找緩慢、失敗和常用查詢。",
+        "detail": "在這台 Mac 的本機歷史中尋找緩慢、失敗和常用查詢。僅限 Mac。",
         "lapse": "檢視保留，但會被授權提示覆蓋。"
     },
     "result-charts": {
-        "detail": "將查詢結果繪製為長條圖、折線圖、面積圖或散佈圖。",
+        "detail": "將查詢結果繪製為長條圖、折線圖、面積圖或散佈圖。僅限 Mac。",
         "lapse": "圖表保留，但會被授權提示覆蓋。"
     },
     "data-rewind": {
-        "detail": "檢查並還原最近儲存中符合條件的值。不是備份功能。",
+        "detail": "檢查並還原最近儲存中符合條件的值。不是備份功能。僅限 Mac。",
         "lapse": "不再記錄儲存操作，還原時會顯示提示。"
     },
     "icloud-sync": {
@@ -20,27 +20,31 @@
         "lapse": "同步暫停，Settings 會說明原因。"
     },
     "tablepro-sync": {
-        "detail": "透過您的 TablePro 帳戶在多台 Mac 之間同步連線、已儲存查詢、設定、密碼和查詢歷史，全部採端對端加密。",
-        "lapse": "上傳暫停，Settings 會說明原因。Mac 仍會繼續下載變更。"
+        "detail": "透過您的 TablePro 帳戶在多台電腦之間同步連線、已儲存查詢、設定、密碼和查詢歷史，全部採端對端加密。適用於 Mac 與 Windows。",
+        "lapse": "上傳暫停，Settings 會說明原因。電腦仍會繼續下載變更。"
     },
     "linked-folders": {
-        "detail": "從共用資料夾、Git 儲存庫或團隊雲端硬碟讀取連線檔案。",
+        "detail": "從共用資料夾、Git 儲存庫或團隊雲端硬碟讀取連線檔案。僅限 Mac。",
         "lapse": "Linked Folders 中的連線會從連線清單中移除。"
     },
     "encrypted-export": {
-        "detail": "匯出 .tablepro 檔案，用通關片語加密其中的密碼。",
+        "detail": "匯出 .tablepro 檔案，用通關片語加密其中的密碼。僅限 Mac。",
         "lapse": "匯出時無法再選擇包含密碼。一般匯出和匯入加密檔案仍可使用。"
     },
     "environment-variables": {
-        "detail": "連線時解析支援的連線欄位中的 $VAR。",
+        "detail": "連線時解析支援的連線欄位中的 $VAR。僅限 Mac。",
         "lapse": "$VAR 不再替換，也不會提示；連線將使用原樣文字。"
     },
+    "shared-links": {
+        "detail": "更多分享連結、更多列，可設密碼，無截止日期。適用於 Mac、Windows 與 Linux。",
+        "lapse": "您的連結會在 30 天後失效。"
+    },
     "team-catalog": {
-        "detail": "將不含密碼的連線檔案發佈到共用資料夾。",
+        "detail": "將不含密碼的連線檔案發佈到共用資料夾。僅限 Mac。",
         "lapse": "發佈指令會被隱藏。"
     },
     "team-library": {
-        "detail": "透過 TablePro 伺服器共用連線和已儲存的查詢，密碼為團隊進行端對端加密。",
+        "detail": "透過 TablePro 伺服器共用連線和已儲存的查詢，密碼為團隊進行端對端加密。適用於 Mac 與 Windows。",
         "lapse": "團隊連線和查詢會被隱藏，直到 Team 方案重新生效。"
     }
 }

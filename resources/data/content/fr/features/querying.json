@@ -25,7 +25,7 @@
                 "Formatez avec <kbd>⌘⇧L</kbd>, activez le mode Vim, ou accédez à n’importe quelle table, vue ou requête enregistrée avec Open Quickly (<kbd>⌘⇧O</kbd>)."
             ],
             "notes": [
-                "Sur iPhone et iPad, l’onglet Query exécute le SQL sans autocomplétion."
+                "Sur iPhone et iPad, les suggestions s’affichent au-dessus du clavier."
             ],
             "docs": "/mac/query"
         },
@@ -37,7 +37,7 @@
                 "Enregistrez les requêtes que vous réutilisez, ou liez un dossier de fichiers <code>.sql</code> à la barre latérale, avec mises à jour bidirectionnelles et statut Git."
             ],
             "notes": [
-                "Linux a l’historique et les requêtes enregistrées. iPhone et iPad conservent les {historyEntriesIos} dernières requêtes."
+                "Windows et Linux ont l’historique et les requêtes enregistrées. iPhone et iPad aussi : ils conservent les {historyEntriesIos} dernières requêtes."
             ],
             "docs": "/mac/history",
             "asset": "features-querying-history"
@@ -122,7 +122,7 @@
             "id": "iphone",
             "title": "Sur iPhone et iPad",
             "text": [
-                "L’onglet Query colore le SQL, l’exécute et l’arrête, et partage un résultat en JSON, CSV ou instructions INSERT."
+                "L’onglet Query colore le SQL, suggère des noms, exécute et arrête les requêtes, et exporte un résultat en CSV, Excel, JSON, Markdown ou SQL."
             ],
             "links": [
                 {

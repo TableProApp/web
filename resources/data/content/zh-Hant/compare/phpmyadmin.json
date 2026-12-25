@@ -37,7 +37,7 @@
         },
         "designer": {
             "label": "結構圖",
-            "tablepro": "免費唯讀 ER 圖，匯出 PNG 或 SQL"
+            "tablepro": "可編輯的 ER 圖，可匯出為 PNG、SVG、PDF、Mermaid 或 Graphviz DOT，免費"
         },
         "queryByExample": {
             "label": "範例查詢（QBE）",
@@ -117,7 +117,7 @@
                 "href": null
             },
             {
-                "text": "每連線有從 Silent 到 Read-Only 的 <link>Safe Mode</link>，嚴格等級使用 Touch ID。",
+                "text": "每連線有從 Off 到 Read-Only 的 <link>Safe Mode</link>，嚴格等級使用 Touch ID。",
                 "cite": [],
                 "feature": null,
                 "href": "/features/data-editing#safe-mode"
@@ -129,7 +129,7 @@
                 "href": "/databases"
             },
             {
-                "text": "<link>匯入匯出</link>在 Mac 執行：匯入 CSV、JSON、XLSX、SQL，匯出 CSV、JSON、SQL、XLSX、Markdown、HTML、XML。",
+                "text": "<link>匯入匯出</link>在 Mac 執行：匯入 CSV、JSON、XLSX、SQL，匯出 CSV、JSON、SQL、XLSX、Markdown。",
                 "cite": [],
                 "feature": null,
                 "href": "/features/import-export"

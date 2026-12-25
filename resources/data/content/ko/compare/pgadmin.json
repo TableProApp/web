@@ -29,7 +29,7 @@
     "rows": {
         "debugger": {
             "label": "절차형 언어 디버거",
-            "tablepro": "없음"
+            "tablepro": "PL/pgSQL, Mac 앱에서 루틴 디버거 (Routine Debugger) 모듈을 켜면 사용 가능. 무료"
         },
         "schemaDiff": {
             "label": "스키마 비교",
@@ -37,11 +37,11 @@
         },
         "diagram": {
             "label": "ER 다이어그램",
-            "tablepro": "PNG 또는 SQL로 내보낼 수 있는 무료 읽기 전용 ER 다이어그램"
+            "tablepro": "편집할 수 있는 ER 다이어그램, PNG, SVG, PDF, Mermaid, Graphviz DOT로 내보내기, 무료"
         },
         "backupRestore": {
             "label": "백업과 복원",
-            "tablepro": "무료: Backup Dump와 Restore Dump가 별도로 설치한 pg_dump와 pg_restore를 실행"
+            "tablepro": "무료: Back Up Database와 Restore Database가 별도로 설치한 pg_dump와 pg_restore를 실행"
         },
         "jobScheduler": {
             "label": "작업 일정",
@@ -119,7 +119,7 @@
                 "href": "/features/querying#performance"
             },
             {
-                "text": "연결마다 Silent부터 Read-Only까지 <link>Safe Mode</link> 수준이 있으며 엄격한 수준에서는 Touch ID를 요구합니다.",
+                "text": "연결마다 Off부터 Read-Only까지 <link>Safe Mode</link> 수준이 있으며 엄격한 수준에서는 Touch ID를 요구합니다.",
                 "cite": [],
                 "feature": null,
                 "href": "/features/data-editing#safe-mode"
@@ -148,13 +148,7 @@
                 "href": null
             },
             {
-                "text": "절차형 언어 디버거와 작업 스케줄러가 없습니다.",
-                "cite": [],
-                "feature": null,
-                "href": null
-            },
-            {
-                "text": "ER 다이어그램은 읽기 전용입니다. 테이블은 그려서 바꾸는 것이 아니라 Structure 탭에서 변경합니다.",
+                "text": "작업 스케줄러가 없습니다.",
                 "cite": [],
                 "feature": null,
                 "href": null

@@ -114,7 +114,7 @@
                 {
                     "id": "iphone-ipad",
                     "question": "Existe-t-il une app pour iPhone et iPad ?",
-                    "answer": "Oui, une app gratuite de l’App Store qui nécessite {iosRequirement} et se connecte à {iosEngines}. Elle exécute des requêtes via des tunnels SSH avec Safe Mode et Face ID, et n’a ni assistant IA, ni serveur MCP, ni requêtes enregistrées : <ios>voir ce qu’elle fait</ios>."
+                    "answer": "Oui, une app gratuite de l’App Store qui nécessite {iosRequirement} et se connecte à {iosEngines}. Elle exécute des requêtes via des tunnels SSH avec Safe Mode et Face ID, et n’a ni assistant IA, ni serveur MCP : <ios>voir ce qu’elle fait</ios>."
                 },
                 {
                     "id": "languages",
@@ -143,7 +143,7 @@
                 {
                     "id": "ssh-ssl",
                     "question": "Puis-je me connecter par SSH ou TLS ?",
-                    "answer": "Oui, lorsque le moteur les prend en charge : sur Mac, clés SSH, mots de passe, agents et hôtes de rebond, vérification des certificats TLS, et tunnels ou proxys externes. iPhone et iPad utilisent SSH avec un mot de passe ou une clé privée, sans hôtes de rebond : <connections>voir les options de connexion</connections>."
+                    "answer": "Oui, lorsque le moteur les prend en charge : sur Mac, clés SSH, mots de passe, agents et hôtes de rebond, vérification des certificats TLS, et tunnels ou proxys externes. Windows, Linux, iPhone et iPad utilisent aussi SSH, hôtes de rebond compris : <connections>voir les options de connexion</connections>."
                 },
                 {
                     "id": "import-connections",

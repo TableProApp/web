@@ -1,7 +1,7 @@
 {
     "seo": {
         "title": "Klien Snowflake untuk {devices}",
-        "description": "Masuk ke Snowflake dengan pasangan kunci, SSO, OAuth, atau kata sandi dan kode MFA. Ubah warehouse serta peran tanpa koneksi ulang dan ekspor ke stage."
+        "description": "Masuk ke Snowflake dengan pasangan kunci, SSO, OAuth, atau kata sandi dan kode MFA. Ubah warehouse serta peran tanpa koneksi ulang."
     },
     "og": {
         "kicker": "Database",
@@ -11,15 +11,14 @@
     "breadcrumb": "Snowflake",
     "header": {
         "title": "Klien Snowflake",
-        "lead": "Jalankan kueri dan edit tabel Snowflake, ganti warehouse dan peran tanpa menghubungkan ulang, dan ekspor langsung ke stage.",
+        "lead": "Jalankan kueri dan edit tabel Snowflake, dan ganti warehouse dan peran tanpa menghubungkan ulang.",
         "asset": "databases-snowflake"
     },
     "links": {
         "credentials": "/features/connections#credentials",
         "explain": "/features/querying#explain",
         "structure": "/features/schema#structure",
-        "importData": "/features/import-export#import",
-        "backup": "/features/import-export#backup"
+        "importData": "/features/import-export#import"
     },
     "bands": [
         {
@@ -35,8 +34,8 @@
             "id": "work",
             "title": "Warehouse, peran, dan kueri",
             "text": [
-                "Ganti warehouse dan peran dengan <ui>Database > Session Context</ui>. Koneksi mempertahankan satu sesi saat tidak aktif, dan tab pada database lain menjalankan <code>USE DATABASE</code> sebelum pernyataannya. Daftar objek berasal dari perintah <code>SHOW</code>, yang tidak memerlukan warehouse; detail kolom berasal dari <code>INFORMATION_SCHEMA</code>, yang memerlukannya. <explain>Explain</explain> mengembalikan rencana Snowflake sebagai teks mentah.",
-                "Pengeditan grid mengikat nilainya di server, dengan sel VARIANT, OBJECT, dan ARRAY dikirim melalui <code>PARSE_JSON</code>. Pengeditan memakai primary key yang dideklarasikan sebagai kunci, atau semua kolom jika tidak ada. Tabel standar tidak menerapkan batasan kunci, sehingga pengeditan atau penghapusan menjangkau setiap baris yang memiliki kunci duplikat yang sama: periksa duplikat terlebih dahulu. Tabel hybrid menerapkan kuncinya."
+                "Ganti warehouse dan peran dengan <ui>Database > Server > Session Context</ui>. Koneksi mempertahankan satu sesi saat tidak aktif, dan tab pada database lain menjalankan <code>USE DATABASE</code> sebelum pernyataannya. Daftar objek dan detail kolom dimuat tanpa warehouse yang berjalan. <explain>Explain</explain> mengembalikan rencana Snowflake sebagai teks mentah.",
+                "Pengeditan grid mengikat nilainya di server, dengan sel VARIANT, OBJECT, dan ARRAY dikirim melalui <code>PARSE_JSON</code>. Pengeditan memakai primary key yang dideklarasikan sebagai kunci, atau semua kolom jika tidak ada. Tabel standar tidak menerapkan batasan kunci, sehingga jika dua baris cocok, tidak ada yang diubah: tulis pernyataannya di editor. Tabel hybrid menerapkan kuncinya."
             ]
         },
         {
@@ -50,14 +49,14 @@
     ],
     "family": [],
     "moveData": [
-        "<importData>Impor</importData> file {importFormats}, dan ekspor tabel atau hasil ke Mac Anda sebagai {exportFormats}. <backup>Server-Side Export</backup>, di <ui>File > Server-Side Export…</ui>, menjalankan <code>COPY INTO</code> ke stage dengan hak akses Anda dan menulis CSV gzip, Parquet, atau JSON yang tidak pernah melewati Mac Anda."
+        "<importData>Impor</importData> file {importFormats}, dan ekspor tabel atau hasil ke Mac Anda sebagai {exportFormats}."
     ],
     "iphone": [],
     "faq": [
         {
             "id": "no-columns",
-            "question": "Mengapa sidebar menampilkan tabel tetapi tidak menampilkan kolom?",
-            "answer": "Detail kolom berasal dari <code>INFORMATION_SCHEMA</code>, yang memerlukan warehouse yang sedang berjalan: atur <ui>Warehouse</ui> pada koneksi atau di Session Context. Database yang objeknya sama sekali tidak muncul memerlukan <code>USAGE</code> yang diberikan ke peran yang terhubung."
+            "question": "Mengapa sebuah database tidak menampilkan objek?",
+            "answer": "Peran yang terhubung memerlukan <code>USAGE</code> pada database itu."
         },
         {
             "id": "timestamp-ltz",

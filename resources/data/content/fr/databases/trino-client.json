@@ -35,8 +35,8 @@
             "title": "Interrogez entre catalogues",
             "text": [
                 "Joignez plusieurs catalogues avec des noms complets <code>catalog.schema.table</code>, et parcourez catalogues, schémas, tables et vues matérialisées, avec des estimations du nombre de lignes issues de <code>SHOW STATS</code>. <code>bigint</code> et <code>decimal</code> se lisent en texte exact, pas en flottant ; <code>varbinary</code> s’affiche en hexadécimal, <code>array</code>, <code>map</code> et <code>row</code> en JSON, et les horodatages conservent la valeur renvoyée par le serveur.",
-                "<explain>Explain</explain> propose Logical, Distributed, IO, Validate et Analyze, chacun en texte brut : Validate vérifie une requête sans l’exécuter, et Analyze l’exécute et rapporte les temps réels. <code>SET SESSION</code> dure le reste de la connexion, et <ui>Requête > Annuler la requête</ui> (Query > Cancel Query) est le moyen d’arrêter une requête, car le délai de requête de la connexion n’atteint pas Trino.",
-                "Trino ne signale aucune clé primaire : les <editing>modifications de cellules</editing> comparent donc toutes les colonnes d’origine, et les lignes identiques changent ensemble, sans transaction pour annuler. Vérifiez les doublons avant de modifier."
+                "<explain>Explain</explain> propose Logical, Distributed, IO, Validate et Analyze, chacun en texte brut : Validate vérifie une requête sans l’exécuter, et Analyze l’exécute et rapporte les temps réels. <code>SET SESSION</code> dure le reste de la connexion, et <ui>Requête > Arrêter</ui> (Query > Stop) est le moyen d’arrêter une requête, car le délai de requête de la connexion n’atteint pas Trino.",
+                "Trino ne signale aucune clé primaire : les <editing>modifications de cellules</editing> comparent donc toutes les colonnes d’origine, et si deux lignes sont identiques, aucune n’est modifiée. Écrivez alors l’instruction dans l’éditeur."
             ]
         },
         {

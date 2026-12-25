@@ -53,7 +53,7 @@
             "engine": "libsql",
             "title": "libSQL",
             "text": [
-                "自行託管的 sqld 伺服器（透過其 Hrana v2 pipeline 端點存取），或這台 Mac 上以 <ui>本機檔案</ui> (Local File) 模式開啟的檔案，請選擇 libSQL。本機檔案支援交易、載入 SQLite 擴充功能，並在您確認後執行重建指令碼，<backup>Backup Dump 和 Restore Dump</backup> 會對其執行 {dumpTool}。",
+                "自行託管的 sqld 伺服器（透過其 Hrana v2 pipeline 端點存取），或這台 Mac 上以 <ui>本機檔案</ui> (Local File) 模式開啟的檔案，請選擇 libSQL。本機檔案支援交易、載入 SQLite 擴充功能，並在您確認後執行重建指令碼，<backup>Back Up Database 和 Restore Database</backup> 會對其執行 {dumpTool}。",
                 "切勿開啟執行中的 App 正作為 Turso 嵌入式複本同步的檔案：兩個程式同時存取可能導致檔案損毀。"
             ]
         }

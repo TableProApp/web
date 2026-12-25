@@ -52,7 +52,7 @@
             "title": "Pemantauan dan pencadangan",
             "text": [
                 "<dashboard>Server Dashboard</dashboard> mencantumkan sesi dan kueri lambat, membatalkan kueri dengan <code>pg_cancel_backend</code>, dan mengakhiri sesi dengan <code>pg_terminate_backend</code>, masing-masing setelah Anda mengonfirmasi. Jalankan VACUUM, ANALYZE, dan GRANT di editor SQL.",
-                "<backup>Backup Dump dan Restore Dump</backup> menjalankan {dumpTool} dan pg_restore dari Mac Anda, melalui tunnel SSH koneksi jika ada. Pasang keduanya terlebih dahulu dengan libpq dari Homebrew."
+                "<backup>Back Up Database dan Restore Database</backup> menjalankan {dumpTool} dan pg_restore dari Mac Anda, melalui tunnel SSH koneksi jika ada. Pasang keduanya terlebih dahulu dengan libpq dari Homebrew."
             ]
         }
     ],

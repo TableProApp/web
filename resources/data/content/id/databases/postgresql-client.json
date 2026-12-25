@@ -56,7 +56,7 @@
             "title": "Administrasi",
             "text": [
                 "<administer>Users & Roles</administer> menunjukkan asal setiap hak istimewa. Server Dashboard menampilkan sesi, rasio cache hit, ukuran database, dan kueri lambat, lalu membatalkan kueri dengan <code>pg_cancel_backend</code> atau mengakhiri sesi dengan <code>pg_terminate_backend</code>. Peran yang bukan superuser dan bukan anggota <code>pg_monitor</code> melihat sesi lain tanpa kuerinya.",
-                "Pratinjau VACUUM, ANALYZE, REINDEX, dan CLUSTER sebelum dijalankan. <backup>Backup Dump dan Restore Dump</backup> menjalankan {dumpTool} dan pg_restore milik Anda melalui tunnel SSH koneksi; untuk server PostgreSQL 9.1, gunakan pg_dump 14 atau yang lebih lama."
+                "Pratinjau VACUUM, ANALYZE, REINDEX, dan CLUSTER sebelum dijalankan. <backup>Back Up Database dan Restore Database</backup> menjalankan {dumpTool} dan pg_restore milik Anda melalui tunnel SSH koneksi; untuk server PostgreSQL 9.1, gunakan pg_dump 14 atau yang lebih lama."
             ]
         }
     ],

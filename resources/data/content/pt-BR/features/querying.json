@@ -25,7 +25,7 @@
                 "Formate com <kbd>⌘⇧L</kbd>, ative o Vim mode ou vá direto a qualquer tabela, visualização ou consulta salva com Open Quickly (<kbd>⌘⇧O</kbd>)."
             ],
             "notes": [
-                "No iPhone e iPad, a aba Query executa SQL sem preenchimento automático."
+                "No iPhone e iPad, as sugestões aparecem acima do teclado."
             ],
             "docs": "/mac/query"
         },
@@ -37,7 +37,7 @@
                 "Salve as consultas que você reutiliza ou vincule uma pasta de arquivos <code>.sql</code> à barra lateral, com atualizações bidirecionais e status do Git."
             ],
             "notes": [
-                "O Linux tem histórico e consultas salvas. O iPhone e o iPad guardam as últimas {historyEntriesIos} consultas."
+                "O Windows e o Linux têm histórico e consultas salvas. O iPhone e o iPad também, e guardam as últimas {historyEntriesIos} consultas."
             ],
             "docs": "/mac/history",
             "asset": "features-querying-history"
@@ -122,7 +122,7 @@
             "id": "iphone",
             "title": "No iPhone e iPad",
             "text": [
-                "A aba Query destaca a sintaxe SQL, executa e interrompe a consulta e compartilha um resultado como JSON, CSV ou instruções INSERT."
+                "A aba Query destaca a sintaxe SQL, sugere nomes, executa e interrompe consultas e exporta um resultado como CSV, Excel, JSON, Markdown ou SQL."
             ],
             "links": [
                 {

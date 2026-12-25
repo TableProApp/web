@@ -34,7 +34,7 @@
             "id": "work",
             "title": "閲覧と CQL 実行",
             "text": [
-                "グリッドはコレクション、ユーザー定義型、期間、ベクトル、blob を表示します。エディターの結果は読み取り専用なので、行の編集はサイドバーから開いたテーブルで行います。CQL に OFFSET はないため、ページは最初の行から前方向に読み、遠いページへのジャンプはそれ以前のページをすべて読みます。行はトークン順に届き、列ヘッダーでは並べ替えません。<ui>Count Exactly</ui> は <code>SELECT COUNT(*)</code> を実行し、すべてのパーティションを読みます。",
+                "グリッドはコレクション、ユーザー定義型、期間、ベクトル、blob を表示します。エディターの結果は読み取り専用なので、行の編集はサイドバーから開いたテーブルで行います。CQL に OFFSET はないため、ページは最初の行から前方向に読み、遠いページへのジャンプはそれ以前のページをすべて読みます。行はトークン順に届き、列ヘッダーでは並べ替えません。<ui>Count Rows Exactly</ui> は <code>SELECT COUNT(*)</code> を実行し、すべてのパーティションを読みます。",
                 "<filters>フィルター</filters>は <code>ALLOW FILTERING</code> を付けるため、パーティションキー全体を指定しなければサーバーは全パーティションを読みます。含む、前方一致、後方一致には SASI または SAI インデックスが必要で、CQL に OR がないため条件は AND でのみ結合します。編集内容は CQL 型として検証し、完全な主キーで書き込みます。<ui>Add Row</ui> は <code>INSERT … IF NOT EXISTS</code> を使い、キーの変更は行を削除して再挿入します。カウンター列はエディターで <code>UPDATE … SET c = c + 1</code> を使います。"
             ]
         },
@@ -69,7 +69,7 @@
         {
             "id": "views-and-types",
             "question": "マテリアライズドビューやユーザー定義型を見るには？",
-            "answer": "CQL エディターで <code>system_schema</code> キースペースを問い合わせます。例えば <code>SELECT * FROM system_schema.views</code> や <code>system_schema.types</code> です。"
+            "answer": "ユーザー定義型はサイドバーの Types に表示されます。マテリアライズドビューは <code>system_schema</code> キースペースを問い合わせます。例えば <code>SELECT * FROM system_schema.views</code> です。"
         },
         {
             "id": "cassandra-2",

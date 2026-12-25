@@ -34,7 +34,7 @@
             "id": "work",
             "title": "Kueri dan edit",
             "text": [
-                "Jalankan kueri langsung pada file, seperti <code>SELECT * FROM 'data.csv'</code>. <code>ATTACH</code> menambahkan file DuckDB lain ke sidebar dan <code>⌘K</code> berpindah di antaranya, hingga koneksi ulang berikutnya. <explain>EXPLAIN</explain> digambar sebagai diagram rencana.",
+                "Jalankan kueri langsung pada file, seperti <code>SELECT * FROM 'data.csv'</code>, setelah <ui>Allow File Access</ui> aktif pada koneksi. <code>ATTACH</code> menambahkan file DuckDB lain ke sidebar dan <code>⌘K</code> berpindah di antaranya, hingga koneksi ulang berikutnya. <explain>EXPLAIN</explain> digambar sebagai diagram rencana.",
                 "Baris dalam tabel dapat diedit, sedangkan view atas file data tetap hanya baca: buat tabel di database DuckDB untuk mengedit datanya. Tidak ada tindakan untuk membuat atau menghapus database; masukkan path baru saat menghubungkan untuk membuat file."
             ]
         },
@@ -43,7 +43,7 @@
             "title": "Bagikan file dan cadangkan",
             "text": [
                 "Selama TablePro memegang file, CLI <code>duckdb</code>, notebook, atau proses dbt tidak dapat membukanya. <ui>Release the File Lock After</ui> mengembalikan file setelah beberapa menit tidak aktif dan mengambilnya lagi pada kueri berikutnya, <ui>Open the File Read-Only</ui> memungkinkan beberapa pembaca berbagi file, dan <ui>Database > Release File Lock</ui> langsung mengembalikannya. Pelepasan ditolak, beserta alasannya, selama sesi memegang transaksi, tabel sementara, database terlampir, atau pengaturan yang diubah.",
-                "<backup>Backup Dump</backup> tidak memerlukan pemasangan apa pun, karena {dumpTool} menulisnya melalui koneksi yang terbuka: file <code>.duckdb</code> untuk dipulihkan nanti, atau folder berisi <code>schema.sql</code>, <code>load.sql</code>, dan satu file Parquet per tabel, yang dibaca langsung oleh pandas, Spark, dan BigQuery."
+                "<backup>Back Up Database</backup> tidak memerlukan pemasangan apa pun, karena {dumpTool} menulisnya melalui koneksi yang terbuka: file <code>.duckdb</code> untuk dipulihkan nanti, atau folder berisi <code>schema.sql</code>, <code>load.sql</code>, dan satu file Parquet per tabel, yang dibaca langsung oleh pandas, Spark, dan BigQuery."
             ]
         }
     ],

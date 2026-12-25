@@ -48,7 +48,7 @@
             "title": "Structure",
             "text": [
                 "Renaming a table or a column, adding or dropping a column and, from SQLite 3.53, adding or dropping a CHECK run as ALTER TABLE. Other <structure>Structure tab</structure> changes rebuild the table: TablePro writes the script, copies the rows with their rowids, restores indexes and triggers, and runs it only after you confirm.",
-                "A type change re-reads values through the new affinity, so <code>'007'</code> becomes <code>7</code> in an INTEGER column, and the review says so first. A virtual table, such as an FTS5 table, cannot be rebuilt. Table maintenance shows VACUUM, ANALYZE, REINDEX and an integrity check before they run, and <backup>Backup Dump</backup> writes a .sql file with {dumpTool}."
+                "A type change re-reads values through the new affinity, so <code>'007'</code> becomes <code>7</code> in an INTEGER column, and the review says so first. A virtual table, such as an FTS5 table, cannot be rebuilt. Table maintenance shows VACUUM, ANALYZE, REINDEX and an integrity check before they run, and <backup>Back Up Database</backup> writes a .sql file with {dumpTool}."
             ]
         }
     ],

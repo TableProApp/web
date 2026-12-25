@@ -52,7 +52,7 @@
             "title": "コレクション、インデックス、バリデーター",
             "text": [
                 "<structure>Structure タブ</structure>はインデックスをオプションとともに一覧表示し、Show DDL はそれを <code>createIndex</code> 呼び出しとして書き出します。コレクション全体のフィールド名の変更や削除は、プレビューした <code>updateMany</code> で行い、バリデーターも更新します。<ui>New Table</ui> はフィールドを <code>$jsonSchema</code> バリデーターにします。",
-                "<backup>Backup Dump</backup> は、選んだデータベースや個別のコレクションを {dumpTool} で gzip アーカイブに書き出します。Restore Dump は選んだデータベースに mongorestore を実行します。先に MongoDB Database Tools をインストールしてください。"
+                "<backup>Back Up Database</backup> は、選んだデータベースや個別のコレクションを {dumpTool} で gzip アーカイブに書き出します。Restore Database は選んだデータベースに mongorestore を実行します。先に MongoDB Database Tools をインストールしてください。"
             ]
         }
     ],

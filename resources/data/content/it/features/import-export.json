@@ -35,7 +35,7 @@
                 "Importa file {importFormats} in una tabella nuova o esistente, con una mappatura delle colonne che puoi salvare per la volta successiva. I file SQL vengono eseguiti come istruzioni, inclusi i dump <code>.sql.gz</code> e gli script SQL Server con <code>GO</code>. Un’importazione è una sola transazione, a meno che tu non la disattivi, e per le righe con errori scegli tra rollback, mantenere le righe già importate o saltarle ed esportarle."
             ],
             "notes": [
-                "Linux importa CSV in una tabella esistente ed esegue file SQL. iPhone e iPad aggiungono righe tramite Comandi Rapidi."
+                "Windows e Linux importano CSV in una tabella esistente e file SQL. iPhone e iPad importano file CSV, TSV, JSON ed Excel, ed eseguono file SQL."
             ],
             "engines": [
                 {
@@ -63,14 +63,14 @@
             "id": "backup",
             "title": "Backup e ripristino",
             "text": [
-                "Backup Dump e Restore Dump eseguono {backupTools} con le impostazioni SSH e TLS della connessione; lo strumento lo installi tu, tranne per DuckDB. Server-Side Export su {serverSideExport} scrive tramite Oracle Data Pump, uno stage Snowflake o Cloud Storage, quindi i dati non passano mai dal tuo Mac."
+                "Back Up Database e Restore Database eseguono {backupTools} con le impostazioni SSH e TLS della connessione; lo strumento lo installi tu, tranne per DuckDB."
             ],
             "notes": [
-                "Linux scrive dump SQL senza strumenti esterni."
+                "Windows e Linux scrivono dump SQL senza strumenti esterni."
             ],
             "engines": [
                 {
-                    "label": "Backup Dump:",
+                    "label": "Back Up Database:",
                     "list": "backupEngines"
                 }
             ],
@@ -113,7 +113,7 @@
             "id": "iphone",
             "title": "Su iPhone e iPad",
             "text": [
-                "Copia o condividi righe come JSON, CSV o istruzioni INSERT, e aggiungi righe con le azioni di Comandi Rapidi."
+                "Importa ed esporta file, copia o condividi righe, e aggiungi righe con le azioni di Comandi Rapidi."
             ],
             "links": [
                 {

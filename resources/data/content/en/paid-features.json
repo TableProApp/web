@@ -1,18 +1,18 @@
 {
     "compare-sync": {
-        "detail": "Compare supported databases and review a schema or data sync script.",
+        "detail": "Compare supported databases and review a schema or data sync script. Mac only.",
         "lapse": "Opening it shows an alert that asks for a license."
     },
     "query-insights": {
-        "detail": "Find slow, failing and frequently run queries in this Mac’s local history.",
+        "detail": "Find slow, failing and frequently run queries in this Mac’s local history. Mac only.",
         "lapse": "The view stays, covered by a license prompt."
     },
     "result-charts": {
-        "detail": "Plot query results as bar, line, area or scatter charts.",
+        "detail": "Plot query results as bar, line, area or scatter charts. Mac only.",
         "lapse": "The chart stays, covered by a license prompt."
     },
     "data-rewind": {
-        "detail": "Review and restore eligible values from a recent save. Not a backup.",
+        "detail": "Review and restore eligible values from a recent save. Not a backup. Mac only.",
         "lapse": "Saves are no longer recorded, and restoring shows an alert."
     },
     "icloud-sync": {
@@ -20,27 +20,31 @@
         "lapse": "Sync pauses, and Settings says why."
     },
     "tablepro-sync": {
-        "detail": "Sync connections, saved queries, settings, passwords and query history between Macs through your TablePro account, all end-to-end encrypted.",
-        "lapse": "Uploads pause, and Settings says why. The Mac keeps downloading changes."
+        "detail": "Sync connections, saved queries, settings, passwords and query history between computers through your TablePro account, all end-to-end encrypted. Mac and Windows.",
+        "lapse": "Uploads pause, and Settings says why. Your computers keep downloading changes."
     },
     "linked-folders": {
-        "detail": "Read connection files from a shared folder, Git repository or team drive.",
+        "detail": "Read connection files from a shared folder, Git repository or team drive. Mac only.",
         "lapse": "Connections from linked folders leave your connection list."
     },
     "encrypted-export": {
-        "detail": "Export .tablepro files with passwords encrypted by a passphrase.",
+        "detail": "Export .tablepro files with passwords encrypted by a passphrase. Mac only.",
         "lapse": "Exports lose the option to include passwords. Plain exports, and importing encrypted files, keep working."
     },
     "environment-variables": {
-        "detail": "Resolve $VAR in supported connection fields when you connect.",
+        "detail": "Resolve $VAR in supported connection fields when you connect. Mac only.",
         "lapse": "$VAR is no longer filled in, and nothing says so: the connection uses the text as written."
     },
+    "shared-links": {
+        "detail": "Keep more shared links, with more rows, a password and no end date. Mac, Windows and Linux.",
+        "lapse": "Your links stop working after 30 days."
+    },
     "team-catalog": {
-        "detail": "Publish connection files without passwords to a shared folder.",
+        "detail": "Publish connection files without passwords to a shared folder. Mac only.",
         "lapse": "The publish commands are hidden."
     },
     "team-library": {
-        "detail": "Share connections and saved queries through TablePro’s server, with passwords end-to-end encrypted for the team.",
+        "detail": "Share connections and saved queries through TablePro’s server, with passwords end-to-end encrypted for the team. Mac and Windows.",
         "lapse": "Team connections and queries are hidden until a Team plan is active again."
     }
 }

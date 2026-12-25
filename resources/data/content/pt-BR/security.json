@@ -33,7 +33,7 @@
             "text": [
                 "O app para Mac guarda senhas, frases secretas de chaves, chaves de provedores de IA e o seu acesso nas Chaves do macOS. iPhone e iPad também usam as Chaves, o Windows usa o Gerenciador de Credenciais e o Linux, um chaveiro Secret Service como GNOME Keyring ou KWallet.",
                 "O iCloud Sync fica desativado até você ativá-lo, e as senhas só são sincronizadas pelas Chaves do iCloud se você também ativar <ui>Passwords</ui> no Mac ou <ui>Sync Passwords</ui> no iPhone e iPad.",
-                "No Mac, o TablePro Sync e a Team Library só enviam senhas criptografadas de ponta a ponta, com chaves que seus dispositivos aprovados e colegas confirmados guardam."
+                "No Mac e no Windows, o TablePro Sync e a Team Library só enviam senhas criptografadas de ponta a ponta, com chaves que seus dispositivos aprovados e colegas confirmados guardam."
             ],
             "notes": [
                 "No Mac, a sincronização de senhas do iCloud também leva as chaves de provedores de IA, nunca o seu acesso.",
@@ -233,12 +233,12 @@
             "nav": "Safe Mode",
             "title": "Cada conexão tem seu próprio nível de Safe Mode",
             "text": [
-                "No Mac, os níveis são {macSafeModeLevels}: Alert pede confirmação antes de uma gravação, os níveis Safe Mode acrescentam Touch ID ou a sua senha, os níveis Full também pedem antes de leituras, e Read-Only recusa gravações. Em todos os níveis, DROP, TRUNCATE e um DELETE sem WHERE pedem confirmação primeiro.",
-                "O Linux tem {linuxSafeModeLevels}, e o iPhone e iPad, {iosSafeModeLevels}. Uma organização pode impor um nível mínimo nos Macs dela."
+                "No Mac, os níveis são {macSafeModeLevels}: Ask First pede confirmação antes de uma gravação, Ask with Touch ID or Password também verifica que é você e Read-Only recusa gravações. Um interruptor estende os dois níveis Ask às leituras. Em todos os níveis, DROP, TRUNCATE e um DELETE sem WHERE pedem confirmação primeiro.",
+                "O Windows tem {windowsSafeModeLevels}; o Linux, {linuxSafeModeLevels}, e o iPhone e iPad, {iosSafeModeLevels}. Uma organização pode impor um nível mínimo nos Macs dela."
             ],
             "notes": [
                 "O Safe Mode pega erros dentro do TablePro; para uma regra que precisa valer sempre, use os privilégios do próprio banco de dados.",
-                "Novas conexões no Mac começam em {macSafeModeDefault}, onde as instruções são executadas como escritas, incluindo as gravações do assistente de IA."
+                "Novas conexões no Mac começam em {macSafeModeDefault}, onde as instruções são executadas como escritas, e as de Production em Ask First. As alterações do assistente de IA sempre pedem confirmação primeiro."
             ],
             "links": [
                 {
@@ -246,7 +246,7 @@
                     "href": "/features/data-editing#safe-mode"
                 },
                 {
-                    "label": "Modos do chat e Agent mode",
+                    "label": "Permissões do assistente",
                     "href": "/features/ai-mcp#agent-mode"
                 }
             ]

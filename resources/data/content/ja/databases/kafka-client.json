@@ -24,7 +24,7 @@
             "id": "connect",
             "title": "接続",
             "text": [
-                "ブートストラップブローカーのホストとポートを入力し、<ui>Additional Bootstrap Servers</ui> で予備のブローカーを追加します。各接続は一つのクラスターにつながり、サイドバーにトピックを表示します。",
+                "ブートストラップブローカーを <ui>Bootstrap Servers</ui> にカンマ区切りで入力します。各接続は一つのクラスターにつながり、サイドバーにトピックを表示します。",
                 "<ui>Security Protocol</ui> は PLAINTEXT、SSL、SASL_PLAINTEXT、SASL_SSL、<ui>SASL Mechanism</ui> は PLAIN、SCRAM-SHA-256、SCRAM-SHA-512 から選びます。PLAIN は Confluent Cloud、SCRAM は Amazon MSK と自己ホストのブローカー向けです。SSL または SASL_SSL で SSL モードを選ばない場合は、証明書チェーンとホスト名を検証します。プライベート CA は <ui>CA Certificate</ui> に入れ、クライアント証明書と鍵で相互 TLS を使えます。",
                 "<network>SSH トンネル</network>経由では接続がブートストラップブローカーに留まるため、そのブローカーがリーダーのパーティションだけを読みます。<ui>Import from URL…</ui> は <code>kafka://</code> URL を受け付けます。macOS はこの URL をリンクとして開きません。"
             ]

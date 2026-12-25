@@ -25,15 +25,18 @@
                 "エディターから文のレビュー、説明、最適化や、失敗した文の修正を依頼できます。何も実行せず、提案は適用したときだけエディターに入ります。"
             ],
             "notes": [
-                "結果の行は <ui>Settings > AI</ui> で許可しない限りメッセージに含めません。Linux は {aiProvidersLinux} に対応します。"
+                "結果の行は <ui>Settings > AI</ui> で許可しない限りメッセージに含めません。Windows と Linux は {aiProvidersWindows} に対応します。"
             ],
             "docs": "/mac/ai"
         },
         {
             "id": "agent-mode",
-            "title": "チャットモードと Agent mode",
+            "title": "アシスタントの権限",
             "text": [
-                "既定の Ask はスキーマを読み、何も実行しません。Edit はクエリを実行し、Agent は破壊的な文も提案できます。どちらも接続の Safe Mode に従い、Alert 以上のレベルは書き込みを確認し、Read-Only は拒否します。全画面の Agent mode は、動作中は接続を Alert 以上に保ちます。"
+                "既定の Schema Only はスキーマを読み、何も実行しません。Read & Write はクエリの実行と行の変更もでき、Full Access はテーブルの変更や削除もできます。いずれも接続の Safe Mode に従います。このようなチャットが開いている間は少なくとも Ask First になり、Read-Only は書き込みを拒否します。"
+            ],
+            "notes": [
+                "Windows には Schema only と Full access があります。Linux のアシスタントは SQL を書くだけで、実行しません。"
             ],
             "docs": "/mac/ai-access#what-it-may-do",
             "asset": "features-ai-mcp-agent"
@@ -50,7 +53,7 @@
                 "各呼び出しはトークンの範囲、接続の External Clients レベル、承認設定、Safe Mode を通り、最も厳しいものが優先されます。"
             ],
             "notes": [
-                "Linux のサーバーは HTTP で {mcpToolCountLinux} 個のツールを提供します。"
+                "サーバーが提供するツールは、Mac で {mcpToolCountMac} 個、Windows と Linux で {mcpToolCountWindows} 個です。"
             ],
             "docs": "/mac/ai-clients",
             "asset": "features-ai-mcp-mcp"

@@ -37,7 +37,7 @@
         },
         "dataModeling": {
             "label": "Datenmodellierung",
-            "tablepro": "Kein Modellierungswerkzeug. Das ER-Diagramm ist ein schreibgeschütztes Bild, das aus Fremdschlüsseln entsteht"
+            "tablepro": "Kein Modellierungswerkzeug und kein ER-Diagramm für MongoDB"
         },
         "explainPlan": {
             "label": "Visueller Explain-Plan",
@@ -45,7 +45,7 @@
         },
         "serverStats": {
             "label": "Live-Servermetriken",
-            "tablepro": "Nicht für MongoDB. Das Server-Dashboard deckt Engines wie PostgreSQL, MySQL und SQL Server ab"
+            "tablepro": "Das Server Dashboard zeigt Sitzungen, Metriken und langsame Abfragen"
         }
     },
     "stronger": {
@@ -103,7 +103,7 @@
                 "href": "/mongodb-client"
             },
             {
-                "text": "Der Tab Structure benennt ein Feld in einer ganzen Collection um oder entfernt es, und jede Änderung erscheint zuerst in Preview SQL.",
+                "text": "Der Tab Structure benennt ein Feld in einer ganzen Collection um oder entfernt es, und jede Änderung erscheint zuerst in Review Changes.",
                 "cite": [],
                 "feature": null,
                 "href": null
@@ -134,19 +134,13 @@
                 "href": null
             },
             {
-                "text": "Für MongoDB gibt es keine Schemaanalyse, kein Plandiagramm und keine Ansicht für Servermetriken.",
+                "text": "Für MongoDB gibt es keine Schemaanalyse und kein Plandiagramm.",
                 "cite": [],
                 "feature": null,
                 "href": null
             },
             {
                 "text": "Transaktionen, GridFS und Change Streams werden nicht unterstützt.",
-                "cite": [],
-                "feature": null,
-                "href": null
-            },
-            {
-                "text": "MongoDB-Verbindungen lassen sich in der iPhone- und iPad-App nicht öffnen.",
                 "cite": [],
                 "feature": null,
                 "href": null

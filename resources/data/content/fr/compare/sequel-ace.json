@@ -101,7 +101,7 @@
                 "href": "/features/ai-mcp"
             },
             {
-                "text": "Pour le <link>travail avec MySQL</link>, EXPLAIN s’ouvre en diagramme, le diagramme ER s’exporte en PNG ou SQL et l’éditeur propose un mode Vim. Tout cela est gratuit.",
+                "text": "Pour le <link>travail avec MySQL</link>, EXPLAIN s’ouvre en diagramme, le diagramme ER modifie les tables et l’éditeur propose un mode Vim. Tout cela est gratuit.",
                 "cite": [],
                 "feature": null,
                 "href": "/mysql-client"
@@ -123,12 +123,6 @@
     "limits": {
         "intro": "",
         "items": [
-            {
-                "text": "TablePro se connecte à MySQL et MariaDB uniquement par TCP, pas via un fichier socket local.",
-                "cite": [],
-                "feature": null,
-                "href": null
-            },
             {
                 "text": "Il n’existe pas d’équivalent aux Bundles de Sequel Ace pour ajouter vos propres commandes à l’app.",
                 "cite": [],
@@ -154,7 +148,7 @@
     "switching": {
         "intro": "Importez les favoris de Sequel Ace et les mots de passe du trousseau macOS. Sequel Ace peut rester fermé et ses fichiers ne sont pas modifiés.",
         "steps": [
-            "Dans TablePro, choisissez <ui>Fichier > Importer > Importer depuis une autre app…</ui> (File > Import > Import from Other App…)",
+            "Dans TablePro, choisissez <ui>Fichier > Importer > Importer depuis une autre app…</ui> (File > Import > Import from Another App…)",
             "Sélectionnez Sequel Ace. Activez <ui>Inclure les mots de passe</ui> (Include passwords) pour lire les mots de passe de bases de données et SSH enregistrés dans le trousseau macOS.",
             "macOS demande votre mot de passe de session une fois pour chaque mot de passe enregistré. Choisissez <ui>Toujours autoriser</ui> (Always Allow) à chaque invite. Annuler une invite ignore les mots de passe restants.",
             "Vérifiez la liste, choisissez le traitement des doublons et cliquez sur <ui>Importer</ui> (Import). Les groupes, couleurs de connexion, tunnels SSH et paramètres SSL sont transférés.",
@@ -163,8 +157,7 @@
         "after": [
             "Les favoris de requêtes, l’historique des requêtes, les Bundles et les raccourcis clavier restent dans Sequel Ace.",
             "Toutes les connexions sont importées comme connexions MySQL, y compris les serveurs MariaDB.",
-            "Les clés SSH sont liées par leur chemin de fichier. La phrase secrète d’une clé n’est pas importée.",
-            "TablePro ne se connecte pas via un fichier socket ; une connexion qui en utilisait un nécessite donc un hôte et un port avant de s’ouvrir."
+            "Les clés SSH sont liées par leur chemin de fichier. La phrase secrète d’une clé n’est pas importée."
         ],
         "docs": "/mac/switch"
     },

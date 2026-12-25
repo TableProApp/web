@@ -56,7 +56,7 @@
         {
             "id": "transactions",
             "question": "Kann ich eine Transaktion ausführen?",
-            "answer": "Innerhalb einer Abfrage ja. HTTP RPC hält keine Transaktion zwischen Anfragen; sende <code>BEGIN TRANSACTION; … COMMIT TRANSACTION;</code> als eine Editorabfrage."
+            "answer": "Nein. Jede Anweisung wird einzeln gesendet und sofort gespeichert, auch zwischen <code>BEGIN</code> und <code>COMMIT</code>. Schlägt eine fehl, bleiben die vorherigen bestehen."
         },
         {
             "id": "relations",

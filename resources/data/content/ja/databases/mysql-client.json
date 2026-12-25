@@ -36,7 +36,7 @@
             "title": "接続",
             "text": [
                 "ホスト、ポート、ユーザーを入力するか、<code>mysql://</code> URL を貼り付けます。MySQL 8 の <code>caching_sha2_password</code> アカウントに対応します。データベースは省略でき、切り替えても同じ接続を使います。",
-                "新しい接続の SSL は Preferred で始まり、TLS ハンドシェイクが失敗した場合にだけ平文にフォールバックします。厳密に検証するには、プロバイダーの証明書とともに Verify CA または Verify Identity を選んでください。Amazon RDS と Aurora は <cloudAuth>AWS IAM</cloudAuth> でログインでき、接続ごとに新しいトークンを使います。<importApps>Import from Other App</importApps> は Sequel Ace のお気に入りを読み取ります。"
+                "新しい接続の SSL は Preferred で始まり、TLS ハンドシェイクが失敗した場合にだけ平文にフォールバックします。厳密に検証するには、プロバイダーの証明書とともに Verify CA または Verify Identity を選んでください。Amazon RDS と Aurora は <cloudAuth>AWS IAM</cloudAuth> でログインでき、接続ごとに新しいトークンを使います。<importApps>Import from Another App</importApps> は Sequel Ace のお気に入りを読み取ります。"
             ]
         },
         {
@@ -60,7 +60,7 @@
             "title": "管理",
             "text": [
                 "<administer>Users & Roles</administer> は列単位まで権限を一覧表示します。Server Dashboard はセッション、サーバーメトリクス、遅いクエリを一覧表示し、<code>KILL QUERY</code> でクエリをキャンセルし、<code>KILL</code> でセッションを終了します。PROCESS 権限のないアカウントには自分のセッションだけが表示されます。テーブル保守は OPTIMIZE、ANALYZE、CHECK、REPAIR TABLE を実行前に表示します。",
-                "Mac に MySQL クライアントツールがあれば、<backup>Backup Dump</backup> は {dumpTool} を、Restore Dump は mysql クライアントを、接続の SSH トンネル経由で実行します。復元はダンプが指定するオブジェクトを置き換えます。"
+                "Mac に MySQL クライアントツールがあれば、<backup>Back Up Database</backup> は {dumpTool} を、Restore Database は mysql クライアントを、接続の SSH トンネル経由で実行します。復元はダンプが指定するオブジェクトを置き換えます。"
             ]
         }
     ],
@@ -108,17 +108,17 @@
         {
             "id": "socket",
             "question": "ローカルの MySQL ソケット経由で接続できますか？",
-            "answer": "この Mac 上のサーバーなら接続できます。<ui>Connect Using</ui> を <ui>Socket</ui> にして、ソケットファイルのパスを入力してください。ホストとポートはフォームから消えます。SSH トンネルはソケットファイルに届きません。"
+            "answer": "この Mac 上のサーバーなら接続できます。<ui>Address</ui> を <ui>Unix Socket</ui> にして、ソケットファイルのパスを入力してください。ホストとポートはフォームから消えます。SSH トンネルはソケットファイルに届きません。"
         },
         {
             "id": "mysqldump",
             "question": "MySQL クライアントツールのインストールは必要ですか？",
-            "answer": "{dumpTool} と mysql を実行する Backup Dump と Restore Dump にのみ必要です。接続、クエリ、編集はアプリに同梱したドライバーを使います。"
+            "answer": "{dumpTool} と mysql を実行する Back Up Database と Restore Database にのみ必要です。接続、クエリ、編集はアプリに同梱したドライバーを使います。"
         },
         {
             "id": "er-diagram",
             "question": "ER 図でスキーマを設計できますか？",
-            "answer": "できません。<erDiagram>ER 図</erDiagram>はスキーマを読み取り専用で描いた図で、PNG や SQL としてエクスポートできます。テーブルは Structure タブや SQL で変更してください。"
+            "answer": "できます。<erDiagram>ER 図</erDiagram>でテーブルの追加、列の変更、外部キーの作成を行い、実行前に SQL を確認します。"
         }
     ],
     "otherTools": {

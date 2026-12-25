@@ -53,7 +53,7 @@
             "engine": "libsql",
             "title": "libSQL",
             "text": [
-                "Scegli libSQL per un server sqld gestito da te, raggiunto tramite il suo endpoint pipeline Hrana v2, o per un file su questo Mac in modalità <ui>Local File</ui>. Un file locale esegue transazioni, carica estensioni SQLite ed esegue gli script di ricostruzione dopo la tua conferma, e <backup>Backup Dump e Restore Dump</backup> eseguono {dumpTool} su di esso.",
+                "Scegli libSQL per un server sqld gestito da te, raggiunto tramite il suo endpoint pipeline Hrana v2, o per un file su questo Mac in modalità <ui>Local File</ui>. Un file locale esegue transazioni, carica estensioni SQLite ed esegue gli script di ricostruzione dopo la tua conferma, e <backup>Back Up Database e Restore Database</backup> eseguono {dumpTool} su di esso.",
                 "Non aprire mai un file che un’app in esecuzione sincronizza come replica incorporata di Turso: l’accesso simultaneo da due programmi può danneggiarlo."
             ]
         }

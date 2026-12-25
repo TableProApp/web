@@ -48,7 +48,7 @@
             "title": "Structure",
             "text": [
                 "テーブルや列の名前変更、列の追加と削除、SQLite 3.53 以降の CHECK の追加と削除は ALTER TABLE で実行します。<structure>Structure タブ</structure>のその他の変更はテーブルを再構築します。TablePro がスクリプトを書き、rowid とともに行をコピーし、インデックスとトリガーを復元し、確認した後にだけ実行します。",
-                "型を変更すると新しいアフィニティで値を読み直すため、INTEGER 列では <code>'007'</code> が <code>7</code> になります。確認画面で先にそれを知らせます。FTS5 テーブルなどの仮想テーブルは再構築できません。テーブル保守は VACUUM、ANALYZE、REINDEX、整合性検査を実行前に表示し、<backup>Backup Dump</backup> は {dumpTool} で .sql ファイルを書き出します。"
+                "型を変更すると新しいアフィニティで値を読み直すため、INTEGER 列では <code>'007'</code> が <code>7</code> になります。確認画面で先にそれを知らせます。FTS5 テーブルなどの仮想テーブルは再構築できません。テーブル保守は VACUUM、ANALYZE、REINDEX、整合性検査を実行前に表示し、<backup>Back Up Database</backup> は {dumpTool} で .sql ファイルを書き出します。"
             ]
         }
     ],

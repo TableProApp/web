@@ -1,7 +1,7 @@
 {
     "seo": {
         "title": "{devices}용 Oracle Database 클라이언트",
-        "description": "Instant Client 없이 Oracle Database에 연결하고 SQL 및 PL/SQL 스크립트를 실행하며 DBMS_OUTPUT을 확인하고 서버에서 Data Pump 내보내기를 시작하세요."
+        "description": "Instant Client 없이 Oracle Database에 연결하고 SQL 및 PL/SQL 스크립트를 실행하며 DBMS_OUTPUT을 확인하고 재연결 없이 스키마를 전환하세요."
     },
     "og": {
         "kicker": "데이터베이스",
@@ -17,7 +17,6 @@
     "links": {
         "structure": "/features/schema#structure",
         "compareSync": "/features/schema#compare-sync",
-        "serverExport": "/features/import-export#backup",
         "importData": "/features/import-export#import"
     },
     "bands": [
@@ -43,10 +42,9 @@
             "also": [
                 "operate"
             ],
-            "title": "스키마 및 Data Pump",
+            "title": "스키마",
             "text": [
-                "<structure>Structure 탭</structure>에서 열을 추가, 이름 변경, 수정, 삭제하거나 인덱스를 만드세요. 대소문자를 구분하는 이름은 따옴표로 감쌉니다. 파티션 테이블은 파티션을 나열하고 하위 파티션은 그 아래에 표시합니다. <compareSync>Compare & Sync</compareSync> ({compareSyncTier})는 Oracle 스키마나 데이터를 비교하며, SQL*Plus나 SQLcl용 <code>/</code> 구분자를 사용합니다.",
-                "<serverExport>Server-Side Export</serverExport>는 본인 권한으로 서버의 <code>DIRECTORY</code> 객체에 테이블을 쓰는 Data Pump 작업을 시작하므로 Mac에는 아무것도 저장되지 않습니다. 작업은 <code>DBA_DATAPUMP_JOBS</code>에서 확인하세요."
+                "<structure>Structure 탭</structure>에서 열을 추가, 이름 변경, 수정, 삭제하거나 인덱스를 만드세요. 대소문자를 구분하는 이름은 따옴표로 감쌉니다. 파티션 테이블은 파티션을 나열하고 하위 파티션은 그 아래에 표시합니다. <compareSync>Compare & Sync</compareSync> ({compareSyncTier})는 Oracle 스키마나 데이터를 비교하며, SQL*Plus나 SQLcl용 <code>/</code> 구분자를 사용합니다."
             ]
         }
     ],

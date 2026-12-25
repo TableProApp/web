@@ -29,7 +29,7 @@
     "rows": {
         "debugger": {
             "label": "Débogueur de langage procédural",
-            "tablepro": "Non disponible"
+            "tablepro": "PL/pgSQL, dans l’app Mac, une fois le module Débogueur de routines (Routine Debugger) activé. Gratuit"
         },
         "schemaDiff": {
             "label": "Comparaison de schémas",
@@ -37,11 +37,11 @@
         },
         "diagram": {
             "label": "Diagramme ER",
-            "tablepro": "Diagramme ER en lecture seule, exportable en PNG ou en SQL, gratuit"
+            "tablepro": "Un diagramme ER modifiable, exportable en PNG, SVG, PDF, Mermaid ou Graphviz DOT, gratuit"
         },
         "backupRestore": {
             "label": "Sauvegarde et restauration",
-            "tablepro": "Gratuit : Backup Dump et Restore Dump exécutent pg_dump et pg_restore, à installer vous-même"
+            "tablepro": "Gratuit : Back Up Database et Restore Database exécutent pg_dump et pg_restore, à installer vous-même"
         },
         "jobScheduler": {
             "label": "Planification de tâches",
@@ -119,7 +119,7 @@
                 "href": "/features/querying#performance"
             },
             {
-                "text": "Chaque connexion a un niveau de <link>Safe Mode</link>, de Silent à Read-Only, avec Touch ID aux niveaux les plus stricts.",
+                "text": "Chaque connexion a un niveau de <link>Safe Mode</link>, de Off à Read-Only, avec Touch ID aux niveaux les plus stricts.",
                 "cite": [],
                 "feature": null,
                 "href": "/features/data-editing#safe-mode"
@@ -148,13 +148,7 @@
                 "href": null
             },
             {
-                "text": "Il n’y a ni débogueur de langage procédural ni planificateur de tâches.",
-                "cite": [],
-                "feature": null,
-                "href": null
-            },
-            {
-                "text": "Le diagramme ER est en lecture seule : vous modifiez les tables dans l’onglet Structure, pas en les dessinant.",
+                "text": "Il n’y a pas de planificateur de tâches.",
                 "cite": [],
                 "feature": null,
                 "href": null

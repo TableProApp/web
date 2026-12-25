@@ -114,7 +114,7 @@
                 {
                     "id": "iphone-ipad",
                     "question": "¿Hay una app para iPhone y iPad?",
-                    "answer": "Sí, una app gratuita de la App Store que necesita {iosRequirement} y se conecta a {iosEngines}. Ejecuta consultas por túneles SSH con Safe Mode y Face ID, y no tiene asistente de IA, servidor MCP ni consultas guardadas: <ios>mira lo que hace</ios>."
+                    "answer": "Sí, una app gratuita de la App Store que necesita {iosRequirement} y se conecta a {iosEngines}. Ejecuta consultas por túneles SSH con Safe Mode y Face ID, y no tiene asistente de IA ni servidor MCP: <ios>mira lo que hace</ios>."
                 },
                 {
                     "id": "languages",
@@ -143,7 +143,7 @@
                 {
                     "id": "ssh-ssl",
                     "question": "¿Puedo conectar por SSH o TLS?",
-                    "answer": "Sí, cuando el motor lo permite: en el Mac, claves SSH, contraseñas, agentes y hosts de salto, verificación de certificados TLS y túneles o proxies externos. iPhone y iPad usan SSH con una contraseña o una clave privada, sin hosts de salto: <connections>mira las opciones de conexión</connections>."
+                    "answer": "Sí, cuando el motor lo permite: en el Mac, claves SSH, contraseñas, agentes y hosts de salto, verificación de certificados TLS y túneles o proxies externos. Windows, Linux, iPhone y iPad también usan SSH, con hosts de salto incluidos: <connections>mira las opciones de conexión</connections>."
                 },
                 {
                     "id": "import-connections",

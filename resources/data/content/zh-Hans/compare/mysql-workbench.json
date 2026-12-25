@@ -37,7 +37,7 @@
         },
         "enterpriseBackup": {
             "label": "备份",
-            "tablepro": "免费：Backup Dump 和 Restore Dump 运行您自行安装的 mysqldump 和 mysql"
+            "tablepro": "免费：Back Up Database 和 Restore Database 运行您自行安装的 mysqldump 和 mysql"
         },
         "migration": {
             "label": "迁移到 MySQL HeatWave",
@@ -112,7 +112,7 @@
                 "href": null
             },
             {
-                "text": "<link>Backup Dump</link> 运行 mysqldump，Restore Dump 运行 mysql，备份无需 MySQL Enterprise Backup。两者均免费。",
+                "text": "<link>Back Up Database</link> 运行 mysqldump，Restore Database 运行 mysql，备份无需 MySQL Enterprise Backup。两者均免费。",
                 "cite": [
                     "cells.enterpriseBackup"
                 ],
@@ -144,12 +144,6 @@
             },
             {
                 "text": "TablePro 没有 MySQL Enterprise Backup 集成，也没有 MySQL HeatWave 迁移助手。",
-                "cite": [],
-                "feature": null,
-                "href": null
-            },
-            {
-                "text": "TablePro 仅通过 TCP 连接 MySQL，不通过本地 socket 文件。",
                 "cite": [],
                 "feature": null,
                 "href": null

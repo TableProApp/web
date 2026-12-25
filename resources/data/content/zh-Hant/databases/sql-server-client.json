@@ -53,7 +53,7 @@
             "title": "監控與備份",
             "text": [
                 "<dashboard>Server Dashboard</dashboard> 顯示工作階段、運作時間、資料庫大小和執行超過一秒的查詢，並可透過 <ui>終止工作階段</ui> (Terminate Session) 終止工作階段。SQL Server 上沒有 Cancel Query。",
-                "<backup>Backup Dump</backup> 使用您從 Microsoft 下載的 {dumpTool} 寫入 <code>.bacpac</code>，Restore Dump 會將其載入空資料庫。SqlPackage 只在命令列接收密碼，因此 TablePro 會在啟動前詢問；Windows 或 Entra 驗證不傳遞密碼。"
+                "<backup>Back Up Database</backup> 使用您從 Microsoft 下載的 {dumpTool} 寫入 <code>.bacpac</code>，Restore Database 會將其載入空資料庫。SqlPackage 只在命令列接收密碼，因此 TablePro 會在啟動前詢問；Windows 或 Entra 驗證不傳遞密碼。"
             ]
         }
     ],
@@ -78,7 +78,7 @@
         {
             "id": "freetds",
             "question": "需要 FreeTDS 或 ODBC 驅動程式嗎？",
-            "answer": "不需要。驅動程式內建自己的 FreeTDS，因此無須安裝其他元件，也不會讀取您的 <code>freetds.conf</code>。只有 Backup Dump 和 Restore Dump 需要您自行安裝的工具：{dumpTool}。"
+            "answer": "不需要。驅動程式內建自己的 FreeTDS，因此無須安裝其他元件，也不會讀取您的 <code>freetds.conf</code>。只有 Back Up Database 和 Restore Database 需要您自行安裝的工具：{dumpTool}。"
         }
     ],
     "otherTools": {

@@ -24,7 +24,7 @@
             "id": "connect",
             "title": "연결",
             "text": [
-                "부트스트랩 브로커의 호스트와 포트를 입력하고, <ui>추가 부트스트랩 서버</ui> (Additional Bootstrap Servers)에 대체 브로커를 추가하세요. 각 연결은 하나의 클러스터에 연결되며 사이드바에 토픽을 표시합니다.",
+                "부트스트랩 브로커를 <ui>부트스트랩 서버</ui> (Bootstrap Servers)에 쉼표로 구분해 입력하세요. 각 연결은 하나의 클러스터에 연결되며 사이드바에 토픽을 표시합니다.",
                 "<ui>보안 프로토콜</ui> (Security Protocol)은 PLAINTEXT, SSL, SASL_PLAINTEXT, SASL_SSL 중 하나이고, <ui>SASL 메커니즘</ui> (SASL Mechanism)은 PLAIN, SCRAM-SHA-256, SCRAM-SHA-512 중 하나입니다. PLAIN은 Confluent Cloud에, SCRAM은 Amazon MSK와 자체 호스팅 브로커에 맞습니다. SSL이나 SASL_SSL에서 SSL 모드를 선택하지 않으면 인증서 체인과 호스트 이름을 검사합니다. 사설 CA는 <ui>CA 인증서</ui> (CA Certificate)에 넣고, 클라이언트 인증서와 키는 상호 TLS를 추가합니다.",
                 "<network>SSH 터널</network>을 통하면 연결이 부트스트랩 브로커에만 머물므로 그 브로커가 리더인 파티션만 읽습니다. <ui>URL에서 가져오기…</ui> (Import from URL…)는 <code>kafka://</code> URL을 받지만, macOS는 이 URL을 링크로 열지 않습니다."
             ]

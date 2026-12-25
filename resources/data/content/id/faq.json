@@ -114,7 +114,7 @@
                 {
                     "id": "iphone-ipad",
                     "question": "Apakah ada aplikasi iPhone dan iPad?",
-                    "answer": "Ya, aplikasi App Store gratis yang memerlukan {iosRequirement} dan terhubung ke {iosEngines}. Aplikasi ini menjalankan kueri melalui terowongan SSH dengan Safe Mode dan Face ID, dan tidak memiliki asisten AI, server MCP, atau kueri tersimpan: <ios>lihat apa yang bisa dilakukannya</ios>."
+                    "answer": "Ya, aplikasi App Store gratis yang memerlukan {iosRequirement} dan terhubung ke {iosEngines}. Aplikasi ini menjalankan kueri melalui terowongan SSH dengan Safe Mode dan Face ID, dan tidak memiliki asisten AI atau server MCP: <ios>lihat apa yang bisa dilakukannya</ios>."
                 },
                 {
                     "id": "languages",
@@ -143,7 +143,7 @@
                 {
                     "id": "ssh-ssl",
                     "question": "Dapatkah saya terhubung melalui SSH atau TLS?",
-                    "answer": "Ya, jika engine mendukungnya: di Mac, kunci SSH, kata sandi, agen, dan jump host, verifikasi sertifikat TLS, serta terowongan atau proksi eksternal. iPhone dan iPad memakai SSH dengan kata sandi atau kunci privat, tanpa jump host: <connections>lihat opsi koneksi</connections>."
+                    "answer": "Ya, jika engine mendukungnya: di Mac, kunci SSH, kata sandi, agen, dan jump host, verifikasi sertifikat TLS, serta terowongan atau proksi eksternal. Windows, Linux, serta iPhone dan iPad juga memakai SSH, termasuk jump host: <connections>lihat opsi koneksi</connections>."
                 },
                 {
                     "id": "import-connections",

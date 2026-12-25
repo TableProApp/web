@@ -56,7 +56,7 @@
         {
             "id": "transactions",
             "question": "Posso eseguire una transazione?",
-            "answer": "All’interno di una query, sì. HTTP RPC non mantiene una transazione tra richieste, quindi invia <code>BEGIN TRANSACTION; … COMMIT TRANSACTION;</code> come singola query nell’editor."
+            "answer": "No. Ogni istruzione viene inviata da sola e salvata subito, anche tra <code>BEGIN</code> e <code>COMMIT</code>. Se una fallisce, quelle precedenti restano."
         },
         {
             "id": "relations",

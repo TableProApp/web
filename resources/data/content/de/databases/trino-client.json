@@ -35,8 +35,8 @@
             "title": "Katalogübergreifend abfragen",
             "text": [
                 "Verknüpfe Kataloge über vollqualifizierte Namen wie <code>catalog.schema.table</code> und durchsuche Kataloge, Schemas, Tabellen und materialisierte Views, mit geschätzten Zeilenzahlen aus <code>SHOW STATS</code>. <code>bigint</code> und <code>decimal</code> werden als exakter Text gelesen, nicht als Fließkomma; <code>varbinary</code> erscheint als Hex, <code>array</code>, <code>map</code> und <code>row</code> als JSON, und Zeitstempel behalten den Wert, den der Server geliefert hat.",
-                "<explain>Explain</explain> bietet Logical, Distributed, IO, Validate und Analyze, jeweils als Rohtext: Validate prüft eine Abfrage, ohne sie auszuführen, und Analyze führt sie aus und meldet tatsächliche Zeiten. <code>SET SESSION</code> gilt für den Rest der Verbindung, und <ui>Query > Cancel Query</ui> ist der Weg, eine Abfrage zu stoppen, da das Abfragezeitlimit der Verbindung Trino nicht erreicht.",
-                "Trino meldet keine Primärschlüssel, daher gleichen <editing>Zellenänderungen</editing> alle ursprünglichen Spalten ab, und identische Zeilen ändern sich gemeinsam, ohne Transaktion zum Rückgängigmachen. Prüfe vor dem Bearbeiten auf Duplikate."
+                "<explain>Explain</explain> bietet Logical, Distributed, IO, Validate und Analyze, jeweils als Rohtext: Validate prüft eine Abfrage, ohne sie auszuführen, und Analyze führt sie aus und meldet tatsächliche Zeiten. <code>SET SESSION</code> gilt für den Rest der Verbindung, und <ui>Query > Stop</ui> ist der Weg, eine Abfrage zu stoppen, da das Abfragezeitlimit der Verbindung Trino nicht erreicht.",
+                "Trino meldet keine Primärschlüssel, daher gleichen <editing>Zellenänderungen</editing> alle ursprünglichen Spalten ab, und sind zwei Zeilen identisch, wird keine geändert. Schreibe die Anweisung dann im Editor."
             ]
         },
         {

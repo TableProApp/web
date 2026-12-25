@@ -56,7 +56,7 @@
             "title": "管理",
             "text": [
                 "<administer>Users & Roles</administer> で各権限の付与元を確認できます。Server Dashboard はセッション、キャッシュヒット率、データベースサイズ、遅いクエリを表示し、<code>pg_cancel_backend</code> でクエリをキャンセルし、<code>pg_terminate_backend</code> でセッションを終了します。スーパーユーザーでも <code>pg_monitor</code> のメンバーでもないロールには、他のセッションがクエリなしで表示されます。",
-                "VACUUM、ANALYZE、REINDEX、CLUSTER は実行前に確認できます。<backup>Backup Dump と Restore Dump</backup> は、自分でインストールした {dumpTool} と pg_restore を接続の SSH トンネル経由で実行します。PostgreSQL 9.1 サーバーには pg_dump 14 以前を使ってください。"
+                "VACUUM、ANALYZE、REINDEX、CLUSTER は実行前に確認できます。<backup>Back Up Database と Restore Database</backup> は、自分でインストールした {dumpTool} と pg_restore を接続の SSH トンネル経由で実行します。PostgreSQL 9.1 サーバーには pg_dump 14 以前を使ってください。"
             ]
         }
     ],

@@ -35,7 +35,7 @@
                 "Importez des fichiers {importFormats} dans une table nouvelle ou existante, avec une correspondance de colonnes que vous pouvez enregistrer pour la prochaine fois. Les fichiers SQL s’exécutent comme instructions, y compris les dumps <code>.sql.gz</code> et les scripts SQL Server avec <code>GO</code>. Un import forme une seule transaction sauf si vous la désactivez, et en cas de lignes en échec, vous pouvez tout annuler, garder ce qui est importé, ou ignorer ces lignes et les exporter."
             ],
             "notes": [
-                "Linux importe du CSV dans une table existante, et des fichiers SQL. iPhone et iPad ajoutent des lignes via Raccourcis."
+                "Windows et Linux importent du CSV dans une table existante, et des fichiers SQL. iPhone et iPad importent des fichiers CSV, TSV, JSON et Excel, et exécutent des fichiers SQL."
             ],
             "engines": [
                 {
@@ -63,14 +63,14 @@
             "id": "backup",
             "title": "Sauvegarde et restauration",
             "text": [
-                "Backup Dump et Restore Dump exécutent {backupTools} avec les réglages SSH et TLS de la connexion ; vous installez l’outil vous-même, sauf pour DuckDB. Server-Side Export sur {serverSideExport} écrit via Oracle Data Pump, un stage Snowflake ou Cloud Storage : les données ne passent jamais par votre Mac."
+                "Back Up Database et Restore Database exécutent {backupTools} avec les réglages SSH et TLS de la connexion ; vous installez l’outil vous-même, sauf pour DuckDB."
             ],
             "notes": [
-                "Linux écrit des dumps SQL sans outils externes."
+                "Windows et Linux écrivent des dumps SQL sans outils externes."
             ],
             "engines": [
                 {
-                    "label": "Backup Dump :",
+                    "label": "Back Up Database :",
                     "list": "backupEngines"
                 }
             ],
@@ -113,7 +113,7 @@
             "id": "iphone",
             "title": "Sur iPhone et iPad",
             "text": [
-                "Copiez ou partagez des lignes en JSON, CSV ou instructions INSERT, et ajoutez des lignes avec les actions Raccourcis."
+                "Importez et exportez des fichiers, copiez ou partagez des lignes, et ajoutez des lignes avec les actions Raccourcis."
             ],
             "links": [
                 {

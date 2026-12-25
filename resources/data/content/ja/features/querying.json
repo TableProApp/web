@@ -25,7 +25,7 @@
                 "<kbd>⌘⇧L</kbd> で整形し、Vim mode を有効にしたり、Open Quickly（<kbd>⌘⇧O</kbd>）でテーブル、ビュー、保存済みクエリに移動したりできます。"
             ],
             "notes": [
-                "iPhone と iPad の Query タブは、自動補完なしで SQL を実行します。"
+                "iPhone と iPad では、候補がキーボードの上に表示されます。"
             ],
             "docs": "/mac/query"
         },
@@ -37,7 +37,7 @@
                 "よく使うクエリを保存するか、<code>.sql</code> ファイルのフォルダーをサイドバーにリンクできます。双方向の更新と Git 状態に対応します。"
             ],
             "notes": [
-                "Linux には履歴と保存済みクエリがあります。iPhone と iPad は直近 {historyEntriesIos} 件のクエリを保持します。"
+                "Windows と Linux には履歴と保存済みクエリがあります。iPhone と iPad にもあり、直近 {historyEntriesIos} 件のクエリを保持します。"
             ],
             "docs": "/mac/history",
             "asset": "features-querying-history"
@@ -122,7 +122,7 @@
             "id": "iphone",
             "title": "iPhone と iPad では",
             "text": [
-                "Query タブは SQL をハイライトし、実行と停止ができ、結果を JSON、CSV、INSERT 文として共有できます。"
+                "Query タブは SQL をハイライトして名前を候補表示し、クエリの実行と停止ができ、結果を CSV、Excel、JSON、Markdown、SQL で書き出せます。"
             ],
             "links": [
                 {

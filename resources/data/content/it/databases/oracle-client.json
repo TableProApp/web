@@ -1,7 +1,7 @@
 {
     "seo": {
         "title": "Oracle Database per {devices}",
-        "description": "Connettiti a Oracle Database senza Instant Client, esegui script SQL e PL/SQL, leggi DBMS_OUTPUT e avvia esportazioni Data Pump sul server."
+        "description": "Connettiti a Oracle Database senza Instant Client, esegui script SQL e PL/SQL, leggi DBMS_OUTPUT e cambia schema senza riconnetterti."
     },
     "og": {
         "kicker": "Database",
@@ -17,7 +17,6 @@
     "links": {
         "structure": "/features/schema#structure",
         "compareSync": "/features/schema#compare-sync",
-        "serverExport": "/features/import-export#backup",
         "importData": "/features/import-export#import"
     },
     "bands": [
@@ -43,10 +42,9 @@
             "also": [
                 "operate"
             ],
-            "title": "Schema e Data Pump",
+            "title": "Schema",
             "text": [
-                "Aggiungi, rinomina, modifica ed elimina colonne o crea indici nella <structure>scheda Structure</structure>, con i nomi sensibili alle maiuscole tra virgolette. Le tabelle partizionate elencano le loro partizioni, e le sottopartizioni sono annidate sotto di esse. <compareSync>Compare & Sync</compareSync> ({compareSyncTier}) confronta schemi o dati Oracle e scrive separatori <code>/</code> per SQL*Plus o SQLcl.",
-                "<serverExport>Server-Side Export</serverExport> avvia un job Data Pump che scrive una tabella in un oggetto <code>DIRECTORY</code> sul server con i tuoi privilegi, quindi nulla arriva sul tuo Mac. Segui il job in <code>DBA_DATAPUMP_JOBS</code>."
+                "Aggiungi, rinomina, modifica ed elimina colonne o crea indici nella <structure>scheda Structure</structure>, con i nomi sensibili alle maiuscole tra virgolette. Le tabelle partizionate elencano le loro partizioni, e le sottopartizioni sono annidate sotto di esse. <compareSync>Compare & Sync</compareSync> ({compareSyncTier}) confronta schemi o dati Oracle e scrive separatori <code>/</code> per SQL*Plus o SQLcl."
             ]
         }
     ],

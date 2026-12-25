@@ -87,7 +87,7 @@ Tags: `<link>…</link>` and `<ui>…</ui>` (an app label or menu path). Nothing
 
 ### Vietnamese
 
-Write it, do not gloss it. Address the reader as "bạn". Keep developer terms in English (query, schema, connection, table, export, import, driver, engine, SSH tunnel, MCP server, license). Follow positioning §11: "giấy phép" only in "giấy phép AGPLv3"; "gói Starter", "gói Team"; "nhóm" for a team of people; "tùy", "hủy", "khóa", "xóa" with the tone on the first vowel; "Tải về". In a click path, give the app's Vietnamese label first and the English one in parentheses once: `<ui>Tệp > Nhập > Nhập từ ứng dụng khác…</ui> (File > Import > Import from Other App…)`. The app's Vietnamese labels are in `TablePro/Resources/Localizable.xcstrings` at tag `v0.77.0` (read-only). Save files in NFC.
+Write it, do not gloss it. Address the reader as "bạn". Keep developer terms in English (query, schema, connection, table, export, import, driver, engine, SSH tunnel, MCP server, license). Follow positioning §11: "giấy phép" only in "giấy phép AGPLv3"; "gói Starter", "gói Team"; "nhóm" for a team of people; "tùy", "hủy", "khóa", "xóa" with the tone on the first vowel; "Tải về". In a click path, give the app's Vietnamese label first and the English one in parentheses once: `<ui>Tệp > Nhập > Nhập từ ứng dụng khác…</ui> (File > Import > Import from Another App…)`. The app's Vietnamese labels are in `TablePro/Resources/Localizable.xcstrings` at tag `v0.77.0` (read-only). Save files in NFC.
 
 ## Adding a fact
 

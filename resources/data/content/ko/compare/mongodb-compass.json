@@ -37,7 +37,7 @@
         },
         "dataModeling": {
             "label": "데이터 모델링",
-            "tablepro": "모델링 도구는 없음. ER 다이어그램은 외래 키로 그리는 읽기 전용 그림"
+            "tablepro": "MongoDB용 모델링 도구와 ER 다이어그램 없음"
         },
         "explainPlan": {
             "label": "시각적 실행 계획",
@@ -45,7 +45,7 @@
         },
         "serverStats": {
             "label": "실시간 서버 지표",
-            "tablepro": "MongoDB에는 없음. Server Dashboard는 PostgreSQL, MySQL, SQL Server 같은 엔진용"
+            "tablepro": "Server Dashboard에서 세션, 지표, 느린 쿼리 표시"
         }
     },
     "stronger": {
@@ -103,7 +103,7 @@
                 "href": "/mongodb-client"
             },
             {
-                "text": "Structure 탭에서 컬렉션 전체의 필드 이름을 바꾸거나 지우며 각 변경은 Preview SQL에서 먼저 확인합니다.",
+                "text": "Structure 탭에서 컬렉션 전체의 필드 이름을 바꾸거나 지우며 각 변경은 Review Changes에서 먼저 확인합니다.",
                 "cite": [],
                 "feature": null,
                 "href": null
@@ -134,19 +134,13 @@
                 "href": null
             },
             {
-                "text": "MongoDB용 스키마 분석, 계획 다이어그램, 서버 지표 화면이 없습니다.",
+                "text": "MongoDB용 스키마 분석과 계획 다이어그램이 없습니다.",
                 "cite": [],
                 "feature": null,
                 "href": null
             },
             {
                 "text": "트랜잭션, GridFS, 변경 스트림은 지원하지 않습니다.",
-                "cite": [],
-                "feature": null,
-                "href": null
-            },
-            {
-                "text": "MongoDB 연결은 iPhone·iPad 앱에서 열 수 없습니다.",
                 "cite": [],
                 "feature": null,
                 "href": null

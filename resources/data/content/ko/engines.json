@@ -15,8 +15,7 @@
         "tagline": "T-SQL, GO 배치, PRINT; Kerberos 및 Entra ID.",
         "limits": {
             "no-named-instances": "명명된 인스턴스는 지원하지 않습니다. 인스턴스의 TCP 포트로 연결하세요.",
-            "no-ntlm": "NTLM은 지원하지 않습니다. SQL Server 로그인, Kerberos 또는 Microsoft Entra ID를 사용하세요.",
-            "no-explain": "SQL Server용 EXPLAIN 또는 실행 계획 화면은 없습니다.",
+            "no-ntlm": "Mac에서는 NTLM을 지원하지 않습니다. SQL Server 로그인, Kerberos 또는 Microsoft Entra ID를 사용하세요.",
             "scripts-not-in-transaction": "SQL Server Management Studio와 마찬가지로 스크립트는 TablePro가 여는 트랜잭션 밖에서 실행됩니다. 오류 전에 실행된 명령문은 적용된 상태로 남습니다.",
             "ios-tls-not-verified": "iPhone 및 iPad에서는 TLS를 필수로 설정할 수 있지만 서버 인증서는 검증하지 않습니다."
         }
@@ -27,8 +26,7 @@
             "no-encryption": "SQLCipher 및 SEE 파일 같은 암호화된 데이터베이스는 열 수 없습니다. 먼저 파일을 복호화하세요.",
             "no-primary-key-changes": "기본 키를 추가, 제거 또는 이동할 수 없습니다.",
             "ios-file-copied": "iPhone 및 iPad에서 선택한 파일은 앱으로 복사되며 편집은 해당 사본을 변경합니다.",
-            "extensions-local-file-only": "확장 기능은 이 Mac에서 읽는 파일에만 로드할 수 있습니다. SSH 서버에서 연 데이터베이스는 로드할 수 없지만 읽기 전용 사본은 가능합니다.",
-            "attached-files-not-listed": "편집기에서 ATTACH한 파일은 쿼리할 수 있지만 사이드바에 표시되지 않습니다."
+            "extensions-local-file-only": "확장 기능은 이 Mac에서 읽는 파일에만 로드할 수 있습니다. SSH 서버에서 연 데이터베이스는 로드할 수 없지만 읽기 전용 사본은 가능합니다."
         }
     },
     "mongodb": {
@@ -43,11 +41,9 @@
         "tagline": "키와 TTL; Standalone, Sentinel, Cluster.",
         "limits": {
             "string-values-only": "그리드에서는 문자열 값만 편집할 수 있습니다. 리스트, 집합, 해시, 정렬된 집합 및 스트림은 명령으로 변경하세요.",
-            "no-pubsub": "pub/sub 화면은 없습니다. PUBLISH는 명령으로 실행되며 구독하지 않습니다.",
             "key-tree-cap": "사이드바의 키 트리는 최대 {value}개의 키를 로드합니다.",
-            "filter-match-cap": "키 필터는 {value}개가 일치하면 중지합니다.",
             "cluster-db0-only": "Cluster 연결은 데이터베이스 0을 사용하며 여러 데이터베이스로 설정한 Valkey 클러스터는 예외입니다.",
-            "ios-query-tab-only": "iPhone 및 iPad에서는 테이블 브라우저에서 키를 열 수 없습니다. Query 탭에서 명령을 실행하세요."
+            "ios-keys-read-only": "iPhone 및 iPad에서는 키를 볼 수 있지만 변경은 명령으로만 할 수 있습니다."
         }
     },
     "mariadb": {
@@ -61,7 +57,7 @@
         "tagline": "MySQL 드라이버를 통한 TiDB 및 TiDB Cloud.",
         "limits": {
             "no-triggers-or-routines": "트리거, 저장 루틴 및 이벤트는 없습니다.",
-            "no-dashboard-or-dump": "Server Dashboard 및 Backup Dump는 없습니다. 대신 TiDB의 Dumpling으로 내보내세요.",
+            "no-dashboard-or-dump": "Server Dashboard 및 Back Up Database는 없습니다. 대신 TiDB의 Dumpling으로 내보내세요.",
             "structure-sync-same-engine": "Compare & Sync는 TiDB 데이터베이스 사이에서만 구조 스크립트를 작성하며 TiDB와 MySQL·MariaDB 사이에서는 작성하지 않습니다."
         }
     },
@@ -69,7 +65,7 @@
         "tagline": "MySQL 모드 테넌트에 직접 또는 OBProxy로 연결.",
         "limits": {
             "mysql-mode-only": "MySQL 모드 테넌트만 연결하며 Oracle 모드 테넌트는 거부합니다.",
-            "no-dashboard-or-dump": "Server Dashboard 및 Backup Dump는 없습니다.",
+            "no-dashboard-or-dump": "Server Dashboard 및 Back Up Database는 없습니다.",
             "structure-sync-same-engine": "Compare & Sync는 OceanBase 데이터베이스 사이에서만 구조 스크립트를 작성하며 OceanBase와 MySQL·MariaDB 사이에서는 작성하지 않습니다."
         }
     },
@@ -85,7 +81,6 @@
     "redshift": {
         "tagline": "Redshift 클러스터 및 Serverless; 분산 키와 정렬 키.",
         "limits": {
-            "no-aws-iam": "Redshift에서는 AWS IAM 로그인을 제공하지 않습니다. 데이터베이스 사용자로 로그인하세요.",
             "structure-read-only": "Structure 탭은 읽기 전용입니다. 편집기에서 DDL을 실행하세요.",
             "ios-synced-only": "iPhone 및 iPad의 Redshift 연결은 Mac에서 동기화하거나 가져온 경우에만 열립니다."
         }
@@ -94,7 +89,7 @@
         "tagline": "PostgreSQL 드라이버를 통한 CockroachDB 및 CockroachDB Cloud.",
         "limits": {
             "structure-read-only": "Structure 탭은 읽기 전용입니다. 편집기에서 SQL로 스키마 변경을 실행하세요.",
-            "no-dump-or-maintenance": "Backup Dump, Restore Dump 및 테이블 유지 관리 기능은 없습니다. CockroachDB 자체 BACKUP과 RESTORE 문을 사용하세요."
+            "no-dump-or-maintenance": "Back Up Database, Restore Database 및 테이블 유지 관리 기능은 없습니다. CockroachDB 자체 BACKUP과 RESTORE 문을 사용하세요."
         }
     },
     "pglite": {
@@ -109,8 +104,6 @@
         "tagline": "SQL 및 PL/SQL; Oracle Instant Client 불필요.",
         "limits": {
             "no-wallet-os-auth-kerberos-ldap": "Oracle Wallet, OS 인증, Kerberos 및 LDAP는 지원하지 않습니다. 서비스 이름 또는 SID와 비밀번호로 연결하세요.",
-            "no-explain": "Oracle용 EXPLAIN 또는 실행 계획 화면은 없습니다.",
-            "no-users-roles": "Users & Roles는 제공되지 않습니다. 편집기에서 CREATE USER 및 GRANT로 계정을 관리하세요.",
             "no-packages": "패키지는 사이드바에 표시되지 않습니다. 독립 프로시저와 함수는 표시됩니다."
         }
     },
@@ -127,6 +120,7 @@
         "tagline": "DuckDB 데이터베이스; Parquet, CSV, JSON을 SQL로 조회.",
         "limits": {
             "one-writer-per-file": "연결이 열린 동안 DuckDB 파일에는 한 번에 하나의 프로세스만 쓸 수 있습니다.",
+            "file-access-off-by-default": "연결에서 Allow File Access를 켜기 전에는 쿼리가 다른 파일을 읽을 수 없습니다.",
             "extensions-download-on-first-use": "드라이버에는 핵심 함수, JSON, Parquet, ICU 및 자동 완성 확장이 포함됩니다. httpfs 같은 나머지 확장은 쿼리에서 처음 필요할 때 DuckDB에서 다운로드합니다.",
             "remote-quack-experimental": "Quack을 통한 원격 연결은 실험적입니다."
         }
@@ -135,20 +129,31 @@
         "tagline": "CQL 키스페이스; Amazon Keyspaces IAM 로그인.",
         "limits": {
             "scalar-edits-only": "그리드에서는 스칼라 열만 편집할 수 있습니다. 컬렉션, 튜플, 사용자 정의 유형 및 기간은 편집기에서 UPDATE가 필요합니다.",
-            "no-consistency-level": "일관성 수준 설정은 없습니다. 명령문은 드라이버 기본값인 LOCAL_ONE으로 실행됩니다.",
             "no-astra-bundle": "보안 연결 번들을 로드할 수 없어 DataStax Astra DB에는 연결할 수 없습니다.",
-            "no-views-or-types-in-sidebar": "구체화된 뷰와 사용자 정의 유형은 사이드바에 표시되지 않습니다."
+            "no-views-in-sidebar": "구체화된 뷰는 사이드바에 표시되지 않습니다."
         }
     },
     "scylladb": {
         "tagline": "Cassandra 드라이버를 통한 CQL.",
         "limits": {}
     },
+    "bigtable": {
+        "tagline": "Google API를 통한 행과 열 패밀리.",
+        "limits": {
+            "row-key-fixed": "행 키는 변경할 수 없습니다. 새 키로 행을 복제한 뒤 이전 행을 삭제하세요."
+        }
+    },
     "dynamodb": {
         "tagline": "PartiQL, 키 기반 읽기, 소비 용량.",
         "limits": {
             "one-account-and-region": "각 연결은 한 리전의 한 AWS 계정에 해당합니다.",
             "no-dax-or-truncate": "DAX 엔드포인트는 지원하지 않으며 Truncate도 제공하지 않습니다."
+        }
+    },
+    "memcached": {
+        "tagline": "키와 값, 서버 지표.",
+        "limits": {
+            "keys-may-be-missing": "Memcached는 키 목록 조회용이 아니므로 일부 키가 빠질 수 있습니다."
         }
     },
     "bigquery": {
@@ -180,7 +185,7 @@
     "libsql": {
         "tagline": "로컬 libSQL 파일 및 원격 sqld 서버.",
         "limits": {
-            "dump-local-file-only": "Backup Dump는 로컬 libSQL 파일에만 작동하며 원격 데이터베이스에는 작동하지 않습니다."
+            "dump-local-file-only": "Back Up Database는 로컬 libSQL 파일에만 작동하며 원격 데이터베이스에는 작동하지 않습니다."
         }
     },
     "elasticsearch": {
@@ -201,7 +206,6 @@
     "kafka": {
         "tagline": "토픽 메시지, 소비자 지연, KafkaQL.",
         "limits": {
-            "no-schema-registry": "Schema Registry를 읽지 않아 Avro 및 Protobuf 값은 원시 바이트로 표시됩니다.",
             "no-topic-create-or-offset-reset": "토픽 생성, 토픽 설정 편집 및 컨슈머 그룹 오프셋 초기화는 지원하지 않습니다.",
             "approximate-counts": "메시지 수는 근삿값입니다."
         }
@@ -211,6 +215,24 @@
         "limits": {
             "no-syntax-highlighting": "편집기에서 SurrealQL 구문 강조를 제공하지 않습니다.",
             "no-live-queries": "실시간 쿼리는 지원하지 않습니다. 새 레코드를 보려면 쿼리를 다시 실행하세요."
+        }
+    },
+    "firestore": {
+        "tagline": "Google API를 통한 컬렉션과 문서.",
+        "limits": {
+            "no-text-search": "Firestore는 텍스트 안을 검색할 수 없습니다. 포함 필터는 목록에서만 작동합니다."
+        }
+    },
+    "firebase-realtime-database": {
+        "tagline": "Google API를 통한 경로와 값.",
+        "limits": {
+            "one-column-filter": "한 열로만 필터링하고 같은 열로만 정렬할 수 있습니다."
+        }
+    },
+    "neo4j": {
+        "tagline": "Bolt를 통한 Cypher 쿼리.",
+        "limits": {
+            "table-read-only": "그리드의 행은 읽기 전용입니다. 데이터는 Cypher로 변경하세요."
         }
     },
     "teradata": {
@@ -223,8 +245,25 @@
     "trino": {
         "tagline": "Trino REST API를 통한 카탈로그 간 SQL.",
         "limits": {
-            "no-presto": "Presto 서버는 지원하지 않습니다.",
             "no-kerberos-or-oauth": "Kerberos 및 OAuth 로그인은 지원하지 않습니다."
+        }
+    },
+    "presto": {
+        "tagline": "Trino 드라이버를 통한 카탈로그 간 SQL.",
+        "limits": {
+            "first-page-only": "테이블의 첫 페이지만 표시됩니다. 필터를 쓰거나 나머지 행을 쿼리하세요."
+        }
+    },
+    "starrocks": {
+        "tagline": "MySQL 프로토콜을 통한 분석 SQL과 EXPLAIN.",
+        "limits": {
+            "structure-read-only": "Structure 탭은 읽기 전용입니다. 테이블은 SQL로 변경하세요."
+        }
+    },
+    "influxdb": {
+        "tagline": "InfluxDB 2와 3의 시계열 데이터를 SQL로.",
+        "limits": {
+            "table-read-only": "그리드의 행은 읽기 전용입니다. InfluxDB 1은 지원하지 않습니다."
         }
     },
     "beancount": {
@@ -252,6 +291,12 @@
             "graphql-reads-rest-writes": "GraphQL은 읽기만 합니다. 탐색과 행 편집은 Weaviate의 REST 엔드포인트를 사용합니다."
         }
     },
+    "qdrant": {
+        "tagline": "REST를 통한 포인트, 페이로드, 벡터.",
+        "limits": {
+            "whole-word-filter": "포함 필터는 전체 단어에만 일치합니다."
+        }
+    },
     "cloudflare-r2-sql": {
         "tagline": "R2 Iceberg 테이블의 읽기 전용 SQL.",
         "limits": {
@@ -263,7 +308,13 @@
     "dameng": {
         "tagline": "네이티브 프로토콜 DM8 쿼리, EXPLAIN, SSH 터널.",
         "limits": {
-            "no-tls": "TLS는 지원하지 않습니다. 사설 네트워크 밖의 서버에는 SSH 터널로 연결하세요."
+            "verify-needs-own-certificate": "Verify Identity에는 서버 자체 인증서가 필요합니다. DM8에 포함된 인증서는 검증을 통과하지 못합니다."
+        }
+    },
+    "kingbasees": {
+        "tagline": "SQL 편집, EXPLAIN 다이어그램, 사용자와 세션.",
+        "limits": {
+            "compatibility-modes": "PostgreSQL 또는 Oracle 모드의 데이터베이스에 연결되며, MySQL 또는 SQL Server 모드에는 연결되지 않습니다."
         }
     },
     "sap-hana": {

@@ -48,7 +48,7 @@
             "title": "Cấu trúc",
             "text": [
                 "Đổi tên table hay cột, thêm hay xóa cột, và từ SQLite 3.53 là thêm hay xóa ràng buộc CHECK, đều chạy bằng ALTER TABLE. Các thay đổi khác trong <structure>tab Structure</structure> sẽ dựng lại table: TablePro viết script, chép các dòng cùng rowid, khôi phục index và trigger, và chỉ chạy sau khi bạn xác nhận.",
-                "Đổi kiểu sẽ đọc lại các giá trị theo affinity mới, nên <code>'007'</code> thành <code>7</code> trong cột INTEGER, và phần xem lại báo trước điều này. Virtual table, như table FTS5, không dựng lại được. Phần bảo trì table hiển thị VACUUM, ANALYZE, REINDEX và kiểm tra tính toàn vẹn trước khi chạy, còn <backup>Backup Dump</backup> ghi ra file .sql bằng {dumpTool}."
+                "Đổi kiểu sẽ đọc lại các giá trị theo affinity mới, nên <code>'007'</code> thành <code>7</code> trong cột INTEGER, và phần xem lại báo trước điều này. Virtual table, như table FTS5, không dựng lại được. Phần bảo trì table hiển thị VACUUM, ANALYZE, REINDEX và kiểm tra tính toàn vẹn trước khi chạy, còn <backup>Back Up Database</backup> ghi ra file .sql bằng {dumpTool}."
             ]
         }
     ],

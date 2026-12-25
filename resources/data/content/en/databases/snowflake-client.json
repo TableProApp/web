@@ -1,7 +1,7 @@
 {
     "seo": {
         "title": "Snowflake client for {devices}",
-        "description": "Sign in to Snowflake with a key pair, browser SSO, OAuth or a password and passcode, switch warehouse and role without reconnecting, and unload to a stage."
+        "description": "Sign in to Snowflake with a key pair, browser SSO, OAuth or a password and passcode, and switch warehouse and role without reconnecting."
     },
     "og": {
         "kicker": "Databases",
@@ -11,15 +11,14 @@
     "breadcrumb": "Snowflake",
     "header": {
         "title": "Snowflake client",
-        "lead": "Query and edit Snowflake tables, switch warehouses and roles without reconnecting, and export straight to a stage.",
+        "lead": "Query and edit Snowflake tables, and switch warehouses and roles without reconnecting.",
         "asset": "databases-snowflake"
     },
     "links": {
         "credentials": "/features/connections#credentials",
         "explain": "/features/querying#explain",
         "structure": "/features/schema#structure",
-        "importData": "/features/import-export#import",
-        "backup": "/features/import-export#backup"
+        "importData": "/features/import-export#import"
     },
     "bands": [
         {
@@ -35,8 +34,8 @@
             "id": "work",
             "title": "Warehouses, roles and queries",
             "text": [
-                "Change warehouses and roles with <ui>Database > Session Context</ui>. The connection keeps one session while idle, and tabs on another database run <code>USE DATABASE</code> before their statements. Object lists come from <code>SHOW</code> commands, which need no warehouse; column details come from <code>INFORMATION_SCHEMA</code>, which does. <explain>Explain</explain> returns Snowflake’s plan as raw text.",
-                "Grid edits bind their values on the server, with VARIANT, OBJECT and ARRAY cells sent through <code>PARSE_JSON</code>. An edit keys on the declared primary key, or on every column when there is none. Standard tables do not enforce key constraints, so an edit or delete reaches every row that shares a duplicated key: check for duplicates first. Hybrid tables enforce their keys."
+                "Change warehouses and roles with <ui>Database > Server > Session Context</ui>. The connection keeps one session while idle, and tabs on another database run <code>USE DATABASE</code> before their statements. Object lists and column details load without a running warehouse. <explain>Explain</explain> returns Snowflake’s plan as raw text.",
+                "Grid edits bind their values on the server, with VARIANT, OBJECT and ARRAY cells sent through <code>PARSE_JSON</code>. An edit keys on the declared primary key, or on every column when there is none. Standard tables do not enforce key constraints, so when two rows match, neither is changed: write the statement in the editor. Hybrid tables enforce their keys."
             ]
         },
         {
@@ -50,14 +49,14 @@
     ],
     "family": [],
     "moveData": [
-        "<importData>Import</importData> {importFormats} files, and export a table or a result to your Mac as {exportFormats}. <backup>Server-Side Export</backup>, under <ui>File > Server-Side Export…</ui>, runs <code>COPY INTO</code> a stage with your privileges and writes gzipped CSV, Parquet or JSON that never passes through your Mac."
+        "<importData>Import</importData> {importFormats} files, and export a table or a result to your Mac as {exportFormats}."
     ],
     "iphone": [],
     "faq": [
         {
             "id": "no-columns",
-            "question": "Why does the sidebar show tables but no columns?",
-            "answer": "Column details come from <code>INFORMATION_SCHEMA</code>, which needs a running warehouse: set <ui>Warehouse</ui> on the connection or in Session Context. A database whose objects do not appear at all needs <code>USAGE</code> granted to the connecting role."
+            "question": "Why does a database show no objects?",
+            "answer": "The connecting role needs <code>USAGE</code> granted on it."
         },
         {
             "id": "timestamp-ltz",

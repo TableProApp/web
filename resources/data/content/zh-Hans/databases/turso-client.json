@@ -53,7 +53,7 @@
             "engine": "libsql",
             "title": "libSQL",
             "text": [
-                "对于通过其 Hrana v2 pipeline 端点访问的自托管 sqld 服务器，或 <ui>本地文件</ui> (Local File) 模式下此 Mac 上的文件，请选择 libSQL。本地文件可运行事务，加载 SQLite 扩展，并在您确认后运行重建脚本；<backup>Backup Dump 和 Restore Dump</backup> 会对其运行 {dumpTool}。",
+                "对于通过其 Hrana v2 pipeline 端点访问的自托管 sqld 服务器，或 <ui>本地文件</ui> (Local File) 模式下此 Mac 上的文件，请选择 libSQL。本地文件可运行事务，加载 SQLite 扩展，并在您确认后运行重建脚本；<backup>Back Up Database 和 Restore Database</backup> 会对其运行 {dumpTool}。",
                 "切勿打开正被运行中的应用作为 Turso 嵌入式副本同步的文件：两个程序同时访问可能导致其损坏。"
             ]
         }

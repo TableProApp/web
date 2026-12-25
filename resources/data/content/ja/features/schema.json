@@ -18,7 +18,7 @@
             "id": "structure",
             "title": "テーブル構造を編集",
             "text": [
-                "Structure タブで列、インデックス、外部キー、CHECK 制約を変更し、実行前に <ui>Preview SQL</ui> で DDL を確認します。型変更、NOT NULL、主キー、破壊的な変更は {macSafeModeDefault} でも先に確認します。新しいテーブルは SQL のライブプレビューを見ながら作成できます。"
+                "Structure タブで列、インデックス、外部キー、CHECK 制約を変更し、実行前に <ui>Review Changes</ui> で DDL を確認します。型変更、NOT NULL、主キー、破壊的な変更は {macSafeModeDefault} でも先に確認します。新しいテーブルは SQL のライブプレビューを見ながら作成できます。"
             ],
             "notes": [
                 "SQLite でテーブルの再構築が必要な場合、TablePro は確認後に実行します。Turso、リモート libSQL、Cloudflare D1 ではスクリプトを渡します。iPhone と iPad は構造を読み取り専用で表示します。"
@@ -39,7 +39,7 @@
             "id": "er-diagram",
             "title": "ER 図",
             "text": [
-                "<ui>View ER Diagram</ui> は、テーブルと外部キーをクロウズフット記法で描きます。PNG や SQL で出力するか、画像としてコピーできます。表示用であり、設計ツールではありません。変更は Structure タブで行います。"
+                "<ui>View ER Diagram</ui> は、テーブルと外部キーをクロウズフット記法で描きます。図の上で列の追加、名前変更、削除、テーブルの追加、外部キーの作成ができ、保存前に SQL を確認できます。PNG、SVG、PDF、Mermaid、Graphviz DOT で書き出せます。"
             ],
             "docs": "/mac/er-diagram",
             "asset": "features-schema-er-diagram"

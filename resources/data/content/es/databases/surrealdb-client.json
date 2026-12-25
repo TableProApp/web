@@ -56,7 +56,7 @@
         {
             "id": "transactions",
             "question": "¿Puedo ejecutar una transacción?",
-            "answer": "Dentro de una consulta, sí. HTTP RPC no mantiene transacciones entre solicitudes: envía <code>BEGIN TRANSACTION; … COMMIT TRANSACTION;</code> como una consulta del editor."
+            "answer": "No. Cada sentencia se envía por separado y se guarda al momento, incluso entre <code>BEGIN</code> y <code>COMMIT</code>. Si una falla, las anteriores se conservan."
         },
         {
             "id": "relations",

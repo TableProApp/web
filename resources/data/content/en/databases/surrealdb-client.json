@@ -56,7 +56,7 @@
         {
             "id": "transactions",
             "question": "Can I run a transaction?",
-            "answer": "Within one query, yes. HTTP RPC carries no transaction from one request to the next, so send <code>BEGIN TRANSACTION; … COMMIT TRANSACTION;</code> as a single editor query."
+            "answer": "No. Each statement is sent on its own and saved right away, even between <code>BEGIN</code> and <code>COMMIT</code>. If one fails, the ones before it stay."
         },
         {
             "id": "relations",

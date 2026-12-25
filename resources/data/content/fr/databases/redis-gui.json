@@ -1,6 +1,6 @@
 {
     "seo": {
-        "title": "Interface Redis pour {macDevices}",
+        "title": "Interface Redis pour {devices}",
         "description": "Parcourez les clés en arbre par deux-points, modifiez noms, TTL et chaînes, lancez des commandes façon redis-cli sur Standalone, Sentinel ou Cluster."
     },
     "og": {
@@ -45,7 +45,7 @@
         "<export>Exportez</export> des clés ou des résultats de commandes en {exportFormats}. Pour charger des données, exécutez des commandes dans l’éditeur."
     ],
     "iphone": [
-        "Exécutez des commandes Redis dans l’onglet Query d’une connexion Standalone, authentifiée par mot de passe, via TLS avec une AC ou un certificat client, ou via un tunnel SSH par mot de passe ou par clé."
+        "Parcourez les clés, lisez leurs valeurs et exécutez des commandes Redis dans l’onglet Query. L’app se connecte à un serveur Standalone, authentifiée par mot de passe, via TLS avec une AC ou un certificat client, ou via un tunnel SSH par mot de passe ou par clé."
     ],
     "faq": [
         {

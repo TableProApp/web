@@ -25,7 +25,7 @@
                 "Formatiere mit <kbd>⌘⇧L</kbd>, schalte den Vim-Modus ein oder springe mit Open Quickly (<kbd>⌘⇧O</kbd>) zu jeder Tabelle, View oder gespeicherten Abfrage."
             ],
             "notes": [
-                "Auf iPhone und iPad führt der Query-Tab SQL ohne Autovervollständigung aus."
+                "Auf iPhone und iPad erscheinen Vorschläge über der Tastatur."
             ],
             "docs": "/mac/query"
         },
@@ -37,7 +37,7 @@
                 "Speichere wiederkehrende Abfragen oder binde einen Ordner mit <code>.sql</code>-Dateien in die Seitenleiste ein, mit beidseitigen Updates und Git-Status."
             ],
             "notes": [
-                "Linux hat Verlauf und gespeicherte Abfragen. iPhone und iPad behalten die letzten {historyEntriesIos} Abfragen."
+                "Windows und Linux haben Verlauf und gespeicherte Abfragen. iPhone und iPad auch; sie behalten die letzten {historyEntriesIos} Abfragen."
             ],
             "docs": "/mac/history",
             "asset": "features-querying-history"
@@ -122,7 +122,7 @@
             "id": "iphone",
             "title": "Auf iPhone und iPad",
             "text": [
-                "Der Query-Tab hebt SQL hervor, führt es aus, stoppt es und teilt ein Ergebnis als JSON, CSV oder INSERT-Anweisungen."
+                "Der Query-Tab hebt SQL hervor, schlägt Namen vor, führt Abfragen aus, stoppt sie und exportiert ein Ergebnis als CSV, Excel, JSON, Markdown oder SQL."
             ],
             "links": [
                 {

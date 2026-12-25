@@ -1,6 +1,6 @@
 {
     "seo": {
-        "title": "{macDevices}용 Redis GUI",
+        "title": "{devices}용 Redis GUI",
         "description": "콜론으로 나눈 Redis 키 트리를 탐색하고 이름·TTL·문자열 값을 편집하며 Standalone·Sentinel·Cluster에서 redis-cli 방식으로 명령을 실행합니다."
     },
     "og": {
@@ -45,7 +45,7 @@
         "키나 명령 결과를 {exportFormats}로 <export>내보내세요</export>. 데이터를 넣으려면 편집기에서 명령을 실행하세요."
     ],
     "iphone": [
-        "Standalone 연결의 Query 탭에서 Redis 명령을 실행합니다. 비밀번호 로그인, CA나 클라이언트 인증서를 사용하는 TLS, 비밀번호나 키를 사용하는 SSH 터널을 지원합니다."
+        "키를 탐색하고 값을 확인하며 Query 탭에서 Redis 명령을 실행합니다. Standalone 서버에 연결하며 비밀번호 로그인, CA나 클라이언트 인증서를 사용하는 TLS, 비밀번호나 키를 사용하는 SSH 터널을 지원합니다."
     ],
     "faq": [
         {

@@ -29,7 +29,7 @@
     "rows": {
         "diagram": {
             "label": "ER 図",
-            "tablepro": "無料の読み取り専用 ER 図。PNG または SQL に書き出せる"
+            "tablepro": "編集できる ER 図。PNG、SVG、PDF、Mermaid、Graphviz DOT で書き出し、無料"
         },
         "queryDesigner": {
             "label": "ビジュアルクエリデザイナー",
@@ -41,7 +41,7 @@
         },
         "backup": {
             "label": "バックアップと復元",
-            "tablepro": "Mac アプリで無料：ダンプツールのあるエンジンでは、そのツールで Backup Dump と Restore Dump"
+            "tablepro": "Mac アプリで無料：ダンプツールのあるエンジンでは、そのツールで Back Up Database と Restore Database"
         },
         "cloudAuth": {
             "label": "クラウドアカウントでのサインイン",
@@ -60,7 +60,7 @@
                 "href": null
             },
             {
-                "text": "Firebird など TablePro が対応しないエンジンに接続し、有料版では Azure Cosmos DB と Firestore も追加します。",
+                "text": "Firebird など TablePro が対応しないエンジンに接続し、有料版では Azure Cosmos DB も追加します。",
                 "cite": [
                     "cells.databases"
                 ],
@@ -155,13 +155,13 @@
                 "href": null
             },
             {
-                "text": "Firebird、Azure Cosmos DB、Firestore は対応しません。",
+                "text": "Firebird と Azure Cosmos DB には対応していません。",
                 "cite": [],
                 "feature": null,
                 "href": null
             },
             {
-                "text": "ビジュアルクエリデザイナーはなく、ER 図は読み取り専用です。",
+                "text": "ビジュアルクエリデザイナーはありません。",
                 "cite": [],
                 "feature": null,
                 "href": null
@@ -178,7 +178,7 @@
         "intro": "TablePro に DbGate のインポーターはありません。接続ごとに手動で追加し、フォームを入力するか postgresql://、mysql:// や mongodb:// で始まる URL を <ui>File > Import > Import from URL…</ui> に貼り付けます。",
         "steps": [],
         "after": [
-            "接続の <ui>Network</ui> タブで SSH トンネルを設定します。Mac は踏み台にも対応します。",
+            "接続の <ui>Network</ui> タブで SSH トンネルを設定します。踏み台にも対応します。",
             "プロジェクトが .env ファイルにデータベース設定を保存していれば、<ui>File > Import > Open Project Folder…</ui> が読み取り、入力済みのフォームを開きます。",
             "パスワードは macOS キーチェーンに保存し、クエリ履歴は TablePro で新しく始まります。"
         ],

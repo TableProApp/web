@@ -34,7 +34,7 @@
             "id": "work",
             "title": "탐색 및 CQL 실행",
             "text": [
-                "그리드는 컬렉션, 사용자 정의 타입, 기간, 벡터, blob을 보여 줍니다. 편집기 결과는 읽기 전용이므로 행은 사이드바에서 연 테이블에서 편집하세요. CQL에는 OFFSET이 없어 페이지를 첫 행부터 앞으로 읽으며, 먼 페이지로 이동하면 앞 페이지를 모두 읽습니다. 행은 토큰 순서로 오며 열 헤더로 재정렬하지 않습니다. <ui>정확히 계산</ui> (Count Exactly)은 모든 파티션을 읽는 <code>SELECT COUNT(*)</code>를 실행합니다.",
+                "그리드는 컬렉션, 사용자 정의 타입, 기간, 벡터, blob을 보여 줍니다. 편집기 결과는 읽기 전용이므로 행은 사이드바에서 연 테이블에서 편집하세요. CQL에는 OFFSET이 없어 페이지를 첫 행부터 앞으로 읽으며, 먼 페이지로 이동하면 앞 페이지를 모두 읽습니다. 행은 토큰 순서로 오며 열 헤더로 재정렬하지 않습니다. <ui>정확한 행 수 세기</ui> (Count Rows Exactly)은 모든 파티션을 읽는 <code>SELECT COUNT(*)</code>를 실행합니다.",
                 "<filters>필터</filters>는 <code>ALLOW FILTERING</code>을 추가하므로 필터가 전체 파티션 키를 지정하지 않으면 서버가 모든 파티션을 읽습니다. 포함, 시작, 끝 일치에는 SASI나 SAI 인덱스가 필요하며, CQL에는 OR가 없어 조건은 AND로만 결합됩니다. 편집 내용은 CQL 타입으로 검증해 전체 기본 키로 기록하며, <ui>행 추가</ui> (Add Row)는 <code>INSERT … IF NOT EXISTS</code>를 사용합니다. 키를 바꾸려면 행을 삭제하고 다시 삽입합니다. 카운터 열은 편집기에서 <code>UPDATE … SET c = c + 1</code>이 필요합니다."
             ]
         },
@@ -69,7 +69,7 @@
         {
             "id": "views-and-types",
             "question": "구체화된 뷰와 사용자 정의 타입은 어떻게 보나요?",
-            "answer": "CQL 편집기에서 <code>system_schema</code> 키스페이스를 쿼리하세요. 예를 들어 <code>SELECT * FROM system_schema.views</code>나 <code>system_schema.types</code>입니다."
+            "answer": "사용자 정의 타입은 사이드바의 Types에 표시됩니다. 구체화된 뷰는 <code>system_schema</code> 키스페이스를 쿼리하세요. 예를 들어 <code>SELECT * FROM system_schema.views</code>입니다."
         },
         {
             "id": "cassandra-2",

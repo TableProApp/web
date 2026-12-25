@@ -29,7 +29,7 @@
     "rows": {
         "diagram": {
             "label": "ER 图",
-            "tablepro": "免费的只读 ER 图，可导出为 PNG 或 SQL"
+            "tablepro": "可编辑的 ER 图，可导出为 PNG、SVG、PDF、Mermaid 或 Graphviz DOT，免费"
         },
         "queryDesigner": {
             "label": "可视化查询设计器",
@@ -41,7 +41,7 @@
         },
         "backup": {
             "label": "备份和恢复",
-            "tablepro": "Mac 应用中免费：引擎有自带转储工具时，可使用 Backup Dump 和 Restore Dump"
+            "tablepro": "Mac 应用中免费：引擎有自带转储工具时，可使用 Back Up Database 和 Restore Database"
         },
         "cloudAuth": {
             "label": "云账号登录",
@@ -60,7 +60,7 @@
                 "href": null
             },
             {
-                "text": "可连接 TablePro 不支持的 Firebird 等引擎，付费版还添加 Azure Cosmos DB 和 Firestore。",
+                "text": "可连接 TablePro 不支持的 Firebird 等引擎，付费版还添加 Azure Cosmos DB。",
                 "cite": [
                     "cells.databases"
                 ],
@@ -155,13 +155,13 @@
                 "href": null
             },
             {
-                "text": "不支持 Firebird、Azure Cosmos DB 和 Firestore。",
+                "text": "不支持 Firebird 和 Azure Cosmos DB。",
                 "cite": [],
                 "feature": null,
                 "href": null
             },
             {
-                "text": "没有可视化查询设计器，ER 图为只读。",
+                "text": "没有可视化查询设计器。",
                 "cite": [],
                 "feature": null,
                 "href": null
@@ -178,7 +178,7 @@
         "intro": "TablePro 没有 DbGate 导入器。请手动添加各个连接：填写连接表单，或将以 postgresql://、mysql:// 或 mongodb:// 开头的 URL 粘贴到<ui>文件 > 导入 > 从 URL 导入…</ui>（File > Import > Import from URL…）。",
         "steps": [],
         "after": [
-            "在连接的<ui>网络</ui>（Network）标签页设置 SSH 隧道，Mac 也支持跳板机。",
+            "在连接的<ui>网络</ui>（Network）标签页设置 SSH 隧道，也支持跳板机。",
             "项目在 .env 文件中保存数据库设置时，<ui>文件 > 导入 > 打开项目文件夹…</ui>（File > Import > Open Project Folder…）会读取设置并打开已填好的连接表单。",
             "密码保存在 macOS 钥匙串中，TablePro 的查询历史从头开始。"
         ],

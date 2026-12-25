@@ -29,7 +29,7 @@
     "rows": {
         "diagram": {
             "label": "ER 圖",
-            "tablepro": "免費的唯讀 ER 圖，可匯出為 PNG 或 SQL"
+            "tablepro": "可編輯的 ER 圖，可匯出為 PNG、SVG、PDF、Mermaid 或 Graphviz DOT，免費"
         },
         "vim": {
             "label": "Vim 模式",
@@ -37,7 +37,7 @@
         },
         "importExport": {
             "label": "匯入、匯出和備份",
-            "tablepro": "Mac App 中免費提供：匯入 CSV、JSON、XLSX 和 SQL 檔案，匯出為 CSV、JSON、SQL、XLSX 等格式；引擎具備傾印工具時可使用 Backup Dump 和 Restore Dump"
+            "tablepro": "Mac App 中免費提供：匯入 CSV、JSON、XLSX 和 SQL 檔案，匯出為 CSV、JSON、SQL、XLSX 等格式；引擎具備傾印工具時可使用 Back Up Database 和 Restore Database"
         },
         "lifetimeLicense": {
             "label": "訂閱結束後",
@@ -135,12 +135,6 @@
                 "href": "/databases"
             },
             {
-                "text": "ER 圖免費但唯讀：需要在 Structure 分頁變更資料表，而不是透過繪圖變更。",
-                "cite": [],
-                "feature": null,
-                "href": null
-            },
-            {
                 "text": "Beekeeper Studio 的授權涵蓋您付費期間發布的版本；月付方案在 12 個月後符合資格。TablePro 訂閱結束時會鎖定付費功能，免費應用程式仍然可用。TablePro 一次性購買沒有到期日，並包含所有更新。",
                 "cite": [
                     "cells.lifetimeLicense"
@@ -153,7 +147,7 @@
     "switching": {
         "intro": "匯入 Beekeeper Studio 的本地工作空間連線。該應用程式可以保持關閉狀態，並且其檔案不會更改。",
         "steps": [
-            "在 TablePro 中選擇<ui>檔案 > 匯入 > 從其他 App 匯入…</ui>（File > Import > Import from Other App…）。",
+            "在 TablePro 中選擇<ui>檔案 > 匯入 > 從其他 App 匯入…</ui>（File > Import > Import from Another App…）。",
             "選擇 Beekeeper Studio 並開啟<ui>包含密碼</ui>（Include passwords）。TablePro 會解密 Beekeeper Studio 儲存的密碼，包括 SSH 密碼和金鑰密語，因此無須在鑰匙圈中核准。",
             "檢查清單，決定如何處理重複項目，然後按一下<ui>匯入</ui>（Import）。資料夾轉為群組，連線顏色和 SSL 設定一併移轉，SSH 堡壘主機轉為跳板主機。TablePro 不支援的引擎連線預設不勾選。",
             "刪除 Beekeeper Studio 前，開啟一個原本有密碼的連線，確認密碼已成功移轉。"
@@ -174,7 +168,7 @@
         {
             "id": "vim",
             "question": "我在 Beekeeper Studio 使用 Vim 模式，TablePro 也有嗎？",
-            "answer": "有，而且免費。開啟<ui>設定 > 編輯器 > Vim 模式</ui>（Settings > Editor > Vim mode）即可使用移動、暫存器和巨集，:w 用於執行查詢。",
+            "answer": "有，而且免費。將<ui>設定 > 編輯器 > 按鍵綁定</ui>（Settings > Editor > Key bindings）設為 <ui>Vim</ui>即可使用移動、暫存器和巨集，:w 用於執行查詢。",
             "href": null
         }
     ],

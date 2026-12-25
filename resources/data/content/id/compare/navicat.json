@@ -32,7 +32,7 @@
         },
         "dataModeling": {
             "label": "Pemodelan data",
-            "tablepro": "Tanpa alat pemodelan. Diagram ER hanya baca, dapat diekspor sebagai PNG atau SQL, gratis"
+            "tablepro": "Tidak ada alat pemodelan. Diagram ER yang dapat diedit, diekspor sebagai PNG, SVG, PDF, Mermaid, atau Graphviz DOT, gratis"
         },
         "singleEngine": {
             "label": "Edisi untuk satu mesin",
@@ -43,7 +43,7 @@
         "intro": "",
         "items": [
             {
-                "text": "Premium Enterprise menambahkan alat pemodelan data. Diagram ER TablePro hanya menampilkan skema yang sudah ada.",
+                "text": "Premium Enterprise menambahkan alat pemodelan data.",
                 "cite": [
                     "cells.dataModeling"
                 ],
@@ -102,7 +102,7 @@
                 "href": "/ios"
             },
             {
-                "text": "TablePro menambahkan <link>ClickHouse, DuckDB, Cassandra dan Elasticsearch</link> di luar mesin terdaftar Navicat Premium. Premium Enterprise pada gilirannya mencantumkan beberapa yang tidak dimiliki TablePro, termasuk KingbaseES dan openGauss. Tabel tersebut mencantumkan mesin yang mereka bagikan.",
+                "text": "TablePro menambahkan <link>ClickHouse, DuckDB, Cassandra dan Elasticsearch</link> di luar mesin terdaftar Navicat Premium. Premium Enterprise pada gilirannya mencantumkan beberapa yang tidak dimiliki TablePro, termasuk openGauss. Tabel tersebut mencantumkan mesin yang mereka bagikan.",
                 "cite": [
                     "cells.databases"
                 ],
@@ -115,7 +115,7 @@
         "intro": "",
         "items": [
             {
-                "text": "Tidak ada alat pemodelan data. <link>Diagram ER</link> adalah tampilan hanya baca dari skema yang sudah ada, yang dapat diekspor sebagai PNG atau SQL.",
+                "text": "Tidak ada alat pemodelan data. <link>Diagram ER</link> mengedit tabel di database yang terhubung.",
                 "cite": [],
                 "feature": null,
                 "href": "/features/schema#er-diagram"
@@ -127,7 +127,7 @@
                 "href": null
             },
             {
-                "text": "Aplikasi iPhone dan iPad TablePro mencakup beberapa mesin, tetapi tidak memiliki asisten AI, server MCP, atau pelengkapan otomatis.",
+                "text": "Aplikasi iPhone dan iPad TablePro mencakup beberapa mesin, tetapi tidak memiliki asisten AI atau server MCP.",
                 "cite": [],
                 "feature": null,
                 "href": null
@@ -144,7 +144,7 @@
         "intro": "Ekspor file koneksi dari Navicat, lalu impor di TablePro. Pengaturan Navicat tidak diubah.",
         "steps": [
             "Di Navicat, pilih <ui>File > Export Connections…</ui>, pilih koneksi, aktifkan <ui>Export Password</ui>, dan simpan file .ncx.",
-            "Di TablePro, pilih <ui>File > Import > Import from Other App…</ui>",
+            "Di TablePro, pilih <ui>File > Import > Import from Another App…</ui>",
             "Pilih Navicat, aktifkan <ui>Include passwords</ui>, klik <ui>Continue</ui>, lalu pilih file .ncx. TablePro mendekripsi kata sandi tersimpan, jadi tidak ada yang perlu disetujui di Rantai Kunci.",
             "Tinjau daftar, tentukan penanganan duplikat, lalu klik <ui>Import</ui>. Pengaturan tunnel SSH dan SSL ikut dipindahkan. Koneksi ke database yang tidak didukung TablePro masuk tanpa dicentang.",
             "Sebelum menghapus Navicat, buka koneksi yang memiliki kata sandi untuk memastikan kata sandinya ikut dipindahkan."

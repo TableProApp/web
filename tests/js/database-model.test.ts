@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 
-import { connectWith, groupRows, iosStatus, namedPaidIds, resolveHref, shownPort, versionFloorText } from '../../resources/js/components/databases/format.ts';
+import { connectWith, deviceNamesFor, groupRows, iosStatus, namedPaidIds, resolveHref, shownPort, versionFloorText } from '../../resources/js/components/databases/format.ts';
 import type { EngineSummary } from '../../resources/js/components/databases/types.ts';
 
 function engine(id: string, category: string): EngineSummary {
@@ -18,6 +18,7 @@ function engine(id: string, category: string): EngineSummary {
         queryLanguage: 'SQL',
         docsSlug: id,
         ios: { inPicker: false, openable: false },
+        windows: false,
         linux: 'none',
     };
 }
@@ -67,4 +68,19 @@ test('resolves a content link to the site, the page or the docs, and nothing els
     assert.equal(resolveHref('docs:/databases/redis', null), null);
     assert.equal(resolveHref('https://example.com', null), null);
     assert.equal(resolveHref('//example.com', null), null);
+});
+
+test('names each platform whose app opens the engine, Mac first and the phone last', () => {
+    const platforms = {
+        mac: { deviceNames: ['Mac'] },
+        windows: { deviceNames: ['Windows'] },
+        linux: { deviceNames: ['Linux'] },
+        ios: { deviceNames: ['iPhone', 'iPad'] },
+    };
+    const macOnly = engine('trino', 'analytical');
+
+    assert.deepEqual(deviceNamesFor(macOnly, platforms), ['Mac']);
+    assert.deepEqual(deviceNamesFor({ ...macOnly, windows: true, linux: 'tested', ios: { inPicker: true, openable: true } }, platforms), ['Mac', 'Windows', 'Linux', 'iPhone', 'iPad']);
+    assert.deepEqual(deviceNamesFor({ ...macOnly, windows: true, linux: 'untested', ios: { inPicker: false, openable: true } }, platforms), ['Mac', 'Windows']);
+    assert.deepEqual(deviceNamesFor({ ...macOnly, windows: true }, { ...platforms, windows: null }), ['Mac']);
 });

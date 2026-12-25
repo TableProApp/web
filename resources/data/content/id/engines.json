@@ -15,8 +15,7 @@
         "tagline": "T-SQL, GO batch dan PRINT; Kerberos dan Entra ID.",
         "limits": {
             "no-named-instances": "Named instance tidak didukung. Terhubung ke port TCP instans.",
-            "no-ntlm": "NTLM tidak didukung. Masuk dengan login SQL Server, Kerberos, atau Microsoft Entra ID.",
-            "no-explain": "Tidak ada EXPLAIN atau tampilan rencana eksekusi untuk SQL Server.",
+            "no-ntlm": "NTLM tidak didukung di Mac. Masuk dengan login SQL Server, Kerberos, atau Microsoft Entra ID.",
             "scripts-not-in-transaction": "Skrip berjalan di luar transaksi yang dibuka TablePro, seperti pada SQL Server Management Studio, sehingga pernyataan yang berjalan sebelum kesalahan tetap diterapkan.",
             "ios-tls-not-verified": "Di iPhone dan iPad, TLS dapat diwajibkan, tetapi sertifikat server tidak diverifikasi."
         }
@@ -27,8 +26,7 @@
             "no-encryption": "Database terenkripsi, seperti file SQLCipher dan SEE, tidak dapat dibuka. Dekripsi file terlebih dahulu.",
             "no-primary-key-changes": "Primary key tidak dapat ditambah, dihapus, atau dipindah.",
             "ios-file-copied": "Di iPhone dan iPad, file yang dipilih disalin ke aplikasi, dan edit mengubah salinan tersebut.",
-            "extensions-local-file-only": "Ekstensi hanya dimuat untuk file yang dibaca di Mac ini. Database yang dibuka pada server SSH tidak dapat memuatnya; salinan hanya-bacanya dapat.",
-            "attached-files-not-listed": "File yang Anda lampirkan dengan ATTACH di editor dapat dikueri, tetapi tidak tampil dalam sidebar."
+            "extensions-local-file-only": "Ekstensi hanya dimuat untuk file yang dibaca di Mac ini. Database yang dibuka pada server SSH tidak dapat memuatnya; salinan hanya-bacanya dapat."
         }
     },
     "mongodb": {
@@ -43,11 +41,9 @@
         "tagline": "Kunci dan TTL; Standalone, Sentinel dan Cluster.",
         "limits": {
             "string-values-only": "Hanya nilai string yang dapat diedit di grid. Ubah list, set, hash, sorted set, dan stream dengan perintah.",
-            "no-pubsub": "Tidak ada tampilan pub/sub. PUBLISH berjalan sebagai perintah, dan tidak ada yang berlangganan.",
             "key-tree-cap": "Pohon key sidebar memuat paling banyak {value} key.",
-            "filter-match-cap": "Filter key berhenti setelah {value} kecocokan.",
             "cluster-db0-only": "Koneksi Cluster memakai database 0, kecuali cluster Valkey yang diatur dengan lebih dari satu database.",
-            "ios-query-tab-only": "Di iPhone dan iPad, key tidak terbuka dalam penelusur tabel. Jalankan perintah pada tab Kueri."
+            "ios-keys-read-only": "Di iPhone dan iPad, Anda dapat melihat kunci, tetapi hanya perintah yang dapat mengubahnya."
         }
     },
     "mariadb": {
@@ -61,7 +57,7 @@
         "tagline": "TiDB dan TiDB Cloud melalui driver MySQL.",
         "limits": {
             "no-triggers-or-routines": "Tidak ada trigger, stored routine, atau event.",
-            "no-dashboard-or-dump": "Tidak ada Server Dashboard atau Backup Dump. Ekspor dengan Dumpling TiDB.",
+            "no-dashboard-or-dump": "Tidak ada Server Dashboard atau Back Up Database. Ekspor dengan Dumpling TiDB.",
             "structure-sync-same-engine": "Compare & Sync menghasilkan skrip struktur hanya antar-database TiDB, bukan antara TiDB dan MySQL atau MariaDB."
         }
     },
@@ -69,7 +65,7 @@
         "tagline": "Penyewa mode MySQL, secara langsung atau melalui OBProxy.",
         "limits": {
             "mysql-mode-only": "Hanya tenant mode MySQL yang terhubung. Tenant mode Oracle ditolak.",
-            "no-dashboard-or-dump": "Tidak ada Server Dashboard atau Backup Dump.",
+            "no-dashboard-or-dump": "Tidak ada Server Dashboard atau Back Up Database.",
             "structure-sync-same-engine": "Compare & Sync menghasilkan skrip struktur hanya antar-database OceanBase, bukan antara OceanBase dan MySQL atau MariaDB."
         }
     },
@@ -85,7 +81,6 @@
     "redshift": {
         "tagline": "cluster Redshift dan Serverless; kunci distribusi dan pengurutan.",
         "limits": {
-            "no-aws-iam": "Login AWS IAM tidak tersedia untuk Redshift. Masuk sebagai pengguna database.",
             "structure-read-only": "Tab Structure hanya-baca. Jalankan DDL di editor.",
             "ios-synced-only": "Di iPhone dan iPad, koneksi Redshift hanya terbuka jika disinkronkan atau diimpor dari Mac."
         }
@@ -94,7 +89,7 @@
         "tagline": "CockroachDB dan CockroachDB Cloud melalui driver PostgreSQL.",
         "limits": {
             "structure-read-only": "Tab Structure hanya-baca. Jalankan perubahan skema sebagai SQL di editor.",
-            "no-dump-or-maintenance": "Tidak ada Backup Dump, Restore Dump, atau pemeliharaan tabel. Gunakan pernyataan BACKUP dan RESTORE CockroachDB sendiri."
+            "no-dump-or-maintenance": "Tidak ada Back Up Database, Restore Database, atau pemeliharaan tabel. Gunakan pernyataan BACKUP dan RESTORE CockroachDB sendiri."
         }
     },
     "pglite": {
@@ -109,8 +104,6 @@
         "tagline": "SQL dan PL/SQL; tanpa Oracle Instant Client.",
         "limits": {
             "no-wallet-os-auth-kerberos-ldap": "Wallet Oracle, autentikasi OS, Kerberos, dan LDAP tidak didukung. Terhubung dengan nama layanan atau SID dan kata sandi.",
-            "no-explain": "Tidak ada EXPLAIN atau tampilan rencana eksekusi untuk Oracle.",
-            "no-users-roles": "Users & Roles tidak tersedia. Kelola akun dengan CREATE USER dan GRANT di editor.",
             "no-packages": "Package tidak tercantum dalam sidebar. Procedure dan function mandiri tercantum."
         }
     },
@@ -127,6 +120,7 @@
         "tagline": "database DuckDB; SQL di atas Parquet, CSV dan JSON.",
         "limits": {
             "one-writer-per-file": "Satu proses menulis ke file DuckDB pada satu waktu, selama koneksi terbuka.",
+            "file-access-off-by-default": "Kueri tidak dapat membaca file lain sampai Anda mengaktifkan Allow File Access pada koneksi.",
             "extensions-download-on-first-use": "Driver mencakup fungsi inti dan ekstensi JSON, Parquet, ICU, serta pelengkapan otomatis. Ekstensi lain, seperti httpfs, diunduh dari DuckDB saat kueri pertama kali memerlukannya.",
             "remote-quack-experimental": "Koneksi jarak jauh melalui Quack bersifat eksperimental."
         }
@@ -135,20 +129,31 @@
         "tagline": "ruang kunci CQL; Masuk IAM Amazon Keyspaces.",
         "limits": {
             "scalar-edits-only": "Hanya kolom skalar yang dapat diedit di grid. Koleksi, tuple, tipe buatan pengguna, dan durasi memerlukan UPDATE di editor.",
-            "no-consistency-level": "Tidak ada pengaturan level konsistensi. Pernyataan memakai bawaan driver, LOCAL_ONE.",
             "no-astra-bundle": "DataStax Astra DB tidak dapat terhubung karena secure connect bundle tidak dapat dimuat.",
-            "no-views-or-types-in-sidebar": "Materialized view dan tipe buatan pengguna tidak tercantum dalam sidebar."
+            "no-views-in-sidebar": "Materialized view tidak tercantum dalam sidebar."
         }
     },
     "scylladb": {
         "tagline": "CQL melalui driver Cassandra.",
         "limits": {}
     },
+    "bigtable": {
+        "tagline": "Baris dan keluarga kolom melalui API Google.",
+        "limits": {
+            "row-key-fixed": "Kunci baris tidak dapat diubah. Duplikat baris dengan kunci baru, lalu hapus yang lama."
+        }
+    },
     "dynamodb": {
         "tagline": "PartiQL, pembacaan yang sadar kunci dan kapasitas yang dikonsumsi.",
         "limits": {
             "one-account-and-region": "Setiap koneksi mencakup satu akun AWS pada satu region.",
             "no-dax-or-truncate": "Endpoint DAX tidak didukung, dan Truncate tidak tersedia."
+        }
+    },
+    "memcached": {
+        "tagline": "Kunci dan nilai, dengan metrik server.",
+        "limits": {
+            "keys-may-be-missing": "Memcached tidak dibuat untuk mendaftar kunci, jadi sebagian mungkin tidak tampil."
         }
     },
     "bigquery": {
@@ -180,7 +185,7 @@
     "libsql": {
         "tagline": "File libSQL lokal dan server sqld jarak jauh.",
         "limits": {
-            "dump-local-file-only": "Backup Dump hanya mendukung file libSQL lokal, bukan database jarak jauh."
+            "dump-local-file-only": "Back Up Database hanya mendukung file libSQL lokal, bukan database jarak jauh."
         }
     },
     "elasticsearch": {
@@ -201,7 +206,6 @@
     "kafka": {
         "tagline": "Pesan topik, kelambatan konsumen, dan KafkaQL.",
         "limits": {
-            "no-schema-registry": "Schema Registry tidak dibaca, sehingga nilai Avro dan Protobuf tampil sebagai byte mentah.",
             "no-topic-create-or-offset-reset": "Pembuatan topic, pengeditan konfigurasi topic, dan reset offset consumer group tidak didukung.",
             "approximate-counts": "Jumlah pesan berupa perkiraan."
         }
@@ -211,6 +215,24 @@
         "limits": {
             "no-syntax-highlighting": "SurrealQL tidak mendapat sorotan sintaks di editor.",
             "no-live-queries": "Live query tidak didukung. Jalankan ulang kueri untuk melihat record baru."
+        }
+    },
+    "firestore": {
+        "tagline": "Koleksi dan dokumen melalui API Google.",
+        "limits": {
+            "no-text-search": "Firestore tidak dapat mencari di dalam teks: filter berisi hanya berfungsi pada daftar."
+        }
+    },
+    "firebase-realtime-database": {
+        "tagline": "Path dan nilai melalui API Google.",
+        "limits": {
+            "one-column-filter": "Filter berdasarkan satu kolom, dan urutkan hanya berdasarkan kolom yang sama."
+        }
+    },
+    "neo4j": {
+        "tagline": "Kueri Cypher melalui Bolt.",
+        "limits": {
+            "table-read-only": "Baris hanya baca di grid. Ubah data dengan Cypher."
         }
     },
     "teradata": {
@@ -223,8 +245,25 @@
     "trino": {
         "tagline": "Lintas katalog SQL melalui REST API Trino.",
         "limits": {
-            "no-presto": "Server Presto tidak didukung.",
             "no-kerberos-or-oauth": "Login Kerberos dan OAuth tidak didukung."
+        }
+    },
+    "presto": {
+        "tagline": "SQL lintas katalog melalui driver Trino.",
+        "limits": {
+            "first-page-only": "Hanya halaman pertama tabel yang ditampilkan. Gunakan filter, atau kueri baris lainnya."
+        }
+    },
+    "starrocks": {
+        "tagline": "SQL analitik melalui protokol MySQL, dengan EXPLAIN.",
+        "limits": {
+            "structure-read-only": "Tab Structure hanya baca. Ubah tabel dengan SQL."
+        }
+    },
+    "influxdb": {
+        "tagline": "Deret waktu dalam SQL, untuk InfluxDB 2 dan 3.",
+        "limits": {
+            "table-read-only": "Baris hanya baca di grid. InfluxDB 1 tidak didukung."
         }
     },
     "beancount": {
@@ -252,6 +291,12 @@
             "graphql-reads-rest-writes": "GraphQL hanya membaca. Penelusuran dan edit baris melalui endpoint REST Weaviate."
         }
     },
+    "qdrant": {
+        "tagline": "Point, payload, dan vektor melalui REST.",
+        "limits": {
+            "whole-word-filter": "Filter berisi hanya mencocokkan kata utuh."
+        }
+    },
     "cloudflare-r2-sql": {
         "tagline": "SQL hanya-baca di atas tabel Iceberg di R2.",
         "limits": {
@@ -263,7 +308,13 @@
     "dameng": {
         "tagline": "Kueri DM8 dengan protokol native, EXPLAIN, dan tunnel SSH.",
         "limits": {
-            "no-tls": "TLS tidak didukung. Akses server di luar jaringan privat melalui tunnel SSH."
+            "verify-needs-own-certificate": "Verify Identity memerlukan sertifikat milik server sendiri. Sertifikat bawaan DM8 tidak lolos pemeriksaan."
+        }
+    },
+    "kingbasees": {
+        "tagline": "Pengeditan SQL, diagram EXPLAIN, pengguna, dan sesi.",
+        "limits": {
+            "compatibility-modes": "Terhubung ke database dalam mode PostgreSQL atau Oracle, bukan mode MySQL atau SQL Server."
         }
     },
     "sap-hana": {

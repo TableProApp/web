@@ -48,7 +48,7 @@
             "title": "Structure",
             "text": [
                 "Renomear uma tabela ou coluna, adicionar ou remover uma coluna e, a partir do SQLite 3.53, adicionar ou remover um CHECK rodam como ALTER TABLE. As outras alterações na <structure>aba Structure</structure> reconstroem a tabela: o TablePro escreve o script, copia as linhas com seus rowids, restaura índices e triggers e só o executa depois da sua confirmação.",
-                "Alterar um tipo relê os valores com a nova afinidade, então <code>'007'</code> vira <code>7</code> em uma coluna INTEGER, e a revisão avisa isso antes. Uma tabela virtual, como uma tabela FTS5, não pode ser reconstruída. A manutenção de tabelas mostra VACUUM, ANALYZE, REINDEX e uma verificação de integridade antes de executá-los, e o <backup>Backup Dump</backup> grava um arquivo .sql com {dumpTool}."
+                "Alterar um tipo relê os valores com a nova afinidade, então <code>'007'</code> vira <code>7</code> em uma coluna INTEGER, e a revisão avisa isso antes. Uma tabela virtual, como uma tabela FTS5, não pode ser reconstruída. A manutenção de tabelas mostra VACUUM, ANALYZE, REINDEX e uma verificação de integridade antes de executá-los, e o <backup>Back Up Database</backup> grava um arquivo .sql com {dumpTool}."
             ]
         }
     ],

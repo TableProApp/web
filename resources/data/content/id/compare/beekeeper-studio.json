@@ -29,7 +29,7 @@
     "rows": {
         "diagram": {
             "label": "Diagram ER",
-            "tablepro": "Diagram ER hanya baca, dapat diekspor sebagai PNG atau SQL, gratis"
+            "tablepro": "Diagram ER yang dapat diedit, diekspor sebagai PNG, SVG, PDF, Mermaid, atau Graphviz DOT, gratis"
         },
         "vim": {
             "label": "Mode Vim",
@@ -37,7 +37,7 @@
         },
         "importExport": {
             "label": "Impor, ekspor, dan pencadangan",
-            "tablepro": "Gratis dalam aplikasi Mac: impor file CSV, JSON, XLSX, dan SQL, ekspor ke CSV, JSON, SQL, XLSX, serta format lain, dan Backup Dump serta Restore Dump jika mesin memiliki alat dump"
+            "tablepro": "Gratis dalam aplikasi Mac: impor file CSV, JSON, XLSX, dan SQL, ekspor ke CSV, JSON, SQL, XLSX, serta format lain, dan Back Up Database serta Restore Database jika mesin memiliki alat dump"
         },
         "lifetimeLicense": {
             "label": "Setelah langganan berakhir",
@@ -135,12 +135,6 @@
                 "href": "/databases"
             },
             {
-                "text": "Diagram ER gratis tetapi hanya baca: Anda mengubah tabel di tab Structure, bukan dengan menggambarnya.",
-                "cite": [],
-                "feature": null,
-                "href": null
-            },
-            {
                 "text": "Lisensi Beekeeper Studio mencakup versi yang dirilis selama Anda membayar; paket bulanan memenuhi syarat setelah 12 bulan. Langganan TablePro menonaktifkan fitur berbayar saat berakhir; aplikasi gratis tetap tersedia. Pembelian sekali bayar TablePro tidak kedaluwarsa dan mencakup semua pembaruan.",
                 "cite": [
                     "cells.lifetimeLicense"
@@ -153,7 +147,7 @@
     "switching": {
         "intro": "Impor koneksi workspace lokal Beekeeper Studio. Aplikasi boleh tetap tertutup dan file-nya tidak diubah.",
         "steps": [
-            "Di TablePro, pilih <ui>File > Import > Import from Other App…</ui>",
+            "Di TablePro, pilih <ui>File > Import > Import from Another App…</ui>",
             "Pilih Beekeeper Studio dan aktifkan <ui>Include passwords</ui>. TablePro mendekripsi kata sandi yang disimpan Beekeeper Studio, termasuk kata sandi SSH dan frasa sandi kunci, jadi tidak ada yang perlu disetujui di Rantai Kunci.",
             "Tinjau daftar, tentukan penanganan duplikat, lalu klik <ui>Import</ui>. Folder menjadi grup, warna koneksi dan pengaturan SSL ikut dipindahkan, serta host bastion SSH menjadi jump host. Koneksi ke mesin yang tidak didukung TablePro masuk tanpa dicentang.",
             "Sebelum menghapus Beekeeper Studio, buka koneksi yang memiliki kata sandi untuk memastikan kata sandinya ikut dipindahkan."
@@ -174,7 +168,7 @@
         {
             "id": "vim",
             "question": "Saya menggunakan mode Vim di Beekeeper Studio. Apakah TablePro memilikinya?",
-            "answer": "Ya, dan gratis. Aktifkan <ui>Settings > Editor > Vim mode</ui> untuk gerakan, register, dan makro; :w menjalankan kueri.",
+            "answer": "Ya, dan gratis. Atur <ui>Settings > Editor > Key bindings</ui> ke <ui>Vim</ui> untuk gerakan, register, dan makro; :w menjalankan kueri.",
             "href": null
         }
     ],

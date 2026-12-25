@@ -58,7 +58,7 @@
         {
             "id": "binary-values",
             "question": "Puis-je modifier des valeurs binaires ?",
-            "answer": "Non. Une valeur UTF-8 invalide s’affiche en base64 dans la grille, marquée comme telle ; le texte saisi est envoyé en UTF-8. Écrivez les valeurs binaires avec <code>etcdctl</code>."
+            "answer": "Avec des commandes, oui. Une clé ou une valeur qui n’est pas en UTF-8 valide s’affiche en hexadécimal, et <code>\\xHH</code> entre guillemets dans une commande écrit cet octet."
         }
     ],
     "otherTools": null

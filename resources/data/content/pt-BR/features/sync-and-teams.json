@@ -24,7 +24,7 @@
                 "icloud-sync"
             ],
             "notes": [
-                "Gratuito no iPhone e iPad, para conexões, grupos e etiquetas. Histórico de consultas, Data Rewind, fontes de senha e comandos de túnel nunca são sincronizados pelo iCloud."
+                "Gratuito no iPhone e iPad, para conexões, grupos, etiquetas e consultas salvas. Histórico de consultas, Data Rewind, fontes de senha e comandos de túnel nunca são sincronizados pelo iCloud."
             ],
             "docs": "/account/sync"
         },
@@ -32,8 +32,8 @@
             "id": "tablepro-sync",
             "title": "TablePro Sync",
             "text": [
-                "Sincronize entre Macs pela sua conta TablePro, ou pelo servidor próprio da sua empresa: conexões, grupos e etiquetas, perfis SSH e de credenciais, consultas salvas, favoritos, pastas de tabelas, configurações, senhas e histórico de consultas. Tudo é criptografado de ponta a ponta: cada Mac sela os dados antes que saiam, e só seus dispositivos aprovados os abrem. O servidor não vê nenhum host, usuário, SQL ou senha.",
-                "Um Mac novo recebe seus dados quando outro dispositivo seu o aprova e você confirma as mesmas cinco palavras nos dois, ou quando você digita sua chave de recuperação."
+                "Sincronize entre computadores Mac e Windows pela sua conta TablePro, ou pelo servidor próprio da sua empresa: conexões, grupos e etiquetas, perfis SSH e de credenciais, consultas salvas, favoritos, pastas de tabelas, configurações, senhas e histórico de consultas. Tudo é criptografado de ponta a ponta: cada computador sela os dados antes que saiam, e só seus dispositivos aprovados os abrem. O servidor não vê nenhum host, usuário, SQL ou senha.",
+                "Um computador novo recebe seus dados quando outro dispositivo seu o aprova e você confirma as mesmas cinco palavras nos dois, ou quando você digita sua chave de recuperação."
             ],
             "paid": [
                 "tablepro-sync"
@@ -73,7 +73,7 @@
                 "team-library"
             ],
             "notes": [
-                "O Mac de um colega abre as senhas quando um proprietário ou administrador confirma as chaves dele."
+                "O Team Catalog está no Mac, e a Team Library, no Mac e no Windows. O computador de um colega abre as senhas quando um proprietário ou administrador confirma as chaves dele."
             ],
             "links": [
                 {
@@ -96,6 +96,17 @@
                 "linked-folders"
             ],
             "docs": "/account/share-connections#share-a-folder"
+        },
+        {
+            "id": "shared-links",
+            "title": "Shared Links",
+            "text": [
+                "Compartilhe uma consulta ou o resultado dela como um link que abre no navegador, no Mac, Windows ou Linux e com uma conta TablePro gratuita. O Pro permite mais links, mais linhas, uma senha e nenhuma data de término."
+            ],
+            "paid": [
+                "shared-links"
+            ],
+            "docs": "/account/share-results"
         },
         {
             "id": "handoff",

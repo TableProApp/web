@@ -11,7 +11,6 @@ import data from '@data/facts.json';
 import type { PlatformId } from './platforms.ts';
 
 export interface SafeModeLevel {
-    /** The app's raw value. */
     id: string;
     /** The app's label, never translated. */
     name: string;
@@ -42,8 +41,8 @@ export interface SyncCategory {
     sinceAppVersion: string | null;
 }
 
-// Ids from the Mac list beside it, which holds each format's name.
-export interface LinuxFormats {
+// Ids from the `formats` beside it, which hold each format's name.
+export interface PlatformFormats {
     formats: string[];
     evidence: string;
 }
@@ -82,6 +81,7 @@ export interface FactsData {
         platforms: PlatformId[];
         providers: string[];
         evidence: string;
+        windows: { providers: string[]; evidence: string };
         linux: { providers: string[]; evidence: string };
     };
     mcp: {
@@ -91,23 +91,27 @@ export interface FactsData {
         enabledByDefault: boolean;
         /** Ids of the tool groups; their names are copy. */
         toolGroups: string[];
-        clients: { setupSheet: string[]; bridge: string[] };
+        // The apps the Connect a Client sheet sets up.
+        clients: string[];
         evidence: string;
-        // Tool names as the Linux server answers them, not group ids.
+        // Tool names as each server answers them, not group ids.
+        mac: { tools: string[]; evidence: string };
+        windows: { tools: string[]; evidence: string };
         linux: { tools: string[]; evidence: string };
     };
     safeMode: {
         mac: { levels: SafeModeLevel[]; default: string; evidence: string };
-        ios: { levels: SafeModeLevel[]; default: string; evidence: string };
+        windows: { levels: SafeModeLevel[]; default: string; evidence: string };
         linux: { levels: SafeModeLevel[]; default: string; evidence: string };
+        ios: { levels: SafeModeLevel[]; default: string; evidence: string };
     };
     filterOperators: { mac: string[]; ios: string[]; evidence: string };
     /** Apps whose connections TablePro imports. `id` matches a `comparisons.json` product where one exists. */
     connectionImport: { id: string; app: string; passwords: boolean; format: string | null }[];
     /** `exceptEngines`: engine ids the format's import plugin refuses (SQL on MongoDB and Redis). */
-    dataImport: { formats: { id: string; name: string; exceptEngines: string[] }[]; evidence: string; linux: LinuxFormats };
-    export: { formats: ExportFormat[]; evidence: string; linux: LinuxFormats };
-    backup: { tools: BackupTool[]; serverSideExport: string[]; evidence: string };
+    dataImport: { formats: { id: string; name: string; exceptEngines: string[] }[]; evidence: string; windows: PlatformFormats; linux: PlatformFormats };
+    export: { formats: ExportFormat[]; mac: PlatformFormats; windows: PlatformFormats; linux: PlatformFormats };
+    backup: { tools: BackupTool[]; evidence: string };
     sync: {
         mac: { categories: SyncCategory[]; enabledByDefault: boolean; evidence: string };
         ios: { categories: SyncCategory[]; enabledByDefault: boolean; evidence: string };

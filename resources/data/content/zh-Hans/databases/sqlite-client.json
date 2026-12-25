@@ -48,7 +48,7 @@
             "title": "Structure",
             "text": [
                 "重命名表或列、添加或删除列，以及 SQLite 3.53 起添加或删除 CHECK，均以 ALTER TABLE 运行。其他 <structure>Structure 标签页</structure>更改会重建表：TablePro 生成脚本，连同 rowid 复制行，恢复索引和触发器，并仅在您确认后运行。",
-                "修改类型会按新的类型亲和性重新读取值，因此 INTEGER 列中的 <code>'007'</code> 会变成 <code>7</code>，审查时会先说明这一点。FTS5 等虚拟表无法重建。表维护会在运行前显示 VACUUM、ANALYZE、REINDEX 和完整性检查，<backup>Backup Dump</backup> 使用 {dumpTool} 写入 .sql 文件。"
+                "修改类型会按新的类型亲和性重新读取值，因此 INTEGER 列中的 <code>'007'</code> 会变成 <code>7</code>，审查时会先说明这一点。FTS5 等虚拟表无法重建。表维护会在运行前显示 VACUUM、ANALYZE、REINDEX 和完整性检查，<backup>Back Up Database</backup> 使用 {dumpTool} 写入 .sql 文件。"
             ]
         }
     ],

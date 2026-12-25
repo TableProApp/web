@@ -1,6 +1,6 @@
 {
     "seo": {
-        "title": "{macDevices} 用 Redis GUI",
+        "title": "{devices} 用 Redis GUI",
         "description": "Redis キーをコロンで区切ったツリーで閲覧し、名前、TTL と文字列値を編集。Standalone、Sentinel、Cluster に redis-cli 形式の引用符でコマンドを実行できます。"
     },
     "og": {
@@ -45,7 +45,7 @@
         "キーやコマンド結果を {exportFormats} で<export>エクスポート</export>できます。データの読み込みはエディターでコマンドを実行してください。"
     ],
     "iphone": [
-        "Standalone 接続の Query タブで Redis コマンドを実行できます。パスワードでのログイン、CA やクライアント証明書を使う TLS、パスワードか鍵による SSH トンネルに対応します。"
+        "キーを閲覧して値を確認し、Query タブで Redis コマンドを実行できます。接続先は Standalone サーバーで、パスワードでのログイン、CA やクライアント証明書を使う TLS、パスワードか鍵による SSH トンネルに対応します。"
     ],
     "faq": [
         {

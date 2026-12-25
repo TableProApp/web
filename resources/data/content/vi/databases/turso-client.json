@@ -53,7 +53,7 @@
             "engine": "libsql",
             "title": "libSQL",
             "text": [
-                "Hãy chọn libSQL cho server sqld tự host, kết nối qua endpoint Hrana v2 pipeline của nó, hoặc cho file trên máy Mac này ở chế độ <ui>Tệp cục bộ</ui> (Local File). File cục bộ chạy được transaction, nạp extension SQLite và chạy script dựng lại sau khi bạn xác nhận, còn <backup>Backup Dump và Restore Dump</backup> chạy {dumpTool} trên file đó.",
+                "Hãy chọn libSQL cho server sqld tự host, kết nối qua endpoint Hrana v2 pipeline của nó, hoặc cho file trên máy Mac này ở chế độ <ui>Tệp cục bộ</ui> (Local File). File cục bộ chạy được transaction, nạp extension SQLite và chạy script dựng lại sau khi bạn xác nhận, còn <backup>Back Up Database và Restore Database</backup> chạy {dumpTool} trên file đó.",
                 "Đừng bao giờ mở một file mà một ứng dụng đang chạy đồng bộ dưới dạng embedded replica của Turso: hai chương trình cùng truy cập có thể làm hỏng file."
             ]
         }

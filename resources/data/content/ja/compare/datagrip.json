@@ -137,7 +137,7 @@
     "switching": {
         "intro": "DataGrip のグローバル データ ソースと最近のプロジェクトのデータ ソースをインポートします。 DataGrip は閉じたままにすることができ、そのファイルは変更されません。",
         "steps": [
-            "TablePro で <ui>File > Import > Import from Other App…</ui> を選びます。",
+            "TablePro で <ui>File > Import > Import from Another App…</ui> を選びます。",
             "DataGrip を選び、<ui>Include passwords</ui> をオンにして、macOS キーチェーンに保存されたパスワードを読み取ります。SSH パスワードと鍵のパスフレーズも含みます。",
             "macOS は保存されたパスワードごとに一度、ログインパスワードを求めます。各ダイアログで <ui>Always Allow</ui> を選びます。",
             "一覧を確認し、重複の扱いを決めて <ui>Import</ui> をクリックします。グループ、SSH トンネル、SSL 設定も引き継がれます。TablePro 非対応のエンジンへの接続はチェックされていません。",

@@ -34,7 +34,7 @@
             "id": "work",
             "title": "查询和编辑",
             "text": [
-                "直接查询文件，例如 <code>SELECT * FROM 'data.csv'</code>。<code>ATTACH</code> 将另一个 DuckDB 文件加入侧边栏，<code>⌘K</code> 可在它们之间切换，直到下次重新连接。<explain>EXPLAIN</explain> 会绘制为计划图。",
+                "在连接中开启 <ui>允许文件访问</ui> (Allow File Access) 后，可直接查询文件，例如 <code>SELECT * FROM 'data.csv'</code>。<code>ATTACH</code> 将另一个 DuckDB 文件加入侧边栏，<code>⌘K</code> 可在它们之间切换，直到下次重新连接。<explain>EXPLAIN</explain> 会绘制为计划图。",
                 "表中的行可以编辑，而数据文件上的视图保持只读：要编辑其数据，请在 DuckDB 数据库中创建表。没有创建或删除数据库的操作；连接时输入新路径即可创建文件。"
             ]
         },
@@ -43,7 +43,7 @@
             "title": "共享文件并备份",
             "text": [
                 "TablePro 持有文件时，<code>duckdb</code> CLI、notebook 或 dbt 无法打开它。<ui>Release the File Lock After</ui> 会在空闲数分钟后释放文件，下次查询时再获取；<ui>Open the File Read-Only</ui> 允许多个读取者共享；<ui>数据库 > Release File Lock</ui> (Database > Release File Lock) 会立即释放。会话持有事务、临时表、附加数据库或已修改的设置时，会拒绝释放并说明原因。",
-                "<backup>Backup Dump</backup> 无需安装任何工具，因为 {dumpTool} 通过已打开的连接写入：可以是日后用于还原的 <code>.duckdb</code> 文件，也可以是包含 <code>schema.sql</code>、<code>load.sql</code> 及每表一个 Parquet 文件的文件夹，pandas、Spark 和 BigQuery 可直接读取。"
+                "<backup>Back Up Database</backup> 无需安装任何工具，因为 {dumpTool} 通过已打开的连接写入：可以是日后用于还原的 <code>.duckdb</code> 文件，也可以是包含 <code>schema.sql</code>、<code>load.sql</code> 及每表一个 Parquet 文件的文件夹，pandas、Spark 和 BigQuery 可直接读取。"
             ]
         }
     ],

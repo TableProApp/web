@@ -53,7 +53,7 @@
             "title": "Theo dõi và sao lưu",
             "text": [
                 "<dashboard>Server Dashboard</dashboard> hiển thị session, thời gian hoạt động, dung lượng cơ sở dữ liệu và các query chạy lâu hơn một giây, và kết thúc một session bằng <ui>Kết thúc phiên</ui> (Terminate Session). Trên SQL Server không có Cancel Query.",
-                "<backup>Backup Dump</backup> ghi file <code>.bacpac</code> bằng {dumpTool}, công cụ bạn tải về từ Microsoft, và Restore Dump nạp file đó vào một cơ sở dữ liệu trống. SqlPackage chỉ nhận mật khẩu trên dòng lệnh, nên TablePro hỏi bạn trước khi bắt đầu; đăng nhập bằng Windows hoặc Entra thì không truyền mật khẩu nào."
+                "<backup>Back Up Database</backup> ghi file <code>.bacpac</code> bằng {dumpTool}, công cụ bạn tải về từ Microsoft, và Restore Database nạp file đó vào một cơ sở dữ liệu trống. SqlPackage chỉ nhận mật khẩu trên dòng lệnh, nên TablePro hỏi bạn trước khi bắt đầu; đăng nhập bằng Windows hoặc Entra thì không truyền mật khẩu nào."
             ]
         }
     ],
@@ -78,7 +78,7 @@
         {
             "id": "freetds",
             "question": "Tôi có cần cài FreeTDS hay ODBC driver không?",
-            "answer": "Không. Driver mang sẵn FreeTDS của riêng nó, nên bạn không cần cài thêm gì, và file <code>freetds.conf</code> của bạn không được đọc. Chỉ Backup Dump và Restore Dump cần một công cụ do bạn tự cài: {dumpTool}."
+            "answer": "Không. Driver mang sẵn FreeTDS của riêng nó, nên bạn không cần cài thêm gì, và file <code>freetds.conf</code> của bạn không được đọc. Chỉ Back Up Database và Restore Database cần một công cụ do bạn tự cài: {dumpTool}."
         }
     ],
     "otherTools": {

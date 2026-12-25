@@ -49,7 +49,8 @@
         ],
         "ios": { "inPicker": true, "openable": true, "appearsAfterSync": true },
         "linux": { "support": "tested", "tested": ["14", "15", "17", "18"], "evidence": "TableProApp/TablePro:linux/README.md:15" },
-        "verified": { "macTag": "v0.82.0", "iosCommit": "232e8dae6", "docsCommit": "d735bb755", "date": "2026-10-19" }
+        "windows": { "support": "supported", "variants": [], "evidence": "TableProApp/TablePro:core/crates/ffi/src/drivers.rs:27" },
+        "verified": { "macTag": "v0.92.1", "iosCommit": "7fe45f345", "docsCommit": "6e83277", "date": "2026-12-25" }
     },
     {
         "id": "mysql",
@@ -101,7 +102,8 @@
         ],
         "ios": { "inPicker": true, "openable": true, "appearsAfterSync": true },
         "linux": { "support": "tested", "tested": ["8.0", "8.4", "9.7"], "evidence": "TableProApp/TablePro:linux/README.md:16" },
-        "verified": { "macTag": "v0.82.0", "iosCommit": "232e8dae6", "docsCommit": "d735bb755", "date": "2026-10-19" }
+        "windows": { "support": "supported", "variants": [], "evidence": "TableProApp/TablePro:core/crates/ffi/src/drivers.rs:26" },
+        "verified": { "macTag": "v0.92.1", "iosCommit": "7fe45f345", "docsCommit": "6e83277", "date": "2026-12-25" }
     },
     {
         "id": "sqlserver",
@@ -131,10 +133,10 @@
             "import": true,
             "export": true,
             "schemaEditing": "full",
-            "explain": [],
-            "explainView": null,
+            "explain": ["Estimated Plan", "Actual Plan"],
+            "explainView": "diagram",
             "dashboard": true,
-            "usersRoles": false,
+            "usersRoles": true,
             "awsIam": false,
             "awsSignIn": false,
             "cloudSqlProxy": true,
@@ -147,7 +149,6 @@
         "limits": [
             { "id": "no-named-instances", "value": null, "evidence": "TableProApp/docs:databases/mssql.mdx:8" },
             { "id": "no-ntlm", "value": null, "evidence": "TableProApp/docs:databases/mssql.mdx:150" },
-            { "id": "no-explain", "value": null, "evidence": "TableProApp/docs:features/explain-visualization.mdx:136-155" },
             { "id": "scripts-not-in-transaction", "value": null, "evidence": "TableProApp/docs:databases/mssql.mdx:124" },
             {
                 "id": "ios-tls-not-verified",
@@ -157,7 +158,8 @@
         ],
         "ios": { "inPicker": true, "openable": true, "appearsAfterSync": true },
         "linux": { "support": "tested", "tested": ["2017", "2019", "2022", "2025"], "evidence": "TableProApp/TablePro:linux/README.md:18" },
-        "verified": { "macTag": "v0.82.0", "iosCommit": "232e8dae6", "docsCommit": "d735bb755", "date": "2026-10-19" }
+        "windows": { "support": "supported", "variants": [], "evidence": "TableProApp/TablePro:core/crates/ffi/src/drivers.rs:25" },
+        "verified": { "macTag": "v0.92.1", "iosCommit": "7fe45f345", "docsCommit": "6e83277", "date": "2026-12-25" }
     },
     {
         "id": "sqlite",
@@ -212,12 +214,12 @@
                 "value": null,
                 "evidence": "TableProMobile/TableProMobile/Platform/IOSDriverFactory.swift:80-127 @232e8dae6"
             },
-            { "id": "extensions-local-file-only", "value": null, "evidence": "TableProApp/docs:databases/sqlite.mdx:120" },
-            { "id": "attached-files-not-listed", "value": null, "evidence": "TableProApp/docs:databases/sqlite.mdx:52" }
+            { "id": "extensions-local-file-only", "value": null, "evidence": "TableProApp/docs:databases/sqlite.mdx:120" }
         ],
         "ios": { "inPicker": true, "openable": true, "appearsAfterSync": true },
-        "linux": { "support": "tested", "tested": ["3.37.0+"], "evidence": "TableProApp/TablePro:linux/README.md:22" },
-        "verified": { "macTag": "v0.82.0", "iosCommit": "232e8dae6", "docsCommit": "d735bb755", "date": "2026-10-19" }
+        "linux": { "support": "tested", "tested": ["3.43.0+"], "evidence": "TableProApp/TablePro:linux/README.md:22" },
+        "windows": { "support": "supported", "variants": [], "evidence": "TableProApp/TablePro:core/crates/ffi/src/drivers.rs:29" },
+        "verified": { "macTag": "v0.92.1", "iosCommit": "7fe45f345", "docsCommit": "6e83277", "date": "2026-12-25" }
     },
     {
         "id": "mongodb",
@@ -249,7 +251,7 @@
             "schemaEditing": "partial",
             "explain": [],
             "explainView": null,
-            "dashboard": false,
+            "dashboard": true,
             "usersRoles": false,
             "awsIam": false,
             "awsSignIn": true,
@@ -265,9 +267,10 @@
             { "id": "no-gridfs-or-change-streams", "value": null, "evidence": "TableProApp/docs:databases/mongodb.mdx:391" },
             { "id": "no-pipeline-builder", "value": null, "evidence": "TableProApp/docs:databases/mongodb.mdx:237" }
         ],
-        "ios": { "inPicker": false, "openable": false, "appearsAfterSync": true },
+        "ios": { "inPicker": true, "openable": true, "appearsAfterSync": true },
         "linux": { "support": "tested", "tested": ["7.0", "8.0"], "evidence": "TableProApp/TablePro:linux/README.md:25" },
-        "verified": { "macTag": "v0.82.0", "iosCommit": "232e8dae6", "docsCommit": "d735bb755", "date": "2026-10-19" }
+        "windows": { "support": "supported", "variants": [], "evidence": "TableProApp/TablePro:core/crates/ffi/src/drivers.rs:24" },
+        "verified": { "macTag": "v0.92.1", "iosCommit": "7fe45f345", "docsCommit": "6e83277", "date": "2026-12-25" }
     },
     {
         "id": "redis",
@@ -299,7 +302,7 @@
             "schemaEditing": "read-only",
             "explain": [],
             "explainView": null,
-            "dashboard": false,
+            "dashboard": true,
             "usersRoles": false,
             "awsIam": false,
             "awsSignIn": true,
@@ -312,27 +315,18 @@
         "bundledVersion": null,
         "limits": [
             { "id": "string-values-only", "value": null, "evidence": "TableProApp/docs:databases/redis.mdx:113,115" },
-            { "id": "no-pubsub", "value": null, "evidence": "TableProApp/docs:databases/redis.mdx:168" },
             { "id": "key-tree-cap", "value": 50000, "evidence": "TablePro/ViewModels/RedisKeyTreeViewModel.swift:19" },
-            {
-                "id": "filter-match-cap",
-                "value": 10000,
-                "evidence": "Plugins/RedisDriverPlugin/RedisPluginDriver.swift:38"
-            },
             {
                 "id": "cluster-db0-only",
                 "value": null,
                 "evidence": "Plugins/RedisDriverPlugin/RedisClusterChannel.swift:12-14"
             },
-            {
-                "id": "ios-query-tab-only",
-                "value": null,
-                "evidence": "TableProMobile/TableProMobile/Helpers/SQLBuilder.swift:45-49 @232e8dae6"
-            }
+            { "id": "ios-keys-read-only", "value": null, "evidence": "TableProApp/docs:ios/index.mdx:32" }
         ],
         "ios": { "inPicker": true, "openable": true, "appearsAfterSync": true },
         "linux": { "support": "tested", "tested": ["7.4", "8.10"], "evidence": "TableProApp/TablePro:linux/README.md:24" },
-        "verified": { "macTag": "v0.82.0", "iosCommit": "232e8dae6", "docsCommit": "d735bb755", "date": "2026-10-19" }
+        "windows": { "support": "supported", "variants": ["Valkey"], "evidence": "TableProApp/TablePro:core/crates/ffi/src/drivers.rs:28" },
+        "verified": { "macTag": "v0.92.1", "iosCommit": "7fe45f345", "docsCommit": "6e83277", "date": "2026-12-25" }
     },
     {
         "id": "mariadb",
@@ -381,7 +375,8 @@
         ],
         "ios": { "inPicker": true, "openable": true, "appearsAfterSync": true },
         "linux": { "support": "tested", "tested": ["10.11", "11.4", "12.3"], "evidence": "TableProApp/TablePro:linux/README.md:17" },
-        "verified": { "macTag": "v0.82.0", "iosCommit": "232e8dae6", "docsCommit": "d735bb755", "date": "2026-10-19" }
+        "windows": { "support": "supported", "variants": [], "evidence": "TableProApp/TablePro:core/crates/ffi/src/drivers.rs:26" },
+        "verified": { "macTag": "v0.92.1", "iosCommit": "7fe45f345", "docsCommit": "6e83277", "date": "2026-12-25" }
     },
     {
         "id": "tidb",
@@ -430,8 +425,9 @@
             { "id": "structure-sync-same-engine", "value": null, "evidence": "TableProApp/docs:databases/tidb.mdx:44" }
         ],
         "ios": { "inPicker": true, "openable": true, "appearsAfterSync": true },
-        "linux": { "support": "untested", "tested": [], "evidence": "TableProApp/TablePro:linux/README.md:31" },
-        "verified": { "macTag": "v0.82.0", "iosCommit": "232e8dae6", "docsCommit": "d735bb755", "date": "2026-10-19" }
+        "linux": { "support": "untested", "tested": [], "evidence": "TableProApp/TablePro:linux/README.md:32" },
+        "windows": { "support": "none", "variants": [], "evidence": "TableProApp/TablePro:README.md:82" },
+        "verified": { "macTag": "v0.92.1", "iosCommit": "7fe45f345", "docsCommit": "6e83277", "date": "2026-12-25" }
     },
     {
         "id": "oceanbase",
@@ -464,7 +460,7 @@
             "explain": ["EXPLAIN"],
             "explainView": "text",
             "dashboard": false,
-            "usersRoles": false,
+            "usersRoles": true,
             "awsIam": false,
             "awsSignIn": false,
             "cloudSqlProxy": false,
@@ -480,8 +476,9 @@
             { "id": "structure-sync-same-engine", "value": null, "evidence": "TableProApp/docs:databases/oceanbase.mdx:49" }
         ],
         "ios": { "inPicker": true, "openable": true, "appearsAfterSync": true },
-        "linux": { "support": "untested", "tested": [], "evidence": "TableProApp/TablePro:linux/README.md:31" },
-        "verified": { "macTag": "v0.82.0", "iosCommit": "232e8dae6", "docsCommit": "d735bb755", "date": "2026-10-19" }
+        "linux": { "support": "untested", "tested": [], "evidence": "TableProApp/TablePro:linux/README.md:32" },
+        "windows": { "support": "none", "variants": [], "evidence": "TableProApp/TablePro:README.md:82" },
+        "verified": { "macTag": "v0.92.1", "iosCommit": "7fe45f345", "docsCommit": "6e83277", "date": "2026-12-25" }
     },
     {
         "id": "databend",
@@ -531,8 +528,9 @@
             { "id": "not-on-ios", "value": null, "evidence": "TableProApp/docs:databases/databend.mdx:51" }
         ],
         "ios": { "inPicker": false, "openable": false, "appearsAfterSync": true },
-        "linux": { "support": "untested", "tested": [], "evidence": "TableProApp/TablePro:linux/README.md:31" },
-        "verified": { "macTag": "v0.82.0", "iosCommit": "232e8dae6", "docsCommit": "d735bb755", "date": "2026-10-19" }
+        "linux": { "support": "untested", "tested": [], "evidence": "TableProApp/TablePro:linux/README.md:32" },
+        "windows": { "support": "none", "variants": [], "evidence": "TableProApp/TablePro:README.md:82" },
+        "verified": { "macTag": "v0.92.1", "iosCommit": "7fe45f345", "docsCommit": "6e83277", "date": "2026-12-25" }
     },
     {
         "id": "redshift",
@@ -567,7 +565,7 @@
             "dashboard": true,
             "usersRoles": false,
             "awsIam": false,
-            "awsSignIn": false,
+            "awsSignIn": true,
             "cloudSqlProxy": false,
             "nativeDump": "pg_dump",
             "readOnlyMode": true,
@@ -576,11 +574,6 @@
         "versionFloor": { "text": null, "enforced": false, "evidence": "TableProApp/docs:databases/redshift.mdx:16" },
         "bundledVersion": null,
         "limits": [
-            {
-                "id": "no-aws-iam",
-                "value": null,
-                "evidence": "TablePro/Core/Plugins/PluginMetadataRegistry+CuratedDefaults.swift:509"
-            },
             { "id": "structure-read-only", "value": null, "evidence": "TableProApp/docs:databases/redshift.mdx:53" },
             {
                 "id": "ios-synced-only",
@@ -589,8 +582,9 @@
             }
         ],
         "ios": { "inPicker": false, "openable": true, "appearsAfterSync": true },
-        "linux": { "support": "untested", "tested": [], "evidence": "TableProApp/TablePro:linux/README.md:31" },
-        "verified": { "macTag": "v0.82.0", "iosCommit": "232e8dae6", "docsCommit": "d735bb755", "date": "2026-10-19" }
+        "linux": { "support": "untested", "tested": [], "evidence": "TableProApp/TablePro:linux/README.md:32" },
+        "windows": { "support": "none", "variants": [], "evidence": "TableProApp/TablePro:README.md:82" },
+        "verified": { "macTag": "v0.92.1", "iosCommit": "7fe45f345", "docsCommit": "6e83277", "date": "2026-12-25" }
     },
     {
         "id": "cockroachdb",
@@ -642,8 +636,9 @@
             }
         ],
         "ios": { "inPicker": false, "openable": false, "appearsAfterSync": true },
-        "linux": { "support": "untested", "tested": [], "evidence": "TableProApp/TablePro:linux/README.md:31" },
-        "verified": { "macTag": "v0.82.0", "iosCommit": "232e8dae6", "docsCommit": "d735bb755", "date": "2026-10-19" }
+        "linux": { "support": "untested", "tested": [], "evidence": "TableProApp/TablePro:linux/README.md:32" },
+        "windows": { "support": "none", "variants": [], "evidence": "TableProApp/TablePro:README.md:82" },
+        "verified": { "macTag": "v0.92.1", "iosCommit": "7fe45f345", "docsCommit": "6e83277", "date": "2026-12-25" }
     },
     {
         "id": "pglite",
@@ -692,8 +687,9 @@
             { "id": "cancel-has-no-effect", "value": null, "evidence": "TableProApp/docs:databases/pglite.mdx:52" }
         ],
         "ios": { "inPicker": false, "openable": false, "appearsAfterSync": true },
-        "linux": { "support": "untested", "tested": [], "evidence": "TableProApp/TablePro:linux/README.md:31" },
-        "verified": { "macTag": "v0.82.0", "iosCommit": "232e8dae6", "docsCommit": "d735bb755", "date": "2026-10-19" }
+        "linux": { "support": "untested", "tested": [], "evidence": "TableProApp/TablePro:linux/README.md:32" },
+        "windows": { "support": "none", "variants": [], "evidence": "TableProApp/TablePro:README.md:82" },
+        "verified": { "macTag": "v0.92.1", "iosCommit": "7fe45f345", "docsCommit": "6e83277", "date": "2026-12-25" }
     },
     {
         "id": "oracle",
@@ -723,10 +719,10 @@
             "import": true,
             "export": true,
             "schemaEditing": "partial",
-            "explain": [],
-            "explainView": null,
-            "dashboard": false,
-            "usersRoles": false,
+            "explain": ["Estimated Plan", "Actual Plan"],
+            "explainView": "diagram",
+            "dashboard": true,
+            "usersRoles": true,
             "awsIam": false,
             "awsSignIn": false,
             "cloudSqlProxy": false,
@@ -734,16 +730,10 @@
             "readOnlyMode": true,
             "alwaysReadOnly": false
         },
-        "versionFloor": {
-            "text": "11.1",
-            "enforced": true,
-            "evidence": "Plugins/OracleDriverPlugin/OraclePlugin+Diagnostics.swift:43-48"
-        },
+        "versionFloor": { "text": "11.1", "enforced": true, "evidence": "Plugins/OracleDriverPlugin/OraclePlugin+Diagnostics.swift:43-48" },
         "bundledVersion": null,
         "limits": [
             { "id": "no-wallet-os-auth-kerberos-ldap", "value": null, "evidence": "TableProApp/docs:databases/oracle.mdx:68,164" },
-            { "id": "no-explain", "value": null, "evidence": "TableProApp/docs:features/explain-visualization.mdx:136-155" },
-            { "id": "no-users-roles", "value": null, "evidence": "TableProApp/docs:databases/oracle.mdx:167" },
             {
                 "id": "no-packages",
                 "value": null,
@@ -752,7 +742,8 @@
         ],
         "ios": { "inPicker": true, "openable": true, "appearsAfterSync": true },
         "linux": { "support": "blocked", "tested": [], "evidence": "TableProApp/TablePro:linux/ROADMAP.md:213" },
-        "verified": { "macTag": "v0.82.0", "iosCommit": "232e8dae6", "docsCommit": "d735bb755", "date": "2026-10-19" }
+        "windows": { "support": "none", "variants": [], "evidence": "TableProApp/TablePro:README.md:82" },
+        "verified": { "macTag": "v0.92.1", "iosCommit": "7fe45f345", "docsCommit": "6e83277", "date": "2026-12-25" }
     },
     {
         "id": "clickhouse",
@@ -809,9 +800,10 @@
                 "evidence": "TableProApp/docs:databases/clickhouse.mdx:88"
             }
         ],
-        "ios": { "inPicker": false, "openable": false, "appearsAfterSync": true },
+        "ios": { "inPicker": true, "openable": true, "appearsAfterSync": true },
         "linux": { "support": "tested", "tested": ["26.3", "26.8"], "evidence": "TableProApp/TablePro:linux/README.md:19" },
-        "verified": { "macTag": "v0.82.0", "iosCommit": "232e8dae6", "docsCommit": "d735bb755", "date": "2026-10-19" }
+        "windows": { "support": "supported", "variants": [], "evidence": "TableProApp/TablePro:core/crates/ffi/src/drivers.rs:21" },
+        "verified": { "macTag": "v0.92.1", "iosCommit": "7fe45f345", "docsCommit": "6e83277", "date": "2026-12-25" }
     },
     {
         "id": "duckdb",
@@ -853,9 +845,14 @@
             "alwaysReadOnly": false
         },
         "versionFloor": null,
-        "bundledVersion": "1.5.2",
+        "bundledVersion": "2.0.1",
         "limits": [
             { "id": "one-writer-per-file", "value": null, "evidence": "TableProApp/docs:databases/duckdb.mdx:90" },
+            {
+                "id": "file-access-off-by-default",
+                "value": null,
+                "evidence": "apple/TablePro/Core/Plugins/PluginMetadataRegistry+DuckDBConnectionFields.swift:121"
+            },
             {
                 "id": "extensions-download-on-first-use",
                 "value": null,
@@ -864,8 +861,9 @@
             { "id": "remote-quack-experimental", "value": null, "evidence": "TableProApp/docs:databases/duckdb.mdx:47" }
         ],
         "ios": { "inPicker": true, "openable": true, "appearsAfterSync": true },
-        "linux": { "support": "tested", "tested": ["2.0.0"], "evidence": "TableProApp/TablePro:linux/README.md:23" },
-        "verified": { "macTag": "v0.82.0", "iosCommit": "232e8dae6", "docsCommit": "d735bb755", "date": "2026-10-19" }
+        "linux": { "support": "tested", "tested": ["2.0.1"], "evidence": "TableProApp/TablePro:linux/README.md:23" },
+        "windows": { "support": "supported", "variants": [], "evidence": "TableProApp/TablePro:core/crates/ffi/src/drivers.rs:22" },
+        "verified": { "macTag": "v0.92.1", "iosCommit": "7fe45f345", "docsCommit": "6e83277", "date": "2026-12-25" }
     },
     {
         "id": "cassandra",
@@ -910,13 +908,17 @@
         "bundledVersion": null,
         "limits": [
             { "id": "scalar-edits-only", "value": null, "evidence": "TableProApp/docs:databases/cassandra.mdx:81" },
-            { "id": "no-consistency-level", "value": null, "evidence": "TableProApp/docs:databases/cassandra.mdx:27" },
             { "id": "no-astra-bundle", "value": null, "evidence": "TableProApp/docs:databases/cassandra.mdx:105" },
-            { "id": "no-views-or-types-in-sidebar", "value": null, "evidence": "TableProApp/docs:databases/cassandra.mdx:103" }
+            {
+                "id": "no-views-in-sidebar",
+                "value": null,
+                "evidence": "apple/Plugins/CassandraDriverPlugin/CassandraPlugin.swift:592-596"
+            }
         ],
         "ios": { "inPicker": false, "openable": false, "appearsAfterSync": true },
         "linux": { "support": "tested", "tested": ["4.0", "5.0"], "evidence": "TableProApp/TablePro:linux/README.md:20" },
-        "verified": { "macTag": "v0.82.0", "iosCommit": "232e8dae6", "docsCommit": "d735bb755", "date": "2026-10-19" }
+        "windows": { "support": "supported", "variants": [], "evidence": "TableProApp/TablePro:core/crates/ffi/src/drivers.rs:20" },
+        "verified": { "macTag": "v0.92.1", "iosCommit": "7fe45f345", "docsCommit": "6e83277", "date": "2026-12-25" }
     },
     {
         "id": "scylladb",
@@ -962,7 +964,57 @@
         "limits": [],
         "ios": { "inPicker": false, "openable": false, "appearsAfterSync": true },
         "linux": { "support": "tested", "tested": ["2025.1", "2026.1"], "evidence": "TableProApp/TablePro:linux/README.md:21" },
-        "verified": { "macTag": "v0.82.0", "iosCommit": "232e8dae6", "docsCommit": "d735bb755", "date": "2026-10-19" }
+        "windows": { "support": "supported", "variants": [], "evidence": "TableProApp/TablePro:core/crates/ffi/src/drivers.rs:20" },
+        "verified": { "macTag": "v0.92.1", "iosCommit": "7fe45f345", "docsCommit": "6e83277", "date": "2026-12-25" }
+    },
+    {
+        "id": "bigtable",
+        "appTypeId": "Bigtable",
+        "name": "Google Cloud Bigtable",
+        "page": "hub",
+        "slug": null,
+        "parent": null,
+        "anchor": "bigtable",
+        "category": "wide-column",
+        "featured": false,
+        "meta": false,
+        "distribution": "registry",
+        "driverPlugin": "bigtable",
+        "sinceAppVersion": "0.81.0",
+        "minAppVersion": "0.81.0",
+        "state": "published",
+        "queryLanguage": "REST",
+        "defaultPort": null,
+        "connectionMode": "api",
+        "icon": null,
+        "monogram": "BT",
+        "docsSlug": "bigtable",
+        "capabilities": {
+            "ssh": false,
+            "ssl": false,
+            "import": false,
+            "export": true,
+            "schemaEditing": "read-only",
+            "explain": [],
+            "explainView": null,
+            "dashboard": false,
+            "usersRoles": false,
+            "awsIam": false,
+            "awsSignIn": false,
+            "cloudSqlProxy": false,
+            "nativeDump": null,
+            "readOnlyMode": true,
+            "alwaysReadOnly": false
+        },
+        "versionFloor": null,
+        "bundledVersion": null,
+        "limits": [
+            { "id": "row-key-fixed", "value": null, "evidence": "TableProApp/docs:databases/bigtable.mdx:30" }
+        ],
+        "ios": { "inPicker": false, "openable": false, "appearsAfterSync": true },
+        "linux": { "support": "none", "tested": [], "evidence": "TableProApp/TablePro:linux/README.md:7" },
+        "windows": { "support": "none", "variants": [], "evidence": "TableProApp/TablePro:README.md:82" },
+        "verified": { "macTag": "v0.92.1", "iosCommit": "7fe45f345", "docsCommit": "6e83277", "date": "2026-12-25" }
     },
     {
         "id": "dynamodb",
@@ -1011,7 +1063,57 @@
         ],
         "ios": { "inPicker": false, "openable": false, "appearsAfterSync": true },
         "linux": { "support": "none", "tested": [], "evidence": "TableProApp/TablePro:linux/README.md:7" },
-        "verified": { "macTag": "v0.82.0", "iosCommit": "232e8dae6", "docsCommit": "d735bb755", "date": "2026-10-19" }
+        "windows": { "support": "none", "variants": [], "evidence": "TableProApp/TablePro:README.md:82" },
+        "verified": { "macTag": "v0.92.1", "iosCommit": "7fe45f345", "docsCommit": "6e83277", "date": "2026-12-25" }
+    },
+    {
+        "id": "memcached",
+        "appTypeId": "Memcached",
+        "name": "Memcached",
+        "page": "hub",
+        "slug": null,
+        "parent": null,
+        "anchor": "memcached",
+        "category": "key-value",
+        "featured": false,
+        "meta": false,
+        "distribution": "registry",
+        "driverPlugin": "memcached",
+        "sinceAppVersion": "0.85.0",
+        "minAppVersion": "0.85.0",
+        "state": "published",
+        "queryLanguage": "Memcached",
+        "defaultPort": 11211,
+        "connectionMode": "network",
+        "icon": null,
+        "monogram": "MC",
+        "docsSlug": "memcached",
+        "capabilities": {
+            "ssh": true,
+            "ssl": true,
+            "import": false,
+            "export": true,
+            "schemaEditing": "read-only",
+            "explain": [],
+            "explainView": null,
+            "dashboard": true,
+            "usersRoles": false,
+            "awsIam": false,
+            "awsSignIn": false,
+            "cloudSqlProxy": false,
+            "nativeDump": null,
+            "readOnlyMode": true,
+            "alwaysReadOnly": false
+        },
+        "versionFloor": null,
+        "bundledVersion": null,
+        "limits": [
+            { "id": "keys-may-be-missing", "value": null, "evidence": "TableProApp/docs:databases/memcached.mdx:16" }
+        ],
+        "ios": { "inPicker": false, "openable": false, "appearsAfterSync": true },
+        "linux": { "support": "none", "tested": [], "evidence": "TableProApp/TablePro:linux/README.md:7" },
+        "windows": { "support": "none", "variants": [], "evidence": "TableProApp/TablePro:README.md:82" },
+        "verified": { "macTag": "v0.92.1", "iosCommit": "7fe45f345", "docsCommit": "6e83277", "date": "2026-12-25" }
     },
     {
         "id": "bigquery",
@@ -1060,7 +1162,8 @@
         ],
         "ios": { "inPicker": false, "openable": false, "appearsAfterSync": true },
         "linux": { "support": "none", "tested": [], "evidence": "TableProApp/TablePro:linux/README.md:7" },
-        "verified": { "macTag": "v0.82.0", "iosCommit": "232e8dae6", "docsCommit": "d735bb755", "date": "2026-10-19" }
+        "windows": { "support": "none", "variants": [], "evidence": "TableProApp/TablePro:README.md:82" },
+        "verified": { "macTag": "v0.92.1", "iosCommit": "7fe45f345", "docsCommit": "6e83277", "date": "2026-12-25" }
     },
     {
         "id": "snowflake",
@@ -1112,7 +1215,8 @@
         ],
         "ios": { "inPicker": false, "openable": false, "appearsAfterSync": true },
         "linux": { "support": "none", "tested": [], "evidence": "TableProApp/TablePro:linux/README.md:7" },
-        "verified": { "macTag": "v0.82.0", "iosCommit": "232e8dae6", "docsCommit": "d735bb755", "date": "2026-10-19" }
+        "windows": { "support": "none", "variants": [], "evidence": "TableProApp/TablePro:README.md:82" },
+        "verified": { "macTag": "v0.92.1", "iosCommit": "7fe45f345", "docsCommit": "6e83277", "date": "2026-12-25" }
     },
     {
         "id": "cloudflare-d1",
@@ -1162,9 +1266,10 @@
                 "evidence": "TableProApp/docs:databases/cloudflare-d1.mdx:70-71"
             }
         ],
-        "ios": { "inPicker": false, "openable": false, "appearsAfterSync": true },
+        "ios": { "inPicker": true, "openable": true, "appearsAfterSync": true },
         "linux": { "support": "none", "tested": [], "evidence": "TableProApp/TablePro:linux/README.md:7" },
-        "verified": { "macTag": "v0.82.0", "iosCommit": "232e8dae6", "docsCommit": "d735bb755", "date": "2026-10-19" }
+        "windows": { "support": "none", "variants": [], "evidence": "TableProApp/TablePro:README.md:82" },
+        "verified": { "macTag": "v0.92.1", "iosCommit": "7fe45f345", "docsCommit": "6e83277", "date": "2026-12-25" }
     },
     {
         "id": "turso",
@@ -1213,7 +1318,8 @@
         ],
         "ios": { "inPicker": false, "openable": false, "appearsAfterSync": true },
         "linux": { "support": "none", "tested": [], "evidence": "TableProApp/TablePro:linux/README.md:7" },
-        "verified": { "macTag": "v0.82.0", "iosCommit": "232e8dae6", "docsCommit": "d735bb755", "date": "2026-10-19" }
+        "windows": { "support": "none", "variants": [], "evidence": "TableProApp/TablePro:README.md:82" },
+        "verified": { "macTag": "v0.92.1", "iosCommit": "7fe45f345", "docsCommit": "6e83277", "date": "2026-12-25" }
     },
     {
         "id": "libsql",
@@ -1265,7 +1371,8 @@
         ],
         "ios": { "inPicker": false, "openable": false, "appearsAfterSync": true },
         "linux": { "support": "none", "tested": [], "evidence": "TableProApp/TablePro:linux/README.md:7" },
-        "verified": { "macTag": "v0.82.0", "iosCommit": "232e8dae6", "docsCommit": "d735bb755", "date": "2026-10-19" }
+        "windows": { "support": "none", "variants": [], "evidence": "TableProApp/TablePro:README.md:82" },
+        "verified": { "macTag": "v0.92.1", "iosCommit": "7fe45f345", "docsCommit": "6e83277", "date": "2026-12-25" }
     },
     {
         "id": "elasticsearch",
@@ -1314,7 +1421,8 @@
         ],
         "ios": { "inPicker": false, "openable": false, "appearsAfterSync": true },
         "linux": { "support": "none", "tested": [], "evidence": "TableProApp/TablePro:linux/README.md:7" },
-        "verified": { "macTag": "v0.82.0", "iosCommit": "232e8dae6", "docsCommit": "d735bb755", "date": "2026-10-19" }
+        "windows": { "support": "none", "variants": [], "evidence": "TableProApp/TablePro:README.md:82" },
+        "verified": { "macTag": "v0.92.1", "iosCommit": "7fe45f345", "docsCommit": "6e83277", "date": "2026-12-25" }
     },
     {
         "id": "etcd",
@@ -1364,7 +1472,8 @@
         ],
         "ios": { "inPicker": false, "openable": false, "appearsAfterSync": true },
         "linux": { "support": "none", "tested": [], "evidence": "TableProApp/TablePro:linux/README.md:7" },
-        "verified": { "macTag": "v0.82.0", "iosCommit": "232e8dae6", "docsCommit": "d735bb755", "date": "2026-10-19" }
+        "windows": { "support": "none", "variants": [], "evidence": "TableProApp/TablePro:README.md:82" },
+        "verified": { "macTag": "v0.92.1", "iosCommit": "7fe45f345", "docsCommit": "6e83277", "date": "2026-12-25" }
     },
     {
         "id": "kafka",
@@ -1408,13 +1517,13 @@
         "versionFloor": { "text": "0.11", "enforced": false, "evidence": "TableProApp/docs:databases/kafka.mdx:17" },
         "bundledVersion": null,
         "limits": [
-            { "id": "no-schema-registry", "value": null, "evidence": "TableProApp/docs:databases/kafka.mdx:151" },
             { "id": "no-topic-create-or-offset-reset", "value": null, "evidence": "TableProApp/docs:databases/kafka.mdx:154" },
             { "id": "approximate-counts", "value": null, "evidence": "TableProApp/docs:databases/kafka.mdx:148" }
         ],
         "ios": { "inPicker": false, "openable": false, "appearsAfterSync": true },
         "linux": { "support": "none", "tested": [], "evidence": "TableProApp/TablePro:linux/README.md:7" },
-        "verified": { "macTag": "v0.82.0", "iosCommit": "232e8dae6", "docsCommit": "d735bb755", "date": "2026-10-19" }
+        "windows": { "support": "none", "variants": [], "evidence": "TableProApp/TablePro:README.md:82" },
+        "verified": { "macTag": "v0.92.1", "iosCommit": "7fe45f345", "docsCommit": "6e83277", "date": "2026-12-25" }
     },
     {
         "id": "surrealdb",
@@ -1463,7 +1572,155 @@
         ],
         "ios": { "inPicker": false, "openable": false, "appearsAfterSync": true },
         "linux": { "support": "none", "tested": [], "evidence": "TableProApp/TablePro:linux/README.md:7" },
-        "verified": { "macTag": "v0.82.0", "iosCommit": "232e8dae6", "docsCommit": "d735bb755", "date": "2026-10-19" }
+        "windows": { "support": "none", "variants": [], "evidence": "TableProApp/TablePro:README.md:82" },
+        "verified": { "macTag": "v0.92.1", "iosCommit": "7fe45f345", "docsCommit": "6e83277", "date": "2026-12-25" }
+    },
+    {
+        "id": "firestore",
+        "appTypeId": "Firestore",
+        "name": "Cloud Firestore",
+        "page": "hub",
+        "slug": null,
+        "parent": null,
+        "anchor": "firestore",
+        "category": "document",
+        "featured": false,
+        "meta": false,
+        "distribution": "registry",
+        "driverPlugin": "firebase",
+        "sinceAppVersion": "0.81.0",
+        "minAppVersion": "0.81.0",
+        "state": "published",
+        "queryLanguage": "REST",
+        "defaultPort": null,
+        "connectionMode": "api",
+        "icon": null,
+        "monogram": "FS",
+        "docsSlug": "firestore",
+        "capabilities": {
+            "ssh": false,
+            "ssl": false,
+            "import": false,
+            "export": true,
+            "schemaEditing": "read-only",
+            "explain": [],
+            "explainView": null,
+            "dashboard": false,
+            "usersRoles": false,
+            "awsIam": false,
+            "awsSignIn": false,
+            "cloudSqlProxy": false,
+            "nativeDump": null,
+            "readOnlyMode": true,
+            "alwaysReadOnly": false
+        },
+        "versionFloor": null,
+        "bundledVersion": null,
+        "limits": [
+            { "id": "no-text-search", "value": null, "evidence": "TableProApp/docs:databases/firestore.mdx:41" }
+        ],
+        "ios": { "inPicker": false, "openable": false, "appearsAfterSync": true },
+        "linux": { "support": "none", "tested": [], "evidence": "TableProApp/TablePro:linux/README.md:7" },
+        "windows": { "support": "none", "variants": [], "evidence": "TableProApp/TablePro:README.md:82" },
+        "verified": { "macTag": "v0.92.1", "iosCommit": "7fe45f345", "docsCommit": "6e83277", "date": "2026-12-25" }
+    },
+    {
+        "id": "firebase-realtime-database",
+        "appTypeId": "Firebase Realtime Database",
+        "name": "Firebase Realtime Database",
+        "page": "hub",
+        "slug": null,
+        "parent": null,
+        "anchor": "firebase-realtime-database",
+        "category": "document",
+        "featured": false,
+        "meta": false,
+        "distribution": "registry",
+        "driverPlugin": "firebase",
+        "sinceAppVersion": "0.81.0",
+        "minAppVersion": "0.81.0",
+        "state": "published",
+        "queryLanguage": "REST",
+        "defaultPort": null,
+        "connectionMode": "api",
+        "icon": null,
+        "monogram": "FB",
+        "docsSlug": null,
+        "capabilities": {
+            "ssh": false,
+            "ssl": false,
+            "import": false,
+            "export": true,
+            "schemaEditing": "read-only",
+            "explain": [],
+            "explainView": null,
+            "dashboard": false,
+            "usersRoles": false,
+            "awsIam": false,
+            "awsSignIn": false,
+            "cloudSqlProxy": false,
+            "nativeDump": null,
+            "readOnlyMode": true,
+            "alwaysReadOnly": false
+        },
+        "versionFloor": null,
+        "bundledVersion": null,
+        "limits": [
+            { "id": "one-column-filter", "value": null, "evidence": "TableProApp/docs:databases/firestore.mdx:87" }
+        ],
+        "ios": { "inPicker": false, "openable": false, "appearsAfterSync": true },
+        "linux": { "support": "none", "tested": [], "evidence": "TableProApp/TablePro:linux/README.md:7" },
+        "windows": { "support": "none", "variants": [], "evidence": "TableProApp/TablePro:README.md:82" },
+        "verified": { "macTag": "v0.92.1", "iosCommit": "7fe45f345", "docsCommit": "6e83277", "date": "2026-12-25" }
+    },
+    {
+        "id": "neo4j",
+        "appTypeId": "Neo4j",
+        "name": "Neo4j",
+        "page": "hub",
+        "slug": null,
+        "parent": null,
+        "anchor": "neo4j",
+        "category": "graph",
+        "featured": false,
+        "meta": false,
+        "distribution": "registry",
+        "driverPlugin": "neo4j",
+        "sinceAppVersion": "0.85.0",
+        "minAppVersion": "0.85.0",
+        "state": "published",
+        "queryLanguage": "Cypher",
+        "defaultPort": 7687,
+        "connectionMode": "network",
+        "icon": null,
+        "monogram": "N4",
+        "docsSlug": "neo4j",
+        "capabilities": {
+            "ssh": true,
+            "ssl": true,
+            "import": false,
+            "export": true,
+            "schemaEditing": "read-only",
+            "explain": [],
+            "explainView": null,
+            "dashboard": false,
+            "usersRoles": false,
+            "awsIam": false,
+            "awsSignIn": false,
+            "cloudSqlProxy": false,
+            "nativeDump": null,
+            "readOnlyMode": true,
+            "alwaysReadOnly": false
+        },
+        "versionFloor": { "text": "4.2", "enforced": false, "evidence": "TableProApp/docs:databases/neo4j.mdx:10" },
+        "bundledVersion": null,
+        "limits": [
+            { "id": "table-read-only", "value": null, "evidence": "TableProApp/docs:databases/neo4j.mdx:22" }
+        ],
+        "ios": { "inPicker": false, "openable": false, "appearsAfterSync": true },
+        "linux": { "support": "none", "tested": [], "evidence": "TableProApp/TablePro:linux/README.md:7" },
+        "windows": { "support": "none", "variants": [], "evidence": "TableProApp/TablePro:README.md:82" },
+        "verified": { "macTag": "v0.92.1", "iosCommit": "7fe45f345", "docsCommit": "6e83277", "date": "2026-12-25" }
     },
     {
         "id": "teradata",
@@ -1512,7 +1769,8 @@
         ],
         "ios": { "inPicker": false, "openable": false, "appearsAfterSync": true },
         "linux": { "support": "none", "tested": [], "evidence": "TableProApp/TablePro:linux/README.md:7" },
-        "verified": { "macTag": "v0.82.0", "iosCommit": "232e8dae6", "docsCommit": "d735bb755", "date": "2026-10-19" }
+        "windows": { "support": "none", "variants": [], "evidence": "TableProApp/TablePro:README.md:82" },
+        "verified": { "macTag": "v0.92.1", "iosCommit": "7fe45f345", "docsCommit": "6e83277", "date": "2026-12-25" }
     },
     {
         "id": "trino",
@@ -1556,12 +1814,159 @@
         "versionFloor": null,
         "bundledVersion": null,
         "limits": [
-            { "id": "no-presto", "value": null, "evidence": "TableProApp/docs:databases/trino.mdx:116" },
             { "id": "no-kerberos-or-oauth", "value": null, "evidence": "TableProApp/docs:databases/trino.mdx:112" }
         ],
         "ios": { "inPicker": false, "openable": false, "appearsAfterSync": true },
         "linux": { "support": "none", "tested": [], "evidence": "TableProApp/TablePro:linux/README.md:7" },
-        "verified": { "macTag": "v0.82.0", "iosCommit": "232e8dae6", "docsCommit": "d735bb755", "date": "2026-10-19" }
+        "windows": { "support": "none", "variants": [], "evidence": "TableProApp/TablePro:README.md:82" },
+        "verified": { "macTag": "v0.92.1", "iosCommit": "7fe45f345", "docsCommit": "6e83277", "date": "2026-12-25" }
+    },
+    {
+        "id": "presto",
+        "appTypeId": "Presto",
+        "name": "Presto",
+        "page": "hub",
+        "slug": null,
+        "parent": null,
+        "anchor": "presto",
+        "category": "analytical",
+        "featured": false,
+        "meta": false,
+        "distribution": "registry",
+        "driverPlugin": "trino",
+        "sinceAppVersion": "0.83.0",
+        "minAppVersion": "0.83.0",
+        "state": "published",
+        "queryLanguage": "SQL",
+        "defaultPort": 8080,
+        "connectionMode": "network",
+        "icon": null,
+        "monogram": "PR",
+        "docsSlug": null,
+        "capabilities": {
+            "ssh": true,
+            "ssl": true,
+            "import": false,
+            "export": true,
+            "schemaEditing": "partial",
+            "explain": ["Logical", "Distributed", "IO", "Validate", "Analyze"],
+            "explainView": "text",
+            "dashboard": false,
+            "usersRoles": false,
+            "awsIam": false,
+            "awsSignIn": false,
+            "cloudSqlProxy": false,
+            "nativeDump": null,
+            "readOnlyMode": true,
+            "alwaysReadOnly": false
+        },
+        "versionFloor": null,
+        "bundledVersion": null,
+        "limits": [
+            { "id": "first-page-only", "value": null, "evidence": "TableProApp/docs:databases/trino.mdx:43" }
+        ],
+        "ios": { "inPicker": false, "openable": false, "appearsAfterSync": true },
+        "linux": { "support": "none", "tested": [], "evidence": "TableProApp/TablePro:linux/README.md:7" },
+        "windows": { "support": "none", "variants": [], "evidence": "TableProApp/TablePro:README.md:82" },
+        "verified": { "macTag": "v0.92.1", "iosCommit": "7fe45f345", "docsCommit": "6e83277", "date": "2026-12-25" }
+    },
+    {
+        "id": "starrocks",
+        "appTypeId": "StarRocks",
+        "name": "StarRocks",
+        "page": "hub",
+        "slug": null,
+        "parent": null,
+        "anchor": "starrocks",
+        "category": "analytical",
+        "featured": false,
+        "meta": false,
+        "distribution": "registry",
+        "driverPlugin": "starrocks",
+        "sinceAppVersion": "0.85.0",
+        "minAppVersion": "0.85.0",
+        "state": "published",
+        "queryLanguage": "SQL",
+        "defaultPort": 9030,
+        "connectionMode": "network",
+        "icon": null,
+        "monogram": "SR",
+        "docsSlug": "starrocks",
+        "capabilities": {
+            "ssh": true,
+            "ssl": true,
+            "import": false,
+            "export": true,
+            "schemaEditing": "read-only",
+            "explain": ["EXPLAIN", "EXPLAIN LOGICAL", "EXPLAIN VERBOSE", "EXPLAIN COSTS"],
+            "explainView": "text",
+            "dashboard": false,
+            "usersRoles": false,
+            "awsIam": false,
+            "awsSignIn": false,
+            "cloudSqlProxy": false,
+            "nativeDump": null,
+            "readOnlyMode": true,
+            "alwaysReadOnly": false
+        },
+        "versionFloor": null,
+        "bundledVersion": null,
+        "limits": [
+            { "id": "structure-read-only", "value": null, "evidence": "TableProApp/docs:databases/starrocks.mdx:51" }
+        ],
+        "ios": { "inPicker": false, "openable": false, "appearsAfterSync": true },
+        "linux": { "support": "none", "tested": [], "evidence": "TableProApp/TablePro:linux/README.md:7" },
+        "windows": { "support": "none", "variants": [], "evidence": "TableProApp/TablePro:README.md:82" },
+        "verified": { "macTag": "v0.92.1", "iosCommit": "7fe45f345", "docsCommit": "6e83277", "date": "2026-12-25" }
+    },
+    {
+        "id": "influxdb",
+        "appTypeId": "InfluxDB",
+        "name": "InfluxDB",
+        "page": "hub",
+        "slug": null,
+        "parent": null,
+        "anchor": "influxdb",
+        "category": "analytical",
+        "featured": false,
+        "meta": false,
+        "distribution": "registry",
+        "driverPlugin": "influxdb",
+        "sinceAppVersion": "0.85.0",
+        "minAppVersion": "0.85.0",
+        "state": "published",
+        "queryLanguage": "SQL",
+        "defaultPort": 8086,
+        "connectionMode": "network",
+        "icon": null,
+        "monogram": "IF",
+        "docsSlug": "influxdb",
+        "capabilities": {
+            "ssh": true,
+            "ssl": true,
+            "import": false,
+            "export": true,
+            "schemaEditing": "read-only",
+            "explain": [],
+            "explainView": null,
+            "dashboard": false,
+            "usersRoles": false,
+            "awsIam": false,
+            "awsSignIn": false,
+            "cloudSqlProxy": false,
+            "nativeDump": null,
+            "readOnlyMode": true,
+            "alwaysReadOnly": false
+        },
+        "versionFloor": { "text": "2", "enforced": false, "evidence": "TableProApp/docs:databases/influxdb.mdx:10" },
+        "bundledVersion": null,
+        "limits": [
+            { "id": "table-read-only", "value": null, "evidence": "TableProApp/docs:databases/influxdb.mdx:20" }
+        ],
+        "ios": { "inPicker": false, "openable": false, "appearsAfterSync": true },
+        "linux": { "support": "none", "tested": [], "evidence": "TableProApp/TablePro:linux/README.md:7" },
+        "windows": { "support": "none", "variants": [], "evidence": "TableProApp/TablePro:README.md:82" },
+        "verified": { "macTag": "v0.92.1", "iosCommit": "7fe45f345", "docsCommit": "6e83277", "date": "2026-12-25" }
     },
     {
         "id": "beancount",
@@ -1614,7 +2019,8 @@
         ],
         "ios": { "inPicker": false, "openable": false, "appearsAfterSync": true },
         "linux": { "support": "none", "tested": [], "evidence": "TableProApp/TablePro:linux/README.md:7" },
-        "verified": { "macTag": "v0.82.0", "iosCommit": "232e8dae6", "docsCommit": "d735bb755", "date": "2026-10-19" }
+        "windows": { "support": "none", "variants": [], "evidence": "TableProApp/TablePro:README.md:82" },
+        "verified": { "macTag": "v0.92.1", "iosCommit": "7fe45f345", "docsCommit": "6e83277", "date": "2026-12-25" }
     },
     {
         "id": "spanner",
@@ -1662,7 +2068,8 @@
         ],
         "ios": { "inPicker": false, "openable": false, "appearsAfterSync": true },
         "linux": { "support": "none", "tested": [], "evidence": "TableProApp/TablePro:linux/README.md:7" },
-        "verified": { "macTag": "v0.82.0", "iosCommit": "232e8dae6", "docsCommit": "d735bb755", "date": "2026-10-19" }
+        "windows": { "support": "none", "variants": [], "evidence": "TableProApp/TablePro:README.md:82" },
+        "verified": { "macTag": "v0.92.1", "iosCommit": "7fe45f345", "docsCommit": "6e83277", "date": "2026-12-25" }
     },
     {
         "id": "typesense",
@@ -1695,7 +2102,7 @@
             "explain": [],
             "explainView": null,
             "dashboard": true,
-            "usersRoles": false,
+            "usersRoles": true,
             "awsIam": false,
             "awsSignIn": false,
             "cloudSqlProxy": false,
@@ -1710,7 +2117,8 @@
         ],
         "ios": { "inPicker": false, "openable": false, "appearsAfterSync": true },
         "linux": { "support": "none", "tested": [], "evidence": "TableProApp/TablePro:linux/README.md:7" },
-        "verified": { "macTag": "v0.82.0", "iosCommit": "232e8dae6", "docsCommit": "d735bb755", "date": "2026-10-19" }
+        "windows": { "support": "none", "variants": [], "evidence": "TableProApp/TablePro:README.md:82" },
+        "verified": { "macTag": "v0.92.1", "iosCommit": "7fe45f345", "docsCommit": "6e83277", "date": "2026-12-25" }
     },
     {
         "id": "weaviate",
@@ -1758,7 +2166,57 @@
         ],
         "ios": { "inPicker": false, "openable": false, "appearsAfterSync": true },
         "linux": { "support": "none", "tested": [], "evidence": "TableProApp/TablePro:linux/README.md:7" },
-        "verified": { "macTag": "v0.82.0", "iosCommit": "232e8dae6", "docsCommit": "d735bb755", "date": "2026-10-19" }
+        "windows": { "support": "none", "variants": [], "evidence": "TableProApp/TablePro:README.md:82" },
+        "verified": { "macTag": "v0.92.1", "iosCommit": "7fe45f345", "docsCommit": "6e83277", "date": "2026-12-25" }
+    },
+    {
+        "id": "qdrant",
+        "appTypeId": "Qdrant",
+        "name": "Qdrant",
+        "page": "hub",
+        "slug": null,
+        "parent": null,
+        "anchor": "qdrant",
+        "category": "search",
+        "featured": false,
+        "meta": false,
+        "distribution": "registry",
+        "driverPlugin": "qdrant",
+        "sinceAppVersion": "0.85.0",
+        "minAppVersion": "0.85.0",
+        "state": "published",
+        "queryLanguage": "REST",
+        "defaultPort": 6333,
+        "connectionMode": "network",
+        "icon": null,
+        "monogram": "QD",
+        "docsSlug": "qdrant",
+        "capabilities": {
+            "ssh": true,
+            "ssl": true,
+            "import": false,
+            "export": true,
+            "schemaEditing": "read-only",
+            "explain": [],
+            "explainView": null,
+            "dashboard": false,
+            "usersRoles": false,
+            "awsIam": false,
+            "awsSignIn": false,
+            "cloudSqlProxy": false,
+            "nativeDump": null,
+            "readOnlyMode": true,
+            "alwaysReadOnly": false
+        },
+        "versionFloor": null,
+        "bundledVersion": null,
+        "limits": [
+            { "id": "whole-word-filter", "value": null, "evidence": "TableProApp/docs:databases/qdrant.mdx:16" }
+        ],
+        "ios": { "inPicker": false, "openable": false, "appearsAfterSync": true },
+        "linux": { "support": "none", "tested": [], "evidence": "TableProApp/TablePro:linux/README.md:7" },
+        "windows": { "support": "none", "variants": [], "evidence": "TableProApp/TablePro:README.md:82" },
+        "verified": { "macTag": "v0.92.1", "iosCommit": "7fe45f345", "docsCommit": "6e83277", "date": "2026-12-25" }
     },
     {
         "id": "cloudflare-r2-sql",
@@ -1808,7 +2266,8 @@
         ],
         "ios": { "inPicker": false, "openable": false, "appearsAfterSync": true },
         "linux": { "support": "none", "tested": [], "evidence": "TableProApp/TablePro:linux/README.md:7" },
-        "verified": { "macTag": "v0.82.0", "iosCommit": "232e8dae6", "docsCommit": "d735bb755", "date": "2026-10-19" }
+        "windows": { "support": "none", "variants": [], "evidence": "TableProApp/TablePro:README.md:82" },
+        "verified": { "macTag": "v0.92.1", "iosCommit": "7fe45f345", "docsCommit": "6e83277", "date": "2026-12-25" }
     },
     {
         "id": "dameng",
@@ -1834,14 +2293,14 @@
         "docsSlug": "dameng",
         "capabilities": {
             "ssh": true,
-            "ssl": false,
+            "ssl": true,
             "import": true,
             "export": true,
             "schemaEditing": "full",
             "explain": ["Plan"],
             "explainView": "diagram",
             "dashboard": false,
-            "usersRoles": false,
+            "usersRoles": true,
             "awsIam": false,
             "awsSignIn": false,
             "cloudSqlProxy": false,
@@ -1852,11 +2311,61 @@
         "versionFloor": null,
         "bundledVersion": null,
         "limits": [
-            { "id": "no-tls", "value": null, "evidence": "TableProApp/docs:databases/dameng.mdx:47" }
+            { "id": "verify-needs-own-certificate", "value": null, "evidence": "TableProApp/docs:databases/dameng.mdx:28" }
         ],
         "ios": { "inPicker": false, "openable": false, "appearsAfterSync": true },
         "linux": { "support": "none", "tested": [], "evidence": "TableProApp/TablePro:linux/README.md:7" },
-        "verified": { "macTag": "v0.82.0", "iosCommit": "232e8dae6", "docsCommit": "d735bb755", "date": "2026-10-19" }
+        "windows": { "support": "none", "variants": [], "evidence": "TableProApp/TablePro:README.md:82" },
+        "verified": { "macTag": "v0.92.1", "iosCommit": "7fe45f345", "docsCommit": "6e83277", "date": "2026-12-25" }
+    },
+    {
+        "id": "kingbasees",
+        "appTypeId": "KingbaseES",
+        "name": "KingbaseES",
+        "page": "hub",
+        "slug": null,
+        "parent": null,
+        "anchor": "kingbasees",
+        "category": "relational",
+        "featured": false,
+        "meta": false,
+        "distribution": "registry",
+        "driverPlugin": "kingbasees",
+        "sinceAppVersion": "0.85.0",
+        "minAppVersion": "0.85.0",
+        "state": "published",
+        "queryLanguage": "SQL",
+        "defaultPort": 54321,
+        "connectionMode": "network",
+        "icon": null,
+        "monogram": "KB",
+        "docsSlug": "kingbasees",
+        "capabilities": {
+            "ssh": true,
+            "ssl": true,
+            "import": true,
+            "export": true,
+            "schemaEditing": "full",
+            "explain": ["EXPLAIN", "EXPLAIN ANALYZE"],
+            "explainView": "diagram",
+            "dashboard": true,
+            "usersRoles": true,
+            "awsIam": false,
+            "awsSignIn": false,
+            "cloudSqlProxy": false,
+            "nativeDump": null,
+            "readOnlyMode": true,
+            "alwaysReadOnly": false
+        },
+        "versionFloor": { "text": "V9", "enforced": false, "evidence": "TableProApp/docs:databases/kingbasees.mdx:18" },
+        "bundledVersion": null,
+        "limits": [
+            { "id": "compatibility-modes", "value": null, "evidence": "TableProApp/docs:databases/kingbasees.mdx:18" }
+        ],
+        "ios": { "inPicker": false, "openable": false, "appearsAfterSync": true },
+        "linux": { "support": "none", "tested": [], "evidence": "TableProApp/TablePro:linux/README.md:7" },
+        "windows": { "support": "none", "variants": [], "evidence": "TableProApp/TablePro:README.md:82" },
+        "verified": { "macTag": "v0.92.1", "iosCommit": "7fe45f345", "docsCommit": "6e83277", "date": "2026-12-25" }
     },
     {
         "id": "sap-hana",
@@ -1905,6 +2414,7 @@
         ],
         "ios": { "inPicker": false, "openable": false, "appearsAfterSync": true },
         "linux": { "support": "none", "tested": [], "evidence": "TableProApp/TablePro:linux/README.md:7" },
-        "verified": { "macTag": "v0.82.0", "iosCommit": "232e8dae6", "docsCommit": "d735bb755", "date": "2026-10-19" }
+        "windows": { "support": "supported", "variants": [], "evidence": "TableProApp/TablePro:core/crates/ffi/src/drivers.rs:23" },
+        "verified": { "macTag": "v0.92.1", "iosCommit": "7fe45f345", "docsCommit": "6e83277", "date": "2026-12-25" }
     }
 ]

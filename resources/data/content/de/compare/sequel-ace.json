@@ -101,7 +101,7 @@
                 "href": "/features/ai-mcp"
             },
             {
-                "text": "Bei der <link>Arbeit mit MySQL</link> öffnet sich EXPLAIN als Diagramm, das ER-Diagramm lässt sich als PNG oder SQL exportieren und der Editor bietet einen Vim-Modus. All das ist kostenlos.",
+                "text": "Bei der <link>Arbeit mit MySQL</link> öffnet sich EXPLAIN als Diagramm, das ER-Diagramm bearbeitet Tabellen und der Editor bietet einen Vim-Modus. All das ist kostenlos.",
                 "cite": [],
                 "feature": null,
                 "href": "/mysql-client"
@@ -123,12 +123,6 @@
     "limits": {
         "intro": "",
         "items": [
-            {
-                "text": "TablePro verbindet sich mit MySQL und MariaDB ausschließlich über TCP, nicht über eine lokale Socket-Datei.",
-                "cite": [],
-                "feature": null,
-                "href": null
-            },
             {
                 "text": "Es gibt kein Gegenstück zu Sequel Aces Bundles, um eigene Befehle zur App hinzuzufügen.",
                 "cite": [],
@@ -154,7 +148,7 @@
     "switching": {
         "intro": "Importiere Sequel Aces Favoriten und Passwörter aus dem macOS-Schlüsselbund. Sequel Ace kann geschlossen bleiben; seine Dateien werden nicht verändert.",
         "steps": [
-            "Wähle in TablePro <ui>File > Import > Import from Other App…</ui>",
+            "Wähle in TablePro <ui>File > Import > Import from Another App…</ui>",
             "Wähle Sequel Ace. Aktiviere <ui>Include passwords</ui>, um gespeicherte Datenbank- und SSH-Passwörter aus dem macOS-Schlüsselbund zu lesen.",
             "macOS fragt für jedes gespeicherte Passwort einmal nach deinem Anmeldepasswort. Wähle bei jeder Abfrage <ui>Always Allow</ui>. Wenn du eine Abfrage abbrichst, werden die übrigen Passwörter übersprungen.",
             "Prüfe die Liste, lege den Umgang mit Duplikaten fest und klicke auf <ui>Import</ui>. Gruppen, Verbindungsfarben, SSH-Tunnel und SSL-Einstellungen werden übernommen.",
@@ -163,8 +157,7 @@
         "after": [
             "Abfragefavoriten, Abfrageverlauf, Bundles und Tastenkürzel bleiben in Sequel Ace.",
             "Jede Verbindung wird als MySQL-Verbindung übernommen, auch MariaDB-Server.",
-            "SSH-Schlüssel werden über ihren Dateipfad verknüpft. Die Passphrase eines Schlüssels wird nicht importiert.",
-            "TablePro verbindet sich nicht über eine Socket-Datei. Eine bisher so genutzte Verbindung benötigt daher vor dem Öffnen einen Host und Port."
+            "SSH-Schlüssel werden über ihren Dateipfad verknüpft. Die Passphrase eines Schlüssels wird nicht importiert."
         ],
         "docs": "/mac/switch"
     },

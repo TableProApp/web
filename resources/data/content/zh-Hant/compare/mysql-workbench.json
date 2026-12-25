@@ -37,7 +37,7 @@
         },
         "enterpriseBackup": {
             "label": "備份",
-            "tablepro": "免費：Backup Dump 與 Restore Dump 執行您自行安裝的 mysqldump 和 mysql"
+            "tablepro": "免費：Back Up Database 與 Restore Database 執行您自行安裝的 mysqldump 和 mysql"
         },
         "migration": {
             "label": "移轉至 MySQL HeatWave",
@@ -112,7 +112,7 @@
                 "href": null
             },
             {
-                "text": "<link>Backup Dump</link> 執行 mysqldump，Restore Dump 執行 mysql，備份不需要 MySQL Enterprise Backup。兩者均免費。",
+                "text": "<link>Back Up Database</link> 執行 mysqldump，Restore Database 執行 mysql，備份不需要 MySQL Enterprise Backup。兩者均免費。",
                 "cite": [
                     "cells.enterpriseBackup"
                 ],
@@ -144,12 +144,6 @@
             },
             {
                 "text": "TablePro 沒有 MySQL Enterprise Backup 整合，也沒有 MySQL HeatWave 移轉助手。",
-                "cite": [],
-                "feature": null,
-                "href": null
-            },
-            {
-                "text": "TablePro 僅透過 TCP 連線 MySQL，不透過本機 socket 檔案。",
                 "cite": [],
                 "feature": null,
                 "href": null

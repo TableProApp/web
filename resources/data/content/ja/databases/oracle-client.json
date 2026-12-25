@@ -1,7 +1,7 @@
 {
     "seo": {
         "title": "{devices} 用 Oracle Database クライアント",
-        "description": "Instant Client なしで Oracle Database に接続し、SQL・PL/SQL スクリプトを実行、DBMS_OUTPUT を表示、サーバーで Data Pump エクスポートを開始できます。"
+        "description": "Instant Client なしで Oracle Database に接続し、SQL・PL/SQL スクリプトを実行、DBMS_OUTPUT を表示、再接続せずにスキーマを切り替えられます。"
     },
     "og": {
         "kicker": "データベース",
@@ -17,7 +17,6 @@
     "links": {
         "structure": "/features/schema#structure",
         "compareSync": "/features/schema#compare-sync",
-        "serverExport": "/features/import-export#backup",
         "importData": "/features/import-export#import"
     },
     "bands": [
@@ -43,10 +42,9 @@
             "also": [
                 "operate"
             ],
-            "title": "スキーマと Data Pump",
+            "title": "スキーマ",
             "text": [
-                "<structure>Structure タブ</structure>で列の追加、名前変更、修正、削除やインデックスの作成ができ、大文字・小文字を区別する名前は引用符で囲みます。パーティションテーブルはパーティションを一覧表示し、サブパーティションはその下に表示します。<compareSync>Compare & Sync</compareSync>（{compareSyncTier}）は Oracle のスキーマやデータを比較し、SQL*Plus・SQLcl 用に <code>/</code> 区切りを書き出します。",
-                "<serverExport>Server-Side Export</serverExport> は、自分の権限でテーブルをサーバーの <code>DIRECTORY</code> オブジェクトに書き出す Data Pump ジョブを開始するため、Mac には何も保存されません。ジョブは <code>DBA_DATAPUMP_JOBS</code> で確認してください。"
+                "<structure>Structure タブ</structure>で列の追加、名前変更、修正、削除やインデックスの作成ができ、大文字・小文字を区別する名前は引用符で囲みます。パーティションテーブルはパーティションを一覧表示し、サブパーティションはその下に表示します。<compareSync>Compare & Sync</compareSync>（{compareSyncTier}）は Oracle のスキーマやデータを比較し、SQL*Plus・SQLcl 用に <code>/</code> 区切りを書き出します。"
             ]
         }
     ],

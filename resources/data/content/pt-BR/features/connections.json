@@ -20,9 +20,6 @@
             "text": [
                 "Cole uma URL, incluindo as <code>jdbc:</code> e <code>+ssh</code>, e o formulário se preenche sozinho. Organize conexões em grupos aninhados com etiquetas, cores e favoritos, mantenha várias em uma janela ou dê a uma delas sua própria janela, e cada uma lembra a última aba."
             ],
-            "notes": [
-                "No iPhone e iPad, uma conexão tem uma única etiqueta."
-            ],
             "docs": "/mac/connections"
         },
         {
@@ -34,10 +31,10 @@
             ],
             "title": "Traga suas conexões",
             "text": [
-                "<ui>Import from Other App</ui> lê {connectionImportApps}, com senhas quando o app de origem permite. <ui>Open Project Folder</ui> encontra configurações de banco de dados em arquivos de ambiente, de framework e do Docker, e <ui>Import from AWS</ui> lista os bancos RDS e Aurora que um perfil consegue ver."
+                "<ui>Import from Another App</ui> lê {connectionImportApps}, com senhas quando o app de origem permite. <ui>Open Project Folder</ui> encontra configurações de banco de dados em arquivos de ambiente, de framework e do Docker, e <ui>Import from AWS</ui> lista os bancos RDS e Aurora que um perfil consegue ver."
             ],
             "notes": [
-                "O Linux importa de outros apps."
+                "O Windows e o Linux também importam de outros apps."
             ],
             "docs": "/mac/switch",
             "asset": "features-connections-import"
@@ -53,7 +50,7 @@
                 "Conecte por SSH com senha, chave, agente ou prompt, passando por hosts intermediários, e guarde túneis como perfis reutilizáveis. O TLS vai de Required a Verify Identity. SOCKS5, Cloudflare Access, o Cloud SQL Auth Proxy e seu próprio comando, como <code>kubectl port-forward</code>, cobrem o resto."
             ],
             "notes": [
-                "O Linux, o iPhone e o iPad conectam por SSH e TLS."
+                "O Windows, o Linux, o iPhone e o iPad conectam por SSH, inclusive com jump hosts, e TLS."
             ],
             "engines": [
                 {
@@ -71,7 +68,7 @@
                 "O AWS IAM assina um token novo a cada conexão, a partir de uma chave, um perfil ou do IAM Identity Center. O SQL Server autentica com Microsoft Entra ID ou Kerberos, e BigQuery, Spanner e o Cloud SQL Auth Proxy podem usar sua conta Google."
             ],
             "notes": [
-                "O Linux autentica com Kerberos. O iPhone e o iPad usam Entra ID em conexões sincronizadas de um Mac."
+                "No Windows, o SQL Server pode usar sua conta do Windows. O Linux autentica com Kerberos. O iPhone e o iPad usam AWS IAM, Google Cloud IAM e, em conexões vindas de um Mac, Entra ID."
             ],
             "engines": [
                 {
@@ -94,7 +91,7 @@
                 "environment-variables"
             ],
             "notes": [
-                "O Linux guarda as senhas no chaveiro do sistema."
+                "O Windows guarda as senhas no Gerenciador de Credenciais do Windows, e o Linux, no chaveiro do sistema."
             ],
             "docs": "/mac/saved-sign-ins"
         }
@@ -120,7 +117,7 @@
             "id": "iphone",
             "title": "No iPhone e iPad",
             "text": [
-                "O app tem seu próprio formulário de conexão, SSH com senha ou chave, TLS e senhas nas Chaves."
+                "O app tem seu próprio formulário de conexão, SSH com senha ou chave, jump hosts, TLS e senhas nas Chaves."
             ],
             "links": [
                 {

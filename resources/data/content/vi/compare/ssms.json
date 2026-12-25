@@ -38,15 +38,15 @@
         },
         "securityManagement": {
             "label": "Login, người dùng và role",
-            "tablepro": "Không có cho SQL Server. Users & Roles dành cho MySQL, MariaDB và PostgreSQL"
+            "tablepro": "Users & Roles quản lý login, người dùng, role và quyền"
         },
         "queryStatistics": {
             "label": "Công cụ hiệu năng",
-            "tablepro": "Không có execution plan và tuning advisor cho SQL Server"
+            "tablepro": "Execution plan ước tính và thực tế dạng sơ đồ. Không có tuning advisor"
         },
         "diagram": {
             "label": "Database diagram và thiết kế table",
-            "tablepro": "Tab Structure sửa table, còn sơ đồ ER là hình ảnh chỉ đọc"
+            "tablepro": "Tab Structure và ER diagram đều sửa được table"
         },
         "microsoftOnMac": {
             "label": "Công cụ của Microsoft trên Mac",
@@ -147,13 +147,13 @@
         "intro": "",
         "items": [
             {
-                "text": "Không có SQL Server Agent, không quản lý Always On và không có execution plan cho SQL Server.",
+                "text": "Không có SQL Server Agent và không quản lý Always On.",
                 "cite": [],
                 "feature": null,
                 "href": null
             },
             {
-                "text": "Users & Roles không có cho SQL Server, và không có tuning advisor.",
+                "text": "Không có tuning advisor.",
                 "cite": [],
                 "feature": null,
                 "href": null

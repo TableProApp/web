@@ -52,7 +52,7 @@
             "title": "Collections, indexes and validators",
             "text": [
                 "The <structure>Structure tab</structure> lists indexes with their options, and Show DDL writes them as <code>createIndex</code> calls. Rename or remove a field across a collection with a previewed <code>updateMany</code> that updates the validator too, and <ui>New Table</ui> turns fields into a <code>$jsonSchema</code> validator.",
-                "<backup>Backup Dump</backup> writes the databases you tick, or single collections, to gzipped archives with {dumpTool}, and Restore Dump runs mongorestore into the database you pick. Install the MongoDB Database Tools first."
+                "<backup>Back Up Database</backup> writes the databases you tick, or single collections, to gzipped archives with {dumpTool}, and Restore Database runs mongorestore into the database you pick. Install the MongoDB Database Tools first."
             ]
         }
     ],

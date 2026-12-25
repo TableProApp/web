@@ -1,7 +1,7 @@
 {
     "seo": {
         "title": "適用於 {devices} 的 Oracle Database 用戶端",
-        "description": "無需 Instant Client 即可連線至 Oracle Database，執行 SQL 和 PL/SQL 腳本、讀取 DBMS_OUTPUT，並在伺服器上啟動 Data Pump 匯出。"
+        "description": "無需 Instant Client 即可連線至 Oracle Database，執行 SQL 和 PL/SQL 腳本、讀取 DBMS_OUTPUT，並在不重新連線的情況下切換綱要。"
     },
     "og": {
         "kicker": "資料庫",
@@ -17,7 +17,6 @@
     "links": {
         "structure": "/features/schema#structure",
         "compareSync": "/features/schema#compare-sync",
-        "serverExport": "/features/import-export#backup",
         "importData": "/features/import-export#import"
     },
     "bands": [
@@ -43,10 +42,9 @@
             "also": [
                 "operate"
             ],
-            "title": "綱要與 Data Pump",
+            "title": "綱要",
             "text": [
-                "在 <structure>Structure 分頁</structure>新增、重新命名、修改和刪除欄位或建立索引，區分大小寫的名稱會加上引號。分割區資料表會列出其分割區，子分割區巢狀於其下。<compareSync>Compare & Sync</compareSync>（{compareSyncTier}）比較 Oracle 綱要或資料，並寫入供 SQL*Plus 或 SQLcl 使用的 <code>/</code> 分隔符。",
-                "<serverExport>Server-Side Export</serverExport> 以您自己的權限啟動 Data Pump 工作，將資料表寫入伺服器上的 <code>DIRECTORY</code> 物件，因此不會有檔案落到您的 Mac。請在 <code>DBA_DATAPUMP_JOBS</code> 中追蹤工作。"
+                "在 <structure>Structure 分頁</structure>新增、重新命名、修改和刪除欄位或建立索引，區分大小寫的名稱會加上引號。分割區資料表會列出其分割區，子分割區巢狀於其下。<compareSync>Compare & Sync</compareSync>（{compareSyncTier}）比較 Oracle 綱要或資料，並寫入供 SQL*Plus 或 SQLcl 使用的 <code>/</code> 分隔符。"
             ]
         }
     ],

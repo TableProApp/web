@@ -36,7 +36,7 @@
             "title": "Connexion",
             "text": [
                 "Saisissez hôte, port et utilisateur, ou collez une URL <code>mysql://</code> ; les comptes MySQL 8 avec <code>caching_sha2_password</code> sont pris en charge. La base est facultative, et en changer conserve la même connexion.",
-                "Les nouvelles connexions démarrent avec SSL sur Preferred, qui ne se replie sur une connexion en clair qu’après l’échec de la négociation TLS. Pour un contrôle strict, choisissez Verify CA ou Verify Identity avec le certificat de votre fournisseur. Amazon RDS et Aurora se connectent avec <cloudAuth>AWS IAM</cloudAuth>, avec un nouveau token à chaque connexion, et <importApps>Import from Other App</importApps> lit les favoris Sequel Ace."
+                "Les nouvelles connexions démarrent avec SSL sur Preferred, qui ne se replie sur une connexion en clair qu’après l’échec de la négociation TLS. Pour un contrôle strict, choisissez Verify CA ou Verify Identity avec le certificat de votre fournisseur. Amazon RDS et Aurora se connectent avec <cloudAuth>AWS IAM</cloudAuth>, avec un nouveau token à chaque connexion, et <importApps>Import from Another App</importApps> lit les favoris Sequel Ace."
             ]
         },
         {
@@ -60,7 +60,7 @@
             "title": "Administrer",
             "text": [
                 "<administer>Users & Roles</administer> détaille les droits jusqu’aux colonnes. Server Dashboard liste les sessions, les métriques du serveur et les requêtes lentes, annule une requête avec <code>KILL QUERY</code> ou met fin à une session avec <code>KILL</code> ; un compte sans le privilège PROCESS ne voit que ses propres sessions. La maintenance des tables montre OPTIMIZE, ANALYZE, CHECK et REPAIR TABLE avant leur exécution.",
-                "<backup>Backup Dump</backup> lance {dumpTool} et Restore Dump lance le client mysql via le tunnel SSH de la connexion, une fois les outils clients MySQL installés sur votre Mac. Une restauration remplace les objets nommés par le dump."
+                "<backup>Back Up Database</backup> lance {dumpTool} et Restore Database lance le client mysql via le tunnel SSH de la connexion, une fois les outils clients MySQL installés sur votre Mac. Une restauration remplace les objets nommés par le dump."
             ]
         }
     ],
@@ -108,17 +108,17 @@
         {
             "id": "socket",
             "question": "TablePro peut-il se connecter par socket MySQL local ?",
-            "answer": "Oui, pour un serveur sur ce Mac. Réglez <ui>Connect Using</ui> sur <ui>Socket</ui> et indiquez le chemin de son fichier socket. L’hôte et le port quittent le formulaire, et un tunnel SSH ne peut pas atteindre un fichier socket."
+            "answer": "Oui, pour un serveur sur ce Mac. Réglez <ui>Adresse</ui> (Address) sur <ui>Socket Unix</ui> (Unix Socket) et indiquez le chemin de son fichier socket. L’hôte et le port quittent le formulaire, et un tunnel SSH ne peut pas atteindre un fichier socket."
         },
         {
             "id": "mysqldump",
             "question": "Dois-je installer les outils clients MySQL ?",
-            "answer": "Uniquement pour Backup Dump et Restore Dump, qui exécutent {dumpTool} et mysql. La connexion, les requêtes et l’édition utilisent le pilote fourni avec l’app."
+            "answer": "Uniquement pour Back Up Database et Restore Database, qui exécutent {dumpTool} et mysql. La connexion, les requêtes et l’édition utilisent le pilote fourni avec l’app."
         },
         {
             "id": "er-diagram",
             "question": "Puis-je concevoir un schéma dans le diagramme ER ?",
-            "answer": "Non. Le <erDiagram>diagramme ER</erDiagram> est une image en lecture seule du schéma, exportable en PNG ou en SQL. Modifiez les tables dans l’onglet Structure ou avec du SQL."
+            "answer": "Oui. Dans le <erDiagram>diagramme ER</erDiagram>, vous ajoutez des tables, modifiez des colonnes et tracez des clés étrangères, puis relisez le SQL avant son exécution."
         }
     ],
     "otherTools": {

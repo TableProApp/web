@@ -52,7 +52,7 @@
             "title": "Sammlungen, Indizes und Validatoren",
             "text": [
                 "Der <structure>Structure-Tab</structure> listet Indizes mit ihren Optionen, und Show DDL schreibt sie als <code>createIndex</code>-Aufrufe. Benenne ein Feld in einer ganzen Sammlung um oder entferne es mit einem <code>updateMany</code> mit Vorschau, das auch den Validator anpasst, und <ui>New Table</ui> macht aus Feldern einen <code>$jsonSchema</code>-Validator.",
-                "<backup>Backup Dump</backup> schreibt die markierten Datenbanken oder einzelne Sammlungen mit {dumpTool} in gzip-Archive, und Restore Dump führt mongorestore in der gewählten Datenbank aus. Installiere zuerst die MongoDB Database Tools."
+                "<backup>Back Up Database</backup> schreibt die markierten Datenbanken oder einzelne Sammlungen mit {dumpTool} in gzip-Archive, und Restore Database führt mongorestore in der gewählten Datenbank aus. Installiere zuerst die MongoDB Database Tools."
             ]
         }
     ],

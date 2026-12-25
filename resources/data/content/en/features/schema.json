@@ -18,7 +18,7 @@
             "id": "structure",
             "title": "Edit table structure",
             "text": [
-                "Change columns, indexes, foreign keys and CHECK constraints in the Structure tab, then read the DDL in <ui>Preview SQL</ui> before it runs. Type changes, NOT NULL, primary keys and anything destructive ask first, even at {macSafeModeDefault}. New tables come with a live SQL preview."
+                "Change columns, indexes, foreign keys and CHECK constraints in the Structure tab, then read the DDL in <ui>Review Changes</ui> before it runs. Type changes, NOT NULL, primary keys and anything destructive ask first, even at {macSafeModeDefault}. New tables come with a live SQL preview."
             ],
             "notes": [
                 "Where SQLite needs a table rebuild, TablePro runs it after you confirm; on Turso, remote libSQL and Cloudflare D1 it gives you the script. iPhone and iPad show structure read-only."
@@ -39,7 +39,7 @@
             "id": "er-diagram",
             "title": "ER diagram",
             "text": [
-                "<ui>View ER Diagram</ui> draws tables and their foreign keys in crow’s-foot notation. Export it as PNG or SQL, or copy it as an image. It is a view, not a designer: changes happen in the Structure tab."
+                "<ui>View ER Diagram</ui> draws tables and their foreign keys in crow’s-foot notation. Add, rename or drop columns, add tables and draw foreign keys there, and review the SQL before you save. Export it as PNG, SVG, PDF, Mermaid or Graphviz DOT."
             ],
             "docs": "/mac/er-diagram",
             "asset": "features-schema-er-diagram"

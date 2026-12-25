@@ -52,7 +52,7 @@
             "title": "Collections, index et validateurs",
             "text": [
                 "L’<structure>onglet Structure</structure> liste les index avec leurs options, et Show DDL les écrit sous forme d’appels <code>createIndex</code>. Renommez ou supprimez un champ dans toute une collection avec un <code>updateMany</code> prévisualisé qui met aussi à jour le validateur, et <ui>Nouvelle table</ui> (New Table) transforme les champs en validateur <code>$jsonSchema</code>.",
-                "<backup>Backup Dump</backup> écrit les bases cochées, ou des collections isolées, dans des archives gzip avec {dumpTool}, et Restore Dump exécute mongorestore dans la base choisie. Installez d’abord les MongoDB Database Tools."
+                "<backup>Back Up Database</backup> écrit les bases cochées, ou des collections isolées, dans des archives gzip avec {dumpTool}, et Restore Database exécute mongorestore dans la base choisie. Installez d’abord les MongoDB Database Tools."
             ]
         }
     ],

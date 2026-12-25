@@ -52,7 +52,7 @@
             "title": "Collection, index và validator",
             "text": [
                 "<structure>Tab Structure</structure> liệt kê index cùng tùy chọn của chúng, và Show DDL viết chúng thành lời gọi <code>createIndex</code>. Đổi tên hoặc xóa field trên cả collection bằng một lệnh <code>updateMany</code> được xem trước, lệnh này cập nhật cả validator, còn <ui>Bảng mới</ui> (New Table) biến các field thành validator <code>$jsonSchema</code>.",
-                "<backup>Backup Dump</backup> ghi các cơ sở dữ liệu bạn chọn, hoặc từng collection, ra file archive nén gzip bằng {dumpTool}, và Restore Dump chạy mongorestore vào cơ sở dữ liệu bạn chọn. Hãy cài MongoDB Database Tools trước."
+                "<backup>Back Up Database</backup> ghi các cơ sở dữ liệu bạn chọn, hoặc từng collection, ra file archive nén gzip bằng {dumpTool}, và Restore Database chạy mongorestore vào cơ sở dữ liệu bạn chọn. Hãy cài MongoDB Database Tools trước."
             ]
         }
     ],

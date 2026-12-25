@@ -1,7 +1,7 @@
 {
     "seo": {
         "title": "{devices} 用 Google BigQuery クライアント",
-        "description": "サービスアカウント、ADC、OAuth で BigQuery をクエリ。Dry Run で量と費用を確認、Max Bytes Billed で請求を制限し、Cloud Storage にエクスポート。"
+        "description": "サービスアカウント、ADC、OAuth で BigQuery をクエリ。Dry Run で量と費用を確認、Max Bytes Billed で請求を制限できます。"
     },
     "og": {
         "kicker": "データベース",
@@ -17,8 +17,7 @@
     "links": {
         "cloudAuth": "/features/connections#cloud-auth",
         "explain": "/features/querying#explain",
-        "export": "/features/import-export#export",
-        "backup": "/features/import-export#backup"
+        "export": "/features/import-export#export"
     },
     "bands": [
         {
@@ -47,7 +46,7 @@
     ],
     "family": [],
     "moveData": [
-        "テーブルやクエリ結果を Mac に {exportFormats} で<export>エクスポート</export>できます。<backup>Server-Side Export</backup> は <code>EXPORT DATA</code> で CSV、Parquet、改行区切り JSON を <code>gs://</code> プレフィックスに出力するため、ファイルは Mac を経由しません。"
+        "テーブルやクエリ結果を Mac に {exportFormats} で<export>エクスポート</export>できます。"
     ],
     "iphone": [],
     "faq": [

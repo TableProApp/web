@@ -1,18 +1,18 @@
 {
     "compare-sync": {
-        "detail": "Comparez les bases compatibles et vérifiez un script de synchronisation du schéma ou des données.",
+        "detail": "Comparez les bases compatibles et vérifiez un script de synchronisation du schéma ou des données. Mac uniquement.",
         "lapse": "Son ouverture affiche une alerte demandant une licence."
     },
     "query-insights": {
-        "detail": "Repérez les requêtes lentes, en échec ou fréquentes dans l’historique local de ce Mac.",
+        "detail": "Repérez les requêtes lentes, en échec ou fréquentes dans l’historique local de ce Mac. Mac uniquement.",
         "lapse": "La vue reste en place, recouverte d’une demande de licence."
     },
     "result-charts": {
-        "detail": "Affichez les résultats en graphiques à barres, courbes, aires ou nuages de points.",
+        "detail": "Affichez les résultats en graphiques à barres, courbes, aires ou nuages de points. Mac uniquement.",
         "lapse": "Le graphique reste en place, recouvert d’une demande de licence."
     },
     "data-rewind": {
-        "detail": "Vérifiez et restaurez les valeurs admissibles d’un enregistrement récent. Ce n’est pas une sauvegarde.",
+        "detail": "Vérifiez et restaurez les valeurs admissibles d’un enregistrement récent. Ce n’est pas une sauvegarde. Mac uniquement.",
         "lapse": "Les enregistrements ne sont plus consignés et la restauration affiche une alerte."
     },
     "icloud-sync": {
@@ -20,27 +20,31 @@
         "lapse": "La synchronisation s’interrompt et les Réglages en indiquent la raison."
     },
     "tablepro-sync": {
-        "detail": "Synchronisez connexions, requêtes enregistrées, réglages, mots de passe et historique des requêtes entre Mac via votre compte TablePro, le tout chiffré de bout en bout.",
-        "lapse": "Les envois s’interrompent et les Réglages en indiquent la raison. Le Mac continue de télécharger les modifications."
+        "detail": "Synchronisez connexions, requêtes enregistrées, réglages, mots de passe et historique des requêtes entre ordinateurs via votre compte TablePro, le tout chiffré de bout en bout. Mac et Windows.",
+        "lapse": "Les envois s’interrompent et les Réglages en indiquent la raison. Vos ordinateurs continuent de télécharger les modifications."
     },
     "linked-folders": {
-        "detail": "Lisez les fichiers de connexion d’un dossier partagé, dépôt Git ou disque d’équipe.",
+        "detail": "Lisez les fichiers de connexion d’un dossier partagé, dépôt Git ou disque d’équipe. Mac uniquement.",
         "lapse": "Les connexions de Linked Folders disparaissent de votre liste de connexions."
     },
     "encrypted-export": {
-        "detail": "Exportez des fichiers .tablepro avec des mots de passe chiffrés par une phrase secrète.",
+        "detail": "Exportez des fichiers .tablepro avec des mots de passe chiffrés par une phrase secrète. Mac uniquement.",
         "lapse": "L’option d’inclure les mots de passe disparaît des exports. Les exports non chiffrés et l’importation de fichiers chiffrés continuent de fonctionner."
     },
     "environment-variables": {
-        "detail": "Résolvez $VAR dans les champs de connexion compatibles au moment de la connexion.",
+        "detail": "Résolvez $VAR dans les champs de connexion compatibles au moment de la connexion. Mac uniquement.",
         "lapse": "$VAR n’est plus remplacé, sans aucun avertissement : la connexion utilise le texte tel qu’il est écrit."
     },
+    "shared-links": {
+        "detail": "Davantage de liens partagés, avec plus de lignes, un mot de passe et sans date de fin. Mac, Windows et Linux.",
+        "lapse": "Vos liens cessent de fonctionner au bout de 30 jours."
+    },
     "team-catalog": {
-        "detail": "Publiez des fichiers de connexion sans mots de passe dans un dossier partagé.",
+        "detail": "Publiez des fichiers de connexion sans mots de passe dans un dossier partagé. Mac uniquement.",
         "lapse": "Les commandes de publication sont masquées."
     },
     "team-library": {
-        "detail": "Partagez connexions et requêtes enregistrées via le serveur de TablePro, mots de passe chiffrés de bout en bout pour l’équipe.",
+        "detail": "Partagez connexions et requêtes enregistrées via le serveur de TablePro, mots de passe chiffrés de bout en bout pour l’équipe. Mac et Windows.",
         "lapse": "Les connexions et requêtes de l’équipe sont masquées jusqu’à ce qu’une offre Team soit à nouveau active."
     }
 }

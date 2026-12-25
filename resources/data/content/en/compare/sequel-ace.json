@@ -101,7 +101,7 @@
                 "href": "/features/ai-mcp"
             },
             {
-                "text": "For <link>MySQL work</link>, EXPLAIN opens as a diagram, the ER diagram exports to PNG or SQL, and the editor has a Vim mode. All of this is free.",
+                "text": "For <link>MySQL work</link>, EXPLAIN opens as a diagram, the ER diagram edits tables, and the editor has a Vim mode. All of this is free.",
                 "cite": [],
                 "feature": null,
                 "href": "/mysql-client"
@@ -123,12 +123,6 @@
     "limits": {
         "intro": "",
         "items": [
-            {
-                "text": "TablePro connects to MySQL and MariaDB over TCP only, not through a local socket file.",
-                "cite": [],
-                "feature": null,
-                "href": null
-            },
             {
                 "text": "There is nothing like Sequel Ace’s Bundles for adding your own commands to the app.",
                 "cite": [],
@@ -154,7 +148,7 @@
     "switching": {
         "intro": "Import Sequel Ace’s favorites and macOS Keychain passwords. Sequel Ace can stay closed, and its files are not changed.",
         "steps": [
-            "In TablePro, choose <ui>File > Import > Import from Other App…</ui>",
+            "In TablePro, choose <ui>File > Import > Import from Another App…</ui>",
             "Select Sequel Ace. Turn on <ui>Include passwords</ui> to read saved database and SSH passwords from the macOS Keychain.",
             "macOS asks for your login password once for each saved password. Choose <ui>Always Allow</ui> on each prompt. Cancelling a prompt skips the passwords that are left.",
             "Review the list, decide what happens to any duplicates, and click <ui>Import</ui>. Groups, connection colors, SSH tunnels and SSL settings come across.",
@@ -163,8 +157,7 @@
         "after": [
             "Query favorites, query history, bundles and keyboard shortcuts stay in Sequel Ace.",
             "Every connection arrives as a MySQL connection, MariaDB servers included.",
-            "SSH keys are linked by their file path. A key’s passphrase is not imported.",
-            "TablePro does not connect through a socket file, so a connection that used one needs a host and port before it opens."
+            "SSH keys are linked by their file path. A key’s passphrase is not imported."
         ],
         "docs": "/mac/switch"
     },

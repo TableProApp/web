@@ -53,7 +53,7 @@
             "engine": "libsql",
             "title": "libSQL",
             "text": [
-                "Choisissez libSQL pour un serveur sqld auto-hébergé, atteint via son endpoint Hrana v2 pipeline, ou pour un fichier sur ce Mac en mode <ui>Fichier local</ui> (Local File). Un fichier local exécute les transactions, charge les extensions SQLite et exécute les scripts de reconstruction après votre confirmation, et <backup>Backup Dump et Restore Dump</backup> y exécutent {dumpTool}.",
+                "Choisissez libSQL pour un serveur sqld auto-hébergé, atteint via son endpoint Hrana v2 pipeline, ou pour un fichier sur ce Mac en mode <ui>Fichier local</ui> (Local File). Un fichier local exécute les transactions, charge les extensions SQLite et exécute les scripts de reconstruction après votre confirmation, et <backup>Back Up Database et Restore Database</backup> y exécutent {dumpTool}.",
                 "N’ouvrez jamais un fichier qu’une app en cours d’exécution synchronise comme réplique embarquée Turso : un accès simultané par deux programmes peut le corrompre."
             ]
         }

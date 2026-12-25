@@ -25,7 +25,7 @@
                 "Formatea con <kbd>⌘⇧L</kbd>, activa Vim mode o salta a cualquier tabla, vista o consulta guardada con Open Quickly (<kbd>⌘⇧O</kbd>)."
             ],
             "notes": [
-                "En iPhone y iPad, la pestaña Query ejecuta SQL sin autocompletado."
+                "En iPhone y iPad, las sugerencias aparecen encima del teclado."
             ],
             "docs": "/mac/query"
         },
@@ -37,7 +37,7 @@
                 "Guarda las consultas que reutilizas o enlaza una carpeta de archivos <code>.sql</code> a la barra lateral, con actualizaciones bidireccionales y estado de Git."
             ],
             "notes": [
-                "Linux tiene historial y consultas guardadas. iPhone y iPad conservan las últimas {historyEntriesIos} consultas."
+                "Windows y Linux tienen historial y consultas guardadas. También iPhone y iPad, que conservan las últimas {historyEntriesIos} consultas."
             ],
             "docs": "/mac/history",
             "asset": "features-querying-history"
@@ -122,7 +122,7 @@
             "id": "iphone",
             "title": "En iPhone y iPad",
             "text": [
-                "La pestaña Query resalta el SQL, lo ejecuta y lo detiene, y comparte un resultado como JSON, CSV o sentencias INSERT."
+                "La pestaña Query resalta el SQL, sugiere nombres, ejecuta y detiene consultas, y exporta un resultado como CSV, Excel, JSON, Markdown o SQL."
             ],
             "links": [
                 {

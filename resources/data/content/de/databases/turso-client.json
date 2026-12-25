@@ -53,7 +53,7 @@
             "engine": "libsql",
             "title": "libSQL",
             "text": [
-                "Wähle libSQL für einen selbst betriebenen sqld-Server, erreichbar über seinen Hrana-v2-Pipeline-Endpunkt, oder für eine Datei auf diesem Mac im Modus <ui>Local File</ui>. Eine lokale Datei führt Transaktionen aus, lädt SQLite-Erweiterungen und führt Neuaufbauskripte nach deiner Bestätigung aus, und <backup>Backup Dump und Restore Dump</backup> führen darauf {dumpTool} aus.",
+                "Wähle libSQL für einen selbst betriebenen sqld-Server, erreichbar über seinen Hrana-v2-Pipeline-Endpunkt, oder für eine Datei auf diesem Mac im Modus <ui>Local File</ui>. Eine lokale Datei führt Transaktionen aus, lädt SQLite-Erweiterungen und führt Neuaufbauskripte nach deiner Bestätigung aus, und <backup>Back Up Database und Restore Database</backup> führen darauf {dumpTool} aus.",
                 "Öffne nie eine Datei, die eine laufende App als eingebettete Turso-Replik synchronisiert: Gleichzeitiger Zugriff zweier Programme kann sie beschädigen."
             ]
         }

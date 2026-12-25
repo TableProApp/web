@@ -37,7 +37,7 @@
         },
         "dataModeling": {
             "label": "Pemodelan data",
-            "tablepro": "Tidak ada alat pemodelan. Diagram ER adalah gambar hanya baca yang dibuat dari foreign key"
+            "tablepro": "Tidak ada alat pemodelan maupun diagram ER untuk MongoDB"
         },
         "explainPlan": {
             "label": "Explain plan visual",
@@ -45,7 +45,7 @@
         },
         "serverStats": {
             "label": "Metrik server langsung",
-            "tablepro": "Tidak untuk MongoDB. Server Dashboard mencakup mesin seperti PostgreSQL, MySQL, dan SQL Server"
+            "tablepro": "Server Dashboard menampilkan sesi, metrik, dan kueri lambat"
         }
     },
     "stronger": {
@@ -103,7 +103,7 @@
                 "href": "/mongodb-client"
             },
             {
-                "text": "Tab Structure mengganti nama atau menghapus field di seluruh koleksi, dengan setiap perubahan ditampilkan lebih dulu di Preview SQL.",
+                "text": "Tab Structure mengganti nama atau menghapus field di seluruh koleksi, dengan setiap perubahan ditampilkan lebih dulu di Review Changes.",
                 "cite": [],
                 "feature": null,
                 "href": null
@@ -134,19 +134,13 @@
                 "href": null
             },
             {
-                "text": "Tidak ada analisis skema, diagram rencana, atau tampilan metrik server untuk MongoDB.",
+                "text": "Tidak ada analisis skema atau diagram rencana untuk MongoDB.",
                 "cite": [],
                 "feature": null,
                 "href": null
             },
             {
                 "text": "Transaksi, GridFS, dan change stream tidak didukung.",
-                "cite": [],
-                "feature": null,
-                "href": null
-            },
-            {
-                "text": "Koneksi MongoDB tidak dapat dibuka di aplikasi iPhone dan iPad.",
                 "cite": [],
                 "feature": null,
                 "href": null

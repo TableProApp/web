@@ -52,7 +52,7 @@
             "title": "監視とバックアップ",
             "text": [
                 "<dashboard>Server Dashboard</dashboard> はセッションと遅いクエリを一覧表示し、確認後に <code>pg_cancel_backend</code> でクエリをキャンセルし、<code>pg_terminate_backend</code> でセッションを終了します。VACUUM、ANALYZE、GRANT は SQL エディターで実行してください。",
-                "<backup>Backup Dump と Restore Dump</backup> は Mac の {dumpTool} と pg_restore を実行し、接続に SSH トンネルがあればそれを経由します。先に Homebrew の libpq でインストールしてください。"
+                "<backup>Back Up Database と Restore Database</backup> は Mac の {dumpTool} と pg_restore を実行し、接続に SSH トンネルがあればそれを経由します。先に Homebrew の libpq でインストールしてください。"
             ]
         }
     ],

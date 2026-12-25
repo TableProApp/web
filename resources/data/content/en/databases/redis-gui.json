@@ -1,6 +1,6 @@
 {
     "seo": {
-        "title": "Redis GUI for {macDevices}",
+        "title": "Redis GUI for {devices}",
         "description": "Browse Redis keys as a tree split on colons, edit names, TTLs and string values, and run commands with redis-cli quoting on Standalone, Sentinel, Cluster."
     },
     "og": {
@@ -45,7 +45,7 @@
         "<export>Export</export> keys or command results as {exportFormats}. To load data, run commands in the editor."
     ],
     "iphone": [
-        "Run Redis commands in the Query tab of a Standalone connection, signed in with a password, over TLS with a CA or client certificate, or through an SSH tunnel with a password or a key."
+        "Browse keys and read their values, and run Redis commands in the Query tab. The app connects to a Standalone server, signed in with a password, over TLS with a CA or client certificate, or through an SSH tunnel with a password or a key."
     ],
     "faq": [
         {

@@ -28,7 +28,7 @@
     "rows": {
         "diagram": {
             "label": "ER diagram",
-            "tablepro": "A read-only ER diagram, exported as PNG or SQL, free"
+            "tablepro": "An ER diagram you can edit, exported as PNG, SVG, PDF, Mermaid or Graphviz DOT, free"
         },
         "queryBuilder": {
             "label": "Visual query builder",
@@ -112,7 +112,7 @@
                 "href": "/databases"
             },
             {
-                "text": "The ER diagram is a read-only snapshot, and there is no visual query builder or task scheduler.",
+                "text": "There is no visual query builder or task scheduler.",
                 "cite": [],
                 "feature": null,
                 "href": null
@@ -122,7 +122,7 @@
     "switching": {
         "intro": "Import connections from a DBeaver workspace, from Community or a paid edition. DBeaver can stay closed, and its files are not changed.",
         "steps": [
-            "In TablePro, choose <ui>File > Import > Import from Other App…</ui>",
+            "In TablePro, choose <ui>File > Import > Import from Another App…</ui>",
             "Select DBeaver and turn on <ui>Include passwords</ui>. TablePro decrypts the passwords DBeaver saved, so there is nothing to approve in the Keychain.",
             "Review the list, decide what happens to any duplicates, and click <ui>Import</ui>. Folders become groups, and SSH tunnel settings come across. A connection to a database TablePro does not support arrives unchecked.",
             "Before you remove DBeaver, open a connection that had a password to check that it came across."

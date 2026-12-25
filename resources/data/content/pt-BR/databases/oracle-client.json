@@ -1,7 +1,7 @@
 {
     "seo": {
         "title": "Oracle Database para {devices}",
-        "description": "Conecte-se ao Oracle Database sem Instant Client, execute scripts SQL e PL/SQL, leia DBMS_OUTPUT e inicie exportações Data Pump no servidor."
+        "description": "Conecte-se ao Oracle Database sem Instant Client, execute scripts SQL e PL/SQL, leia DBMS_OUTPUT e troque de esquema sem reconectar."
     },
     "og": {
         "kicker": "Bancos de dados",
@@ -17,7 +17,6 @@
     "links": {
         "structure": "/features/schema#structure",
         "compareSync": "/features/schema#compare-sync",
-        "serverExport": "/features/import-export#backup",
         "importData": "/features/import-export#import"
     },
     "bands": [
@@ -43,10 +42,9 @@
             "also": [
                 "operate"
             ],
-            "title": "Esquema e Data Pump",
+            "title": "Esquema",
             "text": [
-                "Adicione, renomeie, modifique e remova colunas ou crie índices na <structure>aba Structure</structure>, com aspas nos nomes que diferenciam maiúsculas de minúsculas. Tabelas particionadas listam suas partições, e as subpartições ficam dentro delas. O <compareSync>Compare & Sync</compareSync> ({compareSyncTier}) compara esquemas ou dados Oracle e escreve separadores <code>/</code> para SQL*Plus ou SQLcl.",
-                "O <serverExport>Server-Side Export</serverExport> inicia um job Data Pump que grava uma tabela em um objeto <code>DIRECTORY</code> no servidor, com os seus próprios privilégios, então nada chega ao seu Mac. Acompanhe o job em <code>DBA_DATAPUMP_JOBS</code>."
+                "Adicione, renomeie, modifique e remova colunas ou crie índices na <structure>aba Structure</structure>, com aspas nos nomes que diferenciam maiúsculas de minúsculas. Tabelas particionadas listam suas partições, e as subpartições ficam dentro delas. O <compareSync>Compare & Sync</compareSync> ({compareSyncTier}) compara esquemas ou dados Oracle e escreve separadores <code>/</code> para SQL*Plus ou SQLcl."
             ]
         }
     ],

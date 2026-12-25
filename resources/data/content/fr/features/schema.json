@@ -18,7 +18,7 @@
             "id": "structure",
             "title": "Modifier la structure des tables",
             "text": [
-                "Modifiez colonnes, index, clés étrangères et contraintes CHECK dans l’onglet Structure, puis lisez le DDL dans <ui>Aperçu SQL</ui> (Preview SQL) avant son exécution. Les changements de type, de NOT NULL, de clé primaire et tout changement destructif demandent confirmation, même avec {macSafeModeDefault}. Les nouvelles tables ont un aperçu SQL en direct."
+                "Modifiez colonnes, index, clés étrangères et contraintes CHECK dans l’onglet Structure, puis lisez le DDL dans <ui>Examiner les modifications</ui> (Review Changes) avant son exécution. Les changements de type, de NOT NULL, de clé primaire et tout changement destructif demandent confirmation, même avec {macSafeModeDefault}. Les nouvelles tables ont un aperçu SQL en direct."
             ],
             "notes": [
                 "Quand SQLite exige une reconstruction de la table, TablePro l’exécute après votre confirmation ; sur Turso, libSQL distant et Cloudflare D1, il vous donne le script. iPhone et iPad affichent la structure en lecture seule."
@@ -39,7 +39,7 @@
             "id": "er-diagram",
             "title": "Diagramme ER",
             "text": [
-                "<ui>Afficher le diagramme entité-relation</ui> (View ER Diagram) dessine les tables et leurs clés étrangères en notation patte de corbeau. Exportez-le en PNG ou SQL, ou copiez-le en image. C’est une vue, pas un outil de conception : les modifications se font dans l’onglet Structure."
+                "<ui>Afficher le diagramme entité-relation</ui> (View ER Diagram) dessine les tables et leurs clés étrangères en notation patte de corbeau. Vous pouvez y ajouter, renommer ou supprimer des colonnes, ajouter des tables et tracer des clés étrangères, puis relire le SQL avant d’enregistrer. Exportez-le en PNG, SVG, PDF, Mermaid ou Graphviz DOT."
             ],
             "docs": "/mac/er-diagram",
             "asset": "features-schema-er-diagram"

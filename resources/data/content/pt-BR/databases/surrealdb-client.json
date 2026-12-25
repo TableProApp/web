@@ -56,7 +56,7 @@
         {
             "id": "transactions",
             "question": "Posso executar uma transação?",
-            "answer": "Em uma única consulta, sim. HTTP RPC não mantém transações entre requisições, portanto envie <code>BEGIN TRANSACTION; … COMMIT TRANSACTION;</code> como uma única consulta no editor."
+            "answer": "Não. Cada instrução é enviada separadamente e salva na hora, mesmo entre <code>BEGIN</code> e <code>COMMIT</code>. Se uma falhar, as anteriores permanecem."
         },
         {
             "id": "relations",

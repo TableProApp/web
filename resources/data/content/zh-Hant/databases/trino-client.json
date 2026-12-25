@@ -35,8 +35,8 @@
             "title": "跨目錄查詢",
             "text": [
                 "使用完整限定的 <code>catalog.schema.table</code> 名稱跨目錄聯結，並瀏覽目錄、綱要、資料表和具體化檢視表，列數估計來自 <code>SHOW STATS</code>。<code>bigint</code> 和 <code>decimal</code> 以精確文字而非浮點數讀取；<code>varbinary</code> 顯示為十六進位，<code>array</code>、<code>map</code> 和 <code>row</code> 顯示為 JSON，時間戳記保留伺服器傳回的值。",
-                "<explain>Explain</explain> 提供 Logical、Distributed、IO、Validate 和 Analyze，皆為原始文字：Validate 檢查查詢但不執行，Analyze 會執行查詢並回報實際耗時。<code>SET SESSION</code> 在連線剩餘期間有效；<ui>查詢 > 取消查詢</ui> (Query > Cancel Query) 是停止查詢的方式，因為連線的查詢逾時不會傳至 Trino。",
-                "Trino 不回報主索引鍵，因此<editing>儲存格編輯</editing>會比對所有原始欄位，相同的列會一起變更，且沒有交易可以復原。編輯前請檢查重複列。"
+                "<explain>Explain</explain> 提供 Logical、Distributed、IO、Validate 和 Analyze，皆為原始文字：Validate 檢查查詢但不執行，Analyze 會執行查詢並回報實際耗時。<code>SET SESSION</code> 在連線剩餘期間有效；<ui>查詢 > 停止</ui> (Query > Stop) 是停止查詢的方式，因為連線的查詢逾時不會傳至 Trino。",
+                "Trino 不回報主索引鍵，因此<editing>儲存格編輯</editing>會比對所有原始欄位，有兩列相同時，兩列都不會變更。請在編輯器中撰寫陳述式。"
             ]
         },
         {

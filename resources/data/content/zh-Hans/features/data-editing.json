@@ -1,6 +1,6 @@
 {
     "seo": {
-        "title": "使用 Preview SQL 和 Safe Mode 编辑表数据",
+        "title": "使用 SQL 检查和 Safe Mode 编辑表数据",
         "description": "筛选和编辑行，保存前审查 SQL，并为每个连接设置 Safe Mode 级别。Data Rewind 可还原保存时被替换的值。"
     },
     "og": {
@@ -37,11 +37,11 @@
             ],
             "title": "保存前检查更改",
             "text": [
-                "编辑、新增行和删除会保留在标签页中，直到按下 <kbd>⌘S</kbd>。<ui>预览 SQL</ui> (Preview SQL) 先显示语句，保存前可撤销，保存时检查受影响行数，并在引擎支持时使用事务。",
+                "编辑、新增行和删除会保留在标签页中，直到按下 <kbd>⌘S</kbd>。<ui>检查更改</ui> (Review Changes) 先显示语句，保存前可撤销，保存时检查受影响行数，并在引擎支持时使用事务。",
                 "每种类型都有对应的编辑器：日期、ENUM 和 SET 列表、数组、JSON、二进制值的十六进制编辑及图片。"
             ],
             "notes": [
-                "在 Linux 以及 iPhone 和 iPad 上，行需要主键才能编辑。JOIN、CTE 或 UNION 结果在所有平台上均为只读。"
+                "在 Windows、Linux 以及 iPhone 和 iPad 上，行需要主键才能编辑。JOIN、CTE 或 UNION 结果在所有平台上均为只读。"
             ],
             "docs": "/mac/edit",
             "asset": "features-data-editing-edit"
@@ -50,10 +50,10 @@
             "id": "safe-mode",
             "title": "Safe Mode",
             "text": [
-                "为每个连接选择级别。默认级别 {macSafeModeDefault} 无需确认即执行语句；Alert 确认写入，Safe Mode 增加 Touch ID 或密码验证，Full 级别也确认读取，Read-Only 阻止写入。DROP、TRUNCATE 和不带 WHERE 的 DELETE 始终需要确认。Safe Mode 免费。"
+                "为每个连接选择级别。默认级别 {macSafeModeDefault} 无需确认即执行语句；Ask First 确认更改，Ask with Touch ID or Password 还会验证是您本人，Read-Only 阻止写入。打开一个开关后，两个 Ask 级别也会确认读取。DROP、TRUNCATE 和不带 WHERE 的 DELETE 始终需要确认。Safe Mode 免费。"
             ],
             "notes": [
-                "Linux 提供 {linuxSafeModeLevels}。iPhone 和 iPad 提供 {iosSafeModeLevels}。"
+                "Windows 提供 {windowsSafeModeLevels}，Linux 提供 {linuxSafeModeLevels}。iPhone 和 iPad 提供 {iosSafeModeLevels}。"
             ],
             "docs": "/mac/safe-mode",
             "asset": "features-data-editing-safe-mode"
@@ -103,7 +103,7 @@
             "id": "iphone",
             "title": "在 iPhone 和 iPad 上",
             "text": [
-                "行以卡片显示，可排序、筛选和编辑。编辑和删除需要主键。"
+                "行以卡片或网格显示，可排序、筛选和编辑。编辑和删除需要主键。"
             ],
             "links": [
                 {

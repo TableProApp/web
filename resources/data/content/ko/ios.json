@@ -25,7 +25,7 @@
             ],
             "title": "안전하게 연결",
             "text": [
-                "암호나 개인 키로 SSH 터널을 만들고, 처음 연결할 때 서버의 호스트 키를 신뢰합니다. TLS는 연결별로 설정하며, 데이터베이스가 지원하면 인증서 검증과 클라이언트 인증서를 사용할 수 있습니다. 암호와 붙여 넣은 키는 Keychain에 남습니다."
+                "암호나 개인 키로 SSH 터널을 만들고 필요하면 점프 호스트를 거치며, 처음 연결할 때 서버의 호스트 키를 신뢰합니다. TLS는 연결별로 설정하며, 데이터베이스가 지원하면 인증서 검증과 클라이언트 인증서를 사용할 수 있습니다. 암호와 붙여 넣은 키는 Keychain에 남습니다."
             ],
             "asset": "ios-connect"
         },
@@ -33,7 +33,7 @@
             "id": "browse",
             "title": "탐색 및 편집",
             "text": [
-                "행을 카드로 읽고, 정렬하고, 검색하고, AND 또는 OR로 필터링하세요. 외래 키를 누르면 그 키가 가리키는 행을 볼 수 있습니다. 값을 편집하거나 NULL로 설정한 뒤 저장을 확인하세요. 행을 삽입하고 삭제하거나, 테이블을 비우고 삭제할 수 있습니다. 행을 편집하거나 삭제하려면 기본 키가 필요합니다."
+                "행을 카드나 그리드로 읽고, 정렬하고, 검색하고, AND 또는 OR로 필터링하세요. 외래 키를 누르면 그 키가 가리키는 행을 볼 수 있습니다. 값을 편집하거나 NULL로 설정한 뒤 저장을 확인하세요. 행을 삽입하고 삭제하거나, 테이블을 비우고 삭제할 수 있습니다. 행을 편집하거나 삭제하려면 기본 키가 필요합니다."
             ],
             "asset": "ios-browse"
         },
@@ -41,7 +41,7 @@
             "id": "query",
             "title": "쿼리 실행",
             "text": [
-                "구문 강조로 SQL을 작성하고 실행하거나 중지하세요. 결과는 JSON, CSV 또는 INSERT 문으로 공유합니다. 결과는 최대 {results}개 행을 담고, 기록은 이 기기에 최근 {history}개 쿼리를 보관합니다. Live Activity가 실행 중인 쿼리를 잠금 화면에서 보여 줍니다."
+                "구문 강조와 제안으로 SQL을 작성하고 실행하거나 중지하세요. 다시 쓸 쿼리는 저장하고, 결과는 CSV, Excel, JSON, Markdown, SQL로 내보냅니다. 결과는 최대 {results}개 행을 담고, 기록은 이 기기에 최근 {history}개 쿼리를 보관합니다. Live Activity가 실행 중인 쿼리를 잠금 화면에서 보여 줍니다."
             ],
             "asset": "ios-query"
         },
@@ -49,7 +49,7 @@
             "id": "safe-mode",
             "title": "Safe Mode",
             "text": [
-                "연결마다 수준을 지정하세요: {levels}. Confirm Writes는 구문이 데이터를 바꾸기 전에 확인하고 Read-Only는 이를 차단합니다. 앱이 분류할 수 없는 구문은 쓰기로 처리합니다. Face ID 또는 Touch ID로 실행 시와 Auto-Lock 후에 앱을 잠글 수 있습니다."
+                "연결마다 수준을 지정하세요: {levels}. Ask First는 구문이 데이터를 바꾸기 전에 확인하고, Ask with Face ID or Passcode는 본인인지도 확인하며, Read-Only는 이를 차단합니다. 앱이 분류할 수 없는 구문은 쓰기로 처리합니다. Face ID 또는 Touch ID로 실행 시와 Auto-Lock 후에 앱을 잠글 수 있습니다."
             ],
             "asset": "ios-safe-mode"
         },
@@ -68,7 +68,7 @@
             "id": "mac",
             "title": "Mac과 함께 사용",
             "text": [
-                "iCloud Sync를 켜면 자신의 iCloud 계정을 통해 연결, 그룹, 태그를 Mac과 공유합니다. 암호는 Sync Passwords가 켜져 있을 때만 동기화되며, Mac에서 동기화하려면 Pro 또는 Team이 필요합니다. 동기화를 켜면 Handoff로 열린 테이블을 다른 기기에서 이어서 볼 수 있습니다."
+                "iCloud Sync를 켜면 자신의 iCloud 계정을 통해 연결, 그룹, 태그, 저장된 쿼리를 Mac과 공유합니다. 암호는 Sync Passwords가 켜져 있을 때만 동기화되며, Mac에서 동기화하려면 Pro 또는 Team이 필요합니다. 동기화를 켜면 Handoff로 열린 테이블을 다른 기기에서 이어서 볼 수 있습니다."
             ],
             "asset": "diagram-icloud-sync"
         }
@@ -83,7 +83,7 @@
                 ],
                 "title": "Mac에만 있는 기능",
                 "text": [
-                    "AI 어시스턴트, MCP 서버, 드라이버 플러그인은 이 앱이 아니라 Mac용 TablePro에 있습니다. 저장된 쿼리, 자동 완성, EXPLAIN, ER 다이어그램도 마찬가지입니다. Compare & Sync, Query Insights, Result Charts, Data Rewind도 그곳에 있으며, 파일 가져오기와 내보내기, 백업도 함께 있습니다. SSH 점프 호스트, Windows 인증, Redis 키 탐색도 마찬가지입니다."
+                    "AI 어시스턴트, MCP 서버, 드라이버 플러그인은 이 앱이 아니라 Mac용 TablePro에 있습니다. EXPLAIN, ER 다이어그램, 백업, Windows 인증도 마찬가지입니다. Compare & Sync, Query Insights, Result Charts, Data Rewind도 그곳에 있습니다."
                 ],
                 "links": [
                     {
