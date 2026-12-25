@@ -6,17 +6,17 @@
     },
     "og": {
         "kicker": "",
-        "title": "A native database client."
+        "title": "A database client for everyday work."
     },
     "hero": {
-        "title": "A native database client.",
-        "subtitle": "Built with each platform’s own toolkit, so it behaves like the rest of your apps.",
+        "title": "A database client for everyday work.",
+        "subtitle": "Look up a row, fix a value, run a query. TablePro is a native app on your computer, tablet and phone.",
         "download": "Download",
         "docs": "Documentation"
     },
     "databases": {
         "title": "Supported databases",
-        "more": "and more"
+        "more": "All databases"
     },
     "sponsors": {
         "title": "Sponsors",
@@ -29,21 +29,21 @@
         }
     },
     "features": {
-        "title": "Working with your databases",
+        "title": "Everyday work, on your system",
         "platform": "Show the app on",
         "tabs": "Features",
         "more": "More about {feature}",
         "items": {
-            "querying": "Write SQL with completion from your schema, then run it and read the results below.",
-            "dataEditing": "Edit cells in the grid. Changes wait until you save, and you can discard them.",
-            "schema": "Add and change columns, indexes and foreign keys. Nothing changes until you save.",
-            "importExport": "Export tables and query results to files, and bring CSV and SQL files back in.",
-            "aiMcp": "Ask about your database in a chat, or let your coding agent work with it over MCP.",
-            "connections": "Connect through SSH and TLS, and keep your servers as saved connections."
+            "querying": "Write SQL with completion from your schema, run it, and read the query plan when it is slow.",
+            "dataEditing": "Filter to the rows you need, edit them in the grid, preview the SQL, then save or discard.",
+            "schema": "Change columns, indexes and foreign keys, and read the SQL before it runs.",
+            "importExport": "Export to CSV, Excel, JSON, Markdown or SQL, and import CSV and SQL files.",
+            "aiMcp": "Use your own AI provider or a local model, and let your coding agent work with your databases over MCP.",
+            "connections": "Reach private servers through SSH, jump hosts included, and set a connection to ask before each change or to stay read-only."
         }
     },
     "testimonials": {
-        "title": "What developers say",
+        "title": "What people say",
         "lead": "Quoted from public posts, each linked to the original.",
         "postOn": "{name} on {platform}",
         "translatedFrom": {
@@ -52,14 +52,14 @@
             "zh": "Translated from Chinese"
         },
         "more": {
-            "one": "{count} more from developers",
-            "other": "{count} more from developers"
+            "one": "{count} more",
+            "other": "{count} more"
         },
         "fewer": "Show fewer"
     },
     "pricing": {
         "title": "Pricing",
-        "lead": "Free to use, with no trial period. Pro and Team add features, and one license covers {deviceLimit} computers, Mac, Windows or Linux."
+        "lead": "Free to use, with no trial period. Pro and Team add features."
     },
     "openSource": {
         "title": "Open source",

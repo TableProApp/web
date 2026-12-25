@@ -6,17 +6,17 @@
     },
     "og": {
         "kicker": "",
-        "title": "Un client database nativo."
+        "title": "Un client database per il lavoro di ogni giorno."
     },
     "hero": {
-        "title": "Un client database nativo.",
-        "subtitle": "Realizzato con il toolkit grafico di ogni piattaforma, TablePro si comporta come le altre tue app.",
+        "title": "Un client database per il lavoro di ogni giorno.",
+        "subtitle": "Cerca una riga, correggi un valore, esegui una query. TablePro è un’app nativa su computer, tablet e telefono.",
         "download": "Scarica",
         "docs": "Documentazione"
     },
     "databases": {
         "title": "Database supportati",
-        "more": "e altri database"
+        "more": "Tutti i database"
     },
     "sponsors": {
         "title": "Sponsor",
@@ -29,21 +29,21 @@
         }
     },
     "features": {
-        "title": "Lavorare con i database",
+        "title": "Il lavoro di ogni giorno, sul tuo sistema",
         "platform": "Mostra l’app su",
         "tabs": "Funzionalità",
         "more": "Maggiori informazioni su {feature}",
         "items": {
-            "querying": "Scrivi SQL con il completamento automatico dal tuo schema, poi eseguilo e leggi i risultati sotto.",
-            "dataEditing": "Modifica le celle nella griglia. Le modifiche attendono il salvataggio e puoi scartarle.",
-            "schema": "Aggiungi e modifica colonne, indici e chiavi esterne. Nulla cambia finché non salvi.",
-            "importExport": "Esporta tabelle e risultati delle query in file, e importa file CSV e SQL.",
-            "aiMcp": "Fai domande sul tuo database in una chat, o lascia che il tuo agente di programmazione ci lavori tramite MCP.",
-            "connections": "Connettiti tramite SSH e TLS e salva i tuoi server come connessioni."
+            "querying": "Scrivi SQL con il completamento dal tuo schema, eseguilo e leggi il piano della query quando è lenta.",
+            "dataEditing": "Filtra le righe che ti servono, modificale nella griglia, guarda l’anteprima dell’SQL, poi salva o scarta.",
+            "schema": "Cambia colonne, indici e chiavi esterne, e leggi l’SQL prima che venga eseguito.",
+            "importExport": "Esporta in CSV, Excel, JSON, Markdown o SQL, e importa file CSV e SQL.",
+            "aiMcp": "Usa il tuo provider di IA o un modello locale, e fai lavorare il tuo agente di programmazione con i database tramite MCP.",
+            "connections": "Raggiungi server privati via SSH, jump host compresi, e imposta una connessione perché chieda prima di ogni modifica o resti in sola lettura."
         }
     },
     "testimonials": {
-        "title": "Cosa dicono gli sviluppatori",
+        "title": "Cosa dice chi lo usa",
         "lead": "Citazioni da post pubblici, ognuna con il link all’originale.",
         "postOn": "{name} su {platform}",
         "translatedFrom": {
@@ -52,14 +52,14 @@
             "zh": "Tradotto dal cinese"
         },
         "more": {
-            "one": "Ancora {count} commento di sviluppatori",
-            "other": "Ancora {count} commenti di sviluppatori"
+            "one": "Ancora {count} commento",
+            "other": "Ancora {count} commenti"
         },
         "fewer": "Mostra meno"
     },
     "pricing": {
         "title": "Prezzi",
-        "lead": "Gratuito, senza periodo di prova. Pro e Team aggiungono funzionalità, e una licenza copre {deviceLimit} computer, Mac, Windows o Linux."
+        "lead": "Gratuito, senza periodo di prova. Pro e Team aggiungono funzionalità."
     },
     "openSource": {
         "title": "Open source",

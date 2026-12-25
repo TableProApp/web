@@ -2,8 +2,10 @@ import { Star } from 'lucide-react';
 import { buttonClasses } from '@/components/ui/button';
 import LocaleLink from '@/components/ui/locale-link';
 import { useGitHubStars } from '@/hooks/use-github-stars';
+import { useI18n } from '@/i18n';
 import { trackDownload } from '@/lib/analytics';
 import { FACTS } from '@/lib/data/facts';
+import { deviceList } from '@/lib/data/platforms';
 import { Band } from './index-bands';
 import type { HomeContent } from './types';
 
@@ -12,6 +14,7 @@ const LINK = 'text-foreground underline decoration-rule-strong underline-offset-
 // The page's last word: what the code is under and who funds it, then the two ways in. It names the team, never a
 // person or a city.
 export default function Closing({ content, download }: { content: HomeContent['openSource']; download: string }) {
+    const { m, fmt } = useI18n();
     const stars = useGitHubStars();
 
     return (
@@ -39,6 +42,7 @@ export default function Closing({ content, download }: { content: HomeContent['o
                     )}
                 </a>
             </div>
+            <p className="type-small mt-5 text-muted-foreground">{fmt(m.platforms.availability.summary, { deviceList: deviceList(m.common.list) })}</p>
         </Band>
     );
 }

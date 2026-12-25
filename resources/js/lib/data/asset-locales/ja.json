@@ -5,6 +5,12 @@
         },
         "caption": null
     },
+    "home-hero-windows": {
+        "alt": {
+            "ja": "ノートパソコン上の Windows 版 TablePro。テーブルを開いています。"
+        },
+        "caption": null
+    },
     "home-hero-linux": {
         "alt": {
             "ja": "Framework のノートパソコン上の Linux 版 TablePro。フィルターした orders テーブルが表示されています。"
@@ -55,7 +61,7 @@
     },
     "mac-home-connections": {
         "alt": {
-            "ja": "Mac 上の TablePro の接続スイッチャー。保存済みのデータベース接続が一覧表示されています。"
+            "ja": "Mac 上の TablePro の接続フォーム。SSH トンネル経由で PostgreSQL データベースに接続する設定です。"
         },
         "caption": null
     },
@@ -92,6 +98,42 @@
     "linux-home-connections": {
         "alt": {
             "ja": "Linux 版 TablePro の接続フォーム。踏み台ホストを経由する SSH トンネルが設定されています。"
+        },
+        "caption": null
+    },
+    "windows-home-querying": {
+        "alt": {
+            "ja": "Windows 版 TablePro の SQL エディタ。クエリの上に列の補完リストが開き、その下に結果が表示されています。"
+        },
+        "caption": null
+    },
+    "windows-home-data-editing": {
+        "alt": {
+            "ja": "Windows 版 TablePro のデータグリッド。category で絞り込まれ、未保存の価格変更が 3 件あります。"
+        },
+        "caption": null
+    },
+    "windows-home-schema": {
+        "alt": {
+            "ja": "Windows 版 TablePro の構造エディタ。新しい列を追加する SQL が実行前に表示されています。"
+        },
+        "caption": null
+    },
+    "windows-home-import-export": {
+        "alt": {
+            "ja": "Windows 版 TablePro の書き出しダイアログ。Excel が選択されています。"
+        },
+        "caption": null
+    },
+    "windows-home-ai-mcp": {
+        "alt": {
+            "ja": "Windows 版 TablePro のアシスタント。注文ステータスごとに売上を合計する SQL クエリで回答しています。"
+        },
+        "caption": null
+    },
+    "windows-home-connections": {
+        "alt": {
+            "ja": "Windows 版 TablePro の接続フォーム。踏み台ホスト経由の SSH トンネルが設定され、Safe Mode がオンです。"
         },
         "caption": null
     },
