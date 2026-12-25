@@ -3279,40 +3279,67 @@
       "locale": "shared",
       "mobile": null,
       "description": {
-        "en": "Saving an edit on a connection at the Safe Mode level: the Touch ID or password prompt over the grid, with the pending statement shown.",
-        "vi": "Lưu một thay đổi trên connection đặt mức Safe Mode: hộp thoại Touch ID hoặc mật khẩu hiện trên data grid, kèm câu lệnh đang chờ chạy.",
-        "es": "Guardar un cambio en una conexión con el nivel Safe Mode: la solicitud de Touch ID o contraseña sobre la cuadrícula, con la instrucción pendiente visible.",
-        "de": "Speichern einer Änderung auf einer Verbindung mit der Stufe Safe Mode: die Aufforderung zu Touch ID oder Passwort über dem Raster, mit der ausstehenden Anweisung.",
-        "fr": "Enregistrement d’une modification sur une connexion au niveau Safe Mode : la demande de Touch ID ou de mot de passe au-dessus de la grille, avec l’instruction en attente affichée.",
-        "ja": "Safe Mode レベルの接続で編集を保存する場面。グリッドの上に Touch ID またはパスワードの確認が表示され、保留中の文も見えます。",
-        "pt-BR": "Salvando uma edição em uma conexão no nível Safe Mode: o pedido de Touch ID ou senha sobre a grade, com a instrução pendente visível.",
-        "zh-Hans": "在 Safe Mode 级别的连接上保存编辑：表格上方显示 Touch ID 或密码提示，并显示待执行语句。",
-        "ko": "Safe Mode 수준의 연결에서 편집을 저장하는 화면. 그리드 위에 Touch ID 또는 암호 프롬프트와 대기 중인 구문이 표시됩니다.",
-        "zh-Hant": "在 Safe Mode 層級的連線上儲存編輯：表格上方顯示 Touch ID 或密碼提示，以及待執行的陳述式。",
-        "it": "Salvataggio di una modifica su una connessione al livello Safe Mode: la richiesta di Touch ID o password sopra la griglia, con l’istruzione in attesa visibile.",
-        "id": "Menyimpan hasil edit pada koneksi dengan level Safe Mode: permintaan Touch ID atau kata sandi di atas grid, dengan pernyataan yang tertunda ditampilkan."
+        "en": "TablePro on a Mac with Safe Mode set to Ask First: before a price edit is saved, a sheet shows the UPDATE statement and waits for Run.",
+        "vi": "TablePro trên Mac với Safe Mode đặt là Ask First: trước khi lưu một thay đổi giá, hộp thoại hiện câu UPDATE và chờ bạn bấm Run.",
+        "es": "TablePro en un Mac con Safe Mode en Ask First: antes de guardar un cambio de precio, una hoja muestra la instrucción UPDATE y espera a que pulses Run.",
+        "de": "TablePro auf einem Mac mit Safe Mode auf Ask First: Bevor eine Preisänderung gespeichert wird, zeigt ein Dialog die UPDATE-Anweisung und wartet auf Run.",
+        "fr": "TablePro sur Mac avec Safe Mode réglé sur Ask First : avant d’enregistrer une modification de prix, une feuille affiche l’instruction UPDATE et attend Run.",
+        "ja": "Safe Mode を Ask First にした Mac の TablePro。価格の変更を保存する前に、シートが UPDATE 文を表示し、Run を待っています。",
+        "pt-BR": "O TablePro em um Mac com o Safe Mode em Ask First: antes de salvar uma alteração de preço, uma folha mostra a instrução UPDATE e aguarda o Run.",
+        "zh-Hans": "Mac 上的 TablePro，Safe Mode 设为 Ask First：保存价格修改前，面板显示 UPDATE 语句并等待点击 Run。",
+        "ko": "Safe Mode를 Ask First로 설정한 Mac의 TablePro. 가격 변경을 저장하기 전에 시트가 UPDATE 문을 보여 주고 Run을 기다립니다.",
+        "zh-Hant": "Mac 上的 TablePro，Safe Mode 設為 Ask First：儲存價格修改前，面板顯示 UPDATE 陳述式並等待點選 Run。",
+        "it": "TablePro su un Mac con Safe Mode impostato su Ask First: prima di salvare una modifica di prezzo, un foglio mostra l’istruzione UPDATE e attende Run.",
+        "id": "TablePro di Mac dengan Safe Mode diatur ke Ask First: sebelum perubahan harga disimpan, sebuah lembar menampilkan pernyataan UPDATE dan menunggu Run."
       },
       "alt": {
-        "en": "TablePro on a Mac asking for Touch ID before it saves an edit on a protected connection.",
-        "vi": "TablePro trên Mac yêu cầu Touch ID trước khi lưu một thay đổi trên connection được bảo vệ.",
-        "es": "TablePro en un Mac pidiendo Touch ID antes de guardar un cambio en una conexión protegida.",
-        "de": "TablePro auf einem Mac fragt nach Touch ID, bevor es eine Änderung auf einer geschützten Verbindung speichert.",
-        "fr": "TablePro sur Mac demande Touch ID avant d’enregistrer une modification sur une connexion protégée.",
-        "ja": "保護された接続で編集を保存する前に、Mac の TablePro が Touch ID を求めています。",
-        "pt-BR": "O TablePro em um Mac pedindo Touch ID antes de salvar uma edição em uma conexão protegida.",
-        "zh-Hans": "Mac 上的 TablePro 在受保护的连接上保存编辑前请求 Touch ID。",
-        "ko": "보호된 연결에서 편집을 저장하기 전에 Touch ID를 요청하는 Mac의 TablePro.",
-        "zh-Hant": "Mac 上的 TablePro 在受保護的連線上儲存編輯前要求 Touch ID。",
-        "it": "TablePro su un Mac che chiede Touch ID prima di salvare una modifica su una connessione protetta.",
-        "id": "TablePro di Mac meminta Touch ID sebelum menyimpan hasil edit pada koneksi yang dilindungi."
+        "en": "TablePro on a Mac with Safe Mode set to Ask First: before a price edit is saved, a sheet shows the UPDATE statement and waits for Run.",
+        "vi": "TablePro trên Mac với Safe Mode đặt là Ask First: trước khi lưu một thay đổi giá, hộp thoại hiện câu UPDATE và chờ bạn bấm Run.",
+        "es": "TablePro en un Mac con Safe Mode en Ask First: antes de guardar un cambio de precio, una hoja muestra la instrucción UPDATE y espera a que pulses Run.",
+        "de": "TablePro auf einem Mac mit Safe Mode auf Ask First: Bevor eine Preisänderung gespeichert wird, zeigt ein Dialog die UPDATE-Anweisung und wartet auf Run.",
+        "fr": "TablePro sur Mac avec Safe Mode réglé sur Ask First : avant d’enregistrer une modification de prix, une feuille affiche l’instruction UPDATE et attend Run.",
+        "ja": "Safe Mode を Ask First にした Mac の TablePro。価格の変更を保存する前に、シートが UPDATE 文を表示し、Run を待っています。",
+        "pt-BR": "O TablePro em um Mac com o Safe Mode em Ask First: antes de salvar uma alteração de preço, uma folha mostra a instrução UPDATE e aguarda o Run.",
+        "zh-Hans": "Mac 上的 TablePro，Safe Mode 设为 Ask First：保存价格修改前，面板显示 UPDATE 语句并等待点击 Run。",
+        "ko": "Safe Mode를 Ask First로 설정한 Mac의 TablePro. 가격 변경을 저장하기 전에 시트가 UPDATE 문을 보여 주고 Run을 기다립니다.",
+        "zh-Hant": "Mac 上的 TablePro，Safe Mode 設為 Ask First：儲存價格修改前，面板顯示 UPDATE 陳述式並等待點選 Run。",
+        "it": "TablePro su un Mac con Safe Mode impostato su Ask First: prima di salvare una modifica di prezzo, un foglio mostra l’istruzione UPDATE e attende Run.",
+        "id": "TablePro di Mac dengan Safe Mode diatur ke Ask First: sebelum perubahan harga disimpan, sebuah lembar menampilkan pernyataan UPDATE dan menunggu Run."
       },
       "caption": null,
       "replacement": {
         "dir": "public/images/features",
         "base": "features-data-editing-safe-mode"
       },
-      "status": "placeholder",
-      "src": null,
+      "status": "supplied",
+      "src": {
+        "light": {
+          "widths": [
+            720,
+            1216,
+            2432
+          ],
+          "formats": [
+            "avif",
+            "webp"
+          ],
+          "width": 2432,
+          "height": 1368
+        },
+        "dark": {
+          "widths": [
+            720,
+            1216,
+            2432
+          ],
+          "formats": [
+            "avif",
+            "webp"
+          ],
+          "width": 2432,
+          "height": 1368
+        }
+      },
       "legacySource": null
     },
     "features-data-editing-rewind": {
@@ -7358,7 +7385,7 @@
       "locale": "shared",
       "mobile": null,
       "description": {
-        "en": "A Beancount ledger at /Users/Shared/books.beancount: the ledger tables in the sidebar and a BQL journal query of expenses with balances.",
+        "en": "A Beancount ledger: the ledger tables in the sidebar and a BQL journal query of expenses with balances.",
         "vi": "Một sổ cái Beancount: các table được dựng từ sổ cái trong sidebar và kết quả của một query BQL.",
         "es": "Un libro de Beancount: sus tablas proyectadas en la barra lateral y el resultado de una consulta BQL.",
         "de": "Ein Beancount-Ledger: seine abgebildeten Tabellen in der Seitenleiste und das Ergebnis einer BQL-Abfrage.",
