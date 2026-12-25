@@ -1,0 +1,137 @@
+{
+    "seo": {
+        "title": "TablePro para Mac: cliente de banco de dados nativo",
+        "description": "Cliente de banco de dados nativo para Mac, em Apple silicon e Intel. Keychain e Touch ID, Atalhos, Raycast, modelos de IA locais e sincronização com o iPhone."
+    },
+    "og": {
+        "kicker": "Mac",
+        "title": "TablePro para Mac"
+    },
+    "header": {
+        "title": "TablePro para Mac",
+        "lead": "Explore, edite e consulte seus bancos de dados em um app nativo para Mac, em Apple silicon e Intel.",
+        "docs": "/mac/quickstart",
+        "asset": "mac-home-data-editing"
+    },
+    "databases": {
+        "title": "Bancos de dados",
+        "notes": [
+            "Os drivers dos bancos de dados mais comuns já vêm no app. Os outros são baixados dentro do app quando você escolhe o banco de dados."
+        ],
+        "more": "e outros"
+    },
+    "bands": [
+        {
+            "id": "keychain",
+            "title": "Keychain e Touch ID",
+            "text": [
+                "Senhas, frases secretas SSH e chaves de IA ficam no seu Keychain. Se a sua equipe as guarda no 1Password, no Vault ou no AWS Secrets Manager, uma conexão pode lê-las de lá.",
+                "Defina uma conexão como <ui>Ask with Touch ID or Password</ui>, e uma alteração nos dados dela espera pela sua impressão digital ou senha."
+            ],
+            "docs": "/mac/safe-mode",
+            "asset": "mac-home-connections"
+        },
+        {
+            "id": "automation",
+            "title": "Atalhos, Siri e Raycast",
+            "text": [
+                "No app Atalhos, <ui>Run Query</ui> passa um número do seu banco de dados para uma notificação, e <ui>Add Rows to Table</ui> insere um arquivo CSV ou JSON. A Siri e o AppleScript também funcionam.",
+                "Pelo Raycast, você pode abrir uma conexão, encontrar uma tabela e executar uma consulta."
+            ],
+            "notes": [
+                "O app Atalhos requer macOS 14 ou posterior."
+            ],
+            "docs": "/mac/apple-shortcuts",
+            "links": [
+                {
+                    "label": "Integrações",
+                    "href": "/integrations"
+                }
+            ]
+        },
+        {
+            "id": "files",
+            "title": "Arquivos CSV sem banco de dados",
+            "text": [
+                "Clique duas vezes em um arquivo CSV, TSV ou JSON no Finder para ordenar, filtrar e limpar os dados como em uma tabela. Seu arquivo só muda quando você pressiona <kbd>⌘S</kbd>. Arquivos do Excel também abrem e são salvos como CSV."
+            ],
+            "docs": "/mac/data-files"
+        },
+        {
+            "id": "ai",
+            "title": "IA que pode ficar no seu Mac",
+            "text": [
+                "Com Ollama, llama.cpp ou MLX, o modelo roda no seu Mac e nada é enviado para lugar nenhum. O Apple Intelligence pode sugerir SQL enquanto você digita e explicar uma consulta. Ou use sua própria conta no Claude, OpenAI, Gemini, GitHub Copilot e outros."
+            ],
+            "notes": [
+                "O Apple Intelligence requer macOS 26 e um Mac compatível."
+            ],
+            "docs": "/mac/ai",
+            "asset": "mac-home-ai-mcp"
+        },
+        {
+            "id": "devices",
+            "title": "Com seu iPhone e iPad",
+            "text": [
+                "O iCloud Sync compartilha conexões, grupos, etiquetas e consultas salvas com o app para iPhone e iPad pela sua própria conta do iCloud. O Handoff abre no outro dispositivo a tabela que você está vendo."
+            ],
+            "paid": [
+                "icloud-sync"
+            ],
+            "docs": "/account/sync",
+            "links": [
+                {
+                    "label": "TablePro para iPhone e iPad",
+                    "href": "/ios"
+                }
+            ],
+            "asset": "diagram-icloud-sync"
+        }
+    ],
+    "more": [
+        {
+            "id": "switch",
+            "title": "Traga suas conexões",
+            "text": [
+                "<ui>Import from Another App</ui> lê {connectionImportApps}, com grupos, configurações de SSH e consultas salvas. <ui>Use Shortcuts From</ui> mantém os atalhos que você já conhece."
+            ]
+        },
+        {
+            "id": "tools",
+            "title": "Cuide de um banco de dados",
+            "text": [
+                "Table Health, Compare & Sync, o painel do servidor, usuários e funções e um depurador para PL/pgSQL e PL/SQL estão no app para Mac."
+            ],
+            "links": [
+                {
+                    "label": "Esquema e administração",
+                    "href": "/features/schema"
+                }
+            ]
+        },
+        {
+            "id": "terminal",
+            "title": "Abas de terminal",
+            "text": [
+                "Abra <code>psql</code>, <code>mysql</code> ou outro cliente já autenticado, ou um shell no servidor por onde passa o seu túnel."
+            ],
+            "links": [
+                {
+                    "label": "Terminal e linha de comando",
+                    "href": "/features/terminal"
+                }
+            ]
+        },
+        {
+            "id": "source",
+            "title": "Código aberto",
+            "text": [
+                "O app é de código aberto sob a AGPLv3."
+            ]
+        }
+    ],
+    "closing": {
+        "title": "Obtenha o TablePro para Mac",
+        "text": "Baixe ou instale com o Homebrew e abra o banco de dados de exemplo para dar uma olhada."
+    }
+}

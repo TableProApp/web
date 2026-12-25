@@ -1,0 +1,128 @@
+{
+    "seo": {
+        "title": "Linux 版 TablePro：原生数据库客户端",
+        "description": "适用于 Linux 的原生数据库客户端，使用 GTK 和 libadwaita 构建。可在 Ubuntu、Fedora 或任何支持 Flatpak 的发行版上安装，支持 Intel、AMD 和 Arm。"
+    },
+    "og": {
+        "kicker": "Linux",
+        "title": "Linux 版 TablePro"
+    },
+    "header": {
+        "title": "Linux 版 TablePro",
+        "lead": "在使用 GTK 和 libadwaita 构建的原生应用中浏览、编辑和查询您的数据库。",
+        "docs": "/linux/quickstart",
+        "asset": "linux-home-data-editing"
+    },
+    "databases": {
+        "title": "数据库",
+        "notes": [
+            "每种数据库都针对其厂商仍在支持的服务器版本进行了测试。不支持 Redis Cluster 和 Sentinel；Redis 键可在表格中读取，但不能在其中编辑。"
+        ]
+    },
+    "bands": [
+        {
+            "id": "connect",
+            "title": "沿用您现有的 SSH 设置",
+            "text": [
+                "隧道通过系统的 OpenSSH 运行，因此 <code>~/.ssh/config</code> 中的名称、您的密钥、agent 和跳板机都与在终端中一样可用。密码保存在桌面的密钥环中。",
+                "SQL Server 接受来自 <code>kinit</code> 的 Kerberos 票据，同一台电脑上的 PostgreSQL 和 MySQL 可通过 Unix 套接字连接。"
+            ],
+            "notes": [
+                "Flatpak 版本与系统的隔离更多：它能读取 <code>~/.ssh</code>，但不能读取 <code>/etc/ssh</code>。"
+            ],
+            "docs": "/linux/connections",
+            "asset": "linux-home-connections"
+        },
+        {
+            "id": "desktop",
+            "title": "融入您的桌面",
+            "text": [
+                "应用跟随您的浅色或深色样式，启动时恢复上次的标签页，并在耗时较长的查询、保存或导出完成时发送通知。表格可用键盘操作，并向屏幕阅读器提供单元格名称。应用提供英语和越南语。"
+            ],
+            "docs": "/linux/keyboard-shortcuts",
+            "asset": "linux-home-querying"
+        },
+        {
+            "id": "terminal",
+            "title": "终端标签页",
+            "text": [
+                "在标签页中打开 <code>psql</code>、<code>mysql</code>、<code>mongosh</code> 或其他客户端，无需再次登录；也可在表旁边打开 shell。<ui>Open SSH Shell</ui> 会打开连接隧道所经服务器上的 shell。",
+                "在任意终端中，<code>tablepro app.sqlite3</code> 可打开文件，<code>tablepro query</code> 可在已保存的连接上运行 SQL。"
+            ],
+            "notes": [
+                "终端标签页和 <code>tablepro query</code> 所需的 MCP 服务器默认关闭，需在首选项中开启。"
+            ],
+            "docs": "/linux/terminal",
+            "links": [
+                {
+                    "label": "终端与命令行",
+                    "href": "/features/terminal"
+                }
+            ]
+        },
+        {
+            "id": "ai",
+            "title": "应用内外的 AI",
+            "text": [
+                "助手使用 Anthropic、OpenAI，或通过 Ollama 在您自己的电脑上运行的模型来回答。它编写 SQL 供您运行，自己从不执行，也不会收到您的行数据。",
+                "要在 Claude Code、Cursor、VS Code 或 Zed 中使用您的数据库，请在首选项中点击相应应用旁的 <ui>Install</ui>。每个连接可分别决定它们能读取数据、能更改数据，还是完全看不到该连接。"
+            ],
+            "docs": "/linux/ai",
+            "asset": "linux-home-ai-mcp"
+        },
+        {
+            "id": "packages",
+            "title": "随系统一起更新",
+            "text": [
+                "Ubuntu、Fedora 和 Flatpak 仓库提供 x86_64 和 arm64 版本，新版本会随系统的其他更新一起到来。软件包需要较新的 Ubuntu 或 Fedora。较旧的版本和其他发行版请使用 Flatpak。"
+            ],
+            "docs": "/linux/install",
+            "links": [
+                {
+                    "label": "安装命令",
+                    "href": "/download#linux"
+                }
+            ]
+        }
+    ],
+    "more": [
+        {
+            "id": "switch",
+            "title": "带上您的连接",
+            "text": [
+                "<ui>Import from Another App</ui> 读取 TablePlus、DBeaver、DataGrip、Beekeeper Studio、Navicat 和 DBX。其他应用保存在密钥环中的密码会留在原处。"
+            ]
+        },
+        {
+            "id": "files",
+            "title": "您的文件",
+            "text": [
+                "连接保存在 <code>~/.config/tablepro</code>，历史保存在 <code>~/.local/state/tablepro</code>，您知道该备份什么。"
+            ]
+        },
+        {
+            "id": "limits",
+            "title": "仅在 Mac 应用中提供",
+            "text": [
+                "更多数据库的驱动、Compare & Sync、Data Rewind、Table Health 和例程调试器在 Mac 版 TablePro 中。在 Linux 上，SSH 是唯一的隧道类型，目前还没有同步功能。"
+            ],
+            "links": [
+                {
+                    "label": "Mac 版 TablePro",
+                    "href": "/mac"
+                }
+            ]
+        },
+        {
+            "id": "source",
+            "title": "开源",
+            "text": [
+                "应用采用 AGPLv3 开源。其驱动和 SSH 代码与 Windows 应用共用。"
+            ]
+        }
+    ],
+    "closing": {
+        "title": "获取 Linux 版 TablePro",
+        "text": "添加适用于您的发行版的仓库，然后打开示例数据库四处看看。"
+    }
+}

@@ -12,6 +12,7 @@ use App\Http\Controllers\HomeController;
 use App\Http\Controllers\IntegrationController;
 use App\Http\Controllers\IosController;
 use App\Http\Controllers\LegalController;
+use App\Http\Controllers\PlatformController;
 use App\Http\Controllers\PricingController;
 use App\Http\Controllers\RoadmapController;
 use App\Http\Controllers\SecurityController;
@@ -58,6 +59,9 @@ use Illuminate\Support\Facades\Route;
 
 Route::get('/', HomeController::class)->name('landing.home');
 Route::get('/download', DownloadController::class)->name('landing.download');
+Route::get('/mac', [PlatformController::class, 'mac'])->name('landing.mac');
+Route::get('/windows', [PlatformController::class, 'windows'])->name('landing.windows');
+Route::get('/linux', [PlatformController::class, 'linux'])->name('landing.linux');
 Route::get('/ios', IosController::class)->name('landing.ios');
 Route::get('/pricing', PricingController::class)->name('landing.pricing');
 Route::get('/faq', FaqController::class)->name('landing.faq');

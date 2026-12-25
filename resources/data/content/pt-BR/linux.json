@@ -1,0 +1,128 @@
+{
+    "seo": {
+        "title": "TablePro para Linux: cliente de banco de dados nativo",
+        "description": "Cliente de banco de dados nativo para Linux, feito com GTK e libadwaita. Instale no Ubuntu, Fedora ou em qualquer distribuição com Flatpak, em Intel, AMD e Arm."
+    },
+    "og": {
+        "kicker": "Linux",
+        "title": "TablePro para Linux"
+    },
+    "header": {
+        "title": "TablePro para Linux",
+        "lead": "Explore, edite e consulte seus bancos de dados em um app nativo, feito com GTK e libadwaita.",
+        "docs": "/linux/quickstart",
+        "asset": "linux-home-data-editing"
+    },
+    "databases": {
+        "title": "Bancos de dados",
+        "notes": [
+            "Cada um é testado com as versões do servidor que o fornecedor ainda mantém. Redis Cluster e Sentinel não funcionam, e as chaves do Redis podem ser lidas na grade, mas não editadas nela."
+        ]
+    },
+    "bands": [
+        {
+            "id": "connect",
+            "title": "A configuração de SSH que você já tem",
+            "text": [
+                "Os túneis passam pelo OpenSSH do sistema, então os nomes no seu <code>~/.ssh/config</code>, suas chaves, seu agente e seus jump hosts funcionam como em um terminal. As senhas vão para o chaveiro do seu desktop.",
+                "O SQL Server aceita o ticket Kerberos do <code>kinit</code>, e o PostgreSQL e o MySQL no mesmo computador conectam por um socket Unix."
+            ],
+            "notes": [
+                "O Flatpak fica mais isolado do seu sistema: ele lê <code>~/.ssh</code>, mas não <code>/etc/ssh</code>."
+            ],
+            "docs": "/linux/connections",
+            "asset": "linux-home-connections"
+        },
+        {
+            "id": "desktop",
+            "title": "Em casa no seu desktop",
+            "text": [
+                "O app segue seu estilo claro ou escuro, abre com as abas que você deixou e envia uma notificação quando uma consulta, um salvamento ou uma exportação demorada termina. A grade funciona pelo teclado e informa os nomes das células aos leitores de tela. O app está em inglês e vietnamita."
+            ],
+            "docs": "/linux/keyboard-shortcuts",
+            "asset": "linux-home-querying"
+        },
+        {
+            "id": "terminal",
+            "title": "Abas de terminal",
+            "text": [
+                "Abra <code>psql</code>, <code>mysql</code>, <code>mongosh</code> ou outro cliente em uma aba, já autenticado, ou um shell ao lado das suas tabelas. <ui>Open SSH Shell</ui> abre um no servidor por onde passa o túnel da sua conexão.",
+                "Em qualquer terminal, <code>tablepro app.sqlite3</code> abre um arquivo, e <code>tablepro query</code> executa SQL em uma conexão salva."
+            ],
+            "notes": [
+                "As abas de terminal e o servidor MCP de que <code>tablepro query</code> precisa ficam desativados até você ativá-los nas preferências."
+            ],
+            "docs": "/linux/terminal",
+            "links": [
+                {
+                    "label": "Terminal e linha de comando",
+                    "href": "/features/terminal"
+                }
+            ]
+        },
+        {
+            "id": "ai",
+            "title": "IA, dentro e fora do app",
+            "text": [
+                "O assistente responde com Anthropic, OpenAI ou um modelo no seu próprio computador pelo Ollama. Ele escreve SQL para você executar, nunca executa nenhum por conta própria e não recebe suas linhas.",
+                "Para usar seus bancos de dados no Claude Code, Cursor, VS Code ou Zed, clique em <ui>Install</ui> ao lado do app nas preferências. Cada conexão decide se eles podem ler, alterar dados ou nem vê-la."
+            ],
+            "docs": "/linux/ai",
+            "asset": "linux-home-ai-mcp"
+        },
+        {
+            "id": "packages",
+            "title": "Atualizações com o seu sistema",
+            "text": [
+                "Os repositórios do Ubuntu, do Fedora e do Flatpak têm builds para x86_64 e arm64, e as novas versões chegam com o resto das suas atualizações. Os pacotes precisam de um Ubuntu ou Fedora recente. Versões mais antigas e outras distribuições usam o Flatpak."
+            ],
+            "docs": "/linux/install",
+            "links": [
+                {
+                    "label": "Comandos de instalação",
+                    "href": "/download#linux"
+                }
+            ]
+        }
+    ],
+    "more": [
+        {
+            "id": "switch",
+            "title": "Traga suas conexões",
+            "text": [
+                "<ui>Import from Another App</ui> lê TablePlus, DBeaver, DataGrip, Beekeeper Studio, Navicat e DBX. As senhas que o outro app guarda no chaveiro ficam lá."
+            ]
+        },
+        {
+            "id": "files",
+            "title": "Seus arquivos",
+            "text": [
+                "As conexões ficam em <code>~/.config/tablepro</code> e o histórico em <code>~/.local/state/tablepro</code>, então você sabe do que fazer backup."
+            ]
+        },
+        {
+            "id": "limits",
+            "title": "Só no app para Mac",
+            "text": [
+                "Drivers para mais bancos de dados, Compare & Sync, Data Rewind, Table Health e o depurador de rotinas estão no TablePro para Mac. No Linux, SSH é o único tipo de túnel, e ainda não há sincronização."
+            ],
+            "links": [
+                {
+                    "label": "TablePro para Mac",
+                    "href": "/mac"
+                }
+            ]
+        },
+        {
+            "id": "source",
+            "title": "Código aberto",
+            "text": [
+                "O app é de código aberto sob a AGPLv3. O código de drivers e de SSH é compartilhado com o app para Windows."
+            ]
+        }
+    ],
+    "closing": {
+        "title": "Obtenha o TablePro para Linux",
+        "text": "Adicione o repositório da sua distribuição e abra o banco de dados de exemplo para dar uma olhada."
+    }
+}

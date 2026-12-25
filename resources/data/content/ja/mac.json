@@ -1,0 +1,137 @@
+{
+    "seo": {
+        "title": "Mac 版 TablePro：ネイティブデータベースクライアント",
+        "description": "Apple silicon と Intel の Mac 向けネイティブデータベースクライアント。キーチェーンと Touch ID、ショートカット、Raycast、ローカル AI モデル、iPhone との同期に対応します。"
+    },
+    "og": {
+        "kicker": "Mac",
+        "title": "Mac 版 TablePro"
+    },
+    "header": {
+        "title": "Mac 版 TablePro",
+        "lead": "Apple silicon と Intel に対応したネイティブな Mac アプリで、データベースを閲覧・編集し、クエリを実行できます。",
+        "docs": "/mac/quickstart",
+        "asset": "mac-home-data-editing"
+    },
+    "databases": {
+        "title": "データベース",
+        "notes": [
+            "よく使われるデータベースのドライバーは内蔵しています。その他のドライバーは、データベースを選ぶとアプリ内でダウンロードされます。"
+        ],
+        "more": "その他"
+    },
+    "bands": [
+        {
+            "id": "keychain",
+            "title": "Touch ID とキーチェーン",
+            "text": [
+                "パスワード、SSH のパスフレーズ、AI のキーはキーチェーンに保存されます。チームで 1Password、Vault、AWS Secrets Manager を使っている場合は、接続がそこからパスワードを読み取れます。",
+                "接続を <ui>Ask with Touch ID or Password</ui> に設定すると、データの変更は指紋またはパスワードで認証するまで実行されません。"
+            ],
+            "docs": "/mac/safe-mode",
+            "asset": "mac-home-connections"
+        },
+        {
+            "id": "automation",
+            "title": "ショートカット、Siri と Raycast",
+            "text": [
+                "ショートカットアプリでは、<ui>Run Query</ui> でデータベースの数値を通知に渡し、<ui>Add Rows to Table</ui> で CSV や JSON のファイルを挿入できます。Siri と AppleScript にも対応します。",
+                "Raycast からは、接続を開き、テーブルを探し、クエリを実行できます。"
+            ],
+            "notes": [
+                "ショートカットには macOS 14 以降が必要です。"
+            ],
+            "docs": "/mac/apple-shortcuts",
+            "links": [
+                {
+                    "label": "連携",
+                    "href": "/integrations"
+                }
+            ]
+        },
+        {
+            "id": "files",
+            "title": "データベースなしで CSV ファイルを開く",
+            "text": [
+                "Finder で CSV、TSV、JSON のファイルをダブルクリックすると、テーブルのように並べ替え、絞り込み、整理ができます。<kbd>⌘S</kbd> を押すまでファイルは変わりません。Excel ファイルも開けて、CSV として保存されます。"
+            ],
+            "docs": "/mac/data-files"
+        },
+        {
+            "id": "ai",
+            "title": "Mac の中で完結できる AI",
+            "text": [
+                "Ollama、llama.cpp、MLX を使うと、モデルは Mac 上で動き、データはどこにも送信されません。Apple Intelligence は、入力中の SQL の候補表示とクエリの説明に使えます。Claude、OpenAI、Gemini、GitHub Copilot など、自分のアカウントも使えます。"
+            ],
+            "notes": [
+                "Apple Intelligence には macOS 26 と対応する Mac が必要です。"
+            ],
+            "docs": "/mac/ai",
+            "asset": "mac-home-ai-mcp"
+        },
+        {
+            "id": "devices",
+            "title": "iPhone・iPad と一緒に使う",
+            "text": [
+                "iCloud Sync は、自分の iCloud アカウントを通じて、接続、グループ、タグ、保存済みクエリを iPhone・iPad アプリと共有します。Handoff を使うと、表示中のテーブルをもう一方のデバイスで開けます。"
+            ],
+            "paid": [
+                "icloud-sync"
+            ],
+            "docs": "/account/sync",
+            "links": [
+                {
+                    "label": "iPhone・iPad 版 TablePro",
+                    "href": "/ios"
+                }
+            ],
+            "asset": "diagram-icloud-sync"
+        }
+    ],
+    "more": [
+        {
+            "id": "switch",
+            "title": "接続を移行",
+            "text": [
+                "<ui>Import from Another App</ui> は {connectionImportApps} から、グループ、SSH 設定、保存済みクエリも含めて読み取ります。<ui>Use Shortcuts From</ui> を使えば、慣れたキー操作をそのまま使えます。"
+            ]
+        },
+        {
+            "id": "tools",
+            "title": "データベースの管理",
+            "text": [
+                "Table Health、Compare & Sync、サーバーダッシュボード、ユーザーとロール、PL/pgSQL と PL/SQL のデバッガーを Mac アプリで使えます。"
+            ],
+            "links": [
+                {
+                    "label": "スキーマと管理",
+                    "href": "/features/schema"
+                }
+            ]
+        },
+        {
+            "id": "terminal",
+            "title": "ターミナルタブ",
+            "text": [
+                "<code>psql</code> や <code>mysql</code> などのクライアントをサインイン済みの状態で開けます。トンネルの経由先サーバーのシェルも開けます。"
+            ],
+            "links": [
+                {
+                    "label": "ターミナルとコマンドライン",
+                    "href": "/features/terminal"
+                }
+            ]
+        },
+        {
+            "id": "source",
+            "title": "オープンソース",
+            "text": [
+                "アプリは AGPLv3 のオープンソースです。"
+            ]
+        }
+    ],
+    "closing": {
+        "title": "Mac 版 TablePro を入手",
+        "text": "ダウンロードするか Homebrew でインストールし、サンプルデータベースを開いて試してみてください。"
+    }
+}

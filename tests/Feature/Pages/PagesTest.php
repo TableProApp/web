@@ -19,6 +19,9 @@ function pageFamilies(): array
     return [
         'landing.home' => ['Home', ['content.hero.title', 'engines.0.path', 'apiOrigin', 'testimonials.0.featured']],
         'landing.download' => ['Download', ['content', 'mac', 'release', 'unreleased']],
+        'landing.mac' => ['Platform', ['content.bands.0.text', 'platform.requirements', 'engines.0.name', 'labels']],
+        'landing.windows' => ['Platform', ['content.bands.0.text', 'platform.storeUrl', 'engines.0.name', 'labels']],
+        'landing.linux' => ['Platform', ['content.bands.0.text', 'platform.distributions', 'engines.0.name', 'labels']],
         'landing.ios' => ['Ios', ['content', 'ios', 'engines']],
         'landing.pricing' => ['Pricing', ['content', 'apiOrigin', 'paidFeatures']],
         'landing.teams' => ['Teams', ['content.header.title', 'content.includes.team.items', 'content.seats.rows', 'organizationProfiles']],

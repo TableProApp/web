@@ -8,7 +8,7 @@ use App\Support\Localization\Locales;
 use App\Support\Pricing\Campaign;
 
 /**
- * The one-off pages: home, download, iOS, pricing, teams, FAQ, about, security, sponsors, the roadmap, the dated sale and the blog index.
+ * The one-off pages: home, download, Mac, Windows, Linux, iOS, pricing, teams, FAQ, about, security, sponsors, the roadmap, the dated sale and the blog index.
  *
  * Each renders in a locale when `resources/data/content/{locale}/{page}.json`
  * exists, and is indexable there unless that file sets `seo.indexable` to
@@ -28,6 +28,9 @@ final class StaticPages implements PageFamily
     public const PAGES = [
         'landing.home' => 'home',
         'landing.download' => 'download',
+        'landing.mac' => 'mac',
+        'landing.windows' => 'windows',
+        'landing.linux' => 'linux',
         'landing.ios' => 'ios',
         'landing.pricing' => 'pricing',
         'landing.teams' => 'teams',
@@ -48,6 +51,9 @@ final class StaticPages implements PageFamily
         'landing.black-friday' => 'campaign',
         'landing.pricing' => 'pricing',
         'landing.download' => 'page',
+        'landing.mac' => 'page',
+        'landing.windows' => 'page',
+        'landing.linux' => 'page',
         'landing.ios' => 'page',
         'landing.teams' => 'page',
         'landing.faq' => 'page',

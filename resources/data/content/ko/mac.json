@@ -1,0 +1,137 @@
+{
+    "seo": {
+        "title": "Mac용 TablePro: 네이티브 데이터베이스 클라이언트",
+        "description": "Apple silicon 및 Intel Mac용 네이티브 데이터베이스 클라이언트입니다. 키체인과 Touch ID, Apple 단축어, Raycast, 로컬 AI 모델을 지원하고 iPhone과 동기화합니다."
+    },
+    "og": {
+        "kicker": "Mac",
+        "title": "Mac용 TablePro"
+    },
+    "header": {
+        "title": "Mac용 TablePro",
+        "lead": "Apple silicon과 Intel을 지원하는 네이티브 Mac 앱에서 데이터베이스를 탐색하고 편집하며 쿼리하세요.",
+        "docs": "/mac/quickstart",
+        "asset": "mac-home-data-editing"
+    },
+    "databases": {
+        "title": "데이터베이스",
+        "notes": [
+            "많이 쓰는 데이터베이스의 드라이버는 내장되어 있습니다. 나머지는 데이터베이스를 선택하면 앱 안에서 다운로드됩니다."
+        ],
+        "more": "그 외"
+    },
+    "bands": [
+        {
+            "id": "keychain",
+            "title": "키체인 및 Touch ID",
+            "text": [
+                "암호, SSH 암호 구문, AI 키는 키체인에 보관됩니다. 팀에서 1Password, Vault, AWS Secrets Manager에 암호를 보관한다면 연결이 그곳에서 읽어 올 수 있습니다.",
+                "연결을 <ui>Touch ID 또는 암호로 확인</ui> (Ask with Touch ID or Password)으로 설정하면 데이터를 변경하기 전에 지문이나 암호 확인을 기다립니다."
+            ],
+            "docs": "/mac/safe-mode",
+            "asset": "mac-home-connections"
+        },
+        {
+            "id": "automation",
+            "title": "단축어, Siri 및 Raycast",
+            "text": [
+                "단축어 앱에서 <ui>쿼리 실행</ui> (Run Query)은 데이터베이스의 숫자를 알림으로 넘기고, <ui>테이블에 여러 행 추가</ui> (Add Rows to Table)는 CSV 또는 JSON 파일을 삽입합니다. Siri와 AppleScript도 사용할 수 있습니다.",
+                "Raycast에서는 연결을 열고, 테이블을 찾고, 쿼리를 실행할 수 있습니다."
+            ],
+            "notes": [
+                "단축어에는 macOS 14 이상이 필요합니다."
+            ],
+            "docs": "/mac/apple-shortcuts",
+            "links": [
+                {
+                    "label": "통합",
+                    "href": "/integrations"
+                }
+            ]
+        },
+        {
+            "id": "files",
+            "title": "데이터베이스 없이 여는 CSV 파일",
+            "text": [
+                "Finder에서 CSV, TSV, JSON 파일을 두 번 클릭하면 테이블처럼 정렬하고, 필터링하고, 정리할 수 있습니다. <kbd>⌘S</kbd>를 누르기 전까지 파일은 바뀌지 않습니다. Excel 파일도 열리며 CSV로 저장됩니다."
+            ],
+            "docs": "/mac/data-files"
+        },
+        {
+            "id": "ai",
+            "title": "Mac 안에서 실행할 수 있는 AI",
+            "text": [
+                "Ollama, llama.cpp, MLX를 쓰면 모델이 Mac에서 실행되고 아무것도 외부로 전송되지 않습니다. Apple Intelligence는 입력하는 동안 SQL을 제안하고 쿼리를 설명할 수 있습니다. Claude, OpenAI, Gemini, GitHub Copilot 등 사용 중인 계정을 연결해도 됩니다."
+            ],
+            "notes": [
+                "Apple Intelligence에는 macOS 26과 이를 지원하는 Mac이 필요합니다."
+            ],
+            "docs": "/mac/ai",
+            "asset": "mac-home-ai-mcp"
+        },
+        {
+            "id": "devices",
+            "title": "iPhone 및 iPad와 함께 사용",
+            "text": [
+                "iCloud Sync는 자신의 iCloud 계정을 통해 연결, 그룹, 태그, 저장된 쿼리를 iPhone 및 iPad 앱과 공유합니다. Handoff는 지금 보고 있는 테이블을 다른 기기에서 엽니다."
+            ],
+            "paid": [
+                "icloud-sync"
+            ],
+            "docs": "/account/sync",
+            "links": [
+                {
+                    "label": "iPhone 및 iPad용 TablePro",
+                    "href": "/ios"
+                }
+            ],
+            "asset": "diagram-icloud-sync"
+        }
+    ],
+    "more": [
+        {
+            "id": "switch",
+            "title": "연결 가져오기",
+            "text": [
+                "<ui>다른 앱에서 가져오기</ui> (Import from Another App)은 {connectionImportApps}에서 그룹, SSH 설정, 저장된 쿼리까지 읽어 옵니다. <ui>다음 앱의 단축키 사용</ui> (Use Shortcuts From)을 쓰면 익숙한 키를 그대로 쓸 수 있습니다."
+            ]
+        },
+        {
+            "id": "tools",
+            "title": "데이터베이스 관리",
+            "text": [
+                "Table Health, Compare & Sync, 서버 대시보드, 사용자 및 역할, PL/pgSQL과 PL/SQL용 디버거가 Mac 앱에 있습니다."
+            ],
+            "links": [
+                {
+                    "label": "스키마 및 관리",
+                    "href": "/features/schema"
+                }
+            ]
+        },
+        {
+            "id": "terminal",
+            "title": "터미널 탭",
+            "text": [
+                "<code>psql</code>, <code>mysql</code> 등의 클라이언트를 로그인된 상태로 열거나, 터널이 거치는 서버의 셸을 여세요."
+            ],
+            "links": [
+                {
+                    "label": "터미널 및 명령줄",
+                    "href": "/features/terminal"
+                }
+            ]
+        },
+        {
+            "id": "source",
+            "title": "오픈 소스",
+            "text": [
+                "앱은 AGPLv3로 공개된 오픈 소스입니다."
+            ]
+        }
+    ],
+    "closing": {
+        "title": "Mac용 TablePro 받기",
+        "text": "다운로드하거나 Homebrew로 설치한 뒤 샘플 데이터베이스를 열어 둘러보세요."
+    }
+}

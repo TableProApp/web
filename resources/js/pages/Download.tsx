@@ -154,6 +154,13 @@ export default function Download({ content, release, mac, ios, windows, linux, u
             : content.linux.flatpak;
     };
 
+    const pageLink = (href: string, devices: string[]) => (
+        <LocaleLink href={href} className={textLinkClasses('standalone')}>
+            {fmt(content.ios.link, { devices: joinList(devices, m.common.shortList) })}
+            <span aria-hidden="true">→</span>
+        </LocaleLink>
+    );
+
     return (
         <LandingLayout>
             <SEOHead
@@ -217,6 +224,7 @@ export default function Download({ content, release, mac, ios, windows, linux, u
                         />
                     </div>
                 )}
+                <p className="mt-8">{pageLink('/mac', mac.deviceNames)}</p>
             </BandFrame>
 
             {windows !== null && windows.storeUrl !== null && (
@@ -233,6 +241,7 @@ export default function Download({ content, release, mac, ios, windows, linux, u
                     <div className="mt-6">
                         <WindowsDownload href={windows.storeUrl} variant="secondary" location="download-page-microsoft-store" />
                     </div>
+                    <p className="mt-6">{pageLink('/windows', windows.deviceNames)}</p>
                 </BandFrame>
             )}
 
@@ -267,7 +276,8 @@ export default function Download({ content, release, mac, ios, windows, linux, u
                             );
                         })}
                     </div>
-                    <p className="mt-8">
+                    <p className="mt-8 flex flex-wrap gap-x-6 gap-y-2">
+                        {pageLink('/linux', linux.deviceNames)}
                         <TextLink
                             href={linux.release?.releaseUrl ?? release.releasesUrl}
                             kind="standalone"
@@ -290,10 +300,7 @@ export default function Download({ content, release, mac, ios, windows, linux, u
                             ) : (
                                 <p className="type-small text-muted-foreground">{fmt(content.hero.requires, { requirement: requirementLine(ios.requirements, m.platforms) })}</p>
                             )}
-                            <LocaleLink href="/ios" className={textLinkClasses('standalone')}>
-                                {fmt(content.ios.link, { devices: joinList(ios.deviceNames, m.common.shortList) })}
-                                <span aria-hidden="true">→</span>
-                            </LocaleLink>
+                            {pageLink('/ios', ios.deviceNames)}
                         </div>
                         {/* For a desktop reader with a phone at hand; never on the phone itself. */}
                         {store !== null && (

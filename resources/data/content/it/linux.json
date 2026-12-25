@@ -1,0 +1,128 @@
+{
+    "seo": {
+        "title": "TablePro per Linux: un client database nativo",
+        "description": "Client database nativo per Linux, realizzato con GTK e libadwaita. Installalo su Ubuntu, Fedora o qualsiasi distribuzione con Flatpak, su Intel, AMD e Arm."
+    },
+    "og": {
+        "kicker": "Linux",
+        "title": "TablePro per Linux"
+    },
+    "header": {
+        "title": "TablePro per Linux",
+        "lead": "Esplora, modifica e interroga i tuoi database in un’app nativa, realizzata con GTK e libadwaita.",
+        "docs": "/linux/quickstart",
+        "asset": "linux-home-data-editing"
+    },
+    "databases": {
+        "title": "Database",
+        "notes": [
+            "Ognuno è testato con le versioni del server che il produttore supporta ancora. Redis Cluster e Sentinel non funzionano, e le chiavi Redis si possono leggere nella griglia, ma non modificare lì."
+        ]
+    },
+    "bands": [
+        {
+            "id": "connect",
+            "title": "La configurazione SSH che hai già",
+            "text": [
+                "I tunnel passano per l’OpenSSH di sistema, quindi i nomi nel tuo <code>~/.ssh/config</code>, le chiavi, l’agente e i jump host funzionano come in un terminale. Le password vanno nel portachiavi del tuo desktop.",
+                "SQL Server accetta il ticket Kerberos di <code>kinit</code>, e PostgreSQL e MySQL sullo stesso computer si connettono tramite un socket Unix."
+            ],
+            "notes": [
+                "Il Flatpak è più isolato dal tuo sistema: legge <code>~/.ssh</code> ma non <code>/etc/ssh</code>."
+            ],
+            "docs": "/linux/connections",
+            "asset": "linux-home-connections"
+        },
+        {
+            "id": "desktop",
+            "title": "A suo agio sul tuo desktop",
+            "text": [
+                "L’app segue il tuo stile chiaro o scuro, si apre con le schede che avevi lasciato e invia una notifica quando finisce una query, un salvataggio o un’esportazione di lunga durata. La griglia si usa dalla tastiera e indica i nomi delle celle agli screen reader. L’app è in inglese e vietnamita."
+            ],
+            "docs": "/linux/keyboard-shortcuts",
+            "asset": "linux-home-querying"
+        },
+        {
+            "id": "terminal",
+            "title": "Schede del terminale",
+            "text": [
+                "Apri <code>psql</code>, <code>mysql</code>, <code>mongosh</code> o un altro client in una scheda, già autenticato, oppure una shell accanto alle tue tabelle. <ui>Open SSH Shell</ui> ne apre una sul server attraverso cui passa il tunnel della connessione.",
+                "Da qualsiasi terminale, <code>tablepro app.sqlite3</code> apre un file, e <code>tablepro query</code> esegue SQL su una connessione salvata."
+            ],
+            "notes": [
+                "Le schede del terminale e il server MCP di cui <code>tablepro query</code> ha bisogno sono disattivati finché non li attivi nelle preferenze."
+            ],
+            "docs": "/linux/terminal",
+            "links": [
+                {
+                    "label": "Terminale e riga di comando",
+                    "href": "/features/terminal"
+                }
+            ]
+        },
+        {
+            "id": "ai",
+            "title": "IA, dentro e fuori dall’app",
+            "text": [
+                "L’assistente risponde con Anthropic, OpenAI o un modello sul tuo computer tramite Ollama. Scrive SQL che esegui tu, non ne esegue mai da solo e non riceve le tue righe.",
+                "Per usare i tuoi database da Claude Code, Cursor, VS Code o Zed, fai clic su <ui>Install</ui> accanto all’app nelle preferenze. Ogni connessione decide se possono leggere, modificare i dati o non vederla affatto."
+            ],
+            "docs": "/linux/ai",
+            "asset": "linux-home-ai-mcp"
+        },
+        {
+            "id": "packages",
+            "title": "Aggiornamenti con il tuo sistema",
+            "text": [
+                "I repository per Ubuntu, Fedora e Flatpak hanno build per x86_64 e arm64, e le nuove versioni arrivano con gli altri aggiornamenti. I pacchetti richiedono una versione recente di Ubuntu o Fedora. Le versioni precedenti e le altre distribuzioni usano il Flatpak."
+            ],
+            "docs": "/linux/install",
+            "links": [
+                {
+                    "label": "Comandi di installazione",
+                    "href": "/download#linux"
+                }
+            ]
+        }
+    ],
+    "more": [
+        {
+            "id": "switch",
+            "title": "Porta le tue connessioni",
+            "text": [
+                "<ui>Import from Another App</ui> legge TablePlus, DBeaver, DataGrip, Beekeeper Studio, Navicat e DBX. Le password che l’altra app conserva nel portachiavi restano lì."
+            ]
+        },
+        {
+            "id": "files",
+            "title": "I tuoi file",
+            "text": [
+                "Le connessioni sono in <code>~/.config/tablepro</code> e la cronologia in <code>~/.local/state/tablepro</code>, quindi sai di cosa fare il backup."
+            ]
+        },
+        {
+            "id": "limits",
+            "title": "Solo nell’app per Mac",
+            "text": [
+                "I driver per altri database, Compare & Sync, Data Rewind, Table Health e il debugger delle routine sono in TablePro per Mac. Su Linux, SSH è l’unico tipo di tunnel, e la sincronizzazione non c’è ancora."
+            ],
+            "links": [
+                {
+                    "label": "TablePro per Mac",
+                    "href": "/mac"
+                }
+            ]
+        },
+        {
+            "id": "source",
+            "title": "Open source",
+            "text": [
+                "L’app è open source sotto licenza AGPLv3. Il codice dei driver e di SSH è condiviso con l’app per Windows."
+            ]
+        }
+    ],
+    "closing": {
+        "title": "Ottieni TablePro per Linux",
+        "text": "Aggiungi il repository per la tua distribuzione, poi apri il database di esempio per dare un’occhiata."
+    }
+}

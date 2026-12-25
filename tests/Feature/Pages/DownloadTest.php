@@ -372,7 +372,7 @@ it('gives a Windows reader the Microsoft Store, the band between the Mac and Lin
         ->and($sections)->toBe(['top', 'mac', 'windows', 'linux', 'ios', 'older-versions'])
         ->and(downloadText($document->querySelector('#windows h2')))->toBe('Windows')
         ->and(downloadText($document->querySelector('#windows p')))->toBe('Requires Windows 10 version 1809 or later, on x64 or Arm64. It installs from the Microsoft Store, which keeps it up to date.')
-        ->and(array_map(fn(Dom\Element $link): string => (string) $link->getAttribute('href'), iterator_to_array($document->querySelectorAll('#windows a[href]'))))->toBe([$store])
+        ->and(array_map(fn(Dom\Element $link): string => (string) $link->getAttribute('href'), iterator_to_array($document->querySelectorAll('#windows a[href]'))))->toBe([$store, '/windows'])
         ->and($document->querySelector('#windows pre'))->toBeNull()
         ->and(downloadText(downloadHeroFor($document, 'other')['action'][0] ?? null))->toBe('TablePro runs on Mac, Windows, Linux, iPhone and iPad.')
         ->and(collect(downloadJsonLdIds($document))->filter(fn(string $id): bool => str_ends_with($id, '#windows-app')))->toHaveCount(1);

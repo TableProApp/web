@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\FeatureController;
 use App\Http\Controllers\IosController;
 use App\Services\Legal\LegalDocuments;
 use App\Support\Assets\AssetManifest;
@@ -88,6 +89,7 @@ it('preloads the LCP image only once it is supplied', function (string $path, Cl
     get($path)->assertOk()->assertInertia(fn(AssertableInertia $page) => $page->where('lcpAsset', $descriptor(app(AssetManifest::class))));
 })->with([
     'home' => ['/', fn(AssetManifest $assets): ?array => $assets->lcpDescriptor('home-hero-mac', 'en')],
+    'Mac' => ['/mac', fn(AssetManifest $assets): ?array => $assets->lcpDescriptor('mac-home-data-editing', 'en', priority: true, sizes: FeatureController::HERO_SIZES)],
     'iPhone and iPad' => ['/ios', fn(AssetManifest $assets): ?array => $assets->lcpDescriptor('ios-hero-ipad', 'en', priority: true, sizes: IosController::HERO_SIZES, media: AssetManifest::WIDE_MEDIA)],
 ]);
 

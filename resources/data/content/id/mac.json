@@ -1,0 +1,137 @@
+{
+    "seo": {
+        "title": "TablePro untuk Mac: klien database native",
+        "description": "Klien database native untuk Mac, di Apple silicon dan Intel. Rantai Kunci dan Touch ID, Pintasan Apple, Raycast, model AI lokal, dan sinkronisasi iPhone."
+    },
+    "og": {
+        "kicker": "Mac",
+        "title": "TablePro untuk Mac"
+    },
+    "header": {
+        "title": "TablePro untuk Mac",
+        "lead": "Telusuri, edit, dan kueri database Anda di aplikasi Mac native, di Apple silicon dan Intel.",
+        "docs": "/mac/quickstart",
+        "asset": "mac-home-data-editing"
+    },
+    "databases": {
+        "title": "Database",
+        "notes": [
+            "Driver untuk database yang umum sudah terpasang. Driver lainnya diunduh di dalam aplikasi saat Anda memilih database-nya."
+        ],
+        "more": "dan lainnya"
+    },
+    "bands": [
+        {
+            "id": "keychain",
+            "title": "Rantai Kunci dan Touch ID",
+            "text": [
+                "Kata sandi, frasa sandi SSH, dan kunci AI tetap berada di Rantai Kunci Anda. Jika tim Anda menyimpan kata sandi di 1Password, Vault, atau AWS Secrets Manager, koneksi dapat membacanya dari sana.",
+                "Atur koneksi ke <ui>Ask with Touch ID or Password</ui>, dan perubahan pada datanya menunggu sidik jari atau kata sandi Anda."
+            ],
+            "docs": "/mac/safe-mode",
+            "asset": "mac-home-connections"
+        },
+        {
+            "id": "automation",
+            "title": "Pintasan, Siri, dan Raycast",
+            "text": [
+                "Di aplikasi Pintasan, <ui>Run Query</ui> meneruskan angka dari database Anda ke notifikasi, dan <ui>Add Rows to Table</ui> menyisipkan file CSV atau JSON. Siri dan AppleScript juga bisa digunakan.",
+                "Dari Raycast, Anda dapat membuka koneksi, mencari tabel, dan menjalankan kueri."
+            ],
+            "notes": [
+                "Pintasan memerlukan macOS 14 atau lebih baru."
+            ],
+            "docs": "/mac/apple-shortcuts",
+            "links": [
+                {
+                    "label": "Integrasi",
+                    "href": "/integrations"
+                }
+            ]
+        },
+        {
+            "id": "files",
+            "title": "File CSV tanpa database",
+            "text": [
+                "Klik dua kali file CSV, TSV, atau JSON di Finder untuk mengurutkan, memfilter, dan merapikannya seperti tabel. File Anda tidak berubah sampai Anda menekan <kbd>⌘S</kbd>. File Excel juga bisa dibuka, dan disimpan sebagai CSV."
+            ],
+            "docs": "/mac/data-files"
+        },
+        {
+            "id": "ai",
+            "title": "AI yang bisa tetap di Mac Anda",
+            "text": [
+                "Dengan Ollama, llama.cpp, atau MLX, model berjalan di Mac Anda dan tidak ada yang dikirim ke mana pun. Apple Intelligence dapat menyarankan SQL saat Anda mengetik dan menjelaskan kueri. Atau gunakan akun Anda sendiri di Claude, OpenAI, Gemini, GitHub Copilot, dan lainnya."
+            ],
+            "notes": [
+                "Apple Intelligence memerlukan macOS 26 dan Mac yang mendukungnya."
+            ],
+            "docs": "/mac/ai",
+            "asset": "mac-home-ai-mcp"
+        },
+        {
+            "id": "devices",
+            "title": "Bersama iPhone dan iPad Anda",
+            "text": [
+                "iCloud Sync berbagi koneksi, grup, tag, dan kueri tersimpan dengan aplikasi iPhone dan iPad melalui akun iCloud Anda sendiri. Handoff membuka tabel yang sedang Anda lihat di perangkat lain."
+            ],
+            "paid": [
+                "icloud-sync"
+            ],
+            "docs": "/account/sync",
+            "links": [
+                {
+                    "label": "TablePro untuk iPhone dan iPad",
+                    "href": "/ios"
+                }
+            ],
+            "asset": "diagram-icloud-sync"
+        }
+    ],
+    "more": [
+        {
+            "id": "switch",
+            "title": "Bawa koneksi Anda",
+            "text": [
+                "<ui>Import from Another App</ui> membaca {connectionImportApps}, beserta grup, pengaturan SSH, dan kueri tersimpan. <ui>Use Shortcuts From</ui> mempertahankan pintasan keyboard yang sudah Anda kenal."
+            ]
+        },
+        {
+            "id": "tools",
+            "title": "Rawat database",
+            "text": [
+                "Table Health, Compare & Sync, dasbor server, pengguna dan peran, serta debugger untuk PL/pgSQL dan PL/SQL ada di aplikasi Mac."
+            ],
+            "links": [
+                {
+                    "label": "Skema dan administrasi",
+                    "href": "/features/schema"
+                }
+            ]
+        },
+        {
+            "id": "terminal",
+            "title": "Tab terminal",
+            "text": [
+                "Buka <code>psql</code>, <code>mysql</code>, atau klien lain yang langsung masuk, atau shell di server yang dilewati tunnel Anda."
+            ],
+            "links": [
+                {
+                    "label": "Terminal dan baris perintah",
+                    "href": "/features/terminal"
+                }
+            ]
+        },
+        {
+            "id": "source",
+            "title": "Sumber terbuka",
+            "text": [
+                "Aplikasi ini bersumber terbuka di bawah AGPLv3."
+            ]
+        }
+    ],
+    "closing": {
+        "title": "Dapatkan TablePro untuk Mac",
+        "text": "Unduh atau instal dengan Homebrew, lalu buka database contoh untuk melihat-lihat."
+    }
+}

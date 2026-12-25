@@ -216,6 +216,23 @@ class SiteFacts
     }
 
     /**
+     * What a desktop app opens. The Mac opens every engine, so its list is the featured ones and the page links the rest.
+     *
+     * @return list<array{id: string, name: string, href: string|null}>
+     */
+    public function desktopEngines(string $platform): array
+    {
+        $byId = array_column($this->engines(), null, 'id');
+        $opens = fn(array $engine): bool => ($engine['state'] ?? null) === 'published' && match ($platform) {
+            'windows' => ($engine['windows']['support'] ?? null) === 'supported',
+            'linux' => ($engine['linux']['support'] ?? null) === 'tested',
+            default => ($engine['featured'] ?? false) === true,
+        };
+
+        return array_map(fn(array $engine): array => $this->engineLink($engine, $byId), array_values(array_filter($byId, $opens)));
+    }
+
+    /**
      * @return list<string>
      */
     public function connectionImportApps(): array

@@ -1,0 +1,127 @@
+{
+    "seo": {
+        "title": "TablePro cho Windows: database client native",
+        "description": "Database client native cho Windows 10 và 11, trên PC Intel, AMD và Arm. Đăng nhập SQL Server bằng tài khoản Windows của bạn, và làm việc bằng bàn phím."
+    },
+    "og": {
+        "kicker": "Windows",
+        "title": "TablePro cho Windows"
+    },
+    "header": {
+        "title": "TablePro cho Windows",
+        "lead": "Xem, sửa và chạy query trên cơ sở dữ liệu của bạn trong một ứng dụng native cho Windows, trên PC Intel, AMD và Arm.",
+        "docs": "/windows/quickstart",
+        "asset": "windows-home-data-editing"
+    },
+    "databases": {
+        "title": "Cơ sở dữ liệu",
+        "notes": [
+            "MongoDB kết nối tới một server đơn lẻ, không kết nối tới Atlas hay replica set. Table của SAP HANA và key của Redis xem được trong data grid, nhưng không sửa được ở đó."
+        ]
+    },
+    "bands": [
+        {
+            "id": "connect",
+            "title": "Đăng nhập và kết nối",
+            "text": [
+                "SQL Server có thể đăng nhập bằng tài khoản Windows của bạn. Các mật khẩu khác được lưu trong Windows Credential Manager, không nằm trong file.",
+                "Kết nối tới server riêng qua SSH và jump host, bằng key, mật khẩu, SSH agent hoặc Pageant. Hoặc sao chép một URL kết nối rồi nhấn <kbd>Ctrl+V</kbd>, form sẽ tự điền."
+            ],
+            "notes": [
+                "Trên Windows, TablePro không đọc <code>.ssh/config</code>, nên hãy nhập địa chỉ thật của server."
+            ],
+            "docs": "/windows/connections",
+            "asset": "windows-home-connections"
+        },
+        {
+            "id": "keyboard",
+            "title": "Làm việc bằng bàn phím",
+            "text": [
+                "<kbd>F6</kbd> chuyển từ cây sang editor rồi tới kết quả, và <kbd>Alt</kbd> mở menu có chữ cái cho từng lệnh. <kbd>Ctrl+Shift+O</kbd> tìm table, query đã lưu, connection, lệnh hoặc cài đặt theo tên.",
+                "Đổi bất kỳ phím tắt nào, hoặc bắt đầu từ bộ phím tắt của một ứng dụng cơ sở dữ liệu khác."
+            ],
+            "docs": "/windows/keyboard-shortcuts",
+            "asset": "windows-home-querying"
+        },
+        {
+            "id": "terminal",
+            "title": "PowerShell và client của cơ sở dữ liệu",
+            "text": [
+                "Mở <code>psql</code>, <code>mysql</code>, <code>sqlcmd</code> hoặc client khác trong một tab, đã đăng nhập sẵn, hoặc mở PowerShell hay command prompt bên cạnh các table. Trong PowerShell, <code>tablepro query</code> chạy SQL trên một connection đã lưu."
+            ],
+            "notes": [
+                "Tab terminal và MCP server mà lệnh này cần đều tắt cho tới khi bạn bật trong Settings."
+            ],
+            "docs": "/windows/terminal",
+            "links": [
+                {
+                    "label": "Terminal và dòng lệnh",
+                    "href": "/features/terminal"
+                }
+            ]
+        },
+        {
+            "id": "ai",
+            "title": "Trợ lý",
+            "text": [
+                "Hỏi về cơ sở dữ liệu của bạn với Anthropic, OpenAI, hoặc một model chạy trên PC của bạn qua Ollama. Ban đầu trợ lý chỉ có schema. Với <ui>Full access</ui>, trợ lý còn đọc được dòng và chạy được query, nhưng không thể thay đổi dữ liệu trừ khi bạn cho phép trên connection đó và xác nhận từng thay đổi."
+            ],
+            "docs": "/windows/ai",
+            "asset": "windows-home-ai-mcp"
+        },
+        {
+            "id": "switch",
+            "title": "Mang connection của bạn sang",
+            "text": [
+                "<ui>Import from another app</ui> đọc TablePlus, DBeaver, DataGrip, Beekeeper Studio, Navicat và DBX. Query đã lưu cũng được chuyển sang từ DBeaver, DataGrip và DBX."
+            ],
+            "notes": [
+                "Mật khẩu cũng được chuyển sang, trừ từ TablePlus. Với DataGrip, chỉ khi ứng dụng này lưu mật khẩu trong file riêng của nó."
+            ],
+            "docs": "/windows/connections"
+        }
+    ],
+    "more": [
+        {
+            "id": "files",
+            "title": "File cơ sở dữ liệu",
+            "text": [
+                "Bấm đúp vào file SQLite hoặc DuckDB trong File Explorer để mở, không cần tạo connection."
+            ]
+        },
+        {
+            "id": "notifications",
+            "title": "Thông báo",
+            "text": [
+                "Windows báo cho bạn khi một query, lượt import hoặc export mất hơn 20 giây đã xong."
+            ]
+        },
+        {
+            "id": "sync",
+            "title": "Đồng bộ với máy Mac hoặc PC khác",
+            "text": [
+                "TablePro Sync giữ connection, query đã lưu và lịch sử giống nhau trên Windows và Mac. Chỉ các thiết bị của chính bạn đọc được chúng."
+            ],
+            "paid": [
+                "tablepro-sync"
+            ]
+        },
+        {
+            "id": "limits",
+            "title": "Chỉ có trong ứng dụng cho Mac",
+            "text": [
+                "Driver cho nhiều cơ sở dữ liệu hơn, Compare & Sync, Data Rewind, Table Health và routine debugger có trong TablePro cho Mac."
+            ],
+            "links": [
+                {
+                    "label": "TablePro cho Mac",
+                    "href": "/mac"
+                }
+            ]
+        }
+    ],
+    "closing": {
+        "title": "Tải TablePro cho Windows",
+        "text": "Cài từ Microsoft Store, rồi mở cơ sở dữ liệu mẫu để xem thử."
+    }
+}
