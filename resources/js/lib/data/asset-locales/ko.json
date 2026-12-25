@@ -5,6 +5,12 @@
         },
         "caption": null
     },
+    "home-hero-windows": {
+        "alt": {
+            "ko": "노트북의 Windows용 TablePro. 테이블이 열려 있습니다."
+        },
+        "caption": null
+    },
     "home-hero-linux": {
         "alt": {
             "ko": "Framework 노트북의 Linux용 TablePro. orders 테이블이 필터링되어 있습니다."
@@ -92,6 +98,42 @@
     "linux-home-connections": {
         "alt": {
             "ko": "Linux용 TablePro 연결 양식. 배스천 호스트를 거치는 SSH 터널이 설정되어 있습니다."
+        },
+        "caption": null
+    },
+    "windows-home-querying": {
+        "alt": {
+            "ko": "Windows용 TablePro SQL 편집기. 쿼리 위에 열 자동 완성 목록이 열려 있고 아래에 결과가 있습니다."
+        },
+        "caption": null
+    },
+    "windows-home-data-editing": {
+        "alt": {
+            "ko": "category로 필터링한 Windows용 TablePro 데이터 그리드. 저장하지 않은 가격 변경 세 건이 있습니다."
+        },
+        "caption": null
+    },
+    "windows-home-schema": {
+        "alt": {
+            "ko": "Windows용 TablePro 구조 편집기. 새 열을 추가하는 SQL이 실행 전에 표시됩니다."
+        },
+        "caption": null
+    },
+    "windows-home-import-export": {
+        "alt": {
+            "ko": "Excel이 선택된 Windows용 TablePro 내보내기 대화 상자."
+        },
+        "caption": null
+    },
+    "windows-home-ai-mcp": {
+        "alt": {
+            "ko": "Windows용 TablePro 도우미. 주문 상태별 매출을 합산하는 SQL 쿼리로 답하고 있습니다."
+        },
+        "caption": null
+    },
+    "windows-home-connections": {
+        "alt": {
+            "ko": "점프 호스트를 거치는 SSH 터널과 Safe Mode가 설정된 Windows용 TablePro 연결 양식."
         },
         "caption": null
     },

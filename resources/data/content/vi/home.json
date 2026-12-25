@@ -6,17 +6,17 @@
     },
     "og": {
         "kicker": "",
-        "title": "Database client native."
+        "title": "Database client cho công việc hằng ngày."
     },
     "hero": {
-        "title": "Database client native.",
-        "subtitle": "Xây dựng bằng UI toolkit riêng của từng nền tảng, nên hoạt động giống các ứng dụng khác trên máy của bạn.",
+        "title": "Database client cho công việc hằng ngày.",
+        "subtitle": "Tra một dòng, sửa một giá trị, chạy một query. TablePro là app native trên máy tính, máy tính bảng và điện thoại.",
         "download": "Tải về",
         "docs": "Tài liệu"
     },
     "databases": {
         "title": "Cơ sở dữ liệu được hỗ trợ",
-        "more": "và nhiều cơ sở dữ liệu khác"
+        "more": "Tất cả cơ sở dữ liệu"
     },
     "sponsors": {
         "title": "Nhà tài trợ",
@@ -29,21 +29,21 @@
         }
     },
     "features": {
-        "title": "Làm việc với cơ sở dữ liệu",
+        "title": "Công việc hằng ngày, trên máy của bạn",
         "platform": "Xem ứng dụng trên",
         "tabs": "Tính năng",
         "more": "Tìm hiểu thêm về {feature}",
         "items": {
-            "querying": "Viết SQL với autocomplete theo schema, rồi chạy và xem kết quả ngay bên dưới.",
-            "dataEditing": "Sửa từng ô trong data grid. Thay đổi chờ tới khi bạn lưu, và bạn có thể hủy chúng.",
-            "schema": "Thêm và sửa cột, index và khóa ngoại. Không có gì thay đổi cho tới khi bạn lưu.",
-            "importExport": "Export table và kết quả query ra file, và import lại file CSV, SQL.",
-            "aiMcp": "Hỏi về cơ sở dữ liệu của bạn trong khung chat, hoặc để coding agent làm việc với nó qua MCP.",
-            "connections": "Kết nối qua SSH và TLS, và lưu các server của bạn thành connection."
+            "querying": "Viết SQL với gợi ý lấy từ schema, chạy, và xem query plan khi query chậm.",
+            "dataEditing": "Lọc ra các dòng bạn cần, sửa ngay trong data grid, xem trước câu SQL, rồi lưu hoặc hủy.",
+            "schema": "Sửa cột, index và foreign key, và đọc câu SQL trước khi chạy.",
+            "importExport": "Export ra CSV, Excel, JSON, Markdown hoặc SQL, và import file CSV và SQL.",
+            "aiMcp": "Dùng nhà cung cấp AI của riêng bạn hoặc model chạy trên máy, và cho coding agent làm việc với database qua MCP.",
+            "connections": "Kết nối tới server nội bộ qua SSH, kể cả jump host, và đặt connection hỏi trước mỗi thay đổi hoặc chỉ đọc."
         }
     },
     "testimonials": {
-        "title": "Lập trình viên nói gì",
+        "title": "Người dùng nói gì",
         "lead": "Trích từ các bài đăng công khai, mỗi trích dẫn kèm link tới bài gốc.",
         "postOn": "{name} trên {platform}",
         "translatedFrom": {
@@ -52,14 +52,14 @@
             "zh": "Dịch từ tiếng Trung"
         },
         "more": {
-            "one": "Xem thêm {count} ý kiến của lập trình viên",
-            "other": "Xem thêm {count} ý kiến của lập trình viên"
+            "one": "Xem thêm {count} ý kiến",
+            "other": "Xem thêm {count} ý kiến"
         },
         "fewer": "Thu gọn"
     },
     "pricing": {
         "title": "Bảng giá",
-        "lead": "Dùng miễn phí, không có thời gian dùng thử. Pro và Team bổ sung tính năng, và một license dùng được trên {deviceLimit} máy tính, Mac, Windows hoặc Linux."
+        "lead": "Dùng miễn phí, không có thời gian dùng thử. Pro và Team bổ sung tính năng."
     },
     "openSource": {
         "title": "Mã nguồn mở",

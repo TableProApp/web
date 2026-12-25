@@ -6,11 +6,13 @@ import SegmentedControl from '@/components/ui/segmented-control';
 import { textLinkClasses } from '@/components/ui/text-link';
 import { useI18n } from '@/i18n';
 import { classifyDevice } from '@/lib/device';
-import { linuxPlatform, macPlatform } from '@/lib/data/platforms';
+import { linuxPlatform, macPlatform, windowsPlatform } from '@/lib/data/platforms';
 import { cn } from '@/lib/utils';
 import type { HomeContent } from './types';
 
-type Platform = 'mac' | 'linux';
+const PLATFORMS = ['mac', 'windows', 'linux'] as const;
+
+type Platform = (typeof PLATFORMS)[number];
 type TabKey = keyof HomeContent['features']['items'];
 
 interface Tab {
@@ -23,14 +25,14 @@ interface Tab {
 
 const SIZES = '(min-width: 1280px) 1216px, (min-width: 1024px) calc(100vw - 64px), (min-width: 640px) calc(100vw - 48px), calc(100vw - 32px)';
 
-// One tab per feature page, in the Features menu's order.
+// One tab per feature page: the everyday work of the hero first, then the rest in the Features menu's order.
 const TABS: Tab[] = [
-    { key: 'querying', slug: 'querying', captures: { mac: <AssetSlot id="mac-home-querying" sizes={SIZES} caption={false} />, linux: <AssetSlot id="linux-home-querying" sizes={SIZES} caption={false} /> }, anchors: ['workflows'] },
-    { key: 'dataEditing', slug: 'data-editing', captures: { mac: <AssetSlot id="mac-home-data-editing" sizes={SIZES} caption={false} />, linux: <AssetSlot id="linux-home-data-editing" sizes={SIZES} caption={false} /> }, anchors: ['safety'] },
-    { key: 'schema', slug: 'schema', captures: { mac: <AssetSlot id="mac-home-schema" sizes={SIZES} caption={false} />, linux: <AssetSlot id="linux-home-schema" sizes={SIZES} caption={false} /> }, anchors: ['compare'] },
-    { key: 'importExport', slug: 'import-export', captures: { mac: <AssetSlot id="mac-home-import-export" sizes={SIZES} caption={false} />, linux: <AssetSlot id="linux-home-import-export" sizes={SIZES} caption={false} /> }, anchors: ['switch'] },
-    { key: 'aiMcp', slug: 'ai-mcp', captures: { mac: <AssetSlot id="mac-home-ai-mcp" sizes={SIZES} caption={false} />, linux: <AssetSlot id="linux-home-ai-mcp" sizes={SIZES} caption={false} /> }, anchors: ['ai', 'mcp'] },
-    { key: 'connections', slug: 'connections', captures: { mac: <AssetSlot id="mac-home-connections" sizes={SIZES} caption={false} />, linux: <AssetSlot id="linux-home-connections" sizes={SIZES} caption={false} /> }, anchors: [] },
+    { key: 'dataEditing', slug: 'data-editing', captures: { mac: <AssetSlot id="mac-home-data-editing" sizes={SIZES} caption={false} />, windows: <AssetSlot id="windows-home-data-editing" sizes={SIZES} caption={false} />, linux: <AssetSlot id="linux-home-data-editing" sizes={SIZES} caption={false} /> }, anchors: ['safety'] },
+    { key: 'querying', slug: 'querying', captures: { mac: <AssetSlot id="mac-home-querying" sizes={SIZES} caption={false} />, windows: <AssetSlot id="windows-home-querying" sizes={SIZES} caption={false} />, linux: <AssetSlot id="linux-home-querying" sizes={SIZES} caption={false} /> }, anchors: ['workflows'] },
+    { key: 'schema', slug: 'schema', captures: { mac: <AssetSlot id="mac-home-schema" sizes={SIZES} caption={false} />, windows: <AssetSlot id="windows-home-schema" sizes={SIZES} caption={false} />, linux: <AssetSlot id="linux-home-schema" sizes={SIZES} caption={false} /> }, anchors: ['compare'] },
+    { key: 'importExport', slug: 'import-export', captures: { mac: <AssetSlot id="mac-home-import-export" sizes={SIZES} caption={false} />, windows: <AssetSlot id="windows-home-import-export" sizes={SIZES} caption={false} />, linux: <AssetSlot id="linux-home-import-export" sizes={SIZES} caption={false} /> }, anchors: ['switch'] },
+    { key: 'aiMcp', slug: 'ai-mcp', captures: { mac: <AssetSlot id="mac-home-ai-mcp" sizes={SIZES} caption={false} />, windows: <AssetSlot id="windows-home-ai-mcp" sizes={SIZES} caption={false} />, linux: <AssetSlot id="linux-home-ai-mcp" sizes={SIZES} caption={false} /> }, anchors: ['ai', 'mcp'] },
+    { key: 'connections', slug: 'connections', captures: { mac: <AssetSlot id="mac-home-connections" sizes={SIZES} caption={false} />, windows: <AssetSlot id="windows-home-connections" sizes={SIZES} caption={false} />, linux: <AssetSlot id="linux-home-connections" sizes={SIZES} caption={false} /> }, anchors: [] },
 ];
 
 export default function FeatureTabs({ content }: { content: HomeContent['features'] }) {
@@ -43,10 +45,12 @@ export default function FeatureTabs({ content }: { content: HomeContent['feature
     // fetches the captures nobody opens.
     const [seen, setSeen] = useState<Set<string>>(() => new Set([`${TABS[0].slug}-mac`]));
 
-    // A Linux visitor sees Linux first. The section sits below the fold, so the swap after hydration is not seen.
+    // A Windows or Linux visitor sees their own system first. The section sits below the fold, so the swap after hydration is not seen.
     useLayoutEffect(() => {
-        if (classifyDevice(navigator.userAgent, navigator.maxTouchPoints) === 'linux') {
-            setPlatform('linux');
+        const device = classifyDevice(navigator.userAgent, navigator.maxTouchPoints);
+
+        if (device === 'windows' || device === 'linux') {
+            setPlatform(device);
         }
     }, []);
 
@@ -104,6 +108,7 @@ export default function FeatureTabs({ content }: { content: HomeContent['feature
                         onChange={setPlatform}
                         options={[
                             { value: 'mac', label: macPlatform().deviceNames[0] },
+                            { value: 'windows', label: windowsPlatform().deviceNames[0] },
                             { value: 'linux', label: linuxPlatform().deviceNames[0] },
                         ]}
                     />
@@ -153,7 +158,7 @@ export default function FeatureTabs({ content }: { content: HomeContent['feature
 
                     <div className="mt-10 grid md:mt-12">
                         {TABS.flatMap((item, index) =>
-                            (['mac', 'linux'] as const).map((key) => {
+                            PLATFORMS.map((key) => {
                                 const shown = index === active && key === platform;
 
                                 if (!shown && !seen.has(`${item.slug}-${key}`)) {

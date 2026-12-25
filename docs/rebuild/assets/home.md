@@ -34,24 +34,26 @@ theme: silver in light, Space Black in dark; the Framework photo has one colour.
 ### Light and dark
 Both, from the same scene (macOS appearance, GNOME colour scheme, simulator appearance).
 
-## {mac,linux}-home-{querying,data-editing,schema,import-export,ai-mcp,connections}
+## {mac,windows,linux}-home-{querying,data-editing,schema,import-export,ai-mcp,connections}
 
 ### Purpose
 One window per feature tab and platform, so a reader sees the feature as it looks on their system.
 
-### Scene (both platforms unless noted)
+### Scene (every platform unless noted)
 - querying: a query joining `orders` and `users`, the column completion list open after `o.`, results below.
-- data-editing: three edited prices in `products`, not yet saved.
-- schema: a new `verified boolean NOT NULL DEFAULT false` column on `reviews`, staged (the Mac shows the SQL Preview
-  sheet).
-- import-export: the Export dialog (Mac: three tables, CSV; Linux: Export Rows, CSV).
+- data-editing: three edited prices in `products`, not yet saved (Windows: with a filter on `category`).
+- schema: a new `verified boolean NOT NULL DEFAULT false` column on `reviews`, staged (the Mac and Windows show the SQL
+  preview).
+- import-export: the Export dialog (Mac: three tables, CSV; Linux: Export Rows, CSV; Windows: Export
+  results, Excel).
 - ai-mcp: the AI chat answering with SQL, through a local model (Ollama), so the model name shows in the panel.
-- connections: Mac, the connection switcher with five saved connections; Linux, the connection form with an SSH
-  tunnel through a bastion host and SSH agent authentication.
+- connections: Mac, the connection switcher with five saved connections; Linux and Windows, the connection form
+  with an SSH tunnel through a bastion host and SSH agent authentication (Windows: a jump host and Safe Mode too).
 
 ### Framing
 The window alone at 1216 × 684 pt (2432 × 1368 px). Mac: captured from a macOS VM and cut at the window's frame with
-its 50px squircle; Linux: GNOME at scale 2 on a flat grey background, cut at the window with its 24px corners.
+its 50px squircle; Linux: GNOME at scale 2 on a flat grey background, cut at the window with its 24px corners;
+Windows: a Windows 11 VM at 2560 × 1440 and 200%, the window filling the display, scaled to 2432 px with 16px corners.
 
 ### Light and dark
 Both, from the same scene.

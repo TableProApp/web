@@ -6,17 +6,17 @@
     },
     "og": {
         "kicker": "",
-        "title": "Ein nativer Datenbankclient."
+        "title": "Ein Datenbankclient für den Arbeitsalltag."
     },
     "hero": {
-        "title": "Ein nativer Datenbankclient.",
-        "subtitle": "Gebaut mit dem eigenen UI-Toolkit jeder Plattform, daher verhält sich TablePro wie deine anderen Apps.",
+        "title": "Ein Datenbankclient für den Arbeitsalltag.",
+        "subtitle": "Eine Zeile nachschlagen, einen Wert korrigieren, eine Abfrage ausführen. TablePro ist eine native App auf deinem Computer, Tablet und Smartphone.",
         "download": "Download",
         "docs": "Dokumentation"
     },
     "databases": {
         "title": "Unterstützte Datenbanken",
-        "more": "und weitere"
+        "more": "Alle Datenbanken"
     },
     "sponsors": {
         "title": "Sponsoren",
@@ -29,21 +29,21 @@
         }
     },
     "features": {
-        "title": "Mit deinen Datenbanken arbeiten",
+        "title": "Die tägliche Arbeit, auf deinem System",
         "platform": "App anzeigen auf",
         "tabs": "Funktionen",
         "more": "Mehr zu {feature}",
         "items": {
-            "querying": "Schreibe SQL mit Autovervollständigung aus deinem Schema, führe es aus und lies die Ergebnisse darunter.",
-            "dataEditing": "Bearbeite Zellen in der Datentabelle. Änderungen warten, bis du speicherst, und du kannst sie verwerfen.",
-            "schema": "Füge Spalten, Indizes und Fremdschlüssel hinzu oder ändere sie. Bis du speicherst, ändert sich nichts.",
-            "importExport": "Exportiere Tabellen und Abfrageergebnisse in Dateien und importiere CSV- und SQL-Dateien.",
-            "aiMcp": "Stelle in einem Chat Fragen zu deiner Datenbank oder lass deinen Coding-Agenten über MCP damit arbeiten.",
-            "connections": "Verbinde dich über SSH und TLS und speichere deine Server als Verbindungen."
+            "querying": "Schreibe SQL mit Vervollständigung aus deinem Schema, führe es aus und lies den Abfrageplan, wenn es langsam ist.",
+            "dataEditing": "Filtere die Zeilen, die du brauchst, bearbeite sie in der Datentabelle, sieh dir das SQL vorab an und speichere oder verwirf.",
+            "schema": "Ändere Spalten, Indizes und Fremdschlüssel und lies das SQL, bevor es läuft.",
+            "importExport": "Exportiere nach CSV, Excel, JSON, Markdown oder SQL und importiere CSV- und SQL-Dateien.",
+            "aiMcp": "Nutze deinen eigenen KI-Anbieter oder ein lokales Modell und lass deinen Coding-Agenten über MCP mit deinen Datenbanken arbeiten.",
+            "connections": "Erreiche private Server über SSH, auch über Jump Hosts, und lass eine Verbindung vor jeder Änderung nachfragen oder nur lesen."
         }
     },
     "testimonials": {
-        "title": "Was Entwickler sagen",
+        "title": "Was Nutzer sagen",
         "lead": "Zitate aus öffentlichen Beiträgen, jeweils mit Link zum Original.",
         "postOn": "{name} auf {platform}",
         "translatedFrom": {
@@ -52,14 +52,14 @@
             "zh": "Aus dem Chinesischen übersetzt"
         },
         "more": {
-            "one": "{count} weitere Stimme von Entwicklern",
-            "other": "{count} weitere Stimmen von Entwicklern"
+            "one": "{count} weitere Stimme",
+            "other": "{count} weitere Stimmen"
         },
         "fewer": "Weniger anzeigen"
     },
     "pricing": {
         "title": "Preise",
-        "lead": "Kostenlos nutzbar, ohne Testzeitraum. Pro und Team ergänzen Funktionen, und eine Lizenz gilt für {deviceLimit} Computer, Mac, Windows oder Linux."
+        "lead": "Kostenlos nutzbar, ohne Testzeitraum. Pro und Team ergänzen Funktionen."
     },
     "openSource": {
         "title": "Open Source",

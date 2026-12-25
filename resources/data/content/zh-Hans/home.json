@@ -6,17 +6,17 @@
     },
     "og": {
         "kicker": "",
-        "title": "原生数据库客户端。"
+        "title": "为日常工作打造的数据库客户端。"
     },
     "hero": {
-        "title": "原生数据库客户端。",
-        "subtitle": "采用各平台自身的 UI 工具包构建，用起来与同平台的其他应用一致。",
+        "title": "为日常工作打造的数据库客户端。",
+        "subtitle": "查一行数据，改一个值，运行一条查询。TablePro 是电脑、平板和手机上的原生应用。",
         "download": "下载",
         "docs": "文档"
     },
     "databases": {
         "title": "支持的数据库",
-        "more": "等数据库"
+        "more": "所有数据库"
     },
     "sponsors": {
         "title": "赞助商",
@@ -29,21 +29,21 @@
         }
     },
     "features": {
-        "title": "数据库操作",
+        "title": "日常工作，在你的系统上完成",
         "platform": "显示平台",
         "tabs": "功能",
         "more": "详细了解“{feature}”",
         "items": {
-            "querying": "编写 SQL 时根据数据库结构自动补全，运行后在下方查看结果。",
-            "dataEditing": "在表格中编辑单元格。更改在保存前不会生效，也可以放弃这些更改。",
-            "schema": "添加和更改列、索引与外键。保存之前不会有任何改动。",
-            "importExport": "将表和查询结果导出为文件，也可以导入 CSV 和 SQL 文件。",
-            "aiMcp": "在聊天中询问数据库相关的问题，或让编程智能体通过 MCP 操作数据库。",
-            "connections": "通过 SSH 和 TLS 连接，并将服务器保存为连接。"
+            "querying": "借助来自 schema 的补全编写 SQL，运行它，慢的时候查看查询计划。",
+            "dataEditing": "筛选出需要的行，在表格中编辑，预览 SQL，然后保存或放弃。",
+            "schema": "修改列、索引和外键，并在运行前查看 SQL。",
+            "importExport": "导出为 CSV、Excel、JSON、Markdown 或 SQL，并导入 CSV 和 SQL 文件。",
+            "aiMcp": "使用你自己的 AI 服务商或本地模型，并让编程代理通过 MCP 使用你的数据库。",
+            "connections": "通过 SSH（包括跳板机）访问内网服务器，并让连接在每次更改前询问，或保持只读。"
         }
     },
     "testimonials": {
-        "title": "开发者怎么说",
+        "title": "用户怎么说",
         "lead": "引自公开帖子，每条都附有原帖链接。",
         "postOn": "{name} 在 {platform} 上的帖子",
         "translatedFrom": {
@@ -52,14 +52,14 @@
             "zh": "译自中文"
         },
         "more": {
-            "one": "查看另外 {count} 条开发者评价",
-            "other": "查看另外 {count} 条开发者评价"
+            "one": "查看另外 {count} 条评价",
+            "other": "查看另外 {count} 条评价"
         },
         "fewer": "收起"
     },
     "pricing": {
         "title": "定价",
-        "lead": "免费使用，没有试用期。Pro 和 Team 增加功能，一个许可证可在 {deviceLimit} 台 Mac、Windows 或 Linux 电脑上使用。"
+        "lead": "免费使用，没有试用期。Pro 和 Team 增加功能。"
     },
     "openSource": {
         "title": "开源",

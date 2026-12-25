@@ -28,22 +28,16 @@ từ 2026-10-03). Phần dưới mô tả ảnh OG mặc định 1200 × 630 nà
 ## og-site
 
 ### Purpose
-A designed default social card, in English and Vietnamese, that replaces the generated generic card on every page
-without a card of its own.
+A designed default social card, one per language, that replaces the generated generic card on every page without a
+card of its own.
 
 ### Scene
-- Designed brand artwork, not a screenshot. Subject: the TablePro logo with its wordmark, and the identity sentence
-  of positioning §6.1 (the "OG fallback" row) in the card's language, in two lines at 56 px:
-  - en: "TablePro is a native, open-source database client for developers."
-  - vi: "TablePro là database client native, mã nguồn mở, dành cho lập trình viên."
-- The homepage H1 ("A native database client for developers.") also fits, but positioning §6.1 reserves the
-  identity sentence for this card.
-- Optional: one crop of a real Mac capture made for this handoff with sample data (for example from the
-  `mac-hero-window` capture once it exists). Never drawn UI, a mock-up or the placeholder box.
-- Leave out anything that goes stale or is banned site-wide (positioning §12): platform or device lists, version
-  numbers, engine or feature counts, prices, speed or size claims, "for Mac" as the identity, "coming soon".
-- Palette and type: the brand orange (hue 55) as the accent on the light page background, Inter for the text. The
-  Vietnamese card must render every diacritic in Inter, not in a fallback font.
+- The logo with its wordmark, the homepage H1 in the card's language (`og.title` in
+  `resources/data/content/{locale}/home.json`), and the hero's five devices in their dark captures.
+- Redraw every language when the H1 or a dark hero capture changes, and update the `alt`.
+- Leave out version numbers, engine or feature counts, prices, and speed or size claims.
+- Palette and type: white on the site's dark ground, Inter for the text. The Vietnamese card must render every diacritic in
+  Inter, not in a fallback font.
 
 ### Framing
 - Exactly 1200 × 630 px, opaque PNG in sRGB, at most 300 KB.
@@ -54,11 +48,11 @@ without a card of its own.
 - No arrows, no fine print, no URL other than an optional `tablepro.app`.
 
 ### Light and dark
-One light image. Link previews have no theme and sit on the host app's own background, so do not rely on transparency.
+One dark image. Link previews have no theme and sit on the host app's own background, so do not rely on transparency.
 
 ### Locale
-Two files with the same layout, one per locale: `og-site-en.png` and `og-site-vi.png`. Only the sentence changes. The
-English card carries only English and the Vietnamese card only Vietnamese.
+One file per language with the same layout: `public/og.png` for English, `public/og/bespoke/og-site-{locale}.png` for
+the rest. Only the title changes.
 
 ### Open evidence
 None. The page head already reads this entry: `App\Support\Seo\OgImages` asks
@@ -71,9 +65,5 @@ the bespoke card. Each locale switches only once its own file exists, so a missi
 None.
 
 ### Tóm tắt cho chủ sở hữu
-Hãy thiết kế một ảnh chia sẻ 1200 × 630 thay cho ảnh OG mặc định do `og:generate` tạo, dùng cho các trang không có ảnh
-riêng (trang chủ, các trang tổng hợp, Bảng giá, Tải về, trang iPhone và iPad, Câu hỏi thường gặp, các trang pháp lý và
-trang danh sách bài blog). Nội dung chỉ gồm logo TablePro và câu giới thiệu sản phẩm, làm hai bản tiếng Anh và tiếng
-Việt với cùng bố cục. Giữ logo và chữ cách mép ít nhất 64 px; không ghi nền tảng, phiên bản, số lượng, giá hay tốc độ.
-Ảnh hiện tại (2026-10-03) gồm logo, câu giới thiệu theo positioning §6.1 và địa chỉ tablepro.app; ngôn ngữ nào thiếu file thì quay
-về ảnh do template tạo.
+Ảnh chia sẻ mặc định 1200 × 630 cho các trang không có ảnh riêng, mỗi ngôn ngữ một ảnh. Nội dung gồm logo, câu H1 của
+trang chủ và năm thiết bị của hero ở nền tối. Khi H1 hoặc ảnh hero tối thay đổi thì vẽ lại cả 12 ảnh.
