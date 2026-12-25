@@ -1,0 +1,127 @@
+{
+    "seo": {
+        "title": "TablePro for Windows: a native database client",
+        "description": "A native database client for Windows 10 and 11, on Intel, AMD and Arm PCs. Sign in to SQL Server with your Windows account, and work from the keyboard."
+    },
+    "og": {
+        "kicker": "Windows",
+        "title": "TablePro for Windows"
+    },
+    "header": {
+        "title": "TablePro for Windows",
+        "lead": "Browse, edit and query your databases in a native Windows app, on Intel, AMD and Arm PCs.",
+        "docs": "/windows/quickstart",
+        "asset": "windows-home-data-editing"
+    },
+    "databases": {
+        "title": "Databases",
+        "notes": [
+            "MongoDB connects to a single server, not to Atlas or a replica set. SAP HANA tables and Redis keys can be read in the grid, not edited there."
+        ]
+    },
+    "bands": [
+        {
+            "id": "connect",
+            "title": "Sign in and connect",
+            "text": [
+                "SQL Server can sign you in with your Windows account. Other passwords go into Windows Credential Manager, not into a file.",
+                "Reach a private server through SSH and jump hosts, with a key, a password, the SSH agent or Pageant. Or copy a connection URL and press <kbd>Ctrl+V</kbd>, and the form fills itself."
+            ],
+            "notes": [
+                "TablePro doesn’t read <code>.ssh/config</code> on Windows, so enter the server’s real address."
+            ],
+            "docs": "/windows/connections",
+            "asset": "windows-home-connections"
+        },
+        {
+            "id": "keyboard",
+            "title": "Work from the keyboard",
+            "text": [
+                "<kbd>F6</kbd> moves from the tree to the editor to the results, and <kbd>Alt</kbd> opens a menu with a letter on each command. <kbd>Ctrl+Shift+O</kbd> finds a table, a saved query, a connection, a command or a setting by name.",
+                "Change any shortcut, or start from the ones of another database app."
+            ],
+            "docs": "/windows/keyboard-shortcuts",
+            "asset": "windows-home-querying"
+        },
+        {
+            "id": "terminal",
+            "title": "PowerShell and database clients",
+            "text": [
+                "Open <code>psql</code>, <code>mysql</code>, <code>sqlcmd</code> or another client in a tab, already signed in, or a PowerShell or command prompt beside your tables. In PowerShell, <code>tablepro query</code> runs SQL on a connection you saved."
+            ],
+            "notes": [
+                "Terminal tabs and the MCP server the command needs are off until you turn them on in Settings."
+            ],
+            "docs": "/windows/terminal",
+            "links": [
+                {
+                    "label": "Terminal and command line",
+                    "href": "/features/terminal"
+                }
+            ]
+        },
+        {
+            "id": "ai",
+            "title": "Assistant",
+            "text": [
+                "Ask about your database with Anthropic, OpenAI, or a model on your own PC through Ollama. The assistant starts with the schema only. With <ui>Full access</ui> it can also read rows and run queries, and it can’t change data unless you allow that on the connection and confirm each change."
+            ],
+            "docs": "/windows/ai",
+            "asset": "windows-home-ai-mcp"
+        },
+        {
+            "id": "switch",
+            "title": "Bring your connections",
+            "text": [
+                "<ui>Import from another app</ui> reads TablePlus, DBeaver, DataGrip, Beekeeper Studio, Navicat and DBX. Saved queries come along from DBeaver, DataGrip and DBX."
+            ],
+            "notes": [
+                "Passwords come along too, except from TablePlus. From DataGrip, only when it keeps them in its own file."
+            ],
+            "docs": "/windows/connections"
+        }
+    ],
+    "more": [
+        {
+            "id": "files",
+            "title": "Database files",
+            "text": [
+                "Double-click a SQLite or DuckDB file in File Explorer to open it, with no connection to set up."
+            ]
+        },
+        {
+            "id": "notifications",
+            "title": "Notifications",
+            "text": [
+                "Windows tells you when a query, an import or an export that took more than 20 seconds is done."
+            ]
+        },
+        {
+            "id": "sync",
+            "title": "Sync with a Mac or another PC",
+            "text": [
+                "TablePro Sync keeps connections, saved queries and history the same on Windows and Mac. Only your own devices can read them."
+            ],
+            "paid": [
+                "tablepro-sync"
+            ]
+        },
+        {
+            "id": "limits",
+            "title": "In the Mac app only",
+            "text": [
+                "Drivers for more databases, Compare & Sync, Data Rewind, Table Health and the routine debugger are in TablePro for Mac."
+            ],
+            "links": [
+                {
+                    "label": "TablePro for Mac",
+                    "href": "/mac"
+                }
+            ]
+        }
+    ],
+    "closing": {
+        "title": "Get TablePro for Windows",
+        "text": "Install it from the Microsoft Store, then open the sample database to look around."
+    }
+}

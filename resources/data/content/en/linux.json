@@ -1,0 +1,128 @@
+{
+    "seo": {
+        "title": "TablePro for Linux: a native database client",
+        "description": "A native database client for Linux, built with GTK and libadwaita. Install it on Ubuntu, Fedora or any distribution with Flatpak, on Intel, AMD and Arm."
+    },
+    "og": {
+        "kicker": "Linux",
+        "title": "TablePro for Linux"
+    },
+    "header": {
+        "title": "TablePro for Linux",
+        "lead": "Browse, edit and query your databases in a native app, built with GTK and libadwaita.",
+        "docs": "/linux/quickstart",
+        "asset": "linux-home-data-editing"
+    },
+    "databases": {
+        "title": "Databases",
+        "notes": [
+            "Each one is tested against the server versions its vendor still supports. Redis Cluster and Sentinel don’t work, and Redis keys can be read in the grid, not edited there."
+        ]
+    },
+    "bands": [
+        {
+            "id": "connect",
+            "title": "The SSH setup you have",
+            "text": [
+                "Tunnels run through the system’s OpenSSH, so the names in your <code>~/.ssh/config</code>, your keys, your agent and your jump hosts work as they do in a terminal. Passwords go into your desktop’s keyring.",
+                "SQL Server accepts the Kerberos ticket from <code>kinit</code>, and PostgreSQL and MySQL on the same computer connect through a Unix socket."
+            ],
+            "notes": [
+                "The Flatpak is closed off from more of your system: it reads <code>~/.ssh</code> but not <code>/etc/ssh</code>."
+            ],
+            "docs": "/linux/connections",
+            "asset": "linux-home-connections"
+        },
+        {
+            "id": "desktop",
+            "title": "At home on your desktop",
+            "text": [
+                "The app follows your light or dark style, opens with the tabs you left, and sends a notification when a long query, save or export finishes. The grid works from the keyboard and names its cells for screen readers. The app is in English and Vietnamese."
+            ],
+            "docs": "/linux/keyboard-shortcuts",
+            "asset": "linux-home-querying"
+        },
+        {
+            "id": "terminal",
+            "title": "Terminal tabs",
+            "text": [
+                "Open <code>psql</code>, <code>mysql</code>, <code>mongosh</code> or another client in a tab, already signed in, or a shell beside your tables. <ui>Open SSH Shell</ui> gives you one on the server your connection tunnels through.",
+                "From any terminal, <code>tablepro app.sqlite3</code> opens a file, and <code>tablepro query</code> runs SQL on a connection you saved."
+            ],
+            "notes": [
+                "Terminal tabs and the MCP server that <code>tablepro query</code> needs are off until you turn them on in Preferences."
+            ],
+            "docs": "/linux/terminal",
+            "links": [
+                {
+                    "label": "Terminal and command line",
+                    "href": "/features/terminal"
+                }
+            ]
+        },
+        {
+            "id": "ai",
+            "title": "AI, inside and outside the app",
+            "text": [
+                "The assistant answers with Anthropic, OpenAI, or a model on your own computer through Ollama. It writes SQL for you to run, never runs any itself, and isn’t sent your rows.",
+                "To use your databases from Claude Code, Cursor, VS Code or Zed, click <ui>Install</ui> next to the app in Preferences. Each connection decides whether they can read, change data or not see it at all."
+            ],
+            "docs": "/linux/ai",
+            "asset": "linux-home-ai-mcp"
+        },
+        {
+            "id": "packages",
+            "title": "Updates with your system",
+            "text": [
+                "The Ubuntu, Fedora and Flatpak repositories have builds for x86_64 and arm64, and new versions arrive with the rest of your updates. The packages need a recent Ubuntu or Fedora. Older releases and other distributions use the Flatpak."
+            ],
+            "docs": "/linux/install",
+            "links": [
+                {
+                    "label": "Install commands",
+                    "href": "/download#linux"
+                }
+            ]
+        }
+    ],
+    "more": [
+        {
+            "id": "switch",
+            "title": "Bring your connections",
+            "text": [
+                "<ui>Import from Another App</ui> reads TablePlus, DBeaver, DataGrip, Beekeeper Studio, Navicat and DBX. Passwords the other app keeps in the keyring stay there."
+            ]
+        },
+        {
+            "id": "files",
+            "title": "Your files",
+            "text": [
+                "Connections are in <code>~/.config/tablepro</code> and history in <code>~/.local/state/tablepro</code>, so you know what to back up."
+            ]
+        },
+        {
+            "id": "limits",
+            "title": "In the Mac app only",
+            "text": [
+                "Drivers for more databases, Compare & Sync, Data Rewind, Table Health and the routine debugger are in TablePro for Mac. On Linux, SSH is the only kind of tunnel, and there is no sync yet."
+            ],
+            "links": [
+                {
+                    "label": "TablePro for Mac",
+                    "href": "/mac"
+                }
+            ]
+        },
+        {
+            "id": "source",
+            "title": "Open source",
+            "text": [
+                "The app is open source under the AGPLv3. Its driver and SSH code is shared with the Windows app."
+            ]
+        }
+    ],
+    "closing": {
+        "title": "Get TablePro for Linux",
+        "text": "Add the repository for your distribution, then open the sample database to look around."
+    }
+}

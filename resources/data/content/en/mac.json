@@ -1,0 +1,137 @@
+{
+    "seo": {
+        "title": "TablePro for Mac: a native database client",
+        "description": "A native database client for Mac, on Apple silicon and Intel. Keychain and Touch ID, Apple Shortcuts, Raycast, local AI models, and sync with your iPhone."
+    },
+    "og": {
+        "kicker": "Mac",
+        "title": "TablePro for Mac"
+    },
+    "header": {
+        "title": "TablePro for Mac",
+        "lead": "Browse, edit and query your databases in a native Mac app, on Apple silicon and Intel.",
+        "docs": "/mac/quickstart",
+        "asset": "mac-home-data-editing"
+    },
+    "databases": {
+        "title": "Databases",
+        "notes": [
+            "The drivers for common databases are built in. The others download inside the app when you pick the database."
+        ],
+        "more": "and more"
+    },
+    "bands": [
+        {
+            "id": "keychain",
+            "title": "Keychain and Touch ID",
+            "text": [
+                "Passwords, SSH passphrases and AI keys stay in your Keychain. If your team keeps them in 1Password, Vault or AWS Secrets Manager, a connection can read them from there.",
+                "Set a connection to <ui>Ask with Touch ID or Password</ui>, and a change to its data waits for your fingerprint."
+            ],
+            "docs": "/mac/safe-mode",
+            "asset": "mac-home-connections"
+        },
+        {
+            "id": "automation",
+            "title": "Shortcuts, Siri and Raycast",
+            "text": [
+                "In the Shortcuts app, <ui>Run Query</ui> passes a number from your database to a notification, and <ui>Add Rows to Table</ui> inserts a CSV or JSON file. Siri and AppleScript work too.",
+                "From Raycast you can open a connection, find a table and run a query."
+            ],
+            "notes": [
+                "Shortcuts needs macOS 14 or later."
+            ],
+            "docs": "/mac/apple-shortcuts",
+            "links": [
+                {
+                    "label": "Integrations",
+                    "href": "/integrations"
+                }
+            ]
+        },
+        {
+            "id": "files",
+            "title": "CSV files without a database",
+            "text": [
+                "Double-click a CSV, TSV or JSON file in Finder to sort, filter and clean it up like a table. Your file doesn’t change until you press <kbd>⌘S</kbd>. Excel files open too, and save as CSV."
+            ],
+            "docs": "/mac/data-files"
+        },
+        {
+            "id": "ai",
+            "title": "AI that can stay on your Mac",
+            "text": [
+                "With Ollama, llama.cpp or MLX, the model runs on your Mac and nothing is sent anywhere. Apple Intelligence can suggest SQL as you type and explain a query. Or bring your own account with Claude, OpenAI, Gemini, GitHub Copilot and others."
+            ],
+            "notes": [
+                "Apple Intelligence needs macOS 26 and a Mac that supports it."
+            ],
+            "docs": "/mac/ai",
+            "asset": "mac-home-ai-mcp"
+        },
+        {
+            "id": "devices",
+            "title": "With your iPhone and iPad",
+            "text": [
+                "iCloud Sync shares connections, groups, tags and saved queries with the iPhone and iPad app through your own iCloud account. Handoff opens the table you’re looking at on the other device."
+            ],
+            "paid": [
+                "icloud-sync"
+            ],
+            "docs": "/account/sync",
+            "links": [
+                {
+                    "label": "TablePro for iPhone and iPad",
+                    "href": "/ios"
+                }
+            ],
+            "asset": "diagram-icloud-sync"
+        }
+    ],
+    "more": [
+        {
+            "id": "switch",
+            "title": "Bring your connections",
+            "text": [
+                "<ui>Import from Another App</ui> reads {connectionImportApps}, with groups, SSH settings and saved queries. <ui>Use Shortcuts From</ui> keeps the keys you know."
+            ]
+        },
+        {
+            "id": "tools",
+            "title": "Look after a database",
+            "text": [
+                "Table Health, Compare & Sync, the server dashboard, users and roles, and a debugger for PL/pgSQL and PL/SQL are in the Mac app."
+            ],
+            "links": [
+                {
+                    "label": "Schema and administration",
+                    "href": "/features/schema"
+                }
+            ]
+        },
+        {
+            "id": "terminal",
+            "title": "Terminal tabs",
+            "text": [
+                "Open <code>psql</code>, <code>mysql</code> or another client already signed in, or a shell on the server you tunnel through."
+            ],
+            "links": [
+                {
+                    "label": "Terminal and command line",
+                    "href": "/features/terminal"
+                }
+            ]
+        },
+        {
+            "id": "source",
+            "title": "Open source",
+            "text": [
+                "The app is open source under the AGPLv3."
+            ]
+        }
+    ],
+    "closing": {
+        "title": "Get TablePro for Mac",
+        "text": "Download it or install it with Homebrew, then open the sample database to look around."
+    }
+}

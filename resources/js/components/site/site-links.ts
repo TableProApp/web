@@ -53,20 +53,14 @@ export function releasedPlatform(id: string): ReleasedPlatform | null {
 export interface PlatformPage {
     id: string;
     href: string;
-    /** Apple's product names, never translated: ["iPhone", "iPad"]. */
+    // Product names, never translated.
     deviceNames: string[];
 }
 
-/**
- * One link per released platform that has a page of its own: today `/ios`,
- * labelled "iPhone & iPad". The Mac's page is /download, which the header
- * already links. A platform that ships with a page gets its link from data.
- */
-export const PLATFORM_PAGES: PlatformPage[] = platformData.platforms.flatMap((candidate) => {
-    const platform = releasedPlatform(candidate.id);
-
-    return platform?.page ? [{ id: platform.id, href: platform.page, deviceNames: platform.deviceNames }] : [];
-});
+// Not releasedPlatform(): Linux has distributions in place of a system version, so it has no requirements.
+export const PLATFORM_PAGES: PlatformPage[] = platformData.platforms.flatMap(({ id, status, page, deviceNames }) =>
+    status === 'released' && typeof page === 'string' && deviceNames ? [{ id, href: page, deviceNames }] : [],
+);
 
 /** External destinations, from facts.json. */
 export const EXTERNAL = {
