@@ -190,7 +190,7 @@ export default function CompareIndex({ content, products, freeNotes, titles, che
                 meta={fmt(labels.factsChecked, { date: checked })}
                 actions={
                     <>
-                        <LocaleLink href="/download" onClick={() => trackDownload('compare-hub', 'mac')} className={buttonClasses('primary', 'md')}>
+                        <LocaleLink href="/download" onClick={() => trackDownload('compare-hub')} className={buttonClasses('primary', 'md')}>
                             {m.nav.download}
                         </LocaleLink>
                         <LocaleLink href="/pricing" className={textLinkClasses('standalone')}>
@@ -208,7 +208,7 @@ export default function CompareIndex({ content, products, freeNotes, titles, che
                     <li className="border-b border-rule py-4">
                         <p className="type-body text-foreground">{fmt(content.bySituation.tablepro, { apps: joinList(importers, m.common.list) })}</p>
                         <p className="mt-2">
-                            <LocaleLink href="/download" onClick={() => trackDownload('compare-hub-situation', 'mac')} className={textLinkClasses('standalone')}>
+                            <LocaleLink href="/download" onClick={() => trackDownload('compare-hub-situation')} className={textLinkClasses('standalone')}>
                                 {m.nav.download}
                                 <span aria-hidden="true">→</span>
                             </LocaleLink>

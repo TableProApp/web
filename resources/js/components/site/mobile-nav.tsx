@@ -240,7 +240,7 @@ export default function MobileNav({ id, open, onClose, desktop }: MobileNavProps
                         <LocaleLink
                             href="/download"
                             onClick={() => {
-                                trackDownload('mobile-nav', 'mac');
+                                trackDownload('mobile-nav');
                                 onClose();
                             }}
                             className={buttonClasses('primary', 'lg', 'w-full')}

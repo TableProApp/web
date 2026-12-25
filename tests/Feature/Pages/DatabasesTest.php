@@ -67,13 +67,13 @@ function databasesPageIds(string $slug): array
     ];
 }
 
-// Every id the hub answers to with Linux and the iPhone and iPad app released.
+// Every id the hub answers to with Windows, Linux and the iPhone and iPad app released.
 function databasesHubIds(): array
 {
     $engines = databasesPublished();
 
     return [
-        'top', 'more', 'get-started', 'drivers', 'linux', 'iphone', 'missing',
+        'top', 'more', 'get-started', 'drivers', 'windows', 'linux', 'iphone', 'missing',
         ...array_keys(DatabaseController::GROUPS),
         ...array_merge(...array_values(DatabaseController::GROUPS)),
         ...$engines->where('page', 'hub')->pluck('anchor')->all(),
@@ -264,6 +264,12 @@ it('sends the hub the Linux app only once it is released', function (string $sta
         ->where('engines', fn($sent): bool => collect($sent)->pluck('linux')->all() === databasesPublished()->pluck('linux.support')->all())
         ->where('platforms.linux', $status === 'released' ? ['deviceNames' => $linux['deviceNames']] : null));
 })->with(['released', 'prototype']);
+
+it('names the engines of the Windows app on the hub', function (): void {
+    get('/databases')->assertInertia(fn(AssertableInertia $page) => $page
+        ->where('engines', fn($sent): bool => collect($sent)->pluck('windows')->all() === databasesPublished()->map(fn(array $engine): bool => $engine['windows']['support'] === 'supported')->all())
+        ->has('platforms.windows.deviceNames'));
+});
 
 it('renders an engine page as hero, bands, family, Also and one closing line, with no platform row', function (string $slug): void {
     $content = databasesData("content/en/databases/{$slug}.json");

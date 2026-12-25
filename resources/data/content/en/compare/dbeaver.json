@@ -32,7 +32,7 @@
         },
         "queryBuilder": {
             "label": "Visual query builder",
-            "tablepro": "Not available"
+            "tablepro": "On the Mac, Build Join Query picks tables and columns and writes the joins from the foreign keys. There is no full query designer"
         },
         "scheduler": {
             "label": "Scheduled tasks",
@@ -83,7 +83,7 @@
                 "href": null
             },
             {
-                "text": "The <link>AI assistant and the MCP server</link> are free in the Mac app. You choose the AI provider, and the MCP server lets clients such as Claude Code or Cursor use your saved connections without seeing a password.",
+                "text": "The <link>AI assistant and the MCP server</link> are free. You choose the AI provider, and the MCP server lets clients such as Claude Code or Cursor use your saved connections without seeing a password.",
                 "cite": [],
                 "feature": null,
                 "href": "/features/ai-mcp"
@@ -112,7 +112,7 @@
                 "href": "/databases"
             },
             {
-                "text": "There is no visual query builder or task scheduler.",
+                "text": "There is no full visual query designer or task scheduler.",
                 "cite": [],
                 "feature": null,
                 "href": null
@@ -128,7 +128,7 @@
             "Before you remove DBeaver, open a connection that had a password to check that it came across."
         ],
         "after": [
-            "SQL scripts, query history and keyboard shortcuts stay in DBeaver."
+            "Saved queries come across. Your query history stays in DBeaver."
         ],
         "docs": "/mac/switch"
     },

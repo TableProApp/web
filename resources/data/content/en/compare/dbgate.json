@@ -19,7 +19,7 @@
         ],
         "competitor": [
             "A client on a web server.",
-            "Firebird, Azure Cosmos DB or Firestore connections.",
+            "Firebird or Azure Cosmos DB connections.",
             "A visual query designer in {cells.queryDesigner.edition}, or DbGate Cloud sync."
         ]
     },
@@ -108,7 +108,7 @@
                 "href": null
             },
             {
-                "text": "The <link>AI assistant</link> is free in the Mac app, with the AI provider you choose, in the cloud or on your Mac. DbGate’s database chat is in its paid editions and goes through DbGate’s gateway to OpenAI.",
+                "text": "The <link>AI assistant</link> is free, with the AI provider you choose, in the cloud or on your computer. DbGate’s database chat is in its paid editions and goes through DbGate’s gateway to OpenAI.",
                 "cite": [
                     "cells.ai"
                 ],
@@ -161,7 +161,7 @@
                 "href": null
             },
             {
-                "text": "There is no visual query designer.",
+                "text": "There is no full visual query designer. On the Mac, <ui>Build Join Query…</ui> writes joins from the foreign keys.",
                 "cite": [],
                 "feature": null,
                 "href": null

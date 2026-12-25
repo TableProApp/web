@@ -86,7 +86,7 @@
                 "href": null
             },
             {
-                "text": "TablePro’s <link>AI assistant</link> is free in the Mac app; you choose a cloud provider or local model. Provider fees may apply. JetBrains AI has a credit quota and accepts your own provider key or a local model.",
+                "text": "TablePro’s <link>AI assistant</link> is free; you choose a cloud provider or local model. Provider fees may apply. JetBrains AI has a credit quota and accepts your own provider key or a local model.",
                 "cite": [
                     "cells.ai"
                 ],
@@ -94,7 +94,7 @@
                 "href": "/features/ai-mcp"
             },
             {
-                "text": "Both have an MCP server. <link>TablePro’s</link> is free, listens only on your Mac, and lets each connection decide what outside apps may do: Blocked, Read Only or Read & Write.",
+                "text": "Both have an MCP server. <link>TablePro’s</link> is free, listens only on your computer, and lets each connection decide what outside apps may do: Blocked, Read Only or Read & Write.",
                 "cite": [
                     "cells.mcp"
                 ],
@@ -144,7 +144,7 @@
             "Before you remove DataGrip, open a connection that had a password to check that it came across."
         ],
         "after": [
-            "Consoles, scratch files, query history and keyboard shortcuts stay in DataGrip.",
+            "Saved queries come across. Your query history and scratch files stay in DataGrip.",
             "Passwords that DataGrip keeps behind a master password cannot be read. Those connections arrive without them, and you set the passwords in TablePro."
         ],
         "docs": "/mac/switch"

@@ -124,7 +124,7 @@ export default function SiteHeader() {
                     {/* A 44px target around the 32px button, on one line: ダウンロード broke in two at 320px. */}
                     <LocaleLink
                         href="/download"
-                        onClick={() => trackDownload('header', 'mac')}
+                        onClick={() => trackDownload('header')}
                         className={buttonClasses('primary', 'sm', 'relative whitespace-nowrap after:absolute after:inset-x-0 after:-inset-y-[7px]')}
                     >
                         {m.nav.download}

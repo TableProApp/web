@@ -46,6 +46,7 @@ export default function DatabasesIndex({ content, groups, engines, taglines, ios
         m.common.list,
     );
     const syncedOnly = names((engine) => engine.ios.openable && !engine.ios.inPicker);
+    const onWindows = names((engine) => engine.windows);
     const linuxTested = names((engine) => engine.linux === 'tested');
     const linuxUntested = names((engine) => engine.linux === 'untested');
     const more = content.more;
@@ -106,6 +107,12 @@ export default function DatabasesIndex({ content, groups, engines, taglines, ios
                         </TextLink>
                     </p>
                 </MoreItem>
+                {platforms.windows !== null && onWindows !== '' && (
+                    <MoreItem id="windows" title={more.windows.title}>
+                        <p className={ITEM_TEXT}>{fmt(more.windows.text, { engines: onWindows })}</p>
+                        <ItemLink href="/download#windows">{more.windows.link}</ItemLink>
+                    </MoreItem>
+                )}
                 {platforms.linux !== null && linuxTested !== '' && (
                     <MoreItem id="linux" title={more.linux.title}>
                         <div className={ITEM_TEXT}>

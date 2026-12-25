@@ -33,7 +33,7 @@
             "id": "history",
             "title": "Parameters, history and saved queries",
             "text": [
-                "Write <code>:customer_id</code> and TablePro asks for the value before the query runs. Search your history by text, source, failures or time range: it keeps {historyEntries} entries for {historyDays} days and never syncs.",
+                "Write <code>:customer_id</code> and TablePro asks for the value before the query runs. Search your history by text, source, failures or time range: it keeps {historyEntries} entries for {historyDays} days. iCloud never syncs it; TablePro Sync does, end-to-end encrypted.",
                 "Save the queries you reuse, or link a folder of <code>.sql</code> files to the sidebar, with two-way updates and Git status."
             ],
             "notes": [

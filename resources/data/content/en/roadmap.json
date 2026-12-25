@@ -181,7 +181,7 @@
             "column": "later",
             "status": null,
             "vote": true,
-            "platforms": [],
+            "platforms": ["windows", "linux", "ios"],
             "issues": [],
             "title": "Edit tables without a primary key",
             "body": "With a warning first."
@@ -193,8 +193,8 @@
             "vote": true,
             "platforms": ["linux", "windows"],
             "issues": [],
-            "title": "Linux and Windows catch up with the Mac",
-            "body": "Server admin, schema compare, charts and more."
+            "title": "More tools on Windows and Linux",
+            "body": "Schema compare, charts and more."
         },
         {
             "id": "android-app",

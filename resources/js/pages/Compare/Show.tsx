@@ -87,7 +87,7 @@ export default function CompareShow({ slug, content, labels, product, rows: rowO
                 }
                 actions={
                     <>
-                        <LocaleLink href="/download" onClick={() => trackDownload('compare', 'mac')} className={buttonClasses('primary', 'md')}>
+                        <LocaleLink href="/download" onClick={() => trackDownload('compare')} className={buttonClasses('primary', 'md')}>
                             {m.nav.download}
                         </LocaleLink>
                         <LocaleLink href="/pricing" className={textLinkClasses('standalone')}>

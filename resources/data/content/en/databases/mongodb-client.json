@@ -30,7 +30,7 @@
             "title": "Connect",
             "text": [
                 "Enter a host or a replica-set <code>host:port</code> list, or paste a <code>mongodb://</code> or <code>mongodb+srv://</code> URL. Sign in with SCRAM-SHA-1, SCRAM-SHA-256, X.509 or AWS IAM, with <ui>Auth Database</ui> set to the database that defines your user.",
-                "A host ending in <code>.mongodb.net</code> turns on SRV and TLS, which MongoDB Atlas requires; add your IP address to the cluster’s access list first, or the connection times out. New connections start with TLS off, and Preferred behaves as Required. Read Preference and Write Concern are set per connection."
+                "A host ending in <code>.mongodb.net</code> turns on SRV and TLS, which MongoDB Atlas requires; add your IP address to the cluster’s access list first, or the connection times out. On Windows, connect to a single server: Atlas, SRV addresses and replica sets are not supported there yet. New connections start with TLS off, and Preferred behaves as Required. Read Preference and Write Concern are set per connection."
             ],
             "notes": [
                 "Through an SSH tunnel only the first host in the list is used, so replica set discovery and failover are off for that session."
