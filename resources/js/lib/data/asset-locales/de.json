@@ -145,7 +145,7 @@
     },
     "features-data-editing-edit": {
         "alt": {
-            "de": "Tabelle products mit vier noch nicht gespeicherten Preisänderungen und SQL-Vorschau mit den zugehörigen UPDATE-Anweisungen."
+            "de": "Der Dialog Review Changes über der Tabelle products: vier Preisänderungen, jeweils mit altem und neuem Wert, und die UPDATE-Anweisungen, die sie speichern."
         },
         "caption": null
     },
@@ -163,7 +163,7 @@
     },
     "features-schema-dashboard": {
         "alt": {
-            "de": "Server-Dashboard eines PostgreSQL-Servers mit aktiven Sitzungen, einem ausgewählten lang laufenden SELECT und sichtbarer Schaltfläche Beenden."
+            "de": "Das Server Dashboard eines PostgreSQL-Servers: aktive Sitzungen mit Status, Dauer und Abfrage, Servermetriken und darunter die langsamen Abfragen."
         },
         "caption": null
     },
@@ -175,7 +175,7 @@
     },
     "features-import-export-data-files": {
         "alt": {
-            "de": "Daten-Dateien-Fenster mit geöffnetem orders.csv und Suche nach Hanoi; die Statusleiste zeigt 2.498 von 20.000 Zeilen."
+            "de": "Das Fenster Data Files mit geöffneter Datei shop-orders.csv und der Suche nach Hanoi; die Statusleiste zeigt 2.420 von 20.000 Zeilen."
         },
         "caption": null
     },
@@ -228,7 +228,7 @@
     },
     "features-import-export-backup": {
         "alt": {
-            "de": "Der Dialog Backup Dump in TablePro auf einem Mac, eingestellt auf einen Dump einer PostgreSQL-Datenbank mit pg_dump."
+            "de": "Der Dialog Back Up Database in TablePro auf einem Mac: die Datenbank shop mit allen Tabellen ausgewählt und der Ordner, in dem die Datei gespeichert wird."
         },
         "caption": null
     },
@@ -239,19 +239,19 @@
     },
     "features-ai-mcp-mcp": {
         "alt": {
-            "de": "Die MCP-Einstellungen in TablePro auf einem Mac, mit eingeschaltetem Server und der Zugriffsstufe jeder Verbindung."
+            "de": "Die KI-Einstellungen in TablePro auf einem Mac: Der MCP-Server läuft, und der Zugriff wird einmal pro Verbindung abgefragt."
         },
         "caption": null
     },
     "features-connections-import": {
         "alt": {
-            "de": "Der Dialog Import from Other App in TablePro auf einem Mac mit Verbindungen, die in einem anderen Datenbankclient gefunden wurden."
+            "de": "Der Dialog Import from DBeaver in TablePro auf einem Mac mit fünf in DBeaver gefundenen Verbindungen, alle ausgewählt."
         },
         "caption": null
     },
     "features-connections-network": {
         "alt": {
-            "de": "Das Verbindungsformular in TablePro auf einem Mac, eingestellt auf eine Verbindung über einen SSH-Jump-Host mit Schlüssel."
+            "de": "Das Verbindungsformular in TablePro auf einem Mac, Tab Network: ein SSH-Server, der Benutzername und ein privater Schlüssel."
         },
         "caption": null
     },

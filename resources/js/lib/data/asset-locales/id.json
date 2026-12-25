@@ -145,7 +145,7 @@
     },
     "features-data-editing-edit": {
         "alt": {
-            "id": "Tabel products dengan empat perubahan harga yang menunggu penyimpanan, dan lembar Preview SQL yang mencantumkan pernyataan UPDATE terkait."
+            "id": "Lembar Review Changes di atas tabel products: empat perubahan harga, masing-masing dengan nilai lama dan baru, serta pernyataan UPDATE yang akan menyimpannya."
         },
         "caption": null
     },
@@ -163,7 +163,7 @@
     },
     "features-schema-dashboard": {
         "alt": {
-            "id": "Server Dashboard untuk server PostgreSQL, mencantumkan sesi aktif dengan SELECT berdurasi panjang dipilih dan tombol Terminate terlihat."
+            "id": "Server Dashboard untuk server PostgreSQL: sesi aktif dengan status, durasi, dan kuerinya, metrik server, serta kueri lambat di bawahnya."
         },
         "caption": null
     },
@@ -175,7 +175,7 @@
     },
     "features-import-export-data-files": {
         "alt": {
-            "id": "Jendela Data Files dengan orders.csv terbuka dan pencarian Hanoi, bilah status menunjukkan 2.498 dari 20.000 baris."
+            "id": "Jendela Data Files dengan shop-orders.csv terbuka dan pencarian Hanoi; bilah status menunjukkan 2.420 dari 20.000 baris."
         },
         "caption": null
     },
@@ -228,7 +228,7 @@
     },
     "features-import-export-backup": {
         "alt": {
-            "id": "Lembar Backup Dump di TablePro untuk Mac, diatur untuk men-dump database PostgreSQL dengan pg_dump."
+            "id": "Lembar Back Up Database di TablePro untuk Mac: database shop dengan semua tabel terpilih, dan folder tempat file disimpan."
         },
         "caption": null
     },
@@ -239,19 +239,19 @@
     },
     "features-ai-mcp-mcp": {
         "alt": {
-            "id": "Pengaturan MCP di TablePro untuk Mac, dengan server aktif dan level akses setiap koneksi."
+            "id": "Pengaturan AI di TablePro untuk Mac: server MCP berjalan, dan akses diatur untuk bertanya sekali bagi setiap koneksi."
         },
         "caption": null
     },
     "features-connections-import": {
         "alt": {
-            "id": "Lembar Import from Other App di TablePro untuk Mac, yang mencantumkan koneksi yang ditemukan di klien database lain."
+            "id": "Lembar Import from DBeaver di TablePro untuk Mac, dengan lima koneksi yang ditemukan di DBeaver, semuanya terpilih."
         },
         "caption": null
     },
     "features-connections-network": {
         "alt": {
-            "id": "Formulir koneksi di TablePro untuk Mac, diatur untuk terhubung melalui jump host SSH dengan kunci."
+            "id": "Formulir koneksi TablePro untuk Mac pada tab Network: server SSH, nama pengguna, dan kunci privat."
         },
         "caption": null
     },

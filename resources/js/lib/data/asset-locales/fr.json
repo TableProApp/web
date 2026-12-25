@@ -145,7 +145,7 @@
     },
     "features-data-editing-edit": {
         "alt": {
-            "fr": "Table products avec quatre modifications de prix en attente d’enregistrement et feuille d’aperçu SQL listant les instructions UPDATE correspondantes."
+            "fr": "La feuille Review Changes au-dessus de la table products : quatre modifications de prix, chacune avec son ancienne et sa nouvelle valeur, et les instructions UPDATE qui les enregistreront."
         },
         "caption": null
     },
@@ -163,7 +163,7 @@
     },
     "features-schema-dashboard": {
         "alt": {
-            "fr": "Tableau de bord d’un serveur PostgreSQL listant les sessions actives, avec un SELECT de longue durée sélectionné et le bouton Terminer visible."
+            "fr": "Le Server Dashboard d’un serveur PostgreSQL : les sessions actives avec leur état, leur durée et leur requête, les métriques du serveur et, en dessous, les requêtes lentes."
         },
         "caption": null
     },
@@ -175,7 +175,7 @@
     },
     "features-import-export-data-files": {
         "alt": {
-            "fr": "Fenêtre Fichiers de données avec orders.csv ouvert et recherché sur Hanoi, barre d’état indiquant 2 498 lignes sur 20 000."
+            "fr": "La fenêtre Data Files avec shop-orders.csv ouvert et la recherche Hanoi ; la barre d’état indique 2 420 lignes sur 20 000."
         },
         "caption": null
     },
@@ -228,7 +228,7 @@
     },
     "features-import-export-backup": {
         "alt": {
-            "fr": "La feuille Backup Dump de TablePro sur Mac, réglée pour faire un dump d’une base PostgreSQL avec pg_dump."
+            "fr": "La feuille Back Up Database de TablePro sur Mac : la base de données shop avec toutes ses tables sélectionnées, et le dossier où le fichier est enregistré."
         },
         "caption": null
     },
@@ -239,19 +239,19 @@
     },
     "features-ai-mcp-mcp": {
         "alt": {
-            "fr": "Les réglages MCP de TablePro sur Mac, avec le serveur activé et le niveau d’accès de chaque connexion."
+            "fr": "Les réglages d’IA de TablePro sur Mac : le serveur MCP est actif et l’accès est demandé une fois pour chaque connexion."
         },
         "caption": null
     },
     "features-connections-import": {
         "alt": {
-            "fr": "La feuille Import from Other App de TablePro sur Mac, qui liste les connexions trouvées dans un autre client de bases de données."
+            "fr": "La feuille Import from DBeaver de TablePro sur Mac, avec cinq connexions trouvées dans DBeaver, toutes sélectionnées."
         },
         "caption": null
     },
     "features-connections-network": {
         "alt": {
-            "fr": "Le formulaire de connexion de TablePro sur Mac, réglé pour passer par un hôte de rebond SSH avec une clé."
+            "fr": "Le formulaire de connexion de TablePro sur Mac, onglet Network : un serveur SSH, le nom d’utilisateur et une clé privée."
         },
         "caption": null
     },
