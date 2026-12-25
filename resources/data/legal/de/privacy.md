@@ -1,7 +1,7 @@
 ---
 title: Datenschutzerklärung
 description: Welche Daten TablePro erhebt, wofür, wer sie erhält, wie lange sie bleiben und welche Rechte du hast.
-updatedAt: "2026-12-24"
+updatedAt: "2026-12-25"
 ---
 
 Diese Erklärung gilt für TablePro auf Mac, Windows, Linux, iPhone und iPad; tablepro.app; docs.tablepro.app; sowie Konto, Käufe, Support und Newsletter. Das [technische Verzeichnis](https://docs.tablepro.app/account/privacy) nennt Felder, Ziele und Einstellungen. Der Code steht im [öffentlichen Repository]({github}). Das TablePro-Konto ist auch das Konto für OSMates; daher umfasst diese Erklärung, was OSMates an das Konto sendet, und Käufe von OSMates. Für App und Website von OSMates gilt die [Datenschutzerklärung von OSMates](https://osmates.com/privacy).
@@ -10,7 +10,7 @@ Diese Erklärung gilt für TablePro auf Mac, Windows, Linux, iPhone und iPad; ta
 
 Normale Abfragen und Ergebnisse gehen zwischen deinem Gerät und deiner Datenbank hin und her. Nutzungsdaten enthalten weder SQL noch Zeilen oder Zugangsdaten. Anders ist es bei Inhalten, die du mit TablePro Sync synchronisierst oder in Team Library veröffentlichst: Sie werden auf unserem Server gespeichert oder, falls du einen nutzt, auf dem deiner Organisation. Inhalte von TablePro Sync gehen Ende-zu-Ende-verschlüsselt dorthin, und wir können sie nicht lesen; wir sehen weiterhin Metadaten, etwa wie viele Einträge jeder Art du synchronisierst, ihre ungefähre Größe und wann sie sich ändern. Inhalte in Team Library bleiben für uns lesbar, außer ihren Passwörtern, die Ende-zu-Ende-verschlüsselt dorthin gehen. Was du dem Support sendest oder mit KI und externen Werkzeugen teilst, erreicht diese Empfänger.
 
-Nutzungsdaten sind auf Mac und Linux standardmäßig eingeschaltet und abschaltbar. Die Windows-App sendet keine. Die veröffentlichte iPhone/iPad-App sendet erst nach Zustimmung. Direkte Analysen können mit Konto und Käufen verknüpft werden. Abschalten stoppt weder Kontoanfragen noch Serveranalysen.
+Nutzungsdaten sind auf Mac, Windows und Linux standardmäßig eingeschaltet und abschaltbar. Windows-Versionen bis 0.1.1 senden keine. Die veröffentlichte iPhone/iPad-App sendet erst nach Zustimmung. Direkte Analysen können mit Konto und Käufen verknüpft werden. Abschalten stoppt weder Kontoanfragen noch Serveranalysen.
 
 Die Website misst Besuche und lädt Crisp auf jeder Seite. Google-Analytics-Cookies erfordern deine Wahl. Newsletter messen Öffnungen und Klicks. Beim Löschen des Kontos bleiben Daten zurück, auch bei PostHog und Crisp. Lies [Aufbewahrung](#retention) und [Rechte](#rights). Der [Verantwortliche](#controller) bearbeitet Anfragen auch ohne Konto.
 
@@ -86,7 +86,7 @@ Zweck und Grundlage sind die Bereitstellung des von dir gewählten Sync-Dienstes
 
 ### Nutzungs- und Dienstanalysen {#analytics}
 
-Unser berechtigtes Interesse ist, Nutzung zu verstehen, Fehler zu beheben und Käufe zu messen. Mac und Linux senden die unter [Apps](#apps) genannten Daten. Der Server sendet PostHog Ereignisse zu Anmeldungen, Käufen, Geräten und Teams mit Konto-IDs, ohne Namen/E-Mails. IDs verbinden App- und Dienstnutzung. Die Serverereignisse betreffen TablePro und OSMates: Jedes Ereignis zu einem Produkt nennt es, und ein Konto, das beide nutzt, ist in PostHog eine Person. Der Schalter stoppt App-Ereignisse, nicht erforderliche Kontoanfragen oder Serverereignisse. Nutze [deine Rechte](#rights) für Widerspruch oder Löschung.
+Unser berechtigtes Interesse ist, Nutzung zu verstehen, Fehler zu beheben und Käufe zu messen. Mac, Windows und Linux senden die unter [Apps](#apps) genannten Daten. Der Server sendet PostHog Ereignisse zu Anmeldungen, Käufen, Geräten und Teams mit Konto-IDs, ohne Namen/E-Mails. IDs verbinden App- und Dienstnutzung. Die Serverereignisse betreffen TablePro und OSMates: Jedes Ereignis zu einem Produkt nennt es, und ein Konto, das beide nutzt, ist in PostHog eine Person. Der Schalter stoppt App-Ereignisse, nicht erforderliche Kontoanfragen oder Serverereignisse. Nutze [deine Rechte](#rights) für Widerspruch oder Löschung.
 
 ### Newsletter und E-Mail {#newsletter}
 
@@ -105,7 +105,8 @@ Nachrichten, Anhänge und Diagnosen erreichen uns und den gewählten Supportdien
 | App und Version | Nutzungsdaten | Einstellung |
 | --- | --- | --- |
 | Mac 0.86.0, ab 0.86.0-beta.1 | Direkt an PostHog; eingeschaltet | Settings > General > Privacy |
-| Windows | Die App sendet keine | Nicht nötig |
+| Windows bis 0.1.1 | Die App sendet keine | Nicht nötig |
+| Windows nach 0.1.1 | Direkt an PostHog; standardmäßig an | Settings > General > Privacy |
 | Linux ab 0.1.0-beta.1 | Direkt an PostHog; eingeschaltet | Preferences > General > Privacy |
 | Veröffentlichtes iPhone/iPad | Bericht über unseren Server; bis Zustimmung aus | Settings > Privacy |
 
@@ -137,11 +138,19 @@ Alte Versionen kontaktieren den Lizenzdienst erst nach Schlüsseleingabe. Prüfu
 
 ### Windows {#windows-app}
 
-Die App sendet keine Nutzungsdaten. Die Anmeldung registriert den Computer laut [Konten](#account), mit einer Kennung, die aus der Windows-Maschinen-ID abgeleitet ist, nie mit der ID selbst. Passwörter und deine Anmeldung bleiben in der Windows-Anmeldeinformationsverwaltung. Nach einem Absturz speichert die App einen Bericht auf deinem Computer und bietet an, ihn zu zeigen. Sie sendet ihn nie.
+Die Anmeldung registriert den Computer laut [Konten](#account), mit einer Kennung, die aus der Windows-Maschinen-ID abgeleitet ist, nie mit der ID selbst. Passwörter und deine Anmeldung bleiben in der Windows-Anmeldeinformationsverwaltung. Nach einem Absturz speichert die App einen Bericht auf deinem Computer und bietet an, ihn zu zeigen. Sie sendet ihn nie.
 
 Wenn du KI nutzt, ruft die App eine Liste von KI-Modellen von updates.tablepro.app ab. Version 0.1.0 fragt dort außerdem beim Start und einmal täglich nach einer Update-Datei. Diese Anfragen enthalten deine IP-Adresse.
 
 Die App und ihre Updates kommen aus dem Microsoft Store, nach [Microsofts Datenschutzerklärung](https://privacy.microsoft.com/privacystatement). Microsoft gibt uns als Herausgeber Berichte über Installationen, mit Land, Altersgruppe und Geschlecht, soweit vorhanden, und dem Kampagnencode des Links, der zu unserer Store-Seite führte; über die Nutzung, etwa aktive Geräte, Sitzungen und Deinstallationen; und über Abstürze, mit Gerätemodell und Windows-Build und manchmal einem Stacktrace oder einer Diagnosedatei. Die Datenschutzeinstellungen deines Geräts können Absturzdaten einschränken. Wir lesen diese Berichte aus unserem berechtigten Interesse, Nutzung zu verstehen und Fehler zu beheben. Wie lange Microsoft sie aufbewahrt, entscheidet Microsoft.
+
+#### Nutzungsdaten unter Windows {#windows-usage-data}
+
+In Versionen nach 0.1.1 standardmäßig an; Versionen bis 0.1.1 senden keine. Beim ersten Start einer Version, die sie sendet, weist eine Leiste darauf hin, bis du sie schließt. Schalte **Share usage data** unter **Settings > General > Privacy** aus. Auch deine Organisation kann sie ausschalten.
+
+Ereignisse gehen direkt an PostHog EU. Sie umfassen tägliche Nutzung mit Typen/Anzahl offener Verbindungen, ersten Versuch, Erfolg und erste Abfrage nach Datenbanktyp, gesperrte Bezahlfunktionen und Gründe, Upgrade-Klicks, Anmeldeart/Abmeldung sowie Lizenzkauffragen und Antworten. Sie tragen eine Installations- oder Konto-ID und die Versionen von App und Windows. PostHog erhält IP und schätzt den Ort. Vor Anmeldung: zufällige Installations-ID ohne Personenprofil. Danach: Konto-ID mit Versionen, Architektur, Anzeigesprache und Ort im Profil, das Nutzung und Käufe verbindet. Abmeldung erzeugt neue Zufalls-ID. Ein Konto auf einem Firmenserver wird nie gesendet. Keine Hosts, SQL, Zeilen oder Zugangsdaten. Siehe [Felder und Ziele](https://docs.tablepro.app/account/usage-data).
+
+Ausschalten stoppt neue Sendungen. Laufende Anfragen können enden. Frühere Ereignisse bleiben; Kontoanfragen und Serveranalyse laufen weiter. Siehe [Aufbewahrung](#retention) und [Rechte](#rights).
 
 ### iPhone und iPad {#ios-app}
 

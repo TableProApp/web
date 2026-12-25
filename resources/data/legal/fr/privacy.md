@@ -1,7 +1,7 @@
 ---
 title: Politique de confidentialité
 description: Les données recueillies par TablePro, leurs usages, destinataires et durées de conservation, vos choix et droits.
-updatedAt: "2026-12-24"
+updatedAt: "2026-12-25"
 ---
 
 Cette politique couvre TablePro sur Mac, Windows, Linux, iPhone et iPad ; tablepro.app ; docs.tablepro.app ; et nos services de compte, achats, assistance et newsletter. L'[inventaire technique](https://docs.tablepro.app/account/privacy) précise champs, destinations et réglages. Le code figure dans le [dépôt public]({github}). Le compte TablePro est aussi le compte d'OSMates : cette politique couvre donc ce qu'OSMates lui envoie et les achats OSMates. La [politique de confidentialité d'OSMates](https://osmates.com/privacy) couvre son app et son site.
@@ -10,7 +10,7 @@ Cette politique couvre TablePro sur Mac, Windows, Linux, iPhone et iPad ; tabl
 
 Les requêtes et résultats ordinaires passent entre votre appareil et votre base. Les données d'utilisation ne contiennent ni SQL, ni lignes, ni identifiants secrets. Le contenu que vous choisissez de synchroniser avec TablePro Sync ou de publier dans Team Library est différent : il est stocké sur notre serveur, ou sur celui de votre organisation si vous en utilisez un. Le contenu de TablePro Sync y arrive chiffré de bout en bout, et nous ne pouvons pas le lire ; nous voyons toujours des métadonnées, comme le nombre d'éléments de chaque type que vous synchronisez, leur taille approximative et le moment où ils changent. Le contenu de Team Library reste lisible pour nous, sauf ses mots de passe, qui y arrivent chiffrés de bout en bout. Le contenu envoyé à l'assistance ou partagé avec l'IA et des outils externes parvient à ces destinataires.
 
-Les données d'utilisation sont activées par défaut sur Mac et Linux, avec un interrupteur. L'app Windows n'en envoie aucune. L'app iPhone et iPad publiée attend votre accord. L'analyse directe peut être liée à votre compte et vos achats. La désactiver n'arrête pas les requêtes du compte ni l'analyse du serveur.
+Les données d'utilisation sont activées par défaut sur Mac, Windows et Linux, avec un interrupteur. Les versions Windows jusqu'à 0.1.1 n'en envoient aucune. L'app iPhone et iPad publiée attend votre accord. L'analyse directe peut être liée à votre compte et vos achats. La désactiver n'arrête pas les requêtes du compte ni l'analyse du serveur.
 
 Le site mesure les visites et charge Crisp sur chaque page. Les cookies Google Analytics nécessitent votre choix. Les newsletters mesurent ouvertures et clics. Supprimer le compte laisse certains dossiers, dont ceux chez PostHog et Crisp. Consultez la [conservation](#retention) et [vos droits](#rights). Le [responsable](#controller) traite aussi les demandes sans compte.
 
@@ -86,7 +86,7 @@ Le but et la base sont de fournir le service de synchronisation que vous choisis
 
 ### Analyse d'utilisation et du service {#analytics}
 
-Notre intérêt légitime est de comprendre l'usage, corriger les problèmes et mesurer les achats. Mac et Linux envoient les données de [Vos apps](#apps). Le serveur transmet à PostHog connexions, achats, appareils et équipes, avec IDs de compte, sans noms ni e-mails. Ces IDs relient usage et service. Les événements serveur couvrent TablePro et OSMates : chaque événement d'un produit l'indique, et un compte qui utilise les deux est une seule personne dans PostHog. L'interrupteur arrête les événements de l'app, pas les requêtes nécessaires ni les événements serveur. Exercez [vos droits](#rights) pour vous opposer ou demander l'effacement.
+Notre intérêt légitime est de comprendre l'usage, corriger les problèmes et mesurer les achats. Mac, Windows et Linux envoient les données de [Vos apps](#apps). Le serveur transmet à PostHog connexions, achats, appareils et équipes, avec IDs de compte, sans noms ni e-mails. Ces IDs relient usage et service. Les événements serveur couvrent TablePro et OSMates : chaque événement d'un produit l'indique, et un compte qui utilise les deux est une seule personne dans PostHog. L'interrupteur arrête les événements de l'app, pas les requêtes nécessaires ni les événements serveur. Exercez [vos droits](#rights) pour vous opposer ou demander l'effacement.
 
 ### Newsletter et e-mails {#newsletter}
 
@@ -105,7 +105,8 @@ Messages, pièces jointes et diagnostics parviennent à nous et au service chois
 | App et version | Données d'utilisation | Réglage |
 | --- | --- | --- |
 | Mac 0.86.0, dès 0.86.0-beta.1 | Directement à PostHog ; activées | Settings > General > Privacy |
-| Windows | Aucune envoyée par l'app | Inutile |
+| Windows jusqu'à 0.1.1 | Aucune envoyée par l'app | Inutile |
+| Windows après 0.1.1 | Direct à PostHog ; activé par défaut | Settings > General > Privacy |
 | Linux dès 0.1.0-beta.1 | Directement à PostHog ; activées | Preferences > General > Privacy |
 | iPhone et iPad publiés | Rapport par notre serveur ; désactivé avant accord | Settings > Privacy |
 
@@ -137,11 +138,19 @@ Les anciennes versions appellent le service de licence après saisie d'une clé 
 
 ### Windows {#windows-app}
 
-L'app n'envoie aucune donnée d'utilisation. Se connecter enregistre l'ordinateur selon [comptes](#account), avec un identifiant dérivé de l'ID de machine Windows, jamais l'ID lui-même. Les mots de passe et votre connexion restent dans le Gestionnaire d'identification de Windows. Après un plantage, l'app enregistre un rapport sur votre ordinateur et propose de l'afficher. Elle ne l'envoie jamais.
+Se connecter enregistre l'ordinateur selon [comptes](#account), avec un identifiant dérivé de l'ID de machine Windows, jamais l'ID lui-même. Les mots de passe et votre connexion restent dans le Gestionnaire d'identification de Windows. Après un plantage, l'app enregistre un rapport sur votre ordinateur et propose de l'afficher. Elle ne l'envoie jamais.
 
 Lorsque vous utilisez l'IA, l'app récupère une liste de modèles d'IA depuis updates.tablepro.app. La version 0.1.0 demande aussi à cette adresse un fichier de mise à jour au démarrage et une fois par jour. Ces requêtes transmettent votre adresse IP.
 
 L'app et ses mises à jour proviennent du Microsoft Store, selon la [déclaration de confidentialité de Microsoft](https://privacy.microsoft.com/privacystatement). Microsoft nous fournit, en tant qu'éditeur, des rapports sur les installations, avec le pays, la tranche d'âge et le genre lorsqu'il les connaît, et le code de campagne du lien menant à notre page du Store ; sur l'utilisation, comme les appareils actifs, les sessions et les désinstallations ; et sur les plantages, avec le modèle de l'appareil et la version de build de Windows, et parfois une trace de pile ou un fichier de diagnostic. Les réglages de confidentialité de votre appareil peuvent limiter les données de plantage. Nous lisons ces rapports au titre de notre intérêt légitime à comprendre l'usage et à corriger les problèmes. Microsoft décide de leur durée de conservation.
+
+#### Données d'utilisation Windows {#windows-usage-data}
+
+Elles sont activées par défaut dans les versions après 0.1.1 ; les versions jusqu'à 0.1.1 n'en envoient aucune. Au premier lancement d'une version qui en envoie, une barre l'indique jusqu'à ce que vous la fermiez. Désactivez **Share usage data** dans **Settings > General > Privacy**. Votre organisation peut aussi les désactiver.
+
+Les événements vont directement à PostHog EU. Ils couvrent usage quotidien avec types/nombre de connexions ouvertes, premier essai, première réussite et première requête par type, blocages de fonctions payantes et motifs, clics de mise à niveau, méthode de connexion/déconnexion et demandes d'achat de licence avec réponses. Ils portent un ID d'installation ou de compte et les versions de l'app et de Windows. PostHog reçoit l'IP et déduit une position approximative. Avant connexion, ID aléatoire d'installation sans profil personnel. Après, ID de compte et profil avec versions, architecture, langue d'affichage et position, qui relie usage et achats. La déconnexion crée un nouvel ID. Un compte sur un serveur d'entreprise n'est jamais envoyé. Aucun hôte, SQL, ligne ou secret. Voir [champs et destinations](https://docs.tablepro.app/account/usage-data).
+
+Désactiver arrête les nouveaux envois. Une requête en cours peut finir. Les anciens événements restent, tout comme les requêtes de compte et l'analyse serveur. Voir [conservation](#retention) et [droits](#rights).
 
 ### iPhone et iPad {#ios-app}
 

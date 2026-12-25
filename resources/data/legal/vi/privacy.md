@@ -1,7 +1,7 @@
 ---
 title: Chính sách quyền riêng tư
 description: Dữ liệu TablePro thu thập, mục đích, bên nhận, thời gian lưu giữ và quyền lựa chọn của bạn.
-updatedAt: "2026-12-24"
+updatedAt: "2026-12-25"
 ---
 
 Chính sách này áp dụng cho TablePro trên Mac, Windows, Linux, iPhone và iPad; tablepro.app; docs.tablepro.app; cùng dịch vụ tài khoản, mua hàng, hỗ trợ và newsletter. [Danh mục kỹ thuật](https://docs.tablepro.app/account/privacy) liệt kê trường dữ liệu, endpoint và cách kiểm soát. Mã nguồn ứng dụng nằm trong [repository công khai]({github}). Tài khoản TablePro cũng là tài khoản cho OSMates, nên chính sách này bao gồm những gì OSMates gửi tới tài khoản và việc mua OSMates. [Chính sách quyền riêng tư của OSMates](https://osmates.com/privacy) áp dụng cho ứng dụng và website của OSMates.
@@ -10,7 +10,7 @@ Chính sách này áp dụng cho TablePro trên Mac, Windows, Linux, iPhone và 
 
 Query và kết quả thông thường đi giữa thiết bị và database của bạn. Dữ liệu sử dụng không chứa SQL, hàng dữ liệu hay thông tin xác thực. Nội dung bạn chủ động sync qua TablePro Sync hoặc đăng lên Team Library thì khác: nội dung đó được lưu trên máy chủ của chúng tôi, hoặc máy chủ của tổ chức bạn nếu bạn dùng máy chủ đó. Nội dung của TablePro Sync được gửi lên đó ở dạng mã hóa đầu cuối, và chúng tôi không đọc được; chúng tôi vẫn thấy metadata, như bạn sync bao nhiêu mục mỗi loại, kích thước gần đúng của chúng và khi nào chúng thay đổi. Nội dung của Team Library vẫn đọc được với chúng tôi, trừ mật khẩu, vốn được gửi ở dạng mã hóa đầu cuối. Nội dung bạn gửi hỗ trợ hoặc chia sẻ với AI và công cụ ngoài sẽ đến những bên nhận đó.
 
-Dữ liệu sử dụng trên Mac và Linux được bật mặc định, có công tắc tắt. Ứng dụng Windows không gửi dữ liệu sử dụng. Ứng dụng iPhone và iPad đã phát hành chỉ gửi báo cáo sau khi bạn đồng ý. Analytics gửi trực tiếp từ ứng dụng có thể liên kết với tài khoản và giao dịch. Tắt công tắc không dừng lưu lượng tài khoản hay analytics từ máy chủ.
+Dữ liệu sử dụng trên Mac, Windows và Linux được bật mặc định, có công tắc tắt. Các bản Windows đến 0.1.1 không gửi dữ liệu sử dụng. Ứng dụng iPhone và iPad đã phát hành chỉ gửi báo cáo sau khi bạn đồng ý. Analytics gửi trực tiếp từ ứng dụng có thể liên kết với tài khoản và giao dịch. Tắt công tắc không dừng lưu lượng tài khoản hay analytics từ máy chủ.
 
 Website dùng analytics và tải Crisp trên mọi trang. Cookie Google Analytics cần lựa chọn của bạn. Newsletter đo lượt mở và nhấp. Xóa tài khoản vẫn để lại một số bản ghi, gồm dữ liệu tại PostHog và Crisp. Đọc [thời gian lưu giữ](#retention) và [quyền của bạn](#rights) trước khi chọn. [Bên kiểm soát](#controller) tiếp nhận yêu cầu quyền riêng tư, kể cả khi bạn không có tài khoản.
 
@@ -86,7 +86,7 @@ Mục đích và cơ sở là cung cấp dịch vụ sync bạn chọn theo hợ
 
 ### Analytics ứng dụng và dịch vụ {#analytics}
 
-Lợi ích chính đáng của chúng tôi là hiểu cách sử dụng, sửa lỗi và đo giao dịch. Mac và Linux gửi dữ liệu mô tả ở [Ứng dụng](#apps). Máy chủ cũng gửi PostHog sự kiện đăng nhập, mua hàng, thiết bị và nhóm, với ID tài khoản nhưng không có tên/email. ID nối hoạt động ứng dụng với dịch vụ. Các sự kiện máy chủ gồm cả TablePro và OSMates: mỗi sự kiện về một sản phẩm ghi rõ sản phẩm đó, và tài khoản dùng cả hai là một người trong PostHog. Công tắc chỉ dừng sự kiện sử dụng từ ứng dụng; không dừng yêu cầu tài khoản bắt buộc hay sự kiện máy chủ. Dùng [quyền của bạn](#rights) để phản đối hoặc yêu cầu xóa.
+Lợi ích chính đáng của chúng tôi là hiểu cách sử dụng, sửa lỗi và đo giao dịch. Mac, Windows và Linux gửi dữ liệu mô tả ở [Ứng dụng](#apps). Máy chủ cũng gửi PostHog sự kiện đăng nhập, mua hàng, thiết bị và nhóm, với ID tài khoản nhưng không có tên/email. ID nối hoạt động ứng dụng với dịch vụ. Các sự kiện máy chủ gồm cả TablePro và OSMates: mỗi sự kiện về một sản phẩm ghi rõ sản phẩm đó, và tài khoản dùng cả hai là một người trong PostHog. Công tắc chỉ dừng sự kiện sử dụng từ ứng dụng; không dừng yêu cầu tài khoản bắt buộc hay sự kiện máy chủ. Dùng [quyền của bạn](#rights) để phản đối hoặc yêu cầu xóa.
 
 ### Newsletter và email {#newsletter}
 
@@ -105,7 +105,8 @@ Tin nhắn, file đính kèm và chẩn đoán bạn gửi đến chúng tôi v�
 | Ứng dụng và phiên bản | Dữ liệu sử dụng | Kiểm soát |
 | --- | --- | --- |
 | Mac 0.86.0, từ 0.86.0-beta.1 | Trực tiếp đến PostHog; bật mặc định | Cài đặt > Cài đặt chung > Quyền riêng tư (Settings > General > Privacy) |
-| Windows | Ứng dụng không gửi | Không cần |
+| Windows đến 0.1.1 | Ứng dụng không gửi | Không cần |
+| Windows sau 0.1.1 | Trực tiếp đến PostHog; bật mặc định | Settings > General > Privacy |
 | Linux từ 0.1.0-beta.1 | Trực tiếp đến PostHog; bật mặc định | Preferences > General > Privacy |
 | iPhone và iPad đã phát hành | Báo cáo qua máy chủ; tắt đến khi đồng ý | Cài đặt > Quyền riêng tư (Settings > Privacy) |
 
@@ -137,11 +138,19 @@ Bản cũ chỉ gọi dịch vụ license sau khi bạn nhập key. Kiểm tra g
 
 ### Windows {#windows-app}
 
-Ứng dụng không gửi dữ liệu sử dụng. Đăng nhập đăng ký máy tính theo mục [tài khoản](#account), với mã được suy ra từ ID máy của Windows, không bao giờ là chính ID đó. Mật khẩu và phiên đăng nhập của bạn nằm trong Windows Credential Manager. Sau khi crash, ứng dụng lưu báo cáo trên máy tính của bạn và đề nghị mở cho bạn xem. Ứng dụng không bao giờ gửi báo cáo này.
+Đăng nhập đăng ký máy tính theo mục [tài khoản](#account), với mã được suy ra từ ID máy của Windows, không bao giờ là chính ID đó. Mật khẩu và phiên đăng nhập của bạn nằm trong Windows Credential Manager. Sau khi crash, ứng dụng lưu báo cáo trên máy tính của bạn và đề nghị mở cho bạn xem. Ứng dụng không bao giờ gửi báo cáo này.
 
 Khi bạn dùng AI, ứng dụng tải danh sách model AI từ updates.tablepro.app. Phiên bản 0.1.0 còn hỏi địa chỉ đó về file cập nhật khi khởi động và mỗi ngày một lần. Các yêu cầu này mang theo địa chỉ IP của bạn.
 
 Ứng dụng và các bản cập nhật đến từ Microsoft Store, theo [tuyên bố về quyền riêng tư của Microsoft](https://privacy.microsoft.com/privacystatement). Microsoft cung cấp cho chúng tôi, với tư cách nhà phát hành, báo cáo về lượt cài đặt, kèm quốc gia, nhóm tuổi và giới tính nếu Microsoft có, và mã chiến dịch của liên kết dẫn đến trang Store của chúng tôi; về việc sử dụng, như số thiết bị hoạt động, số phiên và lượt gỡ cài đặt; và về crash, kèm kiểu thiết bị và bản build Windows, đôi khi có stack trace hoặc file chẩn đoán. Cài đặt quyền riêng tư trên thiết bị của bạn có thể hạn chế dữ liệu crash. Việc chúng tôi đọc các báo cáo này dựa trên lợi ích chính đáng là hiểu cách sử dụng và sửa lỗi. Microsoft quyết định thời gian lưu các báo cáo đó.
+
+#### Dữ liệu sử dụng trên Windows {#windows-usage-data}
+
+Dữ liệu sử dụng bật mặc định ở các bản sau 0.1.1; các bản đến 0.1.1 không gửi. Lần đầu mở một bản có gửi, ứng dụng hiện một thanh thông báo điều đó cho đến khi bạn đóng. Tắt **Share usage data** trong **Settings > General > Privacy**. Tổ chức của bạn cũng có thể tắt.
+
+Sự kiện gửi trực tiếp đến PostHog EU, gồm dùng hằng ngày với loại/số connection mở, lần thử connection, kết nối thành công và query đầu tiên theo loại database, chặn tính năng trả phí và lý do, nhấp nâng cấp, cách đăng nhập/đăng xuất, hiển thị và trả lời lời mời mua license. Chúng mang ID bản cài hoặc tài khoản, phiên bản ứng dụng và Windows. PostHog nhận IP và suy ra vị trí gần đúng. Trước đăng nhập, sự kiện dùng ID ngẫu nhiên của bản cài, không tạo hồ sơ cá nhân. Sau đăng nhập dùng ID tài khoản, với hồ sơ chứa phiên bản ứng dụng/Windows, kiến trúc, ngôn ngữ hiển thị và vị trí suy ra; hồ sơ nối sử dụng với mua hàng. Đăng xuất tạo ID ngẫu nhiên mới. Tài khoản trên máy chủ của công ty không bao giờ được gửi. Không có hostname, SQL, hàng hay thông tin xác thực trong sự kiện. Xem [trường dữ liệu và endpoint](https://docs.tablepro.app/account/usage-data).
+
+Tắt dừng gửi mới. Yêu cầu đang gửi có thể hoàn tất. Nó không xóa sự kiện cũ hay dừng yêu cầu tài khoản và analytics máy chủ. Xem [lưu giữ](#retention) và [quyền](#rights).
 
 ### iPhone và iPad {#ios-app}
 

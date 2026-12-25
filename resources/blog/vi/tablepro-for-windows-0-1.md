@@ -77,6 +77,6 @@ Trên Store hiện là bản 0.1.1. So với 0.1.0, bản này đã sửa các l
 
 ## Cài TablePro {#getting-it}
 
-Cài TablePro từ [Microsoft Store](https://apps.microsoft.com/detail/9NP29CB9L13X), Store cũng lo luôn phần cập nhật. App dùng được mà không cần tài khoản, và bản Windows không gửi usage data. **Help > Open the sample database** mở một database mẫu về cửa hàng nhạc để bạn thử, rồi trang [Quickstart](https://docs.tablepro.app/windows/quickstart) hướng dẫn tiếp.
+Cài TablePro từ [Microsoft Store](https://apps.microsoft.com/detail/9NP29CB9L13X), Store cũng lo luôn phần cập nhật. App dùng được mà không cần tài khoản. Bản 0.1.1 không gửi usage data. Các bản sau bật sẵn phần này, không bao giờ kèm query, dữ liệu trong bảng hay mật khẩu của bạn, và bạn tắt được trong **Settings > General > Privacy**. **Help > Open the sample database** mở một database mẫu về cửa hàng nhạc để bạn thử, rồi trang [Quickstart](https://docs.tablepro.app/windows/quickstart) hướng dẫn tiếp.
 
 Nếu gặp lỗi, **Help > Report an issue** mở trang issue trên GitHub.

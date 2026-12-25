@@ -1,7 +1,7 @@
 ---
 title: Kebijakan privasi
 description: Data yang dikumpulkan TablePro, tujuan, penerima, masa penyimpanan, pilihan dan hak Anda.
-updatedAt: "2026-12-24"
+updatedAt: "2026-12-25"
 ---
 
 Kebijakan ini mencakup TablePro untuk Mac, Windows, Linux, iPhone dan iPad; tablepro.app; docs.tablepro.app; serta layanan akun, pembelian, dukungan dan newsletter. [Inventaris teknis](https://docs.tablepro.app/account/privacy) memuat kolom, tujuan jaringan dan kontrol. Kode ada di [repositori publik]({github}). Akun TablePro juga merupakan akun untuk OSMates, jadi kebijakan ini mencakup apa yang dikirim OSMates ke akun itu dan pembelian OSMates. [Kebijakan privasi OSMates](https://osmates.com/privacy) mencakup aplikasi dan situsnya.
@@ -10,7 +10,7 @@ Kebijakan ini mencakup TablePro untuk Mac, Windows, Linux, iPhone dan iPad; tabl
 
 Kueri dan hasil biasa berjalan antara perangkat dan database Anda. Data penggunaan tidak memuat SQL, baris atau kredensial. Konten yang Anda pilih untuk disinkronkan dengan TablePro Sync atau diterbitkan ke Team Library berbeda: konten itu disimpan di server kami, atau di server organisasi Anda bila Anda memakainya. Konten TablePro Sync dikirim ke sana terenkripsi end-to-end, dan kami tidak dapat membacanya; kami tetap melihat metadata, seperti berapa banyak item dari tiap jenis yang Anda sinkronkan, perkiraan ukurannya dan kapan item itu berubah. Konten Team Library tetap dapat kami baca, kecuali kata sandinya, yang dikirim terenkripsi end-to-end. Konten yang Anda kirim ke dukungan atau bagikan ke AI dan alat eksternal diterima oleh pihak tersebut.
 
-Data penggunaan Mac dan Linux aktif secara bawaan, dengan sakelar untuk mematikannya. Aplikasi Windows tidak mengirimnya. Aplikasi iPhone/iPad yang dirilis hanya mengirim setelah persetujuan. Analitik langsung dapat dikaitkan dengan akun dan pembelian. Mematikannya tidak menghentikan permintaan akun atau analitik server.
+Data penggunaan Mac, Windows, dan Linux aktif secara bawaan, dengan sakelar untuk mematikannya. Versi Windows hingga 0.1.1 tidak mengirimnya. Aplikasi iPhone/iPad yang dirilis hanya mengirim setelah persetujuan. Analitik langsung dapat dikaitkan dengan akun dan pembelian. Mematikannya tidak menghentikan permintaan akun atau analitik server.
 
 Situs mengukur kunjungan dan memuat Crisp di setiap halaman. Cookie Google Analytics memerlukan pilihan Anda. Newsletter mengukur pembukaan dan klik. Menghapus akun menyisakan beberapa catatan, termasuk di PostHog dan Crisp. Baca [penyimpanan](#retention) dan [hak](#rights). [Pengendali](#controller) menangani permintaan meski tanpa akun.
 
@@ -86,7 +86,7 @@ Tujuan dan dasarnya ialah menyediakan layanan sinkronisasi yang Anda pilih berda
 
 ### Analitik penggunaan dan layanan {#analytics}
 
-Kepentingan sah kami ialah memahami penggunaan, memperbaiki masalah dan mengukur pembelian. Mac/Linux mengirim data di [Aplikasi](#apps). Server mengirim peristiwa masuk, pembelian, perangkat dan tim ke PostHog dengan ID akun, tanpa nama/email. ID menghubungkan aplikasi dan layanan. Peristiwa server mencakup TablePro dan OSMates: setiap peristiwa tentang satu produk menyebutnya, dan akun yang memakai keduanya adalah satu orang di PostHog. Sakelar menghentikan peristiwa aplikasi, bukan permintaan wajib atau peristiwa server. Gunakan [hak](#rights) untuk menolak atau meminta penghapusan.
+Kepentingan sah kami ialah memahami penggunaan, memperbaiki masalah dan mengukur pembelian. Mac/Windows/Linux mengirim data di [Aplikasi](#apps). Server mengirim peristiwa masuk, pembelian, perangkat dan tim ke PostHog dengan ID akun, tanpa nama/email. ID menghubungkan aplikasi dan layanan. Peristiwa server mencakup TablePro dan OSMates: setiap peristiwa tentang satu produk menyebutnya, dan akun yang memakai keduanya adalah satu orang di PostHog. Sakelar menghentikan peristiwa aplikasi, bukan permintaan wajib atau peristiwa server. Gunakan [hak](#rights) untuk menolak atau meminta penghapusan.
 
 ### Newsletter dan email {#newsletter}
 
@@ -105,7 +105,8 @@ Pesan, lampiran dan diagnostik diterima kami dan layanan pilihan Anda. Isinya da
 | Aplikasi dan versi | Data penggunaan | Kontrol |
 | --- | --- | --- |
 | Mac 0.86.0, mulai 0.86.0-beta.1 | Langsung ke PostHog; aktif | Settings > General > Privacy |
-| Windows | Tidak dikirim oleh aplikasi | Tidak perlu |
+| Windows hingga 0.1.1 | Tidak dikirim oleh aplikasi | Tidak perlu |
+| Windows setelah 0.1.1 | Langsung ke PostHog; aktif secara bawaan | Settings > General > Privacy |
 | Linux mulai 0.1.0-beta.1 | Langsung ke PostHog; aktif | Preferences > General > Privacy |
 | iPhone/iPad yang dirilis | Laporan lewat server; mati sampai disetujui | Settings > Privacy |
 
@@ -137,11 +138,19 @@ Versi lama menghubungi lisensi hanya setelah kunci dimasukkan. Pemeriksaan mengi
 
 ### Windows {#windows-app}
 
-Aplikasi tidak mengirim data penggunaan. Masuk mendaftarkan komputer menurut [akun](#account), dengan ID yang diturunkan dari ID mesin Windows, tidak pernah ID itu sendiri. Kata sandi dan sesi masuk Anda tetap di Windows Credential Manager. Setelah crash, aplikasi menyimpan laporan di komputer Anda dan menawarkan untuk menampilkannya. Aplikasi tidak pernah mengirim laporan itu.
+Masuk mendaftarkan komputer menurut [akun](#account), dengan ID yang diturunkan dari ID mesin Windows, tidak pernah ID itu sendiri. Kata sandi dan sesi masuk Anda tetap di Windows Credential Manager. Setelah crash, aplikasi menyimpan laporan di komputer Anda dan menawarkan untuk menampilkannya. Aplikasi tidak pernah mengirim laporan itu.
 
 Saat Anda memakai AI, aplikasi mengambil daftar model AI dari updates.tablepro.app. Versi 0.1.0 juga meminta file pembaruan dari alamat itu saat dimulai dan sekali sehari. Permintaan ini membawa alamat IP Anda.
 
 Aplikasi dan pembaruannya berasal dari Microsoft Store, menurut [pernyataan privasi Microsoft](https://privacy.microsoft.com/privacystatement). Microsoft memberi kami, sebagai penerbit, laporan tentang pemasangan, dengan negara, kelompok usia dan gender bila tersedia, dan kode kampanye dari tautan yang mengarah ke halaman Store kami; tentang penggunaan, seperti perangkat aktif, sesi dan pencopotan; dan tentang crash, dengan model perangkat dan build Windows, dan kadang stack trace atau file diagnostik. Pengaturan privasi perangkat Anda dapat membatasi data crash. Kami membaca laporan ini berdasarkan kepentingan sah kami untuk memahami penggunaan dan memperbaiki masalah. Microsoft menentukan berapa lama laporan itu disimpan.
+
+#### Data penggunaan Windows {#windows-usage-data}
+
+Aktif secara bawaan pada versi setelah 0.1.1; versi hingga 0.1.1 tidak mengirimnya. Saat versi yang mengirimnya pertama kali dijalankan, sebuah bilah memberitahukannya sampai Anda menutupnya. Matikan **Share usage data** di **Settings > General > Privacy**. Organisasi Anda juga dapat mematikannya.
+
+Peristiwa langsung ke PostHog EU. Cakupannya penggunaan harian dengan jenis/jumlah koneksi terbuka, percobaan, keberhasilan dan kueri pertama menurut jenis database, pembatasan fitur berbayar beserta alasan, klik upgrade, metode masuk/keluar dan permintaan pembelian lisensi beserta jawaban. Peristiwa memuat ID instalasi atau akun serta versi aplikasi dan Windows. PostHog menerima IP dan memperkirakan lokasi. Sebelum masuk, ID instalasi acak tanpa profil orang. Sesudah masuk, ID akun dengan profil versi, arsitektur, bahasa tampilan dan lokasi, yang menghubungkan penggunaan dan pembelian. Keluar membuat ID baru. Akun di server perusahaan tidak pernah dikirim. Tanpa hostname, SQL, baris atau kredensial. Lihat [kolom dan tujuan](https://docs.tablepro.app/account/usage-data).
+
+Mematikan menghentikan kiriman baru. Permintaan berjalan bisa selesai. Tidak menghapus peristiwa lama atau menghentikan akun/analitik server. Lihat [penyimpanan](#retention) dan [hak](#rights).
 
 ### iPhone dan iPad {#ios-app}
 

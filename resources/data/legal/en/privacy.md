@@ -1,7 +1,7 @@
 ---
 title: Privacy policy
 description: What TablePro collects, why it is used, who receives it, how long it stays, and your choices and rights.
-updatedAt: "2026-12-24"
+updatedAt: "2026-12-25"
 ---
 
 This policy covers TablePro for Mac, Windows, Linux, iPhone and iPad; tablepro.app; docs.tablepro.app; and our account, purchase, support and newsletter services. The [technical inventory](https://docs.tablepro.app/account/privacy) lists app fields, endpoints and controls. The apps' source is in the [public repository]({github}). The TablePro Account is also the account for OSMates, so this policy covers what OSMates sends to it and OSMates purchases. [OSMates' privacy policy](https://osmates.com/privacy) covers its app and website.
@@ -10,7 +10,7 @@ This policy covers TablePro for Mac, Windows, Linux, iPhone and iPad; tablepro.a
 
 Ordinary database queries and results travel between your device and your database. Usage data contains no SQL, rows or credentials. Content you choose to sync with TablePro Sync or publish to Team Library is different: it is stored on our server, or your organization's if you use one. TablePro Sync content goes there end-to-end encrypted, and we cannot read it; we still see metadata, such as how many items of each kind you sync, their approximate sizes and when they change. Team Library content stays readable to us, except its passwords, which go there end-to-end encrypted. Content you send to support or share with AI and external tools reaches those recipients.
 
-Mac and Linux usage data is on by default, with an off switch. The Windows app sends none. The shipped iPhone and iPad app sends its usage report only after you opt in. Direct app analytics can link to your account and purchases. Turning it off does not stop account traffic or server analytics.
+Usage data from the Mac, Windows and Linux apps is on by default, with an off switch. Windows versions up to 0.1.1 send none. The shipped iPhone and iPad app sends its usage report only after you opt in. Direct app analytics can link to your account and purchases. Turning it off does not stop account traffic or server analytics.
 
 The website uses page analytics and loads Crisp chat on every page. Google Analytics cookies need your choice. Newsletters measure opens and clicks. Account deletion leaves some records, including data at PostHog and Crisp. Read [retention](#retention) and [your rights](#rights) before choosing. The [controller](#controller) handles privacy requests, including requests without an account.
 
@@ -86,7 +86,7 @@ The purpose and basis are providing the sync service you choose, under contract.
 
 ### Usage and service analytics {#analytics}
 
-Our legitimate interest is understanding use, fixing problems and measuring purchases. Mac and Linux send the usage data described under [Your apps](#apps). Our server also sends PostHog events about sign-ins, purchases, devices and teams, with account IDs but no names or email addresses. These IDs link app use to service activity. Server events cover TablePro and OSMates: each event about one product names it, and an account that uses both is one person in PostHog. The app switch stops app usage events; it does not stop required account requests or these server events. Use [your rights](#rights) to object or request erasure.
+Our legitimate interest is understanding use, fixing problems and measuring purchases. The Mac, Windows and Linux apps send the usage data described under [Your apps](#apps). Our server also sends PostHog events about sign-ins, purchases, devices and teams, with account IDs but no names or email addresses. These IDs link app use to service activity. Server events cover TablePro and OSMates: each event about one product names it, and an account that uses both is one person in PostHog. The app switch stops app usage events; it does not stop required account requests or these server events. Use [your rights](#rights) to object or request erasure.
 
 ### Newsletter and email {#newsletter}
 
@@ -105,7 +105,8 @@ Messages, attachments and diagnostics you send reach us and the support service 
 | App and version | Usage data | Control |
 | --- | --- | --- |
 | Mac 0.86.0, starting with 0.86.0-beta.1 | Direct to PostHog; on by default | Settings > General > Privacy |
-| Windows | None sent by the app | Not needed |
+| Windows up to 0.1.1 | None sent by the app | Not needed |
+| Windows after 0.1.1 | Direct to PostHog; on by default | Settings > General > Privacy |
 | Linux from 0.1.0-beta.1 | Direct to PostHog; on by default | Preferences > General > Privacy |
 | Shipped iPhone and iPad app | Report through our server; off until you opt in | Settings > Privacy |
 
@@ -137,11 +138,19 @@ Older builds contact the license service only after you enter a key. Checks send
 
 ### Windows {#windows-app}
 
-The app sends no usage data. Signing in registers the computer as described under [accounts](#account), with an identifier derived from its Windows machine ID, never the ID itself. Passwords and your sign-in stay in Windows Credential Manager. After a crash, the app saves a report on your computer and offers to show it. It never sends the report.
+Signing in registers the computer as described under [accounts](#account), with an identifier derived from its Windows machine ID, never the ID itself. Passwords and your sign-in stay in Windows Credential Manager. After a crash, the app saves a report on your computer and offers to show it. It never sends the report.
 
 When you use AI, the app fetches a list of AI models from updates.tablepro.app. Version 0.1.0 also asks that address for an update file when it starts and once a day. These requests carry your IP address.
 
 The app and its updates come from the Microsoft Store, under [Microsoft's privacy statement](https://privacy.microsoft.com/privacystatement). Microsoft gives us, as the publisher, reports on installs, with country, age group and gender where it has them, and the campaign code of the link that led to our Store page; on use, such as active devices, sessions and uninstalls; and on crashes, with the device model and Windows build, and sometimes a stack trace or diagnostic file. Your device's privacy settings can limit crash data. Reading these reports serves our legitimate interest in understanding use and fixing problems. Microsoft decides how long it keeps them.
+
+#### Windows usage data {#windows-usage-data}
+
+It is on by default in versions after 0.1.1; versions up to 0.1.1 send none. The first launch of a version that sends it shows a bar that says so, until you close it. Turn off **Share usage data** in **Settings > General > Privacy**. Your organization can also turn it off.
+
+Events go directly to PostHog EU. They cover daily use with open connection types/count, your first connection attempt, successful connection and first query by database type, paid-feature gates and their reasons, upgrade clicks, sign-in method/sign-out, and license-ask displays and answers. They carry an installation or account ID and the app and Windows versions. PostHog receives your IP address and derives rough location. Before sign-in, events use a random installation ID without a person profile. After sign-in they use your account ID, with a profile holding app/Windows versions, architecture, display language and derived location; the profile links use to purchases. Sign-out starts a new random ID. An account on a company server is never sent. No hostname, SQL, row or credential enters these events. See the [field and endpoint inventory](https://docs.tablepro.app/account/usage-data).
+
+Turning it off stops new usage sends. A request already in flight can finish. It does not erase earlier events or stop account requests and server analytics. See [retention](#retention) and [rights](#rights).
 
 ### iPhone and iPad {#ios-app}
 

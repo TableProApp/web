@@ -1,7 +1,7 @@
 ---
 title: Informativa sulla privacy
 description: Dati raccolti da TablePro, finalità, destinatari, conservazione, scelte e diritti.
-updatedAt: "2026-12-24"
+updatedAt: "2026-12-25"
 ---
 
 Questa informativa copre TablePro per Mac, Windows, Linux, iPhone e iPad; tablepro.app; docs.tablepro.app; e servizi di account, acquisto, assistenza e newsletter. L'[inventario tecnico](https://docs.tablepro.app/account/privacy) elenca campi, destinazioni e controlli. Il codice è nel [repository pubblico]({github}). L'account TablePro è anche l'account di OSMates, quindi questa informativa copre ciò che OSMates gli invia e gli acquisti di OSMates. L'[informativa privacy di OSMates](https://osmates.com/privacy) copre la sua app e il suo sito.
@@ -10,7 +10,7 @@ Questa informativa copre TablePro per Mac, Windows, Linux, iPhone e iPad; tablep
 
 Query e risultati ordinari viaggiano tra dispositivo e database. I dati di utilizzo non contengono SQL, righe o credenziali. I contenuti che scegli di sincronizzare con TablePro Sync o pubblicare in Team Library sono diversi: sono conservati sul nostro server, o su quello della tua organizzazione se ne usi uno. I contenuti di TablePro Sync vi arrivano cifrati end-to-end e non possiamo leggerli; vediamo comunque i metadati, come quanti elementi di ogni tipo sincronizzi, le loro dimensioni approssimative e quando cambiano. I contenuti di Team Library restano leggibili per noi, tranne le password, che vi arrivano cifrate end-to-end. I contenuti inviati all'assistenza o condivisi con IA e strumenti esterni raggiungono quei destinatari.
 
-Su Mac e Linux i dati di utilizzo sono attivi per impostazione iniziale, con un interruttore. L'app Windows non ne invia. L'app iPhone e iPad distribuita invia rapporti solo dopo il consenso. L'analisi diretta può collegarsi ad account e acquisti. Disattivarla non ferma richieste dell'account o analisi del server.
+Su Mac, Windows e Linux i dati di utilizzo sono attivi per impostazione iniziale, con un interruttore. Le versioni Windows fino alla 0.1.1 non ne inviano. L'app iPhone e iPad distribuita invia rapporti solo dopo il consenso. L'analisi diretta può collegarsi ad account e acquisti. Disattivarla non ferma richieste dell'account o analisi del server.
 
 Il sito misura visite e carica Crisp su ogni pagina. I cookie Google Analytics richiedono la tua scelta. Le newsletter misurano aperture e clic. Eliminare l'account lascia alcuni dati, anche presso PostHog e Crisp. Leggi [conservazione](#retention) e [diritti](#rights). Il [titolare](#controller) gestisce richieste anche senza account.
 
@@ -86,7 +86,7 @@ Scopo e base sono fornire il servizio di sincronizzazione che scegli, tramite co
 
 ### Analisi d'uso e servizio {#analytics}
 
-Il legittimo interesse è capire l'uso, correggere problemi e misurare acquisti. Mac/Linux inviano quanto descritto in [App](#apps). Il server invia a PostHog eventi su accessi, acquisti, dispositivi e gruppi con ID account, senza nomi/e-mail. Gli ID collegano app e servizio. Gli eventi server coprono TablePro e OSMates: ogni evento su un prodotto lo indica, e un account che usa entrambi è una sola persona in PostHog. L'interruttore ferma eventi dell'app, non richieste necessarie o eventi server. Usa i [diritti](#rights) per opposizione o cancellazione.
+Il legittimo interesse è capire l'uso, correggere problemi e misurare acquisti. Mac/Windows/Linux inviano quanto descritto in [App](#apps). Il server invia a PostHog eventi su accessi, acquisti, dispositivi e gruppi con ID account, senza nomi/e-mail. Gli ID collegano app e servizio. Gli eventi server coprono TablePro e OSMates: ogni evento su un prodotto lo indica, e un account che usa entrambi è una sola persona in PostHog. L'interruttore ferma eventi dell'app, non richieste necessarie o eventi server. Usa i [diritti](#rights) per opposizione o cancellazione.
 
 ### Newsletter ed e-mail {#newsletter}
 
@@ -105,7 +105,8 @@ Messaggi, allegati e diagnostica raggiungono noi e il servizio scelto. Possono c
 | App e versione | Dati d'uso | Controllo |
 | --- | --- | --- |
 | Mac 0.86.0, da 0.86.0-beta.1 | Diretti a PostHog; attivi | Settings > General > Privacy |
-| Windows | Nessuno inviato dall'app | Non serve |
+| Windows fino a 0.1.1 | Nessuno inviato dall'app | Non serve |
+| Windows dopo 0.1.1 | Direttamente a PostHog; attivi per impostazione iniziale | Settings > General > Privacy |
 | Linux da 0.1.0-beta.1 | Diretti a PostHog; attivi | Preferences > General > Privacy |
 | iPhone/iPad distribuiti | Rapporto tramite server; spento fino al consenso | Settings > Privacy |
 
@@ -137,11 +138,19 @@ Le vecchie versioni contattano il servizio licenza dopo l'inserimento della chia
 
 ### Windows {#windows-app}
 
-L'app non invia dati di utilizzo. L'accesso registra il computer secondo [account](#account), con un identificatore derivato dall'ID macchina di Windows, mai l'ID stesso. Le password e il tuo accesso restano in Gestione credenziali di Windows. Dopo un arresto anomalo, l'app salva un rapporto sul tuo computer e propone di mostrarlo. Non lo invia mai.
+L'accesso registra il computer secondo [account](#account), con un identificatore derivato dall'ID macchina di Windows, mai l'ID stesso. Le password e il tuo accesso restano in Gestione credenziali di Windows. Dopo un arresto anomalo, l'app salva un rapporto sul tuo computer e propone di mostrarlo. Non lo invia mai.
 
 Quando usi l'IA, l'app scarica un elenco di modelli di IA da updates.tablepro.app. La versione 0.1.0 chiede inoltre a quell'indirizzo un file di aggiornamento all'avvio e una volta al giorno. Queste richieste portano il tuo indirizzo IP.
 
 L'app e i suoi aggiornamenti arrivano dal Microsoft Store, secondo l'[informativa sulla privacy di Microsoft](https://privacy.microsoft.com/privacystatement). Microsoft ci fornisce, come editore, rapporti sulle installazioni, con paese, fascia d'età e genere quando li ha, e il codice campagna del link che ha portato alla nostra pagina dello Store; sull'uso, come dispositivi attivi, sessioni e disinstallazioni; e sugli arresti anomali, con il modello del dispositivo e la build di Windows, e a volte una traccia dello stack o un file di diagnostica. Le impostazioni di privacy del tuo dispositivo possono limitare i dati sugli arresti anomali. Leggiamo questi rapporti per il nostro legittimo interesse a capire l'uso e correggere problemi. Microsoft decide per quanto tempo conservarli.
+
+#### Dati di utilizzo Windows {#windows-usage-data}
+
+Attivi per impostazione iniziale nelle versioni dopo la 0.1.1; le versioni fino alla 0.1.1 non ne inviano. Al primo avvio di una versione che li invia, una barra lo segnala finché non la chiudi. Disattiva **Share usage data** in **Settings > General > Privacy**. Anche la tua organizzazione può disattivarli.
+
+Gli eventi vanno direttamente a PostHog EU. Comprendono uso giornaliero con tipi/numero di connessioni aperte, primo tentativo, successo e prima query per tipo, blocchi di funzioni a pagamento e motivi, clic di upgrade, metodo di accesso/uscita e richieste d'acquisto licenza con risposte. Portano un ID installazione o account e le versioni dell'app e di Windows. PostHog riceve IP e deduce posizione approssimativa. Prima dell'accesso usano un ID installazione casuale senza profilo. Dopo usano l'ID account e un profilo con versioni, architettura, lingua di visualizzazione e posizione, che collega uso e acquisti. Uscire crea un nuovo ID. Un account su un server aziendale non viene mai inviato. Nessun host, SQL, riga o credenziale. Vedi [campi e destinazioni](https://docs.tablepro.app/account/usage-data).
+
+Disattivare ferma nuovi invii. Una richiesta in corso può finire. Non elimina eventi precedenti o ferma account e analisi server. Vedi [conservazione](#retention) e [diritti](#rights).
 
 ### iPhone e iPad {#ios-app}
 
