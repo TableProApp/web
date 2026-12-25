@@ -119,6 +119,14 @@
             ]
         },
         {
+            "id": "join-builder",
+            "title": "Join Builder",
+            "text": [
+                "Mac 版では、テーブルと列を選ぶと、TablePro が外部キーから JOIN を書きます。二つのテーブルが別のテーブルを介してだけつながっている場合は、間のテーブルも加えます。"
+            ],
+            "docs": "/mac/join-builder"
+        },
+        {
             "id": "iphone",
             "title": "iPhone と iPad では",
             "text": [

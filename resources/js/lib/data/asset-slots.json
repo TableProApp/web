@@ -1261,6 +1261,49 @@
                 "base": "features-schema-dashboard"
             }
         },
+        "features-schema-table-health": {
+            "kind": "window-whole",
+            "type": "screenshot",
+            "slot": true,
+            "aspect": null,
+            "priority": false,
+            "theme": "both",
+            "locale": "shared",
+            "mobile": null,
+            "status": "supplied",
+            "src": {
+                "light": {
+                    "widths": [
+                        720,
+                        1216,
+                        2432
+                    ],
+                    "formats": [
+                        "avif",
+                        "webp"
+                    ],
+                    "width": 2432,
+                    "height": 1368
+                },
+                "dark": {
+                    "widths": [
+                        720,
+                        1216,
+                        2432
+                    ],
+                    "formats": [
+                        "avif",
+                        "webp"
+                    ],
+                    "width": 2432,
+                    "height": 1368
+                }
+            },
+            "replacement": {
+                "dir": "public/images/features",
+                "base": "features-schema-table-health"
+            }
+        },
         "features-import-export-data-files": {
             "kind": "window-whole",
             "type": "screenshot",
@@ -1490,6 +1533,49 @@
             "replacement": {
                 "dir": "public/images/features",
                 "base": "features-data-editing-rewind"
+            }
+        },
+        "features-data-editing-masking": {
+            "kind": "window-whole",
+            "type": "screenshot",
+            "slot": true,
+            "aspect": null,
+            "priority": false,
+            "theme": "both",
+            "locale": "shared",
+            "mobile": null,
+            "status": "supplied",
+            "src": {
+                "light": {
+                    "widths": [
+                        720,
+                        1216,
+                        2432
+                    ],
+                    "formats": [
+                        "avif",
+                        "webp"
+                    ],
+                    "width": 2432,
+                    "height": 1368
+                },
+                "dark": {
+                    "widths": [
+                        720,
+                        1216,
+                        2432
+                    ],
+                    "formats": [
+                        "avif",
+                        "webp"
+                    ],
+                    "width": 2432,
+                    "height": 1368
+                }
+            },
+            "replacement": {
+                "dir": "public/images/features",
+                "base": "features-data-editing-masking"
             }
         },
         "features-schema-copy": {
@@ -1764,6 +1850,49 @@
             "replacement": {
                 "dir": "public/images/features",
                 "base": "features-connections-network"
+            }
+        },
+        "features-connections-projects": {
+            "kind": "window-whole",
+            "type": "screenshot",
+            "slot": true,
+            "aspect": null,
+            "priority": false,
+            "theme": "both",
+            "locale": "shared",
+            "mobile": null,
+            "status": "supplied",
+            "src": {
+                "light": {
+                    "widths": [
+                        720,
+                        1216,
+                        2432
+                    ],
+                    "formats": [
+                        "avif",
+                        "webp"
+                    ],
+                    "width": 2432,
+                    "height": 1368
+                },
+                "dark": {
+                    "widths": [
+                        720,
+                        1216,
+                        2432
+                    ],
+                    "formats": [
+                        "avif",
+                        "webp"
+                    ],
+                    "width": 2432,
+                    "height": 1368
+                }
+            },
+            "replacement": {
+                "dir": "public/images/features",
+                "base": "features-connections-projects"
             }
         },
         "features-terminal-client": {

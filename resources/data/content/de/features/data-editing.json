@@ -72,6 +72,19 @@
             ],
             "docs": "/mac/undo",
             "asset": "features-data-editing-rewind"
+        },
+        {
+            "id": "masking",
+            "title": "Masking",
+            "text": [
+                "Auf dem Mac verbirgst du E-Mail-Adressen, Kartennummern und andere private Werte, bevor du deinen Bildschirm teilst oder einen KI-Client abfragen lässt. Eine Regel nennt eine Spalte, eine Tabelle und eine Spalte oder ein Muster wie <code>*password*</code> und zeigt eine Maske, die letzten Zeichen oder einen Code, der für denselben Wert gleich bleibt.",
+                "Die Maske gilt im Raster, in Ergebnissen, Kopien, Exporten und geteilten Links und für alles, was KI-Clients und Skripte erhalten. Touch ID oder dein Passwort zeigt die Werte in einem einzelnen Tab."
+            ],
+            "notes": [
+                "Masking ist keine Zugriffskontrolle. In deinen eigenen Abfragen richtet sich eine Regel nach dem Spaltennamen im Ergebnis, und Backups, Copy To und Compare & Sync verwenden die echten Werte. Für Daten, die privat bleiben müssen, nimm einen Login, der sie nicht lesen kann."
+            ],
+            "docs": "/mac/data-masking",
+            "asset": "features-data-editing-masking"
         }
     ],
     "more": [
@@ -98,6 +111,22 @@
             "text": [
                 "Kopiere Zeilen als CSV, JSON, Markdown, IN-Liste oder INSERT- und UPDATE-Anweisungen."
             ]
+        },
+        {
+            "id": "manual-commit",
+            "title": "Manual Commit",
+            "text": [
+                "Mit Manual Commit auf dem Mac öffnet deine erste Änderung eine Transaktion, und nichts ist endgültig, bis du einen Commit oder Rollback ausführst. Bei Datenbanken, die manche Befehle von sich aus speichern, etwa MySQL, MariaDB und Oracle, gibt es Manual Commit nicht; dort kannst du selbst <code>BEGIN</code> schreiben."
+            ],
+            "docs": "/mac/transactions"
+        },
+        {
+            "id": "test-rows",
+            "title": "Generate Rows",
+            "text": [
+                "Auf dem Mac füllst du eine Tabelle mit erfundenen Namen, Daten und Zahlen, die zu ihren Spalten und Fremdschlüsseln passen. Derselbe Seed ergibt wieder dieselben Zeilen."
+            ],
+            "docs": "/mac/test-rows"
         },
         {
             "id": "iphone",

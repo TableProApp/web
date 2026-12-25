@@ -72,6 +72,19 @@
             ],
             "docs": "/mac/undo",
             "asset": "features-data-editing-rewind"
+        },
+        {
+            "id": "masking",
+            "title": "Masking",
+            "text": [
+                "On the Mac, hide emails, card numbers and other private values before you share your screen or let an AI client query. A rule names a column, a table and a column, or a pattern such as <code>*password*</code>, and shows a mask, the last characters, or a code that stays the same for the same value.",
+                "The mask holds in the grid, in results, copies, exports and shared links, and in what AI clients and scripts receive. Touch ID or your password reveals the values in one tab."
+            ],
+            "notes": [
+                "Masking is not access control. In your own queries a rule goes by the column name in the result, and backups, Copy To and Compare & Sync use the real values. For data that must stay private, use a login that cannot read it."
+            ],
+            "docs": "/mac/data-masking",
+            "asset": "features-data-editing-masking"
         }
     ],
     "more": [
@@ -98,6 +111,22 @@
             "text": [
                 "Copy rows as CSV, JSON, Markdown, an IN list, or INSERT and UPDATE statements."
             ]
+        },
+        {
+            "id": "manual-commit",
+            "title": "Manual Commit",
+            "text": [
+                "With Manual Commit on the Mac, your first change opens a transaction, and nothing is final until you commit or roll back. It is not offered on databases that save some commands on their own, such as MySQL, MariaDB and Oracle; there you can write <code>BEGIN</code> yourself."
+            ],
+            "docs": "/mac/transactions"
+        },
+        {
+            "id": "test-rows",
+            "title": "Generate Rows",
+            "text": [
+                "On the Mac, fill a table with made-up names, dates and numbers that fit its columns and foreign keys. The same seed gives the same rows again."
+            ],
+            "docs": "/mac/test-rows"
         },
         {
             "id": "iphone",

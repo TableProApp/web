@@ -1,15 +1,15 @@
 {
     "seo": {
-        "title": "Schémas, diagrammes ER et comparaison de bases",
-        "description": "Modifiez des structures avec aperçu DDL, lisez des diagrammes ER, comparez des bases pour un script de synchronisation et copiez entre moteurs."
+        "title": "Schémas, diagrammes ER et état des tables",
+        "description": "Modifiez des tables avec aperçu DDL, lisez un schéma en diagramme ER, comparez deux bases et repérez les index inutilisés et les tables gonflées."
     },
     "og": {
         "kicker": "Schéma",
-        "title": "Schémas et comparaison de bases"
+        "title": "Schémas et administration"
     },
     "header": {
-        "title": "Schémas et comparaison de bases",
-        "lead": "Voyez comment les tables sont liées, modifiez leur structure avec le SQL sous les yeux, et comparez deux bases avant de les synchroniser.",
+        "title": "Schémas et administration",
+        "lead": "Modifiez les tables avec le SQL sous les yeux, voyez comment elles sont liées, comparez deux bases et prenez soin du serveur.",
         "docs": "/mac/change-table",
         "asset": "mac-home-schema"
     },
@@ -60,15 +60,6 @@
             "asset": "features-schema-compare-sync"
         },
         {
-            "id": "copy",
-            "title": "Copier des tables entre bases",
-            "text": [
-                "Copy To transfère des tables et leurs données vers une autre base, y compris entre moteurs, une fois que vous avez vérifié le DDL, les nombres de lignes et les conversions de types. Une conversion peut perdre une contrainte : un <code>ENUM</code> MariaDB devient un <code>VARCHAR</code> PostgreSQL. Duplicate Database est aussi gratuit."
-            ],
-            "docs": "/mac/copy",
-            "asset": "features-schema-copy"
-        },
-        {
             "id": "administer",
             "also": [
                 "users-roles",
@@ -90,6 +81,19 @@
             ],
             "docs": "/mac/dashboard",
             "asset": "features-schema-dashboard"
+        },
+        {
+            "id": "table-health",
+            "title": "Table Health",
+            "text": [
+                "Sur Mac, Table Health recherche les index inutilisés ou redondants, les tables gonflées, les clés étrangères sans index et les colonnes d’ID bientôt à court de valeurs. L’analyse ne fait que lire : vous pouvez la lancer sur une base en production.",
+                "Sélectionnez un constat pour voir le problème et le SQL qui le corrige. Vous ouvrez ce SQL dans un onglet et l’exécutez vous-même. Ignorez ce que vous acceptez, puis relancez l’analyse pour voir ce qui est résolu."
+            ],
+            "notes": [
+                "Table Health prend en charge PostgreSQL, MySQL et MariaDB. « Inutilisé » se mesure depuis la dernière remise à zéro des statistiques du serveur : vérifiez donc un index qui sert à un rapport annuel avant de le supprimer."
+            ],
+            "docs": "/mac/table-health",
+            "asset": "features-schema-table-health"
         }
     ],
     "more": [
@@ -102,6 +106,35 @@
             "text": [
                 "Lisez les routines et déclencheurs dans des onglets source, puis ouvrez-les dans l’éditeur. Regroupez tables et vues dans des dossiers de la barre latérale, qui se synchronisent entre Mac avec iCloud Sync."
             ]
+        },
+        {
+            "id": "copy",
+            "title": "Copier des tables vers une autre base",
+            "text": [
+                "Copy To transfère des tables et leurs données, y compris entre moteurs."
+            ],
+            "links": [
+                {
+                    "label": "Copier des tables entre bases",
+                    "href": "/features/import-export#copy"
+                }
+            ]
+        },
+        {
+            "id": "debugger",
+            "title": "Routine Debugger",
+            "text": [
+                "Sur Mac, exécutez une routine PL/pgSQL ou PL/SQL ligne par ligne, avec des points d’arrêt et ses variables. La routine s’exécute réellement : <ui>Arrêter</ui> (Stop) annule les changements, sauf ce qu’une procédure a déjà validé. PostgreSQL nécessite l’extension pldebugger, et le débogueur s’active dans les Réglages."
+            ],
+            "docs": "/mac/debugger"
+        },
+        {
+            "id": "live-messages",
+            "title": "Live Messages",
+            "text": [
+                "Sur Mac, suivez les canaux NOTIFY de PostgreSQL, Redis Pub/Sub et les topics Kafka à mesure que les messages arrivent, mettez en pause pour lire et envoyez un message de test. La fonction s’active dans les Réglages."
+            ],
+            "docs": "/mac/live-messages"
         },
         {
             "id": "iphone",

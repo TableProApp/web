@@ -72,6 +72,19 @@
             ],
             "docs": "/mac/undo",
             "asset": "features-data-editing-rewind"
+        },
+        {
+            "id": "masking",
+            "title": "Masking",
+            "text": [
+                "Mac에서 화면을 공유하거나 AI 클라이언트에 쿼리를 맡기기 전에 이메일, 카드 번호 등 비공개 값을 숨기세요. 규칙은 열, 테이블과 열, 또는 <code>*password*</code> 같은 패턴으로 지정하며, 값 대신 가림 문자, 마지막 몇 글자, 또는 같은 값이면 항상 같은 코드를 표시합니다.",
+                "마스킹은 그리드, 쿼리 결과, 복사, 내보내기, 공유 링크는 물론 AI 클라이언트와 스크립트가 받는 데이터에도 적용됩니다. Touch ID나 암호로 한 탭의 값만 표시할 수 있습니다."
+            ],
+            "notes": [
+                "Masking은 접근 제어가 아닙니다. 직접 작성한 쿼리에서는 결과의 열 이름을 기준으로 규칙이 적용되며, 백업, Copy To, Compare & Sync는 실제 값을 사용합니다. 반드시 비공개로 유지해야 하는 데이터에는 그 데이터를 읽을 수 없는 로그인을 사용하세요."
+            ],
+            "docs": "/mac/data-masking",
+            "asset": "features-data-editing-masking"
         }
     ],
     "more": [
@@ -98,6 +111,22 @@
             "text": [
                 "행을 CSV, JSON, Markdown, IN 목록 또는 INSERT·UPDATE 문으로 복사하세요."
             ]
+        },
+        {
+            "id": "manual-commit",
+            "title": "Manual Commit",
+            "text": [
+                "Mac에서 Manual Commit을 켜면 첫 변경이 트랜잭션을 시작하고, 커밋하거나 롤백하기 전까지 아무것도 확정되지 않습니다. MySQL, MariaDB, Oracle처럼 일부 명령을 자동으로 커밋하는 데이터베이스에서는 제공되지 않으며, 이때는 <code>BEGIN</code>을 직접 쓸 수 있습니다."
+            ],
+            "docs": "/mac/transactions"
+        },
+        {
+            "id": "test-rows",
+            "title": "Generate Rows",
+            "text": [
+                "Mac에서 열과 외래 키에 맞는 가상의 이름, 날짜, 숫자로 테이블을 채우세요. 같은 시드를 쓰면 같은 행이 다시 만들어집니다."
+            ],
+            "docs": "/mac/test-rows"
         },
         {
             "id": "iphone",

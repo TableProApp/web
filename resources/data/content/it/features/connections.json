@@ -11,16 +11,20 @@
         "title": "Connessioni",
         "lead": "Salva e organizza le connessioni, raggiungi i server privati tramite SSH e tunnel e accedi con il tuo account cloud.",
         "docs": "/mac/connections",
-        "asset": "mac-home-connections"
+        "asset": "features-connections-projects"
     },
     "bands": [
         {
             "id": "organize",
             "title": "Organizza le connessioni",
             "text": [
-                "Incolla un URL, inclusi quelli <code>jdbc:</code> e <code>+ssh</code>, e il modulo si compila da solo. Organizza le connessioni in gruppi nidificati con tag, colori e preferiti, tienine più d’una in una sola finestra o apri una connessione in una finestra propria, e ognuna ricorda la sua ultima scheda."
+                "Incolla un URL, inclusi quelli <code>jdbc:</code> e <code>+ssh</code>, e il modulo si compila da solo. Organizza le connessioni in gruppi nidificati con tag, colori e preferiti, tienine più d’una in una sola finestra o apri una connessione in una finestra propria, e passa dall’una all’altra con la tastiera.",
+                "Un progetto restringe l’elenco a un cliente o a un prodotto. Anche le query salvate e la cronologia si limitano a quel progetto, così è più difficile eseguire qualcosa sul database sbagliato."
             ],
-            "docs": "/mac/connections"
+            "docs": "/mac/connections",
+            "also": [
+                "projects"
+            ]
         },
         {
             "id": "import",

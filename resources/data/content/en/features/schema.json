@@ -1,15 +1,15 @@
 {
     "seo": {
-        "title": "Schema editing, ER diagrams and database compare",
-        "description": "Change table structure with a DDL preview, read a schema as an ER diagram, compare two databases into a sync script, and copy tables to another engine."
+        "title": "Schema editing, ER diagrams and table health",
+        "description": "Change table structure with a DDL preview, read a schema as an ER diagram, compare two databases, and find unused indexes and bloated tables."
     },
     "og": {
         "kicker": "Schema",
-        "title": "Schema and database comparison"
+        "title": "Schema and administration"
     },
     "header": {
-        "title": "Schema and database comparison",
-        "lead": "See how tables relate, change their structure with the SQL in front of you, and compare two databases before syncing them.",
+        "title": "Schema and administration",
+        "lead": "Change tables with the SQL in front of you, see how they relate, compare two databases, and look after the server.",
         "docs": "/mac/change-table",
         "asset": "mac-home-schema"
     },
@@ -60,15 +60,6 @@
             "asset": "features-schema-compare-sync"
         },
         {
-            "id": "copy",
-            "title": "Copy tables between databases",
-            "text": [
-                "Copy To moves tables and their data to another database, across engines too, once you have reviewed the DDL, the row counts and the type conversions. A conversion can lose a constraint: a MariaDB <code>ENUM</code> becomes a PostgreSQL <code>VARCHAR</code>. Duplicate Database is free as well."
-            ],
-            "docs": "/mac/copy",
-            "asset": "features-schema-copy"
-        },
-        {
             "id": "administer",
             "also": [
                 "users-roles",
@@ -90,6 +81,19 @@
             ],
             "docs": "/mac/dashboard",
             "asset": "features-schema-dashboard"
+        },
+        {
+            "id": "table-health",
+            "title": "Table Health",
+            "text": [
+                "On the Mac, Table Health looks for unused and redundant indexes, bloated tables, foreign keys without an index, and ID columns about to run out. The check only reads, so you can run it on a live database.",
+                "Select a finding to see what is wrong and the SQL that fixes it. You open that SQL in a tab and run it yourself. Ignore what you accept, and check again to see what was resolved."
+            ],
+            "notes": [
+                "Table Health covers PostgreSQL, MySQL and MariaDB. “Unused” counts since the server last reset its statistics, so check an index that serves a yearly report before you drop it."
+            ],
+            "docs": "/mac/table-health",
+            "asset": "features-schema-table-health"
         }
     ],
     "more": [
@@ -102,6 +106,35 @@
             "text": [
                 "Read routines and triggers in source tabs, then open them in the editor. Group tables and views into sidebar folders, which sync between Macs with iCloud Sync."
             ]
+        },
+        {
+            "id": "copy",
+            "title": "Copy tables to another database",
+            "text": [
+                "Copy To moves tables and their data, across engines too."
+            ],
+            "links": [
+                {
+                    "label": "Copy tables between databases",
+                    "href": "/features/import-export#copy"
+                }
+            ]
+        },
+        {
+            "id": "debugger",
+            "title": "Routine Debugger",
+            "text": [
+                "On the Mac, step through a PL/pgSQL or PL/SQL routine line by line, with breakpoints and its variables. It really runs the routine: <ui>Stop</ui> undoes the changes, except what a procedure has already committed. PostgreSQL needs the pldebugger extension, and you turn the debugger on in Settings."
+            ],
+            "docs": "/mac/debugger"
+        },
+        {
+            "id": "live-messages",
+            "title": "Live Messages",
+            "text": [
+                "On the Mac, watch PostgreSQL NOTIFY channels, Redis Pub/Sub and Kafka topics as messages arrive, pause to read, and send a test message. You turn it on in Settings."
+            ],
+            "docs": "/mac/live-messages"
         },
         {
             "id": "iphone",

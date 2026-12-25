@@ -72,6 +72,19 @@
             ],
             "docs": "/mac/undo",
             "asset": "features-data-editing-rewind"
+        },
+        {
+            "id": "masking",
+            "title": "Masking",
+            "text": [
+                "Trên máy Mac, che email, số thẻ và các giá trị riêng tư khác trước khi bạn chia sẻ màn hình hoặc cho AI client chạy query. Một quy tắc chỉ định một cột, một table và một cột, hoặc một mẫu như <code>*password*</code>, và hiển thị ký tự che, vài ký tự cuối, hoặc một mã luôn giống nhau cho cùng một giá trị.",
+                "Giá trị vẫn được che trong data grid, trong kết quả, bản sao chép, file export và liên kết chia sẻ, cũng như trong những gì AI client và script nhận được. Touch ID hoặc mật khẩu của bạn sẽ hiện giá trị thật trong một tab."
+            ],
+            "notes": [
+                "Masking không phải là kiểm soát truy cập. Trong query bạn tự viết, quy tắc áp dụng theo tên cột trong kết quả, còn bản sao lưu, Copy To và Compare & Sync dùng giá trị thật. Với dữ liệu phải giữ kín, hãy dùng login không có quyền đọc dữ liệu đó."
+            ],
+            "docs": "/mac/data-masking",
+            "asset": "features-data-editing-masking"
         }
     ],
     "more": [
@@ -98,6 +111,22 @@
             "text": [
                 "Sao chép dòng dưới dạng CSV, JSON, Markdown, danh sách IN, hoặc câu lệnh INSERT và UPDATE."
             ]
+        },
+        {
+            "id": "manual-commit",
+            "title": "Manual Commit",
+            "text": [
+                "Với Manual Commit trên máy Mac, thay đổi đầu tiên của bạn mở một transaction, và chưa có gì là chính thức cho tới khi bạn commit hoặc rollback. Tính năng này không có trên các cơ sở dữ liệu tự lưu một số lệnh, như MySQL, MariaDB và Oracle; ở đó bạn có thể tự viết <code>BEGIN</code>."
+            ],
+            "docs": "/mac/transactions"
+        },
+        {
+            "id": "test-rows",
+            "title": "Generate Rows",
+            "text": [
+                "Trên máy Mac, điền vào table những tên, ngày và số được tạo ngẫu nhiên, khớp với các cột và khóa ngoại của table. Cùng một seed cho ra đúng các dòng đó."
+            ],
+            "docs": "/mac/test-rows"
         },
         {
             "id": "iphone",

@@ -11,16 +11,20 @@
         "title": "Koneksi",
         "lead": "Simpan dan atur koneksi, jangkau server pribadi melalui SSH dan tunnel, serta masuk dengan akun cloud Anda.",
         "docs": "/mac/connections",
-        "asset": "mac-home-connections"
+        "asset": "features-connections-projects"
     },
     "bands": [
         {
             "id": "organize",
             "title": "Atur koneksi",
             "text": [
-                "Tempel URL, termasuk URL <code>jdbc:</code> dan <code>+ssh</code>, dan formulir terisi sendiri. Susun koneksi dalam grup bertingkat dengan tag, warna, dan favorit, buka beberapa koneksi dalam satu jendela atau beri satu koneksi jendelanya sendiri, dan setiap koneksi mengingat tab terakhirnya."
+                "Tempel URL, termasuk URL <code>jdbc:</code> dan <code>+ssh</code>, dan formulir terisi sendiri. Susun koneksi dalam grup bertingkat dengan tag, warna, dan favorit, buka beberapa koneksi dalam satu jendela atau beri satu koneksi jendelanya sendiri, dan beralih antar koneksi dari keyboard.",
+                "Proyek mempersempit daftar ke satu klien atau produk. Kueri tersimpan dan riwayatnya ikut menyempit, sehingga lebih kecil kemungkinan Anda menjalankan sesuatu di database yang salah."
             ],
-            "docs": "/mac/connections"
+            "docs": "/mac/connections",
+            "also": [
+                "projects"
+            ]
         },
         {
             "id": "import",

@@ -72,6 +72,19 @@
             ],
             "docs": "/mac/undo",
             "asset": "features-data-editing-rewind"
+        },
+        {
+            "id": "masking",
+            "title": "Masking",
+            "text": [
+                "Sul Mac, nascondi email, numeri di carta e altri valori privati prima di condividere lo schermo o di lasciare che un client IA esegua query. Una regola indica una colonna, una tabella e una colonna, oppure un modello come <code>*password*</code>, e mostra una maschera, gli ultimi caratteri o un codice che resta uguale per lo stesso valore.",
+                "La maschera vale nella griglia, nei risultati, nelle copie, nelle esportazioni e nei link condivisi, e in ciò che ricevono i client IA e gli script. Touch ID o la tua password mostrano i valori in una sola scheda."
+            ],
+            "notes": [
+                "Masking non è un controllo degli accessi. Nelle tue query una regola segue il nome della colonna nel risultato, e i backup, Copy To e Compare & Sync usano i valori reali. Per i dati che devono restare privati, usa un account che non può leggerli."
+            ],
+            "docs": "/mac/data-masking",
+            "asset": "features-data-editing-masking"
         }
     ],
     "more": [
@@ -98,6 +111,22 @@
             "text": [
                 "Copia le righe come CSV, JSON, Markdown, elenco IN oppure istruzioni INSERT e UPDATE."
             ]
+        },
+        {
+            "id": "manual-commit",
+            "title": "Manual Commit",
+            "text": [
+                "Con Manual Commit sul Mac, la prima modifica apre una transazione e nulla è definitivo finché non esegui il commit o il rollback. Non è disponibile sui database che salvano alcuni comandi da soli, come MySQL, MariaDB e Oracle; lì puoi scrivere tu <code>BEGIN</code>."
+            ],
+            "docs": "/mac/transactions"
+        },
+        {
+            "id": "test-rows",
+            "title": "Generate Rows",
+            "text": [
+                "Sul Mac, riempi una tabella con nomi, date e numeri inventati, adatti alle sue colonne e chiavi esterne. Lo stesso seed genera di nuovo le stesse righe."
+            ],
+            "docs": "/mac/test-rows"
         },
         {
             "id": "iphone",

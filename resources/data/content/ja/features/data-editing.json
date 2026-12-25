@@ -72,6 +72,19 @@
             ],
             "docs": "/mac/undo",
             "asset": "features-data-editing-rewind"
+        },
+        {
+            "id": "masking",
+            "title": "Masking",
+            "text": [
+                "Mac 版では、画面を共有したり AI クライアントにクエリを任せたりする前に、メールアドレスやカード番号などの非公開の値を隠せます。ルールの対象は、列、テーブルと列の組み合わせ、または <code>*password*</code> のようなパターンで指定します。値の代わりに、伏せ字、末尾の数文字、または同じ値なら常に同じになるコードを表示します。",
+                "マスクは、グリッド、クエリ結果、コピー、エクスポート、共有リンクのほか、AI クライアントやスクリプトが受け取るデータにも適用されます。Touch ID またはパスワードで、一つのタブの値だけを表示できます。"
+            ],
+            "notes": [
+                "Masking はアクセス制御ではありません。自分で書いたクエリでは、ルールは結果の列名で判定されます。バックアップ、Copy To、Compare & Sync は実際の値を使います。非公開にしておく必要があるデータには、それを読み取れないログインを使ってください。"
+            ],
+            "docs": "/mac/data-masking",
+            "asset": "features-data-editing-masking"
         }
     ],
     "more": [
@@ -98,6 +111,22 @@
             "text": [
                 "行を CSV、JSON、Markdown、IN リスト、INSERT 文や UPDATE 文としてコピーできます。"
             ]
+        },
+        {
+            "id": "manual-commit",
+            "title": "Manual Commit",
+            "text": [
+                "Mac 版で Manual Commit を使うと、最初の変更でトランザクションが始まり、コミットかロールバックをするまで何も確定しません。MySQL、MariaDB、Oracle のように一部のコマンドを自動で確定するデータベースでは使えません。その場合は、自分で <code>BEGIN</code> を書けます。"
+            ],
+            "docs": "/mac/transactions"
+        },
+        {
+            "id": "test-rows",
+            "title": "Generate Rows",
+            "text": [
+                "Mac 版では、列と外部キーに合う架空の名前、日付、数値でテーブルを埋められます。同じシードを使えば、同じ行をもう一度作れます。"
+            ],
+            "docs": "/mac/test-rows"
         },
         {
             "id": "iphone",

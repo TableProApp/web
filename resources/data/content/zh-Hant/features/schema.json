@@ -1,15 +1,15 @@
 {
     "seo": {
-        "title": "結構編輯、ER 圖與資料庫比較",
-        "description": "透過 DDL 預覽修改資料表結構，以 ER 圖查看結構，比較兩個資料庫產生同步指令碼，並將資料表複製到其他引擎。"
+        "title": "結構編輯、ER 圖與資料表健康檢查",
+        "description": "透過 DDL 預覽修改資料表結構，以 ER 圖查看結構，比較兩個資料庫，並找出未使用的索引和膨脹的資料表。"
     },
     "og": {
         "kicker": "結構",
-        "title": "綱要與資料庫比較"
+        "title": "綱要與管理"
     },
     "header": {
-        "title": "綱要與資料庫比較",
-        "lead": "查看資料表之間的關聯，對照 SQL 變更結構，並在同步前比較兩個資料庫。",
+        "title": "綱要與管理",
+        "lead": "對照 SQL 變更資料表，查看資料表之間的關聯，比較兩個資料庫，並維護伺服器。",
         "docs": "/mac/change-table",
         "asset": "mac-home-schema"
     },
@@ -60,15 +60,6 @@
             "asset": "features-schema-compare-sync"
         },
         {
-            "id": "copy",
-            "title": "在資料庫間複製資料表",
-            "text": [
-                "檢查 DDL、列數和型別轉換後，Copy To 會將資料表及其資料移至另一個資料庫，也可跨引擎。轉換可能遺失條件約束：MariaDB <code>ENUM</code> 會變為 PostgreSQL <code>VARCHAR</code>。Duplicate Database 同樣免費。"
-            ],
-            "docs": "/mac/copy",
-            "asset": "features-schema-copy"
-        },
-        {
             "id": "administer",
             "also": [
                 "users-roles",
@@ -90,6 +81,19 @@
             ],
             "docs": "/mac/dashboard",
             "asset": "features-schema-dashboard"
+        },
+        {
+            "id": "table-health",
+            "title": "Table Health",
+            "text": [
+                "在 Mac 上，Table Health 會尋找未使用和多餘的索引、膨脹的資料表、沒有索引的外部索引鍵，以及即將用盡的 ID 欄位。檢查只會讀取資料，因此可以在正式環境的資料庫上執行。",
+                "選取一項結果，即可查看問題所在和修正它的 SQL。您在分頁中開啟這段 SQL，自行執行。可忽略您接受的問題，再次檢查即可看到哪些已解決。"
+            ],
+            "notes": [
+                "Table Health 支援 PostgreSQL、MySQL 和 MariaDB。「未使用」從伺服器上次重設統計資料時算起，因此刪除索引前，請先確認它是否用於年度報表之類的查詢。"
+            ],
+            "docs": "/mac/table-health",
+            "asset": "features-schema-table-health"
         }
     ],
     "more": [
@@ -102,6 +106,35 @@
             "text": [
                 "在原始碼分頁查看常式和觸發程序，再於編輯器中開啟。將資料表和檢視整理到側邊欄資料夾，這些資料夾可透過 iCloud Sync 在 Mac 間同步。"
             ]
+        },
+        {
+            "id": "copy",
+            "title": "將資料表複製到另一個資料庫",
+            "text": [
+                "Copy To 可複製資料表及其資料，也可跨引擎。"
+            ],
+            "links": [
+                {
+                    "label": "在資料庫間複製資料表",
+                    "href": "/features/import-export#copy"
+                }
+            ]
+        },
+        {
+            "id": "debugger",
+            "title": "Routine Debugger",
+            "text": [
+                "在 Mac 上，逐行執行 PL/pgSQL 或 PL/SQL 常式，可設定中斷點並查看變數。常式會真正執行：<ui>停止</ui> (Stop) 會復原變更，但預存程序已提交的內容除外。PostgreSQL 需要 pldebugger 擴充功能，除錯器需在 Settings 中開啟。"
+            ],
+            "docs": "/mac/debugger"
+        },
+        {
+            "id": "live-messages",
+            "title": "Live Messages",
+            "text": [
+                "在 Mac 上，即時查看 PostgreSQL NOTIFY 頻道、Redis Pub/Sub 和 Kafka 主題收到的訊息，可暫停閱讀，也可傳送測試訊息。此功能需在 Settings 中開啟。"
+            ],
+            "docs": "/mac/live-messages"
         },
         {
             "id": "iphone",

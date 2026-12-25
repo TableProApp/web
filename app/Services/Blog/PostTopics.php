@@ -31,7 +31,7 @@ final class PostTopics
         'stored-procedures' => 'features/schema#objects',
         'sidebar' => 'features/schema#table-folders',
         'compare-sync' => 'features/schema#compare-sync',
-        'copy' => 'features/schema#copy',
+        'copy' => 'features/import-export#copy',
         'import' => 'features/import-export#import',
         'export' => 'features/import-export#export',
         'data-files' => 'features/import-export#data-files',

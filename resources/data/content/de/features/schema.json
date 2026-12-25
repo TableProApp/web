@@ -1,15 +1,15 @@
 {
     "seo": {
-        "title": "Schema, ER-Diagramme und Datenbankvergleich",
-        "description": "Strukturen mit DDL-Vorschau ändern, ER-Diagramme lesen, Datenbanken für ein Synchronisierungsskript vergleichen und Tabellen zwischen Engines kopieren."
+        "title": "Schema-Editor, ER-Diagramme und Table Health",
+        "description": "Strukturen mit DDL-Vorschau ändern, ein Schema als ER-Diagramm lesen, zwei Datenbanken vergleichen, ungenutzte Indizes und aufgeblähte Tabellen finden."
     },
     "og": {
         "kicker": "Schema",
-        "title": "Schema- und Datenbankvergleich"
+        "title": "Schema und Administration"
     },
     "header": {
-        "title": "Schema- und Datenbankvergleich",
-        "lead": "Sieh, wie Tabellen zusammenhängen, ändere ihre Struktur mit dem SQL vor Augen und vergleiche zwei Datenbanken, bevor du sie synchronisierst.",
+        "title": "Schema und Administration",
+        "lead": "Ändere Tabellen mit dem SQL vor Augen, sieh, wie sie zusammenhängen, vergleiche zwei Datenbanken und kümmere dich um den Server.",
         "docs": "/mac/change-table",
         "asset": "mac-home-schema"
     },
@@ -60,15 +60,6 @@
             "asset": "features-schema-compare-sync"
         },
         {
-            "id": "copy",
-            "title": "Tabellen zwischen Datenbanken kopieren",
-            "text": [
-                "Copy To überträgt Tabellen und ihre Daten in eine andere Datenbank, auch zwischen Engines, nachdem du DDL, Zeilenzahlen und Typkonvertierungen geprüft hast. Eine Konvertierung kann eine Bedingung verlieren: Aus MariaDB <code>ENUM</code> wird PostgreSQL <code>VARCHAR</code>. Duplicate Database ist ebenfalls kostenlos."
-            ],
-            "docs": "/mac/copy",
-            "asset": "features-schema-copy"
-        },
-        {
             "id": "administer",
             "also": [
                 "users-roles",
@@ -90,6 +81,19 @@
             ],
             "docs": "/mac/dashboard",
             "asset": "features-schema-dashboard"
+        },
+        {
+            "id": "table-health",
+            "title": "Table Health",
+            "text": [
+                "Auf dem Mac sucht Table Health nach ungenutzten und redundanten Indizes, aufgeblähten Tabellen, Fremdschlüsseln ohne Index und ID-Spalten, deren Wertebereich bald erschöpft ist. Die Prüfung liest nur, du kannst sie also auf einer Datenbank im laufenden Betrieb ausführen.",
+                "Wähle einen Befund aus, um zu sehen, was nicht stimmt und welches SQL es behebt. Dieses SQL öffnest du in einem Tab und führst es selbst aus. Ignoriere, was du so akzeptierst, und prüfe erneut, um zu sehen, was behoben ist."
+            ],
+            "notes": [
+                "Table Health unterstützt PostgreSQL, MySQL und MariaDB. „Ungenutzt“ zählt ab dem letzten Zurücksetzen der Serverstatistik. Prüfe also einen Index, den ein Jahresbericht braucht, bevor du ihn löschst."
+            ],
+            "docs": "/mac/table-health",
+            "asset": "features-schema-table-health"
         }
     ],
     "more": [
@@ -102,6 +106,35 @@
             "text": [
                 "Lies Routinen und Trigger in Quelltext-Tabs und öffne sie dann im Editor. Gruppiere Tabellen und Views in Ordnern der Seitenleiste, die sich mit iCloud Sync zwischen Macs synchronisieren."
             ]
+        },
+        {
+            "id": "copy",
+            "title": "Tabellen in eine andere Datenbank kopieren",
+            "text": [
+                "Copy To überträgt Tabellen und ihre Daten, auch zwischen Engines."
+            ],
+            "links": [
+                {
+                    "label": "Tabellen zwischen Datenbanken kopieren",
+                    "href": "/features/import-export#copy"
+                }
+            ]
+        },
+        {
+            "id": "debugger",
+            "title": "Routine Debugger",
+            "text": [
+                "Auf dem Mac gehst du eine PL/pgSQL- oder PL/SQL-Routine Zeile für Zeile durch, mit Breakpoints und ihren Variablen. Die Routine läuft dabei wirklich: <ui>Stop</ui> macht die Änderungen rückgängig, außer denen, die eine Prozedur bereits committet hat. PostgreSQL braucht die Erweiterung pldebugger, und den Debugger schaltest du in den Einstellungen ein."
+            ],
+            "docs": "/mac/debugger"
+        },
+        {
+            "id": "live-messages",
+            "title": "Live Messages",
+            "text": [
+                "Auf dem Mac siehst du Nachrichten aus PostgreSQL-NOTIFY-Kanälen, Redis Pub/Sub und Kafka-Topics, sobald sie eintreffen. Halte die Anzeige zum Lesen an und sende eine Testnachricht. Du schaltest Live Messages in den Einstellungen ein."
+            ],
+            "docs": "/mac/live-messages"
         },
         {
             "id": "iphone",

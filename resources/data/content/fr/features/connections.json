@@ -11,16 +11,20 @@
         "title": "Connexions",
         "lead": "Enregistrez et organisez vos connexions, accédez aux serveurs privés par SSH et tunnels, et connectez-vous avec votre compte cloud.",
         "docs": "/mac/connections",
-        "asset": "mac-home-connections"
+        "asset": "features-connections-projects"
     },
     "bands": [
         {
             "id": "organize",
             "title": "Organisez vos connexions",
             "text": [
-                "Collez une URL, y compris <code>jdbc:</code> et <code>+ssh</code>, et le formulaire se remplit tout seul. Classez les connexions en groupes imbriqués avec tags, couleurs et favoris, gardez-en plusieurs dans une fenêtre ou ouvrez-en une dans sa propre fenêtre ; chacune mémorise son dernier onglet."
+                "Collez une URL, y compris <code>jdbc:</code> et <code>+ssh</code>, et le formulaire se remplit tout seul. Classez les connexions en groupes imbriqués avec tags, couleurs et favoris, gardez-en plusieurs dans une fenêtre ou ouvrez-en une dans sa propre fenêtre, et passez de l’une à l’autre au clavier.",
+                "Un projet limite la liste à un client ou à un produit. Ses requêtes enregistrées et son historique se limitent avec elle : il devient plus difficile d’exécuter quelque chose sur la mauvaise base."
             ],
-            "docs": "/mac/connections"
+            "docs": "/mac/connections",
+            "also": [
+                "projects"
+            ]
         },
         {
             "id": "import",

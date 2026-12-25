@@ -72,6 +72,19 @@
             ],
             "docs": "/mac/undo",
             "asset": "features-data-editing-rewind"
+        },
+        {
+            "id": "masking",
+            "title": "Masking",
+            "text": [
+                "在 Mac 上，共享屏幕或让 AI 客户端查询之前，可先遮盖邮箱、卡号和其他私密值。规则可指定一列、某个表中的一列，或 <code>*password*</code> 这样的模式，并显示掩码、末尾几个字符，或一段代码，相同的值始终得到相同的代码。",
+                "遮盖在表格、结果、复制内容、导出和共享链接中都有效，AI 客户端和脚本收到的内容也一样。使用 Touch ID 或密码，可在单个标签页中显示原值。"
+            ],
+            "notes": [
+                "Masking 不是访问控制。在您自己编写的查询中，规则按结果中的列名匹配；备份、Copy To 和 Compare & Sync 使用真实值。对于必须保密的数据，请使用无权读取它的登录账户。"
+            ],
+            "docs": "/mac/data-masking",
+            "asset": "features-data-editing-masking"
         }
     ],
     "more": [
@@ -98,6 +111,22 @@
             "text": [
                 "将行复制为 CSV、JSON、Markdown、IN 列表或 INSERT 和 UPDATE 语句。"
             ]
+        },
+        {
+            "id": "manual-commit",
+            "title": "Manual Commit",
+            "text": [
+                "在 Mac 上开启 Manual Commit 后，第一次更改会开启一个事务，在您提交或回滚之前，一切都不是最终结果。MySQL、MariaDB 和 Oracle 等会自行提交某些命令的数据库不提供此功能；在这些数据库上，您可以自己编写 <code>BEGIN</code>。"
+            ],
+            "docs": "/mac/transactions"
+        },
+        {
+            "id": "test-rows",
+            "title": "Generate Rows",
+            "text": [
+                "在 Mac 上，用符合列类型和外键的虚构姓名、日期和数字填充表。使用相同的种子会再次生成相同的行。"
+            ],
+            "docs": "/mac/test-rows"
         },
         {
             "id": "iphone",

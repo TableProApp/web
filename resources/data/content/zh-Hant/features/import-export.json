@@ -76,6 +76,18 @@
             ],
             "docs": "/mac/backup",
             "asset": "features-import-export-backup"
+        },
+        {
+            "id": "copy",
+            "title": "在資料庫間複製資料表",
+            "text": [
+                "檢查 DDL、列數和型別轉換後，Copy To 會將資料表及其資料移至另一個資料庫，也可跨引擎。轉換可能遺失條件約束：MariaDB <code>ENUM</code> 會變為 PostgreSQL <code>VARCHAR</code>。Duplicate Database 同樣免費。"
+            ],
+            "docs": "/mac/copy",
+            "asset": "features-schema-copy",
+            "also": [
+                "between-databases"
+            ]
         }
     ],
     "more": [
@@ -93,19 +105,6 @@
                 {
                     "label": "DuckDB",
                     "href": "/duckdb-client"
-                }
-            ]
-        },
-        {
-            "id": "between-databases",
-            "title": "從一個資料庫到另一個資料庫",
-            "text": [
-                "無需中間檔案，即可在連線之間複製或傳輸資料表。"
-            ],
-            "links": [
-                {
-                    "label": "Copy To",
-                    "href": "/features/schema#copy"
                 }
             ]
         },
