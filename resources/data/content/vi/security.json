@@ -33,7 +33,7 @@
             "text": [
                 "Ứng dụng cho Mac lưu mật khẩu, passphrase của key, API key của nhà cung cấp AI và phiên đăng nhập của bạn trong Keychain của macOS. iPhone và iPad cũng dùng Keychain, Windows dùng Credential Manager, còn Linux dùng keyring của Secret Service như GNOME Keyring hoặc KWallet.",
                 "iCloud Sync tắt cho tới khi bạn bật, và mật khẩu chỉ đồng bộ qua iCloud Keychain nếu bạn bật thêm <ui>Mật khẩu</ui> (Passwords) trên Mac hoặc <ui>Đồng bộ mật khẩu</ui> (Sync Passwords) trên iPhone và iPad.",
-                "Trên Mac, TablePro Sync và Team Library chỉ gửi mật khẩu ở dạng mã hóa đầu cuối, bằng key mà các thiết bị bạn đã duyệt và các thành viên đã được xác nhận đang giữ."
+                "Trên Mac và Windows, TablePro Sync và Team Library chỉ gửi mật khẩu ở dạng mã hóa đầu cuối, bằng key mà các thiết bị bạn đã duyệt và các thành viên đã được xác nhận đang giữ."
             ],
             "notes": [
                 "Trên Mac, đồng bộ mật khẩu qua iCloud còn mang theo API key của nhà cung cấp AI, nhưng không bao giờ mang phiên đăng nhập của bạn.",
@@ -233,12 +233,12 @@
             "nav": "Safe Mode",
             "title": "Mỗi connection có mức Safe Mode riêng",
             "text": [
-                "Trên Mac, các mức là {macSafeModeLevels}: Alert hỏi trước câu lệnh ghi, các mức Safe Mode yêu cầu thêm Touch ID hoặc mật khẩu của bạn, các mức Full hỏi cả trước câu lệnh đọc, còn Read-Only từ chối câu lệnh ghi. Ở mọi mức, DROP, TRUNCATE và DELETE không có WHERE đều hỏi trước.",
-                "Linux có {linuxSafeModeLevels}, còn iPhone và iPad có {iosSafeModeLevels}. Một tổ chức có thể áp mức tối thiểu cho các máy Mac của mình."
+                "Trên Mac, các mức là {macSafeModeLevels}: Ask First hỏi trước câu lệnh ghi, Ask with Touch ID or Password còn kiểm tra đúng là bạn, còn Read-Only từ chối câu lệnh ghi. Một công tắc khiến cả hai mức Ask hỏi cả khi đọc. Ở mọi mức, DROP, TRUNCATE và DELETE không có WHERE đều hỏi trước.",
+                "Windows có {windowsSafeModeLevels}, Linux có {linuxSafeModeLevels}, còn iPhone và iPad có {iosSafeModeLevels}. Một tổ chức có thể áp mức tối thiểu cho các máy Mac của mình."
             ],
             "notes": [
                 "Safe Mode chặn thao tác nhầm bên trong TablePro; với quy tắc bắt buộc phải được tuân thủ, hãy dùng quyền của chính cơ sở dữ liệu.",
-                "Connection mới trên Mac bắt đầu ở mức {macSafeModeDefault}, ở mức này câu lệnh chạy đúng như được viết, kể cả câu lệnh ghi của trợ lý AI."
+                "Connection mới trên Mac bắt đầu ở mức {macSafeModeDefault}, ở mức này câu lệnh chạy đúng như được viết, còn connection Production bắt đầu ở Ask First. Thay đổi của trợ lý AI luôn hỏi trước."
             ],
             "links": [
                 {
@@ -246,7 +246,7 @@
                     "href": "/features/data-editing#safe-mode"
                 },
                 {
-                    "label": "Chế độ chat và Agent mode",
+                    "label": "Quyền của trợ lý",
                     "href": "/features/ai-mcp#agent-mode"
                 }
             ]

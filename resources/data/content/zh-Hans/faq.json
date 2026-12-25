@@ -114,7 +114,7 @@
                 {
                     "id": "iphone-ipad",
                     "question": "有 iPhone 和 iPad App 吗？",
-                    "answer": "有，这是一款免费的 App Store App，需要 {iosRequirement}，可连接 {iosEngines}。它可以通过 SSH 隧道运行查询，支持 Safe Mode 和 Face ID，没有 AI 助手、MCP 服务器或已保存查询：<ios>查看它的功能</ios>。"
+                    "answer": "有，这是一款免费的 App Store App，需要 {iosRequirement}，可连接 {iosEngines}。它可以通过 SSH 隧道运行查询，支持 Safe Mode 和 Face ID，没有 AI 助手或 MCP 服务器：<ios>查看它的功能</ios>。"
                 },
                 {
                     "id": "languages",
@@ -143,7 +143,7 @@
                 {
                     "id": "ssh-ssl",
                     "question": "能通过 SSH 或 TLS 连接吗？",
-                    "answer": "可以，前提是引擎支持：在 Mac 上，支持 SSH 密钥、密码、SSH agent 和跳板主机、TLS 证书验证，以及外部隧道或代理。iPhone 和 iPad 通过密码或私钥使用 SSH，不支持跳板主机：<connections>查看连接选项</connections>。"
+                    "answer": "可以，前提是引擎支持：在 Mac 上，支持 SSH 密钥、密码、SSH agent 和跳板主机、TLS 证书验证，以及外部隧道或代理。Windows、Linux 以及 iPhone 和 iPad 也支持 SSH，包括跳板主机：<connections>查看连接选项</connections>。"
                 },
                 {
                     "id": "import-connections",

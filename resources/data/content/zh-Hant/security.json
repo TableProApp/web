@@ -33,7 +33,7 @@
             "text": [
                 "Mac App 將密碼、金鑰的通關密語、AI 供應商金鑰和您的登入狀態儲存在 macOS 鑰匙圈中。iPhone 與 iPad 同樣使用鑰匙圈，Windows 使用認證管理員，Linux 則使用 GNOME Keyring 或 KWallet 等 Secret Service 金鑰圈。",
                 "iCloud Sync 在您開啟前保持關閉；只有同時開啟 Mac 上的<ui>密碼</ui>（Passwords）或 iPhone 與 iPad 上的<ui>同步密碼</ui>（Sync Passwords），密碼才會透過 iCloud 鑰匙圈同步。",
-                "在 Mac 上，TablePro Sync 和 Team Library 只傳送端對端加密後的密碼，金鑰由您核准的裝置和已確認的隊友持有。"
+                "在 Mac 與 Windows 上，TablePro Sync 和 Team Library 只傳送端對端加密後的密碼，金鑰由您核准的裝置和已確認的隊友持有。"
             ],
             "notes": [
                 "在 Mac 上，iCloud 密碼同步也會同步 AI 供應商金鑰，但從不同步您的登入狀態。",
@@ -233,12 +233,12 @@
             "nav": "Safe Mode",
             "title": "每個連線都有自己的 Safe Mode 等級",
             "text": [
-                "Mac 上的等級為 {macSafeModeLevels}：Alert 在寫入前詢問，Safe Mode 等級還要求 Touch ID 或您的密碼，Full 等級在讀取前也會詢問，Read-Only 拒絕寫入。在任何等級下，DROP、TRUNCATE 和無 WHERE 的 DELETE 都會先詢問。",
-                "Linux 上為 {linuxSafeModeLevels}，iPhone 與 iPad 上為 {iosSafeModeLevels}。組織可以為其 Mac 強制設定最低等級。"
+                "Mac 上的等級為 {macSafeModeLevels}：Ask First 在寫入前詢問，Ask with Touch ID or Password 還會驗證是您本人，Read-Only 拒絕寫入。開啟一個開關後，兩個 Ask 等級也會確認讀取。在任何等級下，DROP、TRUNCATE 和無 WHERE 的 DELETE 都會先詢問。",
+                "Windows 上為 {windowsSafeModeLevels}，Linux 上為 {linuxSafeModeLevels}，iPhone 與 iPad 上為 {iosSafeModeLevels}。組織可以為其 Mac 強制設定最低等級。"
             ],
             "notes": [
                 "Safe Mode 用來在 TablePro 內攔截誤操作；必須嚴格執行的規則，請使用資料庫本身的權限。",
-                "新的 Mac 連線預設為 {macSafeModeDefault}，陳述式依原樣執行，AI 助理的寫入也一樣。"
+                "新的 Mac 連線預設為 {macSafeModeDefault}，陳述式依原樣執行；Production 連線預設為 Ask First。AI 助理的變更一律先詢問。"
             ],
             "links": [
                 {
@@ -246,7 +246,7 @@
                     "href": "/features/data-editing#safe-mode"
                 },
                 {
-                    "label": "聊天模式與 Agent mode",
+                    "label": "助理權限",
                     "href": "/features/ai-mcp#agent-mode"
                 }
             ]

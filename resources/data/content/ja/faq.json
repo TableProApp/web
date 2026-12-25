@@ -114,7 +114,7 @@
                 {
                     "id": "iphone-ipad",
                     "question": "iPhone と iPad 用のアプリはありますか？",
-                    "answer": "はい。{iosRequirement} が必要な無料の App Store アプリで、{iosEngines} に接続できます。SSH トンネル経由のクエリ実行、Safe Mode、Face ID に対応し、AI アシスタント、MCP サーバー、保存済みクエリはありません。<ios>できること</ios>をご覧ください。"
+                    "answer": "はい。{iosRequirement} が必要な無料の App Store アプリで、{iosEngines} に接続できます。SSH トンネル経由のクエリ実行、Safe Mode、Face ID に対応し、AI アシスタントと MCP サーバーはありません。<ios>できること</ios>をご覧ください。"
                 },
                 {
                     "id": "languages",
@@ -143,7 +143,7 @@
                 {
                     "id": "ssh-ssl",
                     "question": "SSH や TLS で接続できますか？",
-                    "answer": "はい、エンジンが対応していれば使えます。Mac では SSH キー、パスワード、エージェント、踏み台ホスト、TLS 証明書の検証、外部トンネルやプロキシを使えます。iPhone と iPad の SSH はパスワードか秘密鍵を使い、踏み台ホストは使いません。<connections>接続方法</connections>をご覧ください。"
+                    "answer": "はい、エンジンが対応していれば使えます。Mac では SSH キー、パスワード、エージェント、踏み台ホスト、TLS 証明書の検証、外部トンネルやプロキシを使えます。Windows、Linux、iPhone と iPad も、踏み台ホストを含めて SSH を使えます。<connections>接続方法</connections>をご覧ください。"
                 },
                 {
                     "id": "import-connections",

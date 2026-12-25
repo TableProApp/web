@@ -25,7 +25,7 @@
             ],
             "title": "Connettiti in sicurezza",
             "text": [
-                "Crea un tunnel SSH con una password o una chiave privata e accetta la chiave host del server alla prima connessione. Imposta TLS per ogni connessione, con verifica dei certificati e certificati client dove il database li supporta. Le password e le chiavi incollate restano nel Keychain."
+                "Crea un tunnel SSH con una password o una chiave privata, tramite jump host se serve, e accetta la chiave host del server alla prima connessione. Imposta TLS per ogni connessione, con verifica dei certificati e certificati client dove il database li supporta. Le password e le chiavi incollate restano nel Keychain."
             ],
             "asset": "ios-connect"
         },
@@ -33,7 +33,7 @@
             "id": "browse",
             "title": "Esplora e modifica",
             "text": [
-                "Leggi le righe come schede, ordina, cerca e filtra con AND o OR, e tocca una chiave esterna per vedere la riga a cui punta. Modifica un valore o impostalo a NULL, poi conferma il salvataggio. Inserisci ed elimina righe, oppure svuota ed elimina una tabella. Per modificare o eliminare una riga serve una chiave primaria."
+                "Leggi le righe come schede o in griglia, ordina, cerca e filtra con AND o OR, e tocca una chiave esterna per vedere la riga a cui punta. Modifica un valore o impostalo a NULL, poi conferma il salvataggio. Inserisci ed elimina righe, oppure svuota ed elimina una tabella. Per modificare o eliminare una riga serve una chiave primaria."
             ],
             "asset": "ios-browse"
         },
@@ -41,7 +41,7 @@
             "id": "query",
             "title": "Esegui query",
             "text": [
-                "Scrivi SQL con evidenziazione della sintassi, poi eseguilo o interrompilo. Condividi i risultati come JSON, CSV o istruzioni INSERT. I risultati contengono fino a {results} righe e la cronologia conserva le tue ultime {history} query sul dispositivo. Una Live Activity segue la query in esecuzione sulla schermata di blocco."
+                "Scrivi SQL con evidenziazione della sintassi e suggerimenti, poi eseguilo o interrompilo. Salva le query che riutilizzi ed esporta i risultati come CSV, Excel, JSON, Markdown o SQL. I risultati contengono fino a {results} righe e la cronologia conserva le tue ultime {history} query sul dispositivo. Una Live Activity segue la query in esecuzione sulla schermata di blocco."
             ],
             "asset": "ios-query"
         },
@@ -49,7 +49,7 @@
             "id": "safe-mode",
             "title": "Safe Mode",
             "text": [
-                "Assegna un livello a ogni connessione: {levels}. Confirm Writes chiede conferma prima che un’istruzione modifichi i dati, e Read-Only la blocca. Un’istruzione che l’app non sa classificare conta come scrittura. Face ID o Touch ID possono bloccare l’app all’avvio e dopo l’Auto-Lock."
+                "Assegna un livello a ogni connessione: {levels}. Ask First chiede conferma prima che un’istruzione modifichi i dati, Ask with Face ID or Passcode verifica anche che sia tu, e Read-Only la blocca. Un’istruzione che l’app non sa classificare conta come scrittura. Face ID o Touch ID possono bloccare l’app all’avvio e dopo l’Auto-Lock."
             ],
             "asset": "ios-safe-mode"
         },
@@ -68,7 +68,7 @@
             "id": "mac",
             "title": "Con il tuo Mac",
             "text": [
-                "Attiva iCloud Sync per condividere connessioni, gruppi e tag con il tuo Mac tramite il tuo account iCloud personale. Le password si sincronizzano solo con Sync Passwords attivo, e il Mac richiede Pro o Team per sincronizzare. Con la sincronizzazione attiva, Handoff riprende una tabella aperta sull’altro dispositivo."
+                "Attiva iCloud Sync per condividere connessioni, gruppi, tag e query salvate con il tuo Mac tramite il tuo account iCloud personale. Le password si sincronizzano solo con Sync Passwords attivo, e il Mac richiede Pro o Team per sincronizzare. Con la sincronizzazione attiva, Handoff riprende una tabella aperta sull’altro dispositivo."
             ],
             "asset": "diagram-icloud-sync"
         }
@@ -83,7 +83,7 @@
                 ],
                 "title": "Cosa resta sul Mac",
                 "text": [
-                    "L’assistente IA, il server MCP e i plugin dei driver sono in TablePro per Mac, non in questa app. Così come le query salvate, il completamento automatico, EXPLAIN e i diagrammi ER. Anche Compare & Sync, Query Insights, Result Charts e Data Rewind sono lì, insieme a importazione ed esportazione di file e backup. Lo stesso vale per i jump host SSH, l’autenticazione Windows e la navigazione delle chiavi Redis."
+                    "L’assistente IA, il server MCP e i plugin dei driver sono in TablePro per Mac, non in questa app. Così come EXPLAIN, i diagrammi ER, i backup e l’autenticazione Windows. Anche Compare & Sync, Query Insights, Result Charts e Data Rewind sono lì."
                 ],
                 "links": [
                     {

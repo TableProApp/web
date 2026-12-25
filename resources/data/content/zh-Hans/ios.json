@@ -25,7 +25,7 @@
             ],
             "title": "安全连接",
             "text": [
-                "使用密码或私钥建立 SSH 隧道，并在首次连接时信任服务器的主机密钥。按连接设置 TLS，在数据库支持时可验证证书并使用客户端证书。密码和粘贴的密钥保留在 Keychain 中。"
+                "使用密码或私钥建立 SSH 隧道，可经由跳板机，并在首次连接时信任服务器的主机密钥。按连接设置 TLS，在数据库支持时可验证证书并使用客户端证书。密码和粘贴的密钥保留在 Keychain 中。"
             ],
             "asset": "ios-connect"
         },
@@ -33,7 +33,7 @@
             "id": "browse",
             "title": "浏览和编辑",
             "text": [
-                "以卡片形式查看行，排序、搜索并用 AND 或 OR 筛选，点击外键即可查看它指向的行。编辑值或设为 NULL，然后确认保存。插入和删除行，或清空和删除表。编辑或删除行需要主键。"
+                "以卡片或网格形式查看行，排序、搜索并用 AND 或 OR 筛选，点击外键即可查看它指向的行。编辑值或设为 NULL，然后确认保存。插入和删除行，或清空和删除表。编辑或删除行需要主键。"
             ],
             "asset": "ios-browse"
         },
@@ -41,7 +41,7 @@
             "id": "query",
             "title": "运行查询",
             "text": [
-                "编写带语法高亮的 SQL，然后运行或停止。将结果共享为 JSON、CSV 或 INSERT 语句。结果最多保留 {results} 行，历史记录在设备上保留最近 {history} 条查询。Live Activity 会在锁定屏幕上跟踪正在运行的查询。"
+                "编写带语法高亮和建议的 SQL，然后运行或停止。可保存常用查询，并将结果导出为 CSV、Excel、JSON、Markdown 或 SQL。结果最多保留 {results} 行，历史记录在设备上保留最近 {history} 条查询。Live Activity 会在锁定屏幕上跟踪正在运行的查询。"
             ],
             "asset": "ios-query"
         },
@@ -49,7 +49,7 @@
             "id": "safe-mode",
             "title": "Safe Mode",
             "text": [
-                "为每个连接设置级别：{levels}。Confirm Writes 在语句更改数据前询问，Read-Only 则阻止它。App 无法分类的语句按写入处理。Face ID 或 Touch ID 可在启动时和 Auto-Lock 后锁定 App。"
+                "为每个连接设置级别：{levels}。Ask First 在语句更改数据前询问，Ask with Face ID or Passcode 还会验证是您本人，Read-Only 则阻止它。App 无法分类的语句按写入处理。Face ID 或 Touch ID 可在启动时和 Auto-Lock 后锁定 App。"
             ],
             "asset": "ios-safe-mode"
         },
@@ -68,7 +68,7 @@
             "id": "mac",
             "title": "与 Mac 配合使用",
             "text": [
-                "启用 iCloud Sync，通过您自己的 iCloud 账户与 Mac 共享连接、分组和标签。密码仅在启用 Sync Passwords 时同步，Mac 需要 Pro 或 Team 才能同步。启用同步后，Handoff 可在另一台设备上接续打开的表。"
+                "启用 iCloud Sync，通过您自己的 iCloud 账户与 Mac 共享连接、分组、标签和已保存查询。密码仅在启用 Sync Passwords 时同步，Mac 需要 Pro 或 Team 才能同步。启用同步后，Handoff 可在另一台设备上接续打开的表。"
             ],
             "asset": "diagram-icloud-sync"
         }
@@ -83,7 +83,7 @@
                 ],
                 "title": "仅在 Mac 上提供",
                 "text": [
-                    "AI 助手、MCP 服务器和驱动插件在 Mac 版 TablePro 中，不在此 App 中。已保存查询、自动补全、EXPLAIN 和 ER 图也是如此。Compare & Sync、Query Insights、Result Charts 和 Data Rewind 也在 Mac 版中，文件导入导出和备份同样如此。SSH 跳板机、Windows 身份验证和 Redis 键浏览也是如此。"
+                    "AI 助手、MCP 服务器和驱动插件在 Mac 版 TablePro 中，不在此 App 中。EXPLAIN、ER 图、备份和 Windows 身份验证也是如此。Compare & Sync、Query Insights、Result Charts 和 Data Rewind 也在 Mac 版中。"
                 ],
                 "links": [
                     {

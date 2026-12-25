@@ -25,7 +25,7 @@
             ],
             "title": "Kết nối an toàn",
             "text": [
-                "Dùng SSH tunnel với mật khẩu hoặc private key, và tin cậy host key của server ở lần kết nối đầu tiên. Đặt TLS cho từng connection, có kiểm tra chứng chỉ và client certificate nếu cơ sở dữ liệu hỗ trợ. Mật khẩu và key đã dán được lưu trong Keychain."
+                "Dùng SSH tunnel với mật khẩu hoặc private key, qua jump host nếu cần, và tin cậy host key của server ở lần kết nối đầu tiên. Đặt TLS cho từng connection, có kiểm tra chứng chỉ và client certificate nếu cơ sở dữ liệu hỗ trợ. Mật khẩu và key đã dán được lưu trong Keychain."
             ],
             "asset": "ios-connect"
         },
@@ -33,7 +33,7 @@
             "id": "browse",
             "title": "Xem và sửa",
             "text": [
-                "Xem dòng dưới dạng thẻ, sắp xếp, tìm kiếm và lọc bằng AND hoặc OR, và chạm vào khóa ngoại để xem dòng mà khóa đó trỏ tới. Sửa một giá trị hoặc đặt thành NULL, rồi xác nhận lưu. Thêm và xóa dòng, hoặc truncate và drop table. Sửa hoặc xóa dòng cần có khóa chính."
+                "Xem dòng dưới dạng thẻ hoặc dạng bảng, sắp xếp, tìm kiếm và lọc bằng AND hoặc OR, và chạm vào khóa ngoại để xem dòng mà khóa đó trỏ tới. Sửa một giá trị hoặc đặt thành NULL, rồi xác nhận lưu. Thêm và xóa dòng, hoặc truncate và drop table. Sửa hoặc xóa dòng cần có khóa chính."
             ],
             "asset": "ios-browse"
         },
@@ -41,7 +41,7 @@
             "id": "query",
             "title": "Chạy query",
             "text": [
-                "Viết SQL có tô sáng cú pháp, rồi chạy hoặc dừng query. Chia sẻ kết quả dạng JSON, CSV hoặc câu lệnh INSERT. Kết quả giữ tối đa {results} dòng, và Lịch sử lưu {history} query gần nhất của bạn trên thiết bị. Hoạt động trực tiếp theo dõi query đang chạy trên Màn hình khóa."
+                "Viết SQL có tô sáng cú pháp và gợi ý, rồi chạy hoặc dừng query. Lưu các query bạn dùng lại, và export kết quả ra CSV, Excel, JSON, Markdown hoặc SQL. Kết quả giữ tối đa {results} dòng, và Lịch sử lưu {history} query gần nhất của bạn trên thiết bị. Hoạt động trực tiếp theo dõi query đang chạy trên Màn hình khóa."
             ],
             "asset": "ios-query"
         },
@@ -49,7 +49,7 @@
             "id": "safe-mode",
             "title": "Safe Mode",
             "text": [
-                "Chọn mức cho từng connection: {levels}. Confirm Writes hỏi trước khi một câu lệnh thay đổi dữ liệu, còn Read-Only chặn câu lệnh đó. Câu lệnh mà ứng dụng không phân loại được sẽ được tính là lệnh ghi. Face ID hoặc Touch ID có thể khóa ứng dụng khi mở và sau thời gian Auto-Lock."
+                "Chọn mức cho từng connection: {levels}. Ask First hỏi trước khi một câu lệnh thay đổi dữ liệu, Ask with Face ID or Passcode còn kiểm tra đúng là bạn, còn Read-Only chặn câu lệnh đó. Câu lệnh mà ứng dụng không phân loại được sẽ được tính là lệnh ghi. Face ID hoặc Touch ID có thể khóa ứng dụng khi mở và sau thời gian Auto-Lock."
             ],
             "asset": "ios-safe-mode"
         },
@@ -68,7 +68,7 @@
             "id": "mac",
             "title": "Dùng cùng máy Mac",
             "text": [
-                "Bật iCloud Sync để chia sẻ connection, nhóm và tag với máy Mac qua tài khoản iCloud của chính bạn. Mật khẩu chỉ đồng bộ khi bật Sync Passwords, và máy Mac cần Pro hoặc Team để đồng bộ. Khi bật đồng bộ, Handoff tiếp tục table đang mở trên thiết bị kia."
+                "Bật iCloud Sync để chia sẻ connection, nhóm, tag và query đã lưu với máy Mac qua tài khoản iCloud của chính bạn. Mật khẩu chỉ đồng bộ khi bật Sync Passwords, và máy Mac cần Pro hoặc Team để đồng bộ. Khi bật đồng bộ, Handoff tiếp tục table đang mở trên thiết bị kia."
             ],
             "asset": "diagram-icloud-sync"
         }
@@ -83,7 +83,7 @@
                 ],
                 "title": "Những gì chỉ có trên Mac",
                 "text": [
-                    "Trợ lý AI, MCP server và plugin driver có trong TablePro cho Mac, không có trong ứng dụng này. Query đã lưu, autocomplete, EXPLAIN và ER diagram cũng vậy. Compare & Sync, Query Insights, Result Charts và Data Rewind cũng ở đó, cùng với import, export file và sao lưu. SSH jump host, xác thực Windows và duyệt key Redis cũng thế."
+                    "Trợ lý AI, MCP server và plugin driver có trong TablePro cho Mac, không có trong ứng dụng này. EXPLAIN, ER diagram, sao lưu và xác thực Windows cũng vậy. Compare & Sync, Query Insights, Result Charts và Data Rewind cũng ở đó."
                 ],
                 "links": [
                     {

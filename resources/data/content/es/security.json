@@ -33,7 +33,7 @@
             "text": [
                 "La app para Mac guarda las contraseñas, las frases de contraseña de las claves, las claves de los proveedores de IA y tu sesión en el Llavero de macOS. iPhone y iPad también usan el Llavero, Windows el Administrador de credenciales y Linux un llavero de Secret Service como GNOME Keyring o KWallet.",
                 "iCloud Sync está desactivado hasta que lo actives, y las contraseñas solo se sincronizan por el Llavero de iCloud si también activas <ui>Passwords</ui> en el Mac o <ui>Sync Passwords</ui> en iPhone y iPad.",
-                "En el Mac, TablePro Sync y Team Library solo envían las contraseñas cifradas de extremo a extremo, con claves que guardan tus dispositivos aprobados y los compañeros confirmados."
+                "En Mac y Windows, TablePro Sync y Team Library solo envían las contraseñas cifradas de extremo a extremo, con claves que guardan tus dispositivos aprobados y los compañeros confirmados."
             ],
             "notes": [
                 "En el Mac, la sincronización de contraseñas de iCloud también lleva las claves de los proveedores de IA, nunca tu sesión.",
@@ -233,12 +233,12 @@
             "nav": "Safe Mode",
             "title": "Cada conexión tiene su propio nivel de Safe Mode",
             "text": [
-                "En el Mac, los niveles son {macSafeModeLevels}: Alert pregunta antes de una escritura, los niveles Safe Mode añaden Touch ID o tu contraseña, los niveles Full también preguntan antes de las lecturas y Read-Only rechaza las escrituras. En todos los niveles, DROP, TRUNCATE y un DELETE sin WHERE preguntan primero.",
-                "Linux tiene {linuxSafeModeLevels}, e iPhone y iPad, {iosSafeModeLevels}. Una organización puede imponer un nivel mínimo en sus Macs."
+                "En el Mac, los niveles son {macSafeModeLevels}: Ask First pregunta antes de una escritura, Ask with Touch ID or Password comprueba además que eres tú y Read-Only rechaza las escrituras. Un interruptor extiende los dos niveles Ask a las lecturas. En todos los niveles, DROP, TRUNCATE y un DELETE sin WHERE preguntan primero.",
+                "Windows tiene {windowsSafeModeLevels}; Linux, {linuxSafeModeLevels}, e iPhone y iPad, {iosSafeModeLevels}. Una organización puede imponer un nivel mínimo en sus Macs."
             ],
             "notes": [
                 "Safe Mode detecta errores dentro de TablePro; para una regla que deba cumplirse siempre, usa los privilegios de la propia base de datos.",
-                "Las conexiones nuevas del Mac empiezan en {macSafeModeDefault}, donde las sentencias se ejecutan tal como están escritas, incluidas las escrituras del asistente de IA."
+                "Las conexiones nuevas del Mac empiezan en {macSafeModeDefault}, donde las sentencias se ejecutan tal como están escritas, y las de Production, en Ask First. Los cambios del asistente de IA siempre preguntan primero."
             ],
             "links": [
                 {
@@ -246,7 +246,7 @@
                     "href": "/features/data-editing#safe-mode"
                 },
                 {
-                    "label": "Modos del chat y Agent mode",
+                    "label": "Permisos del asistente",
                     "href": "/features/ai-mcp#agent-mode"
                 }
             ]

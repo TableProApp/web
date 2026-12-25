@@ -33,7 +33,7 @@
             "text": [
                 "Mac アプリは、パスワード、鍵のパスフレーズ、AI プロバイダーのキー、ログイン情報を macOS のキーチェーンに保存します。iPhone と iPad もキーチェーンを使い、Windows では資格情報マネージャー、Linux では GNOME Keyring や KWallet などの Secret Service キーリングを使います。",
                 "iCloud Sync はオンにするまで無効です。パスワードは、Mac の <ui>Passwords</ui> または iPhone と iPad の <ui>Sync Passwords</ui> もオンにした場合だけ、iCloud キーチェーンで同期します。",
-                "Mac では、TablePro Sync と Team Library はパスワードを必ずエンドツーエンドで暗号化して送ります。鍵を持つのは、承認したデバイスと確認済みのチームメンバーです。"
+                "Mac と Windows では、TablePro Sync と Team Library はパスワードを必ずエンドツーエンドで暗号化して送ります。鍵を持つのは、承認したデバイスと確認済みのチームメンバーです。"
             ],
             "notes": [
                 "Mac では、iCloud のパスワード同期で AI プロバイダーのキーも同期しますが、ログイン情報は同期しません。",
@@ -233,12 +233,12 @@
             "nav": "Safe Mode",
             "title": "Safe Mode のレベルは接続ごとに設定します",
             "text": [
-                "Mac のレベルは {macSafeModeLevels} です。Alert は書き込み前に確認し、Safe Mode 系のレベルは Touch ID かパスワードも求め、Full 系のレベルは読み取り前にも確認し、Read-Only は書き込みを拒否します。どのレベルでも、DROP、TRUNCATE、WHERE のない DELETE は実行前に確認します。",
-                "Linux には {linuxSafeModeLevels}、iPhone と iPad には {iosSafeModeLevels} があります。組織は自組織の Mac に最低レベルを強制できます。"
+                "Mac のレベルは {macSafeModeLevels} です。Ask First は書き込み前に確認し、Ask with Touch ID or Password は本人確認も行い、Read-Only は書き込みを拒否します。スイッチをオンにすると、どちらの Ask レベルも読み取りまで確認します。どのレベルでも、DROP、TRUNCATE、WHERE のない DELETE は実行前に確認します。",
+                "Windows には {windowsSafeModeLevels}、Linux には {linuxSafeModeLevels}、iPhone と iPad には {iosSafeModeLevels} があります。組織は自組織の Mac に最低レベルを強制できます。"
             ],
             "notes": [
                 "Safe Mode は TablePro 内での操作ミスを防ぐものです。必ず守るべきルールには、データベース自体の権限を使ってください。",
-                "Mac の新しい接続は {macSafeModeDefault} で始まり、AI アシスタントによる書き込みも含め、文はそのまま実行されます。"
+                "Mac の新しい接続は、文をそのまま実行する {macSafeModeDefault} で始まり、Production の接続は Ask First で始まります。AI アシスタントによる変更は必ず事前に確認します。"
             ],
             "links": [
                 {
@@ -246,7 +246,7 @@
                     "href": "/features/data-editing#safe-mode"
                 },
                 {
-                    "label": "チャットのモードと Agent mode",
+                    "label": "アシスタントの権限",
                     "href": "/features/ai-mcp#agent-mode"
                 }
             ]

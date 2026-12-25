@@ -33,7 +33,7 @@
             "text": [
                 "Mac 앱은 비밀번호, 키 암호 문구, AI 제공업체 키, 로그인 정보를 macOS 키체인에 보관합니다. iPhone 및 iPad도 키체인을 쓰고, Windows는 자격 증명 관리자를, Linux는 GNOME Keyring이나 KWallet 같은 Secret Service 키링을 씁니다.",
                 "iCloud Sync는 켜기 전까지 꺼져 있으며, 비밀번호는 Mac의 <ui>암호</ui> (Passwords) 또는 iPhone 및 iPad의 <ui>암호 동기화</ui> (Sync Passwords)도 켠 경우에만 iCloud 키체인으로 동기화됩니다.",
-                "Mac에서 TablePro Sync와 Team Library는 비밀번호를 종단 간 암호화한 상태로만 보내며, 키는 승인한 기기와 확인된 팀원이 가지고 있습니다."
+                "Mac과 Windows에서 TablePro Sync와 Team Library는 비밀번호를 종단 간 암호화한 상태로만 보내며, 키는 승인한 기기와 확인된 팀원이 가지고 있습니다."
             ],
             "notes": [
                 "Mac에서는 iCloud 비밀번호 동기화가 AI 제공업체 키도 함께 옮기지만, 로그인 정보는 옮기지 않습니다.",
@@ -233,12 +233,12 @@
             "nav": "Safe Mode",
             "title": "연결마다 Safe Mode 수준이 따로 있습니다",
             "text": [
-                "Mac의 수준은 {macSafeModeLevels}입니다. Alert는 쓰기 전에 확인하고, Safe Mode 수준은 Touch ID나 비밀번호를 추가로 요구하며, Full 수준은 읽기 전에도 확인하고, Read-Only는 쓰기를 거부합니다. 모든 수준에서 DROP, TRUNCATE와 WHERE 없는 DELETE는 먼저 확인합니다.",
-                "Linux에는 {linuxSafeModeLevels}, iPhone 및 iPad에는 {iosSafeModeLevels} 수준이 있습니다. 조직은 소속 Mac에 최소 수준을 강제할 수 있습니다."
+                "Mac의 수준은 {macSafeModeLevels}입니다. Ask First는 쓰기 전에 확인하고, Ask with Touch ID or Password는 본인인지도 확인하며, Read-Only는 쓰기를 거부합니다. 스위치를 켜면 두 Ask 수준이 읽기까지 확인합니다. 모든 수준에서 DROP, TRUNCATE와 WHERE 없는 DELETE는 먼저 확인합니다.",
+                "Windows에는 {windowsSafeModeLevels}, Linux에는 {linuxSafeModeLevels}, iPhone 및 iPad에는 {iosSafeModeLevels} 수준이 있습니다. 조직은 소속 Mac에 최소 수준을 강제할 수 있습니다."
             ],
             "notes": [
                 "Safe Mode는 TablePro 안에서 실수를 잡아 줍니다. 반드시 지켜야 하는 규칙에는 데이터베이스 자체의 권한을 사용하세요.",
-                "새 Mac 연결은 {macSafeModeDefault}로 시작하며, AI 어시스턴트의 쓰기를 포함해 명령문이 작성한 그대로 실행됩니다."
+                "새 Mac 연결은 명령문을 작성한 그대로 실행하는 {macSafeModeDefault}로, Production 연결은 Ask First로 시작합니다. AI 어시스턴트의 변경은 항상 먼저 확인합니다."
             ],
             "links": [
                 {
@@ -246,7 +246,7 @@
                     "href": "/features/data-editing#safe-mode"
                 },
                 {
-                    "label": "채팅 모드와 Agent mode",
+                    "label": "어시스턴트 권한",
                     "href": "/features/ai-mcp#agent-mode"
                 }
             ]
