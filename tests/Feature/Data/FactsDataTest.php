@@ -86,15 +86,22 @@ it('keeps each list free of duplicates', function (): void {
     $facts = factsJson();
 
     factsUnique($facts['ai']['providers'], 'ai.providers');
+    factsUnique($facts['ai']['windows']['providers'], 'ai.windows.providers');
     factsUnique($facts['ai']['linux']['providers'], 'ai.linux.providers');
+    factsUnique($facts['mcp']['clients'], 'mcp.clients');
     factsUnique($facts['mcp']['toolGroups'], 'mcp.toolGroups');
+    factsUnique($facts['mcp']['mac']['tools'], 'mcp.mac.tools');
+    factsUnique($facts['mcp']['windows']['tools'], 'mcp.windows.tools');
     factsUnique($facts['mcp']['linux']['tools'], 'mcp.linux.tools');
     factsUnique($facts['filterOperators']['mac'], 'filterOperators.mac');
     factsUnique($facts['filterOperators']['ios'], 'filterOperators.ios');
     factsUnique(array_column($facts['connectionImport'], 'id'), 'connectionImport');
     factsUnique(array_column($facts['dataImport']['formats'], 'id'), 'dataImport.formats');
     factsUnique(array_column($facts['export']['formats'], 'id'), 'export.formats');
+    factsUnique($facts['dataImport']['windows']['formats'], 'dataImport.windows.formats');
     factsUnique($facts['dataImport']['linux']['formats'], 'dataImport.linux.formats');
+    factsUnique($facts['export']['mac']['formats'], 'export.mac.formats');
+    factsUnique($facts['export']['windows']['formats'], 'export.windows.formats');
     factsUnique($facts['export']['linux']['formats'], 'export.linux.formats');
     factsUnique(array_column($facts['backup']['tools'], 'id'), 'backup.tools');
     factsUnique($facts['sync']['neverSynced'], 'sync.neverSynced');
@@ -106,28 +113,72 @@ it('defaults Safe Mode to one of its own levels on each platform', function (): 
     }
 });
 
-it('states the Linux app in the shapes the Mac entries use', function (): void {
+it('states the Windows and Linux apps in the shapes the Mac entries use', function (string $platform): void {
     $facts = factsJson();
     $platforms = array_column(factsData('platforms.json')['platforms'], 'id');
 
     foreach (['ai', 'mcp'] as $section) {
-        expect($facts[$section]['platforms'])->toContain('linux')
+        expect($facts[$section]['platforms'])->toContain($platform)
             ->and(array_diff($facts[$section]['platforms'], $platforms))->toBe([], "{$section}.platforms names an unknown platform");
     }
 
     foreach (['dataImport', 'export'] as $section) {
-        expect(array_diff($facts[$section]['linux']['formats'], array_column($facts[$section]['formats'], 'id')))
-            ->toBe([], "{$section}.linux names a format the Mac list does not have");
+        expect(array_diff($facts[$section][$platform]['formats'], array_column($facts[$section]['formats'], 'id')))
+            ->toBe([], "{$section}.{$platform} names a format the catalogue does not have");
     }
 
-    expect($facts['safeMode']['linux']['levels'])->not->toBeEmpty();
+    expect($facts['safeMode'][$platform]['levels'])->not->toBeEmpty();
 
-    foreach ([$facts['ai']['linux'], $facts['mcp']['linux'], $facts['safeMode']['linux'], $facts['dataImport']['linux'], $facts['export']['linux']] as $entry) {
+    foreach ([$facts['ai'][$platform], $facts['mcp'][$platform], $facts['safeMode'][$platform], $facts['dataImport'][$platform], $facts['export'][$platform]] as $entry) {
         expect($entry['evidence'])->toBeString()->not->toBeEmpty();
     }
 
     foreach ($facts['limits'] as $id => $limit) {
         expect(str_ends_with($id, 'Linux'))->toBe($limit['platform'] === 'linux', "limits.{$id}: a Linux limit's id ends in Linux");
+    }
+})->with(['windows', 'linux']);
+
+it('counts the MCP tools each desktop app has', function (): void {
+    $mcp = factsJson()['mcp'];
+
+    expect($mcp['mac']['tools'])->toHaveCount(48)
+        ->and($mcp['windows']['tools'])->toHaveCount(11)
+        ->and($mcp['linux']['tools'])->toHaveCount(11);
+});
+
+it('has the same AI providers on Windows and Linux, as one sentence names both', function (): void {
+    expect(factsJson()['ai']['windows']['providers'])->toEqualCanonicalizing(factsJson()['ai']['linux']['providers']);
+});
+
+it('names the Safe Mode levels as each app does', function (): void {
+    $names = array_map(fn(array $entry): array => array_column($entry['levels'], 'name'), factsJson()['safeMode']);
+
+    expect($names)->toBe([
+        'mac' => ['Off', 'Ask First', 'Ask with Touch ID or Password', 'Read-Only'],
+        'windows' => ['Off', 'Confirm writes', 'Read only'],
+        'linux' => ['Off', 'Ask First', 'Read-Only'],
+        'ios' => ['Off', 'Ask First', 'Ask with Face ID or Passcode', 'Read-Only'],
+    ]);
+});
+
+it('leaves the labels the apps dropped out of the copy', function (): void {
+    $dropped = [
+        'Safe Mode (Full)', 'Alert (Full)', 'Confirm Writes', 'Server-Side Export', 'Backup Dump', 'Restore Dump',
+        'Preview SQL', 'Import from Other App', 'Vim mode</ui>', 'Agent mode',
+    ];
+
+    foreach (File::allFiles(resource_path('data/content')) as $file) {
+        if ($file->getFilename() === 'tableplus.json') {
+            continue;
+        }
+
+        $text = $file->getContents();
+
+        foreach ($dropped as $label) {
+            expect(str_contains($text, $label))->toBeFalse("{$file->getRelativePathname()} still says {$label}");
+        }
+
+        expect($text)->not->toMatch('/\b(Silent|Alert)\b/', "{$file->getRelativePathname()} names an old Safe Mode level");
     }
 });
 
@@ -142,8 +193,6 @@ it('refers only to engines, compared products and platforms the other data files
     foreach ([...$facts['dataImport']['formats'], ...$facts['export']['formats']] as $format) {
         expect(array_diff([...$format['engines'] ?? [], ...$format['exceptEngines']], $engines))->toBe([], "{$format['id']} names an unknown engine");
     }
-
-    expect(array_diff($facts['backup']['serverSideExport'], $engines))->toBe([]);
 
     foreach ($facts['limits'] as $id => $limit) {
         expect($limit['value'])->toBeInt()
