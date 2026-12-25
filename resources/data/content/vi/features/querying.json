@@ -25,7 +25,7 @@
                 "Format bằng <kbd>⌘⇧L</kbd>, bật Vim mode, hoặc nhảy tới bất kỳ table, view hay query đã lưu nào bằng Open Quickly (<kbd>⌘⇧O</kbd>)."
             ],
             "notes": [
-                "Trên iPhone và iPad, tab Truy vấn (Query) chạy SQL nhưng không có autocomplete."
+                "Trên iPhone và iPad, gợi ý hiện phía trên bàn phím."
             ],
             "docs": "/mac/query"
         },
@@ -37,7 +37,7 @@
                 "Lưu các query bạn hay dùng lại, hoặc liên kết một thư mục file <code>.sql</code> vào sidebar, với cập nhật hai chiều và trạng thái Git."
             ],
             "notes": [
-                "Linux có lịch sử và query đã lưu. iPhone và iPad giữ {historyEntriesIos} query gần nhất."
+                "Windows và Linux có lịch sử và query đã lưu. iPhone và iPad cũng có, và giữ {historyEntriesIos} query gần nhất."
             ],
             "docs": "/mac/history",
             "asset": "features-querying-history"
@@ -122,7 +122,7 @@
             "id": "iphone",
             "title": "Trên iPhone và iPad",
             "text": [
-                "Tab Truy vấn (Query) tô sáng cú pháp SQL, chạy và dừng query, và chia sẻ kết quả dưới dạng JSON, CSV hoặc câu lệnh INSERT."
+                "Tab Truy vấn (Query) tô sáng cú pháp SQL, gợi ý tên, chạy và dừng query, và export kết quả ra CSV, Excel, JSON, Markdown hoặc SQL."
             ],
             "links": [
                 {

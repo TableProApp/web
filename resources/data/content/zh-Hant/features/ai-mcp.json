@@ -25,15 +25,18 @@
                 "在編輯器中檢閱、解釋或最佳化陳述式，或修正執行失敗的陳述式。這些操作不會執行任何內容，建議只有在您套用後才會進入編輯器。"
             ],
             "notes": [
-                "除非在 <ui>設定 > AI</ui> (Settings > AI) 中允許，否則訊息不包含結果列。Linux 支援 {aiProvidersLinux}。"
+                "除非在 <ui>設定 > AI</ui> (Settings > AI) 中允許，否則訊息不包含結果列。Windows 與 Linux 支援 {aiProvidersWindows}。"
             ],
             "docs": "/mac/ai"
         },
         {
             "id": "agent-mode",
-            "title": "聊天模式與 Agent mode",
+            "title": "助理權限",
             "text": [
-                "預設的 Ask 讀取綱要，不執行任何內容。Edit 執行查詢，Agent 還可提出破壞性陳述式，兩者都遵循連線的 Safe Mode：Alert 及更嚴格層級確認寫入，Read-Only 拒絕寫入。全視窗 Agent mode 在運作期間將連線保持在 Alert 或更嚴格層級。"
+                "預設的 Schema Only 讀取綱要，不執行任何內容。Read & Write 還可執行查詢和變更列，Full Access 還可變更或刪除資料表，全都遵循連線的 Safe Mode：這類聊天開啟期間至少為 Ask First，Read-Only 拒絕寫入。"
+            ],
+            "notes": [
+                "Windows 提供 Schema only 與 Full access。在 Linux 上，助理只撰寫 SQL，從不執行。"
             ],
             "docs": "/mac/ai-access#what-it-may-do",
             "asset": "features-ai-mcp-agent"
@@ -50,7 +53,7 @@
                 "每次呼叫都會經過權杖範圍、連線的 External Clients 層級、核准設定和 Safe Mode 檢查，以最嚴格者為準。"
             ],
             "notes": [
-                "在 Linux 上，伺服器透過 HTTP 提供 {mcpToolCountLinux} 個工具。"
+                "伺服器在 Mac 上提供 {mcpToolCountMac} 個工具，在 Windows 與 Linux 上提供 {mcpToolCountWindows} 個。"
             ],
             "docs": "/mac/ai-clients",
             "asset": "features-ai-mcp-mcp"

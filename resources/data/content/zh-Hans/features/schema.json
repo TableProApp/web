@@ -18,7 +18,7 @@
             "id": "structure",
             "title": "编辑表结构",
             "text": [
-                "在 Structure 标签页更改列、索引、外键和 CHECK 约束，执行前在 <ui>预览 SQL</ui> (Preview SQL) 中检查 DDL。类型更改、NOT NULL、主键和任何破坏性更改都会先确认，即使在 {macSafeModeDefault} 下也是如此。新建表时可实时预览 SQL。"
+                "在 Structure 标签页更改列、索引、外键和 CHECK 约束，执行前在 <ui>检查更改</ui> (Review Changes) 中检查 DDL。类型更改、NOT NULL、主键和任何破坏性更改都会先确认，即使在 {macSafeModeDefault} 下也是如此。新建表时可实时预览 SQL。"
             ],
             "notes": [
                 "SQLite 需要重建表时，TablePro 在您确认后执行；在 Turso、远程 libSQL 和 Cloudflare D1 上，它会提供脚本。iPhone 和 iPad 以只读方式显示结构。"
@@ -39,7 +39,7 @@
             "id": "er-diagram",
             "title": "ER 图",
             "text": [
-                "<ui>查看 ER 图</ui> (View ER Diagram) 用乌鸦脚表示法绘制表及其外键。可导出为 PNG 或 SQL，或复制为图片。它只用于查看，不是设计器：更改请在 Structure 标签页进行。"
+                "<ui>查看 ER 图</ui> (View ER Diagram) 用乌鸦脚表示法绘制表及其外键。可在图中添加、重命名或删除列，添加表，绘制外键，并在保存前检查 SQL。可导出为 PNG、SVG、PDF、Mermaid 或 Graphviz DOT。"
             ],
             "docs": "/mac/er-diagram",
             "asset": "features-schema-er-diagram"

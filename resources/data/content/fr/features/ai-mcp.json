@@ -25,15 +25,18 @@
                 "Depuis l’éditeur, faites vérifier, expliquer ou optimiser une instruction, ou corriger une instruction en échec. Rien ne s’exécute, et une suggestion n’arrive dans l’éditeur que si vous l’appliquez."
             ],
             "notes": [
-                "Les lignes de résultat restent hors des messages, sauf si vous les autorisez dans <ui>Réglages > IA</ui> (Settings > AI). Linux prend en charge {aiProvidersLinux}."
+                "Les lignes de résultat restent hors des messages, sauf si vous les autorisez dans <ui>Réglages > IA</ui> (Settings > AI). Windows et Linux prennent en charge {aiProvidersWindows}."
             ],
             "docs": "/mac/ai"
         },
         {
             "id": "agent-mode",
-            "title": "Modes du chat et Agent mode",
+            "title": "Autorisations de l’assistant",
             "text": [
-                "Ask, le mode par défaut, lit le schéma et n’exécute rien. Edit exécute des requêtes, et Agent peut aussi proposer des instructions destructives, sous le Safe Mode de la connexion : Alert et les niveaux plus stricts confirment les écritures, Read-Only les refuse. Agent mode en pleine fenêtre maintient la connexion à Alert ou plus strict pendant qu’il travaille."
+                "Schema Only, le niveau par défaut, lit le schéma et n’exécute rien. Read & Write exécute aussi des requêtes et modifie des lignes, et Full Access peut aussi modifier ou supprimer des tables, sous le Safe Mode de la connexion : il est au moins à Ask First tant qu’un tel chat est ouvert, et Read-Only refuse les écritures."
+            ],
+            "notes": [
+                "Windows propose Schema only et Full access. Sur Linux, l’assistant écrit du SQL et ne l’exécute jamais."
             ],
             "docs": "/mac/ai-access#what-it-may-do",
             "asset": "features-ai-mcp-agent"
@@ -50,7 +53,7 @@
                 "Chaque appel passe par la portée du jeton, le niveau External Clients de la connexion, son réglage d’approbation et Safe Mode, et le plus strict l’emporte."
             ],
             "notes": [
-                "Sur Linux, le serveur propose {mcpToolCountLinux} outils, en HTTP."
+                "Le serveur propose {mcpToolCountMac} outils sur Mac, et {mcpToolCountWindows} sur Windows et Linux."
             ],
             "docs": "/mac/ai-clients",
             "asset": "features-ai-mcp-mcp"

@@ -35,7 +35,7 @@
                 "Importiere {importFormats}-Dateien in eine neue oder bestehende Tabelle, mit einer Spaltenzuordnung, die du für das nächste Mal speichern kannst. SQL-Dateien laufen als Anweisungen, auch <code>.sql.gz</code>-Dumps und SQL-Server-Skripte mit <code>GO</code>. Ein Import ist eine Transaktion, außer du schaltest das ab, und bei fehlerhaften Zeilen wählst du zwischen Rollback, Behalten der importierten Zeilen oder Überspringen und Exportieren."
             ],
             "notes": [
-                "Linux importiert CSV in eine bestehende Tabelle sowie SQL-Dateien. iPhone und iPad fügen Zeilen über Kurzbefehle hinzu."
+                "Windows und Linux importieren CSV in eine bestehende Tabelle sowie SQL-Dateien. iPhone und iPad importieren CSV-, TSV-, JSON- und Excel-Dateien und führen SQL-Dateien aus."
             ],
             "engines": [
                 {
@@ -63,14 +63,14 @@
             "id": "backup",
             "title": "Backup und Wiederherstellung",
             "text": [
-                "Backup Dump und Restore Dump führen {backupTools} mit den SSH- und TLS-Einstellungen der Verbindung aus; das Werkzeug installierst du selbst, außer bei DuckDB. Server-Side Export auf {serverSideExport} schreibt über Oracle Data Pump, eine Snowflake-Stage oder Cloud Storage, sodass die Daten nie über deinen Mac laufen."
+                "Back Up Database und Restore Database führen {backupTools} mit den SSH- und TLS-Einstellungen der Verbindung aus; das Werkzeug installierst du selbst, außer bei DuckDB."
             ],
             "notes": [
-                "Linux schreibt SQL-Dumps ohne externe Werkzeuge."
+                "Windows und Linux schreiben SQL-Dumps ohne externe Werkzeuge."
             ],
             "engines": [
                 {
-                    "label": "Backup Dump:",
+                    "label": "Back Up Database:",
                     "list": "backupEngines"
                 }
             ],
@@ -113,7 +113,7 @@
             "id": "iphone",
             "title": "Auf iPhone und iPad",
             "text": [
-                "Kopiere oder teile Zeilen als JSON, CSV oder INSERT-Anweisungen und füge Zeilen mit den Kurzbefehl-Aktionen hinzu."
+                "Importiere und exportiere Dateien, kopiere oder teile Zeilen und füge Zeilen mit den Kurzbefehl-Aktionen hinzu."
             ],
             "links": [
                 {

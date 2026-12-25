@@ -35,7 +35,7 @@
                 "將 {importFormats} 檔案匯入新資料表或既有資料表，欄位對應可儲存供下次使用。SQL 檔案作為陳述式執行，包括 <code>.sql.gz</code> 傾印和 SQL Server <code>GO</code> 腳本。除非停用，匯入使用一個交易；有列失敗時，可以復原整個匯入、保留已匯入的列，或略過失敗的列並將其匯出。"
             ],
             "notes": [
-                "Linux 可將 CSV 匯入既有資料表，也可匯入 SQL 檔案。iPhone 與 iPad 透過捷徑新增列。"
+                "Windows 與 Linux 可將 CSV 匯入既有資料表，也可匯入 SQL 檔案。iPhone 與 iPad 可匯入 CSV、TSV、JSON 和 Excel 檔案，並執行 SQL 檔案。"
             ],
             "engines": [
                 {
@@ -63,14 +63,14 @@
             "id": "backup",
             "title": "備份和還原",
             "text": [
-                "Backup Dump 和 Restore Dump 使用連線的 SSH 與 TLS 設定執行 {backupTools}；工具需自行安裝，DuckDB 除外。{serverSideExport} 上的 Server-Side Export 透過 Oracle Data Pump、Snowflake 暫存區或 Cloud Storage 寫入，資料不經過您的 Mac。"
+                "Back Up Database 和 Restore Database 使用連線的 SSH 與 TLS 設定執行 {backupTools}；工具需自行安裝，DuckDB 除外。"
             ],
             "notes": [
-                "Linux 無需外部工具即可寫出 SQL 傾印。"
+                "Windows 與 Linux 無需外部工具即可寫出 SQL 傾印。"
             ],
             "engines": [
                 {
-                    "label": "Backup Dump：",
+                    "label": "Back Up Database：",
                     "list": "backupEngines"
                 }
             ],
@@ -113,7 +113,7 @@
             "id": "iphone",
             "title": "在 iPhone 與 iPad 上",
             "text": [
-                "將列複製或分享為 JSON、CSV 或 INSERT 陳述式，並透過捷徑動作新增列。"
+                "匯入和匯出檔案，複製或分享列，並透過捷徑動作新增列。"
             ],
             "links": [
                 {

@@ -131,6 +131,8 @@ final class FeatureFacts
             'explainNoise' => $limit('explainNoise'),
             'filterOperatorCount' => ['kind' => 'number', 'value' => count($facts['filterOperators']['mac'] ?? [])],
             'filterOperatorCountIos' => ['kind' => 'number', 'value' => count($facts['filterOperators']['ios'] ?? [])],
+            'mcpToolCountMac' => ['kind' => 'number', 'value' => count($facts['mcp']['mac']['tools'] ?? [])],
+            'mcpToolCountWindows' => ['kind' => 'number', 'value' => count($facts['mcp']['windows']['tools'] ?? [])],
             'mcpToolCountLinux' => ['kind' => 'number', 'value' => count($facts['mcp']['linux']['tools'] ?? [])],
             'deviceLimit' => ['kind' => 'number', 'value' => (int) ($pricing['license']['deviceLimit'] ?? 0)],
         ];
@@ -153,18 +155,20 @@ final class FeatureFacts
         return [
             'macSafeModeLevels' => $names($levels('mac')),
             'macSafeModeDefault' => $default('mac'),
+            'windowsSafeModeLevels' => $names($levels('windows')),
             'iosSafeModeLevels' => $names($levels('ios')),
             'iosSafeModeDefault' => $default('ios'),
             'linuxSafeModeLevels' => $names($levels('linux')),
             'aiProviders' => $names($facts['ai']['providers'] ?? []),
+            'aiProvidersWindows' => $names($facts['ai']['windows']['providers'] ?? []),
             'aiProvidersLinux' => $names($facts['ai']['linux']['providers'] ?? []),
             'mcpHost' => ['kind' => 'text', 'value' => (string) ($facts['mcp']['host'] ?? '')],
             'mcpPort' => ['kind' => 'text', 'value' => (string) ($facts['mcp']['defaultPort'] ?? '')],
-            'mcpSetupClients' => $names($facts['mcp']['clients']['setupSheet'] ?? []),
-            'mcpBridgeClients' => $names($facts['mcp']['clients']['bridge'] ?? []),
+            // The sentence says "such as"; the full list is a docs page.
+            'mcpSetupClients' => $names(array_slice($facts['mcp']['clients'] ?? [], 0, 5)),
             'connectionImportApps' => $names(array_column($facts['connectionImport'] ?? [], 'app')),
             'importFormats' => $names(array_column($facts['dataImport']['formats'] ?? [], 'name')),
-            'exportFormats' => $names(array_column(array_filter($facts['export']['formats'] ?? [], fn(array $format): bool => $format['engines'] === null && $format['via'] === null), 'name')),
+            'exportFormats' => $names(array_column(array_filter($facts['export']['formats'] ?? [], fn(array $format): bool => in_array($format['id'], $facts['export']['mac']['formats'] ?? [], true) && $format['engines'] === null && $format['via'] === null), 'name')),
             'exportPluginFormats' => $names(array_column(array_filter($facts['export']['formats'] ?? [], fn(array $format): bool => $format['via'] === 'plugin'), 'name')),
             'backupTools' => $names(array_column($facts['backup']['tools'] ?? [], 'name')),
         ];
@@ -186,7 +190,6 @@ final class FeatureFacts
         ];
         $capability = fn(array $engine, string $name): mixed => $engine['capabilities'][$name] ?? null;
         $tools = array_column($facts['backup']['tools'] ?? [], 'name', 'id');
-        $serverSide = $facts['backup']['serverSideExport'] ?? [];
         $iosOrder = $this->iosEngineOrder();
         $byId = array_column($engines, null, 'id');
 
@@ -213,7 +216,6 @@ final class FeatureFacts
                 fn(array $engine): bool => is_string($capability($engine, 'nativeDump')),
                 fn(array $engine): string => (string) ($tools[$capability($engine, 'nativeDump')] ?? $capability($engine, 'nativeDump')),
             ),
-            'serverSideExport' => $where(fn(array $engine): bool => in_array($engine['id'], $serverSide, true)),
             'iosPicker' => [
                 'kind' => 'engines',
                 'items' => array_values(array_map(

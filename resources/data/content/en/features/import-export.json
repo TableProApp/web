@@ -35,7 +35,7 @@
                 "Import {importFormats} files into a new or existing table, with a column mapping you can save for next time. SQL files run as statements, <code>.sql.gz</code> dumps and SQL Server <code>GO</code> scripts included. An import is one transaction unless you turn that off; when a row fails, roll back, keep what was imported, or skip the failed rows and export them."
             ],
             "notes": [
-                "Linux imports CSV into an existing table, and SQL files. iPhone and iPad add rows through Shortcuts."
+                "Windows and Linux import CSV into an existing table, and SQL files. iPhone and iPad import CSV, TSV, JSON and Excel files, and run SQL files."
             ],
             "engines": [
                 {
@@ -63,14 +63,14 @@
             "id": "backup",
             "title": "Backup and restore",
             "text": [
-                "Backup Dump and Restore Dump run {backupTools} with the connection’s SSH and TLS settings; you install the tool, except for DuckDB. Server-Side Export on {serverSideExport} writes through Oracle Data Pump, a Snowflake stage or Cloud Storage, so the data never passes through your Mac."
+                "Back Up Database and Restore Database run {backupTools} with the connection’s SSH and TLS settings; you install the tool, except for DuckDB."
             ],
             "notes": [
-                "Linux writes SQL dumps without external tools."
+                "Windows and Linux write SQL dumps without external tools."
             ],
             "engines": [
                 {
-                    "label": "Backup Dump:",
+                    "label": "Back Up Database:",
                     "list": "backupEngines"
                 }
             ],
@@ -113,7 +113,7 @@
             "id": "iphone",
             "title": "On iPhone and iPad",
             "text": [
-                "Copy or share rows as JSON, CSV or INSERT statements, and add rows with the Shortcuts actions."
+                "Import and export files, copy or share rows, and add rows with the Shortcuts actions."
             ],
             "links": [
                 {

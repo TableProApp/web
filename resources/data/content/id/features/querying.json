@@ -25,7 +25,7 @@
                 "Format dengan <kbd>⌘⇧L</kbd>, aktifkan Vim mode, atau lompat ke tabel, tampilan, atau kueri tersimpan mana pun dengan Open Quickly (<kbd>⌘⇧O</kbd>)."
             ],
             "notes": [
-                "Di iPhone dan iPad, tab Query menjalankan SQL tanpa pelengkapan otomatis."
+                "Di iPhone dan iPad, saran muncul di atas keyboard."
             ],
             "docs": "/mac/query"
         },
@@ -37,7 +37,7 @@
                 "Simpan kueri yang Anda gunakan kembali, atau tautkan folder file <code>.sql</code> ke sidebar, dengan pembaruan dua arah dan status Git."
             ],
             "notes": [
-                "Linux memiliki riwayat dan kueri tersimpan. iPhone dan iPad menyimpan {historyEntriesIos} kueri terakhir."
+                "Windows dan Linux memiliki riwayat dan kueri tersimpan. Begitu juga iPhone dan iPad, yang menyimpan {historyEntriesIos} kueri terakhir."
             ],
             "docs": "/mac/history",
             "asset": "features-querying-history"
@@ -122,7 +122,7 @@
             "id": "iphone",
             "title": "Di iPhone dan iPad",
             "text": [
-                "Tab Query menyorot SQL, menjalankan dan menghentikannya, serta membagikan hasil sebagai JSON, CSV, atau pernyataan INSERT."
+                "Tab Query menyorot SQL, menyarankan nama, menjalankan dan menghentikan kueri, serta mengekspor hasil sebagai CSV, Excel, JSON, Markdown, atau SQL."
             ],
             "links": [
                 {

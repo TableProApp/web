@@ -25,7 +25,7 @@
                 "<kbd>⌘⇧L</kbd>로 서식을 정리하고, Vim mode를 켜거나, Open Quickly (<kbd>⌘⇧O</kbd>)로 테이블, 뷰, 저장된 쿼리로 바로 이동하세요."
             ],
             "notes": [
-                "iPhone과 iPad의 Query 탭은 자동 완성 없이 SQL을 실행합니다."
+                "iPhone과 iPad에서는 제안이 키보드 위에 표시됩니다."
             ],
             "docs": "/mac/query"
         },
@@ -37,7 +37,7 @@
                 "자주 쓰는 쿼리를 저장하거나 <code>.sql</code> 파일 폴더를 사이드바에 연결하세요. 양방향 업데이트와 Git 상태를 지원합니다."
             ],
             "notes": [
-                "Linux에는 기록과 저장된 쿼리가 있습니다. iPhone과 iPad는 최근 {historyEntriesIos}개 쿼리를 보관합니다."
+                "Windows와 Linux에는 기록과 저장된 쿼리가 있습니다. iPhone과 iPad에도 있으며 최근 {historyEntriesIos}개 쿼리를 보관합니다."
             ],
             "docs": "/mac/history",
             "asset": "features-querying-history"
@@ -122,7 +122,7 @@
             "id": "iphone",
             "title": "iPhone과 iPad에서",
             "text": [
-                "Query 탭은 SQL 구문을 강조하고 실행하거나 중지하며 결과를 JSON, CSV 또는 INSERT 문으로 공유합니다."
+                "Query 탭은 SQL 구문을 강조하고 이름을 제안하며, 쿼리를 실행하거나 중지하고, 결과를 CSV, Excel, JSON, Markdown 또는 SQL로 내보냅니다."
             ],
             "links": [
                 {

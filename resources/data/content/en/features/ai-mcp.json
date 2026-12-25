@@ -25,15 +25,18 @@
                 "From the editor, review, explain or optimize a statement, or fix one that failed. Nothing runs, and a suggestion reaches the editor only when you apply it."
             ],
             "notes": [
-                "Result rows stay out of messages unless you allow them in <ui>Settings > AI</ui>. Linux supports {aiProvidersLinux}."
+                "Result rows stay out of messages unless you allow them in <ui>Settings > AI</ui>. Windows and Linux support {aiProvidersWindows}."
             ],
             "docs": "/mac/ai"
         },
         {
             "id": "agent-mode",
-            "title": "Chat modes and Agent mode",
+            "title": "Assistant permissions",
             "text": [
-                "Ask, the default, reads the schema and runs nothing. Edit runs queries, and Agent can also propose destructive statements, under the connection’s Safe Mode: Alert and stricter levels confirm writes, Read-Only refuses them. Full-window Agent mode keeps the connection at Alert or stricter while it works."
+                "Schema Only, the default, reads the schema and runs nothing. Read & Write also runs queries and changes rows, and Full Access can also change tables or delete them, under the connection’s Safe Mode: it is at least Ask First while such a chat is open, and Read-Only refuses writes."
+            ],
+            "notes": [
+                "Windows has Schema only and Full access. On Linux the assistant writes SQL and never runs it."
             ],
             "docs": "/mac/ai-access#what-it-may-do",
             "asset": "features-ai-mcp-agent"
@@ -50,7 +53,7 @@
                 "Each call passes the token’s scope, the connection’s External Clients level, its approval setting and Safe Mode, and the strictest one wins."
             ],
             "notes": [
-                "On Linux the server offers {mcpToolCountLinux} tools, over HTTP."
+                "The server offers {mcpToolCountMac} tools on the Mac, and {mcpToolCountWindows} on Windows and Linux."
             ],
             "docs": "/mac/ai-clients",
             "asset": "features-ai-mcp-mcp"

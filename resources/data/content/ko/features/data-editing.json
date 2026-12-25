@@ -1,6 +1,6 @@
 {
     "seo": {
-        "title": "Preview SQL과 Safe Mode로 테이블 데이터 편집",
+        "title": "SQL 검토와 Safe Mode로 테이블 데이터 편집",
         "description": "행을 필터링하고 편집하며 저장 전에 SQL을 검토하고 연결별 Safe Mode 수준을 설정합니다. Data Rewind는 저장으로 바뀐 값을 복원합니다."
     },
     "og": {
@@ -37,11 +37,11 @@
             ],
             "title": "저장 전 편집 검토",
             "text": [
-                "편집, 새 행, 삭제는 <kbd>⌘S</kbd>를 누를 때까지 탭에서 대기합니다. <ui>SQL 미리보기</ui> (Preview SQL)로 구문을 먼저 확인하고, 저장 전까지 실행 취소할 수 있습니다. 저장은 영향받은 행 수를 확인하며 엔진이 지원하면 트랜잭션 안에서 실행됩니다.",
+                "편집, 새 행, 삭제는 <kbd>⌘S</kbd>를 누를 때까지 탭에서 대기합니다. <ui>변경 사항 검토</ui> (Review Changes)로 구문을 먼저 확인하고, 저장 전까지 실행 취소할 수 있습니다. 저장은 영향받은 행 수를 확인하며 엔진이 지원하면 트랜잭션 안에서 실행됩니다.",
                 "각 타입에 맞는 편집기를 제공합니다: 날짜, ENUM 및 SET 목록, 배열, JSON, 바이너리 값용 16진수, 이미지."
             ],
             "notes": [
-                "Linux와 iPhone, iPad에서는 행을 편집하려면 기본 키가 필요합니다. 조인, CTE 또는 UNION 결과는 모든 플랫폼에서 읽기 전용입니다."
+                "Windows, Linux, iPhone, iPad에서는 행을 편집하려면 기본 키가 필요합니다. 조인, CTE 또는 UNION 결과는 모든 플랫폼에서 읽기 전용입니다."
             ],
             "docs": "/mac/edit",
             "asset": "features-data-editing-edit"
@@ -50,10 +50,10 @@
             "id": "safe-mode",
             "title": "Safe Mode",
             "text": [
-                "연결마다 수준을 지정하세요. 기본값인 {macSafeModeDefault}에서는 묻지 않고 구문을 실행합니다. Alert는 쓰기를 확인하고, Safe Mode는 Touch ID 또는 암호를 추가로 요구하며, Full 수준은 읽기도 확인하고, Read-Only는 쓰기를 차단합니다. DROP, TRUNCATE, WHERE 없는 DELETE는 항상 확인합니다. Safe Mode는 무료입니다."
+                "연결마다 수준을 지정하세요. 기본값인 {macSafeModeDefault}에서는 묻지 않고 구문을 실행합니다. Ask First는 변경을 확인하고, Ask with Touch ID or Password는 본인인지도 확인하며, Read-Only는 쓰기를 차단합니다. 스위치를 켜면 두 Ask 수준이 읽기까지 확인합니다. DROP, TRUNCATE, WHERE 없는 DELETE는 항상 확인합니다. Safe Mode는 무료입니다."
             ],
             "notes": [
-                "Linux는 {linuxSafeModeLevels} 수준을 제공합니다. iPhone과 iPad는 {iosSafeModeLevels} 수준을 제공합니다."
+                "Windows는 {windowsSafeModeLevels}, Linux는 {linuxSafeModeLevels} 수준을 제공합니다. iPhone과 iPad는 {iosSafeModeLevels} 수준을 제공합니다."
             ],
             "docs": "/mac/safe-mode",
             "asset": "features-data-editing-safe-mode"
@@ -103,7 +103,7 @@
             "id": "iphone",
             "title": "iPhone과 iPad에서",
             "text": [
-                "행은 정렬, 필터링, 편집할 수 있는 카드로 표시됩니다. 편집과 삭제에는 기본 키가 필요합니다."
+                "행은 정렬, 필터링, 편집할 수 있는 카드 또는 그리드로 표시됩니다. 편집과 삭제에는 기본 키가 필요합니다."
             ],
             "links": [
                 {

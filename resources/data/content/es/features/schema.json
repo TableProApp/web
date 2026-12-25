@@ -18,7 +18,7 @@
             "id": "structure",
             "title": "Edita la estructura de tablas",
             "text": [
-                "Cambia columnas, índices, claves foráneas y restricciones CHECK en la pestaña Structure, y lee el DDL en <ui>Preview SQL</ui> antes de que se ejecute. Los cambios de tipo, NOT NULL, claves primarias y todo lo destructivo preguntan antes, incluso en {macSafeModeDefault}. Las tablas nuevas tienen una vista previa SQL en directo."
+                "Cambia columnas, índices, claves foráneas y restricciones CHECK en la pestaña Structure, y lee el DDL en <ui>Review Changes</ui> antes de que se ejecute. Los cambios de tipo, NOT NULL, claves primarias y todo lo destructivo preguntan antes, incluso en {macSafeModeDefault}. Las tablas nuevas tienen una vista previa SQL en directo."
             ],
             "notes": [
                 "Cuando SQLite necesita reconstruir una tabla, TablePro lo hace tras tu confirmación; en Turso, libSQL remoto y Cloudflare D1 te da el script. iPhone y iPad muestran la estructura en solo lectura."
@@ -39,7 +39,7 @@
             "id": "er-diagram",
             "title": "Diagrama ER",
             "text": [
-                "<ui>View ER Diagram</ui> dibuja las tablas y sus claves foráneas con notación de pata de gallo. Expórtalo como PNG o SQL, o cópialo como imagen. Es una vista, no un diseñador: los cambios se hacen en la pestaña Structure."
+                "<ui>View ER Diagram</ui> dibuja las tablas y sus claves foráneas con notación de pata de gallo. Ahí puedes añadir, renombrar o eliminar columnas, añadir tablas y trazar claves foráneas, y revisar el SQL antes de guardar. Expórtalo como PNG, SVG, PDF, Mermaid o Graphviz DOT."
             ],
             "docs": "/mac/er-diagram",
             "asset": "features-schema-er-diagram"

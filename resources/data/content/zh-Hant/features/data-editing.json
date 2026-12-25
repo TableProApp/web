@@ -1,6 +1,6 @@
 {
     "seo": {
-        "title": "使用 Preview SQL 與 Safe Mode 編輯資料表資料",
+        "title": "使用 SQL 檢查與 Safe Mode 編輯資料表資料",
         "description": "篩選和編輯列，儲存前檢閱 SQL，並為每個連線設定 Safe Mode 等級。Data Rewind 可還原儲存時被取代的值。"
     },
     "og": {
@@ -37,11 +37,11 @@
             ],
             "title": "儲存前檢查變更",
             "text": [
-                "編輯、新增列和刪除會保留在分頁中，直到按下 <kbd>⌘S</kbd>。<ui>預覽 SQL</ui> (Preview SQL) 先顯示陳述式，儲存前都可以復原，儲存時會檢查受影響列數，並在引擎支援時使用交易。",
+                "編輯、新增列和刪除會保留在分頁中，直到按下 <kbd>⌘S</kbd>。<ui>檢查變更</ui> (Review Changes) 先顯示陳述式，儲存前都可以復原，儲存時會檢查受影響列數，並在引擎支援時使用交易。",
                 "每種型別都有對應的編輯器：日期、ENUM 和 SET 清單、陣列、JSON、二進位值的十六進位編輯，以及圖片。"
             ],
             "notes": [
-                "在 Linux 以及 iPhone 與 iPad 上，列需要主索引鍵才能編輯。JOIN、CTE 或 UNION 的結果在所有平台上皆為唯讀。"
+                "在 Windows、Linux 以及 iPhone 與 iPad 上，列需要主索引鍵才能編輯。JOIN、CTE 或 UNION 的結果在所有平台上皆為唯讀。"
             ],
             "docs": "/mac/edit",
             "asset": "features-data-editing-edit"
@@ -50,10 +50,10 @@
             "id": "safe-mode",
             "title": "Safe Mode",
             "text": [
-                "為每個連線選擇層級。預設的 {macSafeModeDefault} 不經詢問即執行陳述式；Alert 確認寫入，Safe Mode 增加 Touch ID 或密碼核准，Full 層級也確認讀取，Read-Only 封鎖寫入。DROP、TRUNCATE 和不含 WHERE 的 DELETE 一律需要確認。Safe Mode 免費。"
+                "為每個連線選擇層級。預設的 {macSafeModeDefault} 不經詢問即執行陳述式；Ask First 確認變更，Ask with Touch ID or Password 還會驗證是您本人，Read-Only 封鎖寫入。開啟一個開關後，兩個 Ask 層級也會確認讀取。DROP、TRUNCATE 和不含 WHERE 的 DELETE 一律需要確認。Safe Mode 免費。"
             ],
             "notes": [
-                "Linux 提供 {linuxSafeModeLevels}。iPhone 與 iPad 提供 {iosSafeModeLevels}。"
+                "Windows 提供 {windowsSafeModeLevels}，Linux 提供 {linuxSafeModeLevels}。iPhone 與 iPad 提供 {iosSafeModeLevels}。"
             ],
             "docs": "/mac/safe-mode",
             "asset": "features-data-editing-safe-mode"
@@ -103,7 +103,7 @@
             "id": "iphone",
             "title": "在 iPhone 與 iPad 上",
             "text": [
-                "列以卡片顯示，可排序、篩選和編輯。編輯和刪除需要主索引鍵。"
+                "列以卡片或格線顯示，可排序、篩選和編輯。編輯和刪除需要主索引鍵。"
             ],
             "links": [
                 {

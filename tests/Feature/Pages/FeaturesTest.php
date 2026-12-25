@@ -166,7 +166,11 @@ it('quotes limits, the device limit and Safe Mode levels from the data files', f
         ->and($facts['macSafeModeLevels']['items'])->toBe(array_column($safeMode['mac']['levels'], 'name'))
         ->and($facts['iosSafeModeDefault']['value'])->toBe(array_column($safeMode['ios']['levels'], 'name', 'id')[$safeMode['ios']['default']])
         ->and($facts['linuxSafeModeLevels']['items'])->toBe(array_column($safeMode['linux']['levels'], 'name'))
+        ->and($facts['windowsSafeModeLevels']['items'])->toBe(array_column($safeMode['windows']['levels'], 'name'))
+        ->and($facts['aiProvidersWindows']['items'])->toBe($data['ai']['windows']['providers'])
         ->and($facts['aiProvidersLinux']['items'])->toBe($data['ai']['linux']['providers'])
+        ->and($facts['mcpToolCountMac']['value'])->toBe(count($data['mcp']['mac']['tools']))
+        ->and($facts['mcpToolCountWindows']['value'])->toBe(count($data['mcp']['windows']['tools']))
         ->and($facts['mcpToolCountLinux']['value'])->toBe(count($data['mcp']['linux']['tools']));
 });
 
@@ -259,3 +263,11 @@ it('renders the area nav, the bands in order with the ids they replaced, and one
         }
     }
 })->with(FeatureSlugs::ALL)->group('ssr');
+
+it('leaves the site name to the head, which adds it to every title', function (): void {
+    foreach (File::allFiles(resource_path('data/content')) as $file) {
+        $title = json_decode($file->getContents(), true, 512, JSON_THROW_ON_ERROR)['seo']['title'] ?? '';
+
+        expect($title)->not->toContain('| TablePro', $file->getRelativePathname());
+    }
+});

@@ -18,7 +18,7 @@
             "id": "structure",
             "title": "테이블 구조 편집",
             "text": [
-                "Structure 탭에서 열, 인덱스, 외래 키, CHECK 제약 조건을 바꾸고, 실행 전에 <ui>SQL 미리보기</ui> (Preview SQL)에서 DDL을 확인하세요. 타입 변경, NOT NULL, 기본 키 및 파괴적 변경은 {macSafeModeDefault} 수준에서도 먼저 확인합니다. 새 테이블은 실시간 SQL 미리보기를 보며 만듭니다."
+                "Structure 탭에서 열, 인덱스, 외래 키, CHECK 제약 조건을 바꾸고, 실행 전에 <ui>변경 사항 검토</ui> (Review Changes)에서 DDL을 확인하세요. 타입 변경, NOT NULL, 기본 키 및 파괴적 변경은 {macSafeModeDefault} 수준에서도 먼저 확인합니다. 새 테이블은 실시간 SQL 미리보기를 보며 만듭니다."
             ],
             "notes": [
                 "SQLite에서 테이블 재구축이 필요하면 TablePro가 확인 후 실행합니다. Turso, 원격 libSQL, Cloudflare D1에서는 스크립트를 제공합니다. iPhone과 iPad는 구조를 읽기 전용으로 표시합니다."
@@ -39,7 +39,7 @@
             "id": "er-diagram",
             "title": "ER 다이어그램",
             "text": [
-                "<ui>ER 다이어그램 보기</ui> (View ER Diagram)은 테이블과 외래 키를 까마귀발 표기법으로 그립니다. PNG나 SQL로 내보내거나 이미지로 복사하세요. 설계 도구가 아닌 보기 전용이며 변경은 Structure 탭에서 합니다."
+                "<ui>ER 다이어그램 보기</ui> (View ER Diagram)은 테이블과 외래 키를 까마귀발 표기법으로 그립니다. 다이어그램에서 열을 추가하거나 이름을 바꾸거나 삭제하고, 테이블을 추가하고, 외래 키를 연결한 뒤 저장 전에 SQL을 검토할 수 있습니다. PNG, SVG, PDF, Mermaid, Graphviz DOT로 내보내세요."
             ],
             "docs": "/mac/er-diagram",
             "asset": "features-schema-er-diagram"

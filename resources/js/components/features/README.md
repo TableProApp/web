@@ -86,14 +86,15 @@ holds it yet.
 
 - **Numbers**: `rowCap`, `rowCapMax`, `countEstimate`, `chartPoints`, `chartSeries`, `chartInspectedRows`,
   `historyEntries`, `historyDays`, `historyEntriesIos`, `resultBufferIos`, `rewindDays`, `rewindMaxValue` (MB),
-  `explainNoise` (%), `filterOperatorCount`, `filterOperatorCountIos`, `deviceLimit`, `mcpToolCountLinux`.
+  `explainNoise` (%), `filterOperatorCount`, `filterOperatorCountIos`, `deviceLimit`,
+  `mcpToolCountMac`, `mcpToolCountWindows`, `mcpToolCountLinux`.
 - **Single values**: `macSafeModeDefault`, `iosSafeModeDefault`, `mcpHost`, `mcpPort`.
-- **Name lists**: `macSafeModeLevels`, `iosSafeModeLevels`, `linuxSafeModeLevels`, `aiProviders`,
-  `aiProvidersLinux`, `mcpSetupClients`, `mcpBridgeClients`, `connectionImportApps`, `importFormats`,
+- **Name lists**: `macSafeModeLevels`, `windowsSafeModeLevels`, `linuxSafeModeLevels`, `iosSafeModeLevels`, `aiProviders`,
+  `aiProvidersWindows`, `aiProvidersLinux`, `mcpSetupClients`, `connectionImportApps`, `importFormats`,
   `exportFormats`, `exportPluginFormats`, `backupTools`.
 - **Engine lists** (published engines, each linked to its page): `explainDiagram`, `explainText`, `explainCost`,
   `explainNoneSql`, `otherLanguages`, `everyStatementWrites`, `alwaysReadOnly`, `schemaReadOnly`, `schemaPartial`,
-  `dashboard`, `usersRoles`, `noImport`, `noSsh`, `awsIam`, `cloudSqlProxy`, `backupEngines`, `serverSideExport`,
+  `dashboard`, `usersRoles`, `noImport`, `noSsh`, `awsIam`, `cloudSqlProxy`, `backupEngines`,
   `iosPicker`, `iosSyncedOnly`.
 
 In a sentence an engine list reads as plain names. In `engines` it becomes a quiet line of linked names; an empty

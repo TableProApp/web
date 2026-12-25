@@ -35,7 +35,7 @@
                 "Import file {importFormats} vào table mới hoặc có sẵn, với column mapping lưu lại được cho lần sau. File SQL chạy như câu lệnh, gồm cả dump <code>.sql.gz</code> và script SQL Server dùng <code>GO</code>. Một lần import là một transaction trừ khi bạn tắt, và khi có dòng lỗi, bạn có thể rollback, giữ phần đã import, hoặc bỏ qua dòng lỗi rồi export chúng ra."
             ],
             "notes": [
-                "Linux import CSV vào table có sẵn, và import file SQL. iPhone và iPad thêm dòng qua Phím tắt."
+                "Windows và Linux import CSV vào table có sẵn, và import file SQL. iPhone và iPad import file CSV, TSV, JSON và Excel, và chạy file SQL."
             ],
             "engines": [
                 {
@@ -63,14 +63,14 @@
             "id": "backup",
             "title": "Sao lưu và khôi phục",
             "text": [
-                "Backup Dump và Restore Dump chạy {backupTools} với cài đặt SSH và TLS của connection; bạn tự cài công cụ, trừ với DuckDB. Server-Side Export trên {serverSideExport} ghi qua Oracle Data Pump, Snowflake stage hoặc Cloud Storage, nên dữ liệu không bao giờ đi qua máy Mac của bạn."
+                "Back Up Database và Restore Database chạy {backupTools} với cài đặt SSH và TLS của connection; bạn tự cài công cụ, trừ với DuckDB."
             ],
             "notes": [
-                "Linux ghi dump SQL mà không cần công cụ bên ngoài."
+                "Windows và Linux ghi dump SQL mà không cần công cụ bên ngoài."
             ],
             "engines": [
                 {
-                    "label": "Backup Dump:",
+                    "label": "Back Up Database:",
                     "list": "backupEngines"
                 }
             ],
@@ -113,7 +113,7 @@
             "id": "iphone",
             "title": "Trên iPhone và iPad",
             "text": [
-                "Sao chép hoặc chia sẻ dòng dưới dạng JSON, CSV hoặc câu lệnh INSERT, và thêm dòng bằng các tác vụ Phím tắt."
+                "Import và export file, sao chép hoặc chia sẻ dòng, và thêm dòng bằng các tác vụ Phím tắt."
             ],
             "links": [
                 {

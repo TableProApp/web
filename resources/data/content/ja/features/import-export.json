@@ -35,7 +35,7 @@
                 "{importFormats} ファイルを新規または既存のテーブルにインポートでき、列の対応付けは次回用に保存できます。SQL ファイルは文として実行し、<code>.sql.gz</code> ダンプや SQL Server の <code>GO</code> スクリプトにも対応します。オフにしない限りインポートは一つのトランザクションで行います。行が失敗したときは、ロールバックする、インポート済みの行を残す、失敗した行をスキップしてエクスポートする、のいずれかを選べます。"
             ],
             "notes": [
-                "Linux は既存テーブルへの CSV と、SQL ファイルをインポートします。iPhone と iPad はショートカットで行を追加します。"
+                "Windows と Linux は既存テーブルへの CSV と、SQL ファイルをインポートします。iPhone と iPad は CSV、TSV、JSON、Excel ファイルをインポートし、SQL ファイルを実行できます。"
             ],
             "engines": [
                 {
@@ -63,14 +63,14 @@
             "id": "backup",
             "title": "バックアップと復元",
             "text": [
-                "Backup Dump と Restore Dump は、接続の SSH と TLS 設定で {backupTools} を実行します。DuckDB 以外はツールを自分でインストールします。{serverSideExport} の Server-Side Export は Oracle Data Pump、Snowflake ステージ、Cloud Storage を使って書き出すため、データは Mac を経由しません。"
+                "Back Up Database と Restore Database は、接続の SSH と TLS 設定で {backupTools} を実行します。DuckDB 以外はツールを自分でインストールします。"
             ],
             "notes": [
-                "Linux は外部ツールなしで SQL ダンプを書き出します。"
+                "Windows と Linux は外部ツールなしで SQL ダンプを書き出します。"
             ],
             "engines": [
                 {
-                    "label": "Backup Dump：",
+                    "label": "Back Up Database：",
                     "list": "backupEngines"
                 }
             ],
@@ -113,7 +113,7 @@
             "id": "iphone",
             "title": "iPhone と iPad では",
             "text": [
-                "行を JSON、CSV、INSERT 文としてコピー・共有し、ショートカットのアクションで行を追加できます。"
+                "ファイルのインポートとエクスポート、行のコピーと共有、ショートカットのアクションでの行の追加ができます。"
             ],
             "links": [
                 {

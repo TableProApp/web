@@ -25,7 +25,7 @@
                 "用 <kbd>⌘⇧L</kbd> 格式化，开启 Vim mode，或用 Open Quickly（<kbd>⌘⇧O</kbd>）跳转到任意表、视图或已保存查询。"
             ],
             "notes": [
-                "在 iPhone 和 iPad 上，Query 标签页可运行 SQL，但不提供自动补全。"
+                "在 iPhone 和 iPad 上，建议显示在键盘上方。"
             ],
             "docs": "/mac/query"
         },
@@ -37,7 +37,7 @@
                 "保存常用查询，或将 <code>.sql</code> 文件夹链接到侧边栏，支持双向更新和 Git 状态。"
             ],
             "notes": [
-                "Linux 提供历史和已保存查询。iPhone 和 iPad 保留最近 {historyEntriesIos} 条查询。"
+                "Windows 和 Linux 提供历史和已保存查询。iPhone 和 iPad 也提供，并保留最近 {historyEntriesIos} 条查询。"
             ],
             "docs": "/mac/history",
             "asset": "features-querying-history"
@@ -122,7 +122,7 @@
             "id": "iphone",
             "title": "在 iPhone 和 iPad 上",
             "text": [
-                "Query 标签页高亮 SQL，可运行和停止查询，并将结果分享为 JSON、CSV 或 INSERT 语句。"
+                "Query 标签页高亮 SQL 并提供名称建议，可运行和停止查询，并将结果导出为 CSV、Excel、JSON、Markdown 或 SQL。"
             ],
             "links": [
                 {

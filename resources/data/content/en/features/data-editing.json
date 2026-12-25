@@ -1,6 +1,6 @@
 {
     "seo": {
-        "title": "Edit table data with Preview SQL and Safe Mode",
+        "title": "Edit table data with a SQL review and Safe Mode",
         "description": "Filter and edit rows, review the SQL before you save, and give each connection a Safe Mode level. Data Rewind puts back the values a save replaced."
     },
     "og": {
@@ -37,11 +37,11 @@
             ],
             "title": "Review edits before saving",
             "text": [
-                "Edits, new rows and deletions wait in the tab until you press <kbd>⌘S</kbd>. <ui>Preview SQL</ui> shows the statements first, undo works until you save, and the save checks affected row counts, in a transaction where the engine has one.",
+                "Edits, new rows and deletions wait in the tab until you press <kbd>⌘S</kbd>. <ui>Review Changes</ui> shows the statements first, undo works until you save, and the save checks affected row counts, in a transaction where the engine has one.",
                 "Each type gets its editor: dates, ENUM and SET lists, arrays, JSON, hex for binary values, and images."
             ],
             "notes": [
-                "On Linux and on iPhone and iPad, a row needs a primary key to be edited. A join, CTE or UNION result is read-only everywhere."
+                "On Windows, Linux, iPhone and iPad, a row needs a primary key to be edited. A join, CTE or UNION result is read-only everywhere."
             ],
             "docs": "/mac/edit",
             "asset": "features-data-editing-edit"
@@ -50,10 +50,10 @@
             "id": "safe-mode",
             "title": "Safe Mode",
             "text": [
-                "Give each connection a level. The default, {macSafeModeDefault}, runs statements without asking; Alert confirms writes, Safe Mode adds Touch ID or your password, the Full levels confirm reads too, and Read-Only blocks writes. DROP, TRUNCATE and DELETE without WHERE always ask. Safe Mode is free."
+                "Give each connection a level. The default, {macSafeModeDefault}, runs statements without asking; Ask First confirms changes, Ask with Touch ID or Password also checks that it is you, and Read-Only blocks writes. A switch makes both Ask levels cover reads too. DROP, TRUNCATE and DELETE without WHERE always ask. Safe Mode is free."
             ],
             "notes": [
-                "Linux offers {linuxSafeModeLevels}. iPhone and iPad offer {iosSafeModeLevels}."
+                "Windows offers {windowsSafeModeLevels}, and Linux {linuxSafeModeLevels}. iPhone and iPad offer {iosSafeModeLevels}."
             ],
             "docs": "/mac/safe-mode",
             "asset": "features-data-editing-safe-mode"
@@ -103,7 +103,7 @@
             "id": "iphone",
             "title": "On iPhone and iPad",
             "text": [
-                "Rows show as cards you can sort, filter and edit. Editing and deleting need a primary key."
+                "Rows show as cards or a grid you can sort, filter and edit. Editing and deleting need a primary key."
             ],
             "links": [
                 {

@@ -18,7 +18,7 @@
             "id": "structure",
             "title": "Edit struktur tabel",
             "text": [
-                "Ubah kolom, indeks, kunci asing, dan batasan CHECK di tab Structure, lalu baca DDL di <ui>Preview SQL</ui> sebelum dijalankan. Perubahan tipe, NOT NULL, primary key, dan perubahan destruktif apa pun meminta konfirmasi lebih dulu, bahkan pada {macSafeModeDefault}. Tabel baru dilengkapi pratinjau SQL langsung."
+                "Ubah kolom, indeks, kunci asing, dan batasan CHECK di tab Structure, lalu baca DDL di <ui>Review Changes</ui> sebelum dijalankan. Perubahan tipe, NOT NULL, primary key, dan perubahan destruktif apa pun meminta konfirmasi lebih dulu, bahkan pada {macSafeModeDefault}. Tabel baru dilengkapi pratinjau SQL langsung."
             ],
             "notes": [
                 "Jika SQLite memerlukan pembangunan ulang tabel, TablePro menjalankannya setelah Anda mengonfirmasi; di Turso, libSQL jarak jauh, dan Cloudflare D1, TablePro memberikan skripnya kepada Anda. iPhone dan iPad menampilkan struktur secara hanya-baca."
@@ -39,7 +39,7 @@
             "id": "er-diagram",
             "title": "Diagram ER",
             "text": [
-                "<ui>View ER Diagram</ui> menggambar tabel dan kunci asingnya dengan notasi crow’s-foot. Ekspor sebagai PNG atau SQL, atau salin sebagai gambar. Diagram ini hanya tampilan, bukan perancang: perubahan dilakukan di tab Structure."
+                "<ui>View ER Diagram</ui> menggambar tabel dan kunci asingnya dengan notasi crow’s-foot. Di sana Anda dapat menambah, mengganti nama, atau menghapus kolom, menambah tabel, dan menggambar kunci asing, lalu meninjau SQL sebelum menyimpan. Ekspor sebagai PNG, SVG, PDF, Mermaid, atau Graphviz DOT."
             ],
             "docs": "/mac/er-diagram",
             "asset": "features-schema-er-diagram"

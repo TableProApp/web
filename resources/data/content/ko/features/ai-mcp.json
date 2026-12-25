@@ -25,15 +25,18 @@
                 "편집기에서 구문을 검토, 설명, 최적화하거나 실패한 구문을 수정하세요. 아무것도 실행되지 않으며 제안은 적용할 때만 편집기에 반영됩니다."
             ],
             "notes": [
-                "결과 행은 <ui>설정 > AI</ui> (Settings > AI)에서 허용하지 않으면 메시지에 포함되지 않습니다. Linux는 {aiProvidersLinux} 제공자를 지원합니다."
+                "결과 행은 <ui>설정 > AI</ui> (Settings > AI)에서 허용하지 않으면 메시지에 포함되지 않습니다. Windows와 Linux는 {aiProvidersWindows} 제공자를 지원합니다."
             ],
             "docs": "/mac/ai"
         },
         {
             "id": "agent-mode",
-            "title": "채팅 모드 및 Agent mode",
+            "title": "어시스턴트 권한",
             "text": [
-                "기본 모드인 Ask는 스키마를 읽고 아무것도 실행하지 않습니다. Edit는 쿼리를 실행하고 Agent는 파괴적 구문도 제안할 수 있으며, 둘 다 연결의 Safe Mode를 따릅니다. Alert 이상의 수준은 쓰기를 확인하고 Read-Only는 거부합니다. 전체 창 Agent mode는 작업하는 동안 연결을 Alert 이상으로 유지합니다."
+                "기본값인 Schema Only는 스키마를 읽고 아무것도 실행하지 않습니다. Read & Write는 쿼리도 실행하고 행을 변경하며, Full Access는 테이블을 변경하거나 삭제할 수도 있습니다. 모두 연결의 Safe Mode를 따릅니다. 이런 채팅이 열려 있는 동안에는 최소 Ask First이며, Read-Only는 쓰기를 거부합니다."
+            ],
+            "notes": [
+                "Windows에는 Schema only와 Full access가 있습니다. Linux의 어시스턴트는 SQL을 작성만 하고 실행하지 않습니다."
             ],
             "docs": "/mac/ai-access#what-it-may-do",
             "asset": "features-ai-mcp-agent"
@@ -50,7 +53,7 @@
                 "모든 호출은 토큰 범위, 연결의 External Clients 수준, 승인 설정, Safe Mode를 거치며 가장 엄격한 조건이 적용됩니다."
             ],
             "notes": [
-                "Linux에서는 서버가 HTTP로 {mcpToolCountLinux}개 도구를 제공합니다."
+                "서버는 Mac에서 {mcpToolCountMac}개, Windows와 Linux에서 {mcpToolCountWindows}개 도구를 제공합니다."
             ],
             "docs": "/mac/ai-clients",
             "asset": "features-ai-mcp-mcp"

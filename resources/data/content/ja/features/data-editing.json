@@ -1,6 +1,6 @@
 {
     "seo": {
-        "title": "Preview SQL と Safe Mode でテーブルデータを編集",
+        "title": "SQL の確認と Safe Mode でテーブルデータを編集",
         "description": "行を絞り込み、編集し、保存前に SQL を確認。接続ごとに Safe Mode レベルを設定できます。Data Rewind は保存で置き換えた値を復元します。"
     },
     "og": {
@@ -37,11 +37,11 @@
             ],
             "title": "保存前に編集内容を確認",
             "text": [
-                "編集、新しい行、削除は <kbd>⌘S</kbd> を押すまでタブ内に留まります。<ui>Preview SQL</ui> で先に文を確認でき、保存するまで取り消せます。保存時は影響行数を確認し、エンジンが対応していればトランザクション内で実行します。",
+                "編集、新しい行、削除は <kbd>⌘S</kbd> を押すまでタブ内に留まります。<ui>Review Changes</ui> で先に文を確認でき、保存するまで取り消せます。保存時は影響行数を確認し、エンジンが対応していればトランザクション内で実行します。",
                 "型ごとに専用のエディターを使います：日付、ENUM と SET のリスト、配列、JSON、バイナリ値の 16 進表示、画像。"
             ],
             "notes": [
-                "Linux と iPhone・iPad では、行の編集に主キーが必要です。JOIN、CTE、UNION の結果はどの環境でも読み取り専用です。"
+                "Windows、Linux と iPhone・iPad では、行の編集に主キーが必要です。JOIN、CTE、UNION の結果はどの環境でも読み取り専用です。"
             ],
             "docs": "/mac/edit",
             "asset": "features-data-editing-edit"
@@ -50,10 +50,10 @@
             "id": "safe-mode",
             "title": "Safe Mode",
             "text": [
-                "接続ごとにレベルを設定します。既定の {macSafeModeDefault} は確認なしで文を実行します。Alert は書き込みを確認し、Safe Mode は Touch ID かパスワードを追加で求めます。Full レベルは読み取りも確認し、Read-Only は書き込みをブロックします。DROP、TRUNCATE、WHERE のない DELETE は常に確認が必要です。Safe Mode は無料です。"
+                "接続ごとにレベルを設定します。既定の {macSafeModeDefault} は確認なしで文を実行します。Ask First は変更を確認し、Ask with Touch ID or Password は本人確認も行い、Read-Only は書き込みをブロックします。スイッチをオンにすると、どちらの Ask レベルも読み取りまで確認します。DROP、TRUNCATE、WHERE のない DELETE は常に確認が必要です。Safe Mode は無料です。"
             ],
             "notes": [
-                "Linux は {linuxSafeModeLevels} を提供します。iPhone と iPad は {iosSafeModeLevels} を提供します。"
+                "Windows は {windowsSafeModeLevels}、Linux は {linuxSafeModeLevels} を提供します。iPhone と iPad は {iosSafeModeLevels} を提供します。"
             ],
             "docs": "/mac/safe-mode",
             "asset": "features-data-editing-safe-mode"
@@ -103,7 +103,7 @@
             "id": "iphone",
             "title": "iPhone と iPad では",
             "text": [
-                "行はカードとして表示され、並べ替え、フィルター、編集ができます。編集と削除には主キーが必要です。"
+                "行はカードまたはグリッドで表示され、並べ替え、フィルター、編集ができます。編集と削除には主キーが必要です。"
             ],
             "links": [
                 {

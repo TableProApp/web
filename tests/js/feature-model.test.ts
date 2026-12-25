@@ -9,8 +9,8 @@ const vi = { number: { decimal: ',', group: '.' }, list: { separator: ', ', last
 
 const facts: Facts = {
     rowCap: { kind: 'number', value: 10000 },
-    level: { kind: 'text', value: 'Silent' },
-    levels: { kind: 'names', items: ['Off', 'Confirm Writes', 'Read-Only'] },
+    level: { kind: 'text', value: 'Off' },
+    levels: { kind: 'names', items: ['Off', 'Ask First', 'Read-Only'] },
     engines: {
         kind: 'engines',
         items: [
@@ -23,9 +23,9 @@ const facts: Facts = {
 test('writes numbers with the locale separators and joins names with its list style', () => {
     assert.equal(factText(facts.rowCap, en.number, en.list), '10,000');
     assert.equal(factText(facts.rowCap, vi.number, vi.list), '10.000');
-    assert.equal(factText(facts.level, en.number, en.list), 'Silent');
-    assert.equal(factText(facts.levels, en.number, en.list), 'Off, Confirm Writes and Read-Only');
-    assert.equal(factText(facts.levels, vi.number, vi.list), 'Off, Confirm Writes và Read-Only');
+    assert.equal(factText(facts.level, en.number, en.list), 'Off');
+    assert.equal(factText(facts.levels, en.number, en.list), 'Off, Ask First and Read-Only');
+    assert.equal(factText(facts.levels, vi.number, vi.list), 'Off, Ask First và Read-Only');
     assert.equal(factText(facts.engines, en.number, en.list), 'PostgreSQL and MariaDB');
 });
 

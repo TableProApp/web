@@ -25,7 +25,7 @@
                 "Format with <kbd>⌘⇧L</kbd>, switch on Vim mode, or jump to any table, view or saved query with Open Quickly (<kbd>⌘⇧O</kbd>)."
             ],
             "notes": [
-                "On iPhone and iPad, the Query tab runs SQL without autocomplete."
+                "On iPhone and iPad, suggestions appear above the keyboard."
             ],
             "docs": "/mac/query"
         },
@@ -37,7 +37,7 @@
                 "Save the queries you reuse, or link a folder of <code>.sql</code> files to the sidebar, with two-way updates and Git status."
             ],
             "notes": [
-                "Linux has history and saved queries. iPhone and iPad keep the last {historyEntriesIos} queries."
+                "Windows and Linux have history and saved queries. So do iPhone and iPad, which keep the last {historyEntriesIos} queries."
             ],
             "docs": "/mac/history",
             "asset": "features-querying-history"
@@ -122,7 +122,7 @@
             "id": "iphone",
             "title": "On iPhone and iPad",
             "text": [
-                "The Query tab highlights SQL, runs and stops it, and shares a result as JSON, CSV or INSERT statements."
+                "The Query tab highlights SQL, suggests names, runs and stops queries, and exports a result as CSV, Excel, JSON, Markdown or SQL."
             ],
             "links": [
                 {

@@ -25,15 +25,18 @@
                 "Dari editor, tinjau, jelaskan, atau optimalkan pernyataan, atau perbaiki pernyataan yang gagal. Tidak ada yang dijalankan, dan saran baru masuk ke editor saat Anda menerapkannya."
             ],
             "notes": [
-                "Baris hasil tidak disertakan dalam pesan kecuali Anda mengizinkannya di <ui>Settings > AI</ui>. Linux mendukung {aiProvidersLinux}."
+                "Baris hasil tidak disertakan dalam pesan kecuali Anda mengizinkannya di <ui>Settings > AI</ui>. Windows dan Linux mendukung {aiProvidersWindows}."
             ],
             "docs": "/mac/ai"
         },
         {
             "id": "agent-mode",
-            "title": "Mode chat dan Agent mode",
+            "title": "Izin asisten",
             "text": [
-                "Ask, mode default, membaca skema dan tidak menjalankan apa pun. Edit menjalankan kueri, dan Agent juga dapat mengusulkan pernyataan destruktif, di bawah Safe Mode koneksi: Alert dan level yang lebih ketat mengonfirmasi penulisan, Read-Only menolaknya. Agent mode jendela penuh menjaga koneksi pada Alert atau lebih ketat selama bekerja."
+                "Schema Only, level default, membaca skema dan tidak menjalankan apa pun. Read & Write juga menjalankan kueri dan mengubah baris, dan Full Access juga dapat mengubah atau menghapus tabel, di bawah Safe Mode koneksi: levelnya minimal Ask First selama chat seperti itu terbuka, dan Read-Only menolak penulisan."
+            ],
+            "notes": [
+                "Windows memiliki Schema only dan Full access. Di Linux, asisten menulis SQL dan tidak pernah menjalankannya."
             ],
             "docs": "/mac/ai-access#what-it-may-do",
             "asset": "features-ai-mcp-agent"
@@ -50,7 +53,7 @@
                 "Setiap panggilan melewati cakupan token, level External Clients koneksi, pengaturan persetujuannya, dan Safe Mode, dan yang paling ketat berlaku."
             ],
             "notes": [
-                "Di Linux, server menyediakan {mcpToolCountLinux} alat, melalui HTTP."
+                "Server menyediakan {mcpToolCountMac} alat di Mac, dan {mcpToolCountWindows} di Windows dan Linux."
             ],
             "docs": "/mac/ai-clients",
             "asset": "features-ai-mcp-mcp"

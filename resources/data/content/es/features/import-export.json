@@ -35,7 +35,7 @@
                 "Importa archivos {importFormats} a una tabla nueva o existente, con una asignación de columnas que puedes guardar para la próxima vez. Los archivos SQL se ejecutan como instrucciones, incluidos volcados <code>.sql.gz</code> y scripts de SQL Server con <code>GO</code>. Una importación es una sola transacción salvo que lo desactives, y ante filas fallidas puedes revertirlo todo, conservar lo importado u omitirlas y exportarlas."
             ],
             "notes": [
-                "Linux importa CSV a una tabla existente, y archivos SQL. iPhone y iPad añaden filas mediante Atajos."
+                "Windows y Linux importan CSV a una tabla existente, y archivos SQL. iPhone y iPad importan archivos CSV, TSV, JSON y Excel, y ejecutan archivos SQL."
             ],
             "engines": [
                 {
@@ -63,14 +63,14 @@
             "id": "backup",
             "title": "Copias de seguridad y restauración",
             "text": [
-                "Backup Dump y Restore Dump ejecutan {backupTools} con los ajustes SSH y TLS de la conexión; la herramienta la instalas tú, salvo para DuckDB. Server-Side Export en {serverSideExport} escribe mediante Oracle Data Pump, un stage de Snowflake o Cloud Storage, así que los datos nunca pasan por tu Mac."
+                "Back Up Database y Restore Database ejecutan {backupTools} con los ajustes SSH y TLS de la conexión; la herramienta la instalas tú, salvo para DuckDB."
             ],
             "notes": [
-                "Linux escribe volcados SQL sin herramientas externas."
+                "Windows y Linux escriben volcados SQL sin herramientas externas."
             ],
             "engines": [
                 {
-                    "label": "Backup Dump:",
+                    "label": "Back Up Database:",
                     "list": "backupEngines"
                 }
             ],
@@ -113,7 +113,7 @@
             "id": "iphone",
             "title": "En iPhone y iPad",
             "text": [
-                "Copia o comparte filas como JSON, CSV o sentencias INSERT, y añade filas con las acciones de Atajos."
+                "Importa y exporta archivos, copia o comparte filas, y añade filas con las acciones de Atajos."
             ],
             "links": [
                 {

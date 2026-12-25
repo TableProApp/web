@@ -20,9 +20,6 @@
             "text": [
                 "貼上 URL（包括 <code>jdbc:</code> 和 <code>+ssh</code> URL），表單會自動填入。用巢狀群組、標籤、顏色和喜好項目整理連線，可在一個視窗保留多個連線，或讓單一連線使用獨立視窗，每個連線都會記住上次使用的分頁。"
             ],
-            "notes": [
-                "在 iPhone 與 iPad 上，每個連線可設定一個標籤。"
-            ],
             "docs": "/mac/connections"
         },
         {
@@ -34,10 +31,10 @@
             ],
             "title": "匯入連線",
             "text": [
-                "<ui>從其他 App 匯入</ui> (Import from Other App) 讀取 {connectionImportApps}，來源 App 允許時也會匯入密碼。<ui>開啟專案資料夾</ui> (Open Project Folder) 從環境、框架和 Docker 檔案中尋找資料庫設定，<ui>Import from AWS</ui> 列出 AWS 設定檔可見的 RDS 與 Aurora 資料庫。"
+                "<ui>從其他 App 匯入</ui> (Import from Another App) 讀取 {connectionImportApps}，來源 App 允許時也會匯入密碼。<ui>開啟專案資料夾</ui> (Open Project Folder) 從環境、框架和 Docker 檔案中尋找資料庫設定，<ui>Import from AWS</ui> 列出 AWS 設定檔可見的 RDS 與 Aurora 資料庫。"
             ],
             "notes": [
-                "Linux 可從其他 App 匯入。"
+                "Windows 與 Linux 也可從其他 App 匯入。"
             ],
             "docs": "/mac/switch",
             "asset": "features-connections-import"
@@ -53,7 +50,7 @@
                 "使用密碼、金鑰、代理程式或互動式提示透過 SSH 連線，可經由跳板主機，並將通道儲存為可重複使用的設定。TLS 模式從 Required 到 Verify Identity。SOCKS5、Cloudflare Access、Cloud SQL Auth Proxy 和自訂命令（例如 <code>kubectl port-forward</code>）涵蓋其餘情況。"
             ],
             "notes": [
-                "Linux 以及 iPhone 與 iPad 透過 SSH 和 TLS 連線。"
+                "Windows、Linux 以及 iPhone 與 iPad 透過 SSH（包括跳板主機）和 TLS 連線。"
             ],
             "engines": [
                 {
@@ -71,7 +68,7 @@
                 "AWS IAM 每次連線時都會使用金鑰、設定檔或 IAM Identity Center 簽發新權杖。SQL Server 可透過 Microsoft Entra ID 或 Kerberos 登入，BigQuery、Spanner 和 Cloud SQL Auth Proxy 可使用您的 Google 帳戶。"
             ],
             "notes": [
-                "Linux 支援 Kerberos 登入。iPhone 與 iPad 在從 Mac 同步的連線上使用 Entra ID。"
+                "在 Windows 上，SQL Server 可使用您的 Windows 帳戶登入。Linux 支援 Kerberos 登入。iPhone 與 iPad 支援 AWS IAM、Google Cloud IAM，並可在來自 Mac 的連線上使用 Entra ID。"
             ],
             "engines": [
                 {
@@ -94,7 +91,7 @@
                 "environment-variables"
             ],
             "notes": [
-                "Linux 將密碼儲存在系統金鑰圈中。"
+                "Windows 將密碼儲存在 Windows 認證管理員中，Linux 儲存在系統金鑰圈中。"
             ],
             "docs": "/mac/saved-sign-ins"
         }
@@ -120,7 +117,7 @@
             "id": "iphone",
             "title": "在 iPhone 與 iPad 上",
             "text": [
-                "App 有自己的連線表單，支援使用密碼或金鑰的 SSH 與 TLS，並將密碼儲存在鑰匙圈中。"
+                "App 有自己的連線表單，支援使用密碼或金鑰的 SSH、跳板主機與 TLS，並將密碼儲存在鑰匙圈中。"
             ],
             "links": [
                 {
