@@ -156,7 +156,9 @@ it('covers the Windows app in the privacy policy and the terms', function (strin
     $terms = (string) file_get_contents(resource_path("data/legal/{$locale}/terms.md"));
 
     expect($privacy)->toContain('### Windows {#windows-app}')
-        ->toMatch('/^\\| Windows \\|/m')
+        ->toContain('{#windows-usage-data}')
+        ->and(preg_match_all('/^\\| Windows [^|]*0\\.1\\.1[^|]*\\|/m', $privacy))->toBe(2)
+        ->and($privacy)
         ->toContain('| [Microsoft](https://privacy.microsoft.com/privacystatement) |')
         ->and(preg_match_all('/Mac[^\\n]{0,40}Windows[^\\n]{0,40}Linux/u', $terms))->toBeGreaterThanOrEqual(6)
         ->and($terms)->toContain('Microsoft Store');

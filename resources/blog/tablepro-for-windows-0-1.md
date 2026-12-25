@@ -77,6 +77,6 @@ The Store now has 0.1.1. Compared with 0.1.0, it fixes these and others:
 
 ## Getting it {#getting-it}
 
-Install TablePro from the [Microsoft Store](https://apps.microsoft.com/detail/9NP29CB9L13X), which also keeps it up to date. It works without an account, and the Windows app sends no usage data. **Help > Open the sample database** gives you a music store to try it on, and the [Quickstart](https://docs.tablepro.app/windows/quickstart) takes it from there.
+Install TablePro from the [Microsoft Store](https://apps.microsoft.com/detail/9NP29CB9L13X), which also keeps it up to date. It works without an account. Version 0.1.1 sends no usage data. Later versions share it by default, never with your queries, rows or passwords, and you can turn it off in **Settings > General > Privacy**. **Help > Open the sample database** gives you a music store to try it on, and the [Quickstart](https://docs.tablepro.app/windows/quickstart) takes it from there.
 
 If something goes wrong, **Help > Report an issue** opens the tracker on GitHub.

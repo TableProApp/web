@@ -1,7 +1,7 @@
 ---
 title: 隐私政策
 description: TablePro 收集的数据、用途、接收方、保存时间，以及您的选择和权利。
-updatedAt: "2026-12-24"
+updatedAt: "2026-12-25"
 ---
 
 本政策涵盖 Mac、Windows、Linux、iPhone 和 iPad 上的 TablePro；tablepro.app；docs.tablepro.app；以及账户、购买、支持和邮件订阅服务。[技术清单](https://docs.tablepro.app/account/privacy)列出字段、端点和控制选项。应用源码位于[公开仓库]({github})。TablePro 账户也是 OSMates 的账户，因此本政策也涵盖 OSMates 发送到账户的内容和 OSMates 的购买。OSMates 的应用和网站适用 [OSMates 隐私政策](https://osmates.com/privacy)。
@@ -10,7 +10,7 @@ updatedAt: "2026-12-24"
 
 普通查询和结果在您的设备与数据库之间传输。使用数据不含 SQL、结果行或凭据。您选择用 TablePro Sync 同步或发布到 Team Library 的内容则不同：它存储在我们的服务器上，如果您使用组织的服务器，则存储在该服务器上。TablePro Sync 的内容以端到端加密方式发往那里，我们无法读取；我们仍能看到元数据，例如您同步的每种项目数量、大致大小以及更改时间。Team Library 的内容仍可由我们读取，但其密码除外，密码以端到端加密方式发送。您发送给支持或与 AI 及外部工具共享的内容会到达相应接收方。
 
-Mac 和 Linux 默认开启使用数据，可关闭。Windows 应用不发送使用数据。已发布的 iPhone 和 iPad 应用只在您同意后发送报告。直接发送的分析数据可关联账户和购买记录。关闭不会停止账户请求或服务器分析。
+Mac、Windows 和 Linux 默认开启使用数据，可关闭。Windows 0.1.1 及更早版本不发送使用数据。已发布的 iPhone 和 iPad 应用只在您同意后发送报告。直接发送的分析数据可关联账户和购买记录。关闭不会停止账户请求或服务器分析。
 
 网站统计访问并在每页加载 Crisp。Google Analytics Cookie 需要您的选择。邮件订阅测量打开和点击。删除账户仍会留下部分记录，包括 PostHog 和 Crisp 中的数据。请阅读[保存期限](#retention)和[权利](#rights)。[控制者](#controller)也接受无账户的隐私请求。
 
@@ -86,7 +86,7 @@ TablePro Sync 同步的所有内容都在您的设备上进行端到端加密，
 
 ### 使用和服务分析 {#analytics}
 
-我们的合法利益是了解使用、修复问题及统计购买。Mac 和 Linux 发送[应用](#apps)中所述数据。服务器也向 PostHog 发送登录、购买、设备和团队事件，含账户 ID，不含姓名/邮箱。这些 ID 将应用使用与服务活动关联。服务器事件涵盖 TablePro 和 OSMates：关于某款产品的事件会注明该产品，同时使用两款产品的账户在 PostHog 中是同一个人。开关停止应用事件，不停止必要账户请求或服务器事件。通过[权利](#rights)提出反对或删除要求。
+我们的合法利益是了解使用、修复问题及统计购买。Mac、Windows 和 Linux 发送[应用](#apps)中所述数据。服务器也向 PostHog 发送登录、购买、设备和团队事件，含账户 ID，不含姓名/邮箱。这些 ID 将应用使用与服务活动关联。服务器事件涵盖 TablePro 和 OSMates：关于某款产品的事件会注明该产品，同时使用两款产品的账户在 PostHog 中是同一个人。开关停止应用事件，不停止必要账户请求或服务器事件。通过[权利](#rights)提出反对或删除要求。
 
 ### 订阅邮件和电子邮件 {#newsletter}
 
@@ -105,7 +105,8 @@ Amazon SES 发送验证码、邀请、账户通知和订阅邮件。登录、账
 | 应用和版本 | 使用数据 | 控制 |
 | --- | --- | --- |
 | Mac 0.86.0，从 0.86.0-beta.1 起 | 直接发往 PostHog；默认开启 | Settings > General > Privacy |
-| Windows | 应用不发送 | 无需设置 |
+| Windows 0.1.1 及更早版本 | 应用不发送 | 无需设置 |
+| Windows 0.1.1 之后的版本 | 直接到 PostHog；默认开启 | Settings > General > Privacy |
 | Linux 从 0.1.0-beta.1 起 | 直接发往 PostHog；默认开启 | Preferences > General > Privacy |
 | 已发布的 iPhone 和 iPad | 经服务器报告；同意前关闭 | Settings > Privacy |
 
@@ -137,11 +138,19 @@ Amazon SES 发送验证码、邀请、账户通知和订阅邮件。登录、账
 
 ### Windows {#windows-app}
 
-应用不发送使用数据。登录按[账户](#account)所述注册电脑，标识由 Windows 机器 ID 派生，绝不发送该 ID 本身。密码和您的登录信息留在 Windows 凭据管理器中。崩溃后，应用将报告保存在您的电脑上，并询问是否查看。应用绝不发送该报告。
+登录按[账户](#account)所述注册电脑，标识由 Windows 机器 ID 派生，绝不发送该 ID 本身。密码和您的登录信息留在 Windows 凭据管理器中。崩溃后，应用将报告保存在您的电脑上，并询问是否查看。应用绝不发送该报告。
 
 使用 AI 时，应用从 updates.tablepro.app 获取 AI 模型列表。0.1.0 版还会在启动时以及每天一次向该地址请求更新文件。这些请求带有您的 IP 地址。
 
 应用及其更新来自 Microsoft Store，适用 [Microsoft 隐私声明](https://privacy.microsoft.com/privacystatement)。Microsoft 向作为发布者的我们提供以下报告：安装情况，包括其掌握的国家/地区、年龄段和性别，以及引向我们 Store 页面的链接的推广代码；使用情况，例如活跃设备、会话和卸载；崩溃情况，包括设备型号和 Windows 内部版本，有时还有堆栈跟踪或诊断文件。您设备的隐私设置可能会限制崩溃数据。我们查阅这些报告是基于了解使用和修复问题的合法利益。报告的保留时间由 Microsoft 决定。
+
+#### Windows 使用数据 {#windows-usage-data}
+
+0.1.1 之后的版本默认开启；0.1.1 及更早版本不发送。首次启动会发送数据的版本时，应用显示一条提示栏说明此事，直到您关闭它。在 **Settings > General > Privacy** 关闭 **Share usage data**。您的组织也可以将其关闭。
+
+事件直接到 PostHog EU，涵盖每日使用及打开连接的类型/数量、首次尝试连接、成功连接及首次运行查询（按数据库类型）、付费功能限制及原因、升级点击、登录方式/退出，以及许可证购买提示的展示和回答。附安装或账户 ID，以及应用和 Windows 版本。PostHog 接收 IP 并推算大致位置。登录前使用随机安装 ID，不建个人档案。登录后使用账户 ID，档案含版本、架构、显示语言及推算位置，并关联使用和购买。退出生成新随机 ID。公司服务器上的账户绝不发送。事件不含主机名、SQL、行或凭据。参阅[字段和端点](https://docs.tablepro.app/account/usage-data)。
+
+关闭停止新发送，已在途请求可能完成。不会清除旧事件或停止账户请求/服务器分析。参阅[保存期限](#retention)和[权利](#rights)。
 
 ### iPhone 和 iPad {#ios-app}
 

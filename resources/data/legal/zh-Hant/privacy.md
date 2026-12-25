@@ -1,7 +1,7 @@
 ---
 title: 隱私政策
 description: TablePro 收集的資料、用途、接收方、儲存時間，以及您的選擇和權利。
-updatedAt: "2026-12-24"
+updatedAt: "2026-12-25"
 ---
 
 本政策涵蓋 Mac、Windows、Linux、iPhone 和 iPad 上的 TablePro；tablepro.app；docs.tablepro.app；以及帳戶、購買、支援和郵件訂閱服務。[技術清單](https://docs.tablepro.app/account/privacy)列出欄位、端點和控制選項。App原始碼位於[公開倉庫]({github})。TablePro 帳戶也是 OSMates 的帳戶，因此本政策也涵蓋 OSMates 傳送到帳戶的內容和 OSMates 的購買。OSMates 的 App 和網站適用 [OSMates 隱私政策](https://osmates.com/privacy)。
@@ -10,7 +10,7 @@ updatedAt: "2026-12-24"
 
 普通查詢和結果在您的裝置與資料庫之間傳輸。使用資料不含 SQL、結果行或憑據。您選擇用 TablePro Sync 同步或釋出到 Team Library 的內容則不同：它儲存在我們的伺服器上，如果您使用組織的伺服器，則儲存在該伺服器上。TablePro Sync 的內容以端到端加密方式傳送到那裡，我們無法讀取；我們仍能看到中繼資料，例如您同步的每種項目數量、大致大小以及變更時間。Team Library 的內容仍可由我們讀取，但其密碼除外，密碼以端到端加密方式傳送。您傳送給支援或與 AI 及外部工具共享的內容會到達相應接收方。
 
-Mac 和 Linux 預設開啟使用資料，可關閉。Windows App 不傳送使用資料。已發布的 iPhone 和 iPad App只在您同意後傳送報告。直接傳送的分析資料可關聯帳戶和購買記錄。關閉不會停止帳戶請求或伺服器分析。
+Mac、Windows 和 Linux 預設開啟使用資料，可關閉。Windows 0.1.1 及更早版本不傳送使用資料。已發布的 iPhone 和 iPad App只在您同意後傳送報告。直接傳送的分析資料可關聯帳戶和購買記錄。關閉不會停止帳戶請求或伺服器分析。
 
 網站統計訪問並在每頁載入 Crisp。Google Analytics Cookie 需要您的選擇。郵件訂閱測量開啟和點選。刪除帳戶仍會留下部分記錄，包括 PostHog 和 Crisp 中的資料。請閱讀[儲存期限](#retention)和[權利](#rights)。[控制者](#controller)也接受無帳戶的隱私請求。
 
@@ -86,7 +86,7 @@ TablePro Sync 同步的所有內容都在您的裝置上進行端到端加密，
 
 ### 使用和服務分析 {#analytics}
 
-我們的合法利益是瞭解使用、修復問題及統計購買。Mac 和 Linux 傳送[App](#apps)中所述資料。伺服器也向 PostHog 傳送登入、購買、裝置和團隊事件，含帳戶 ID，不含姓名/郵箱。這些 ID 將App使用與服務活動關聯。伺服器事件涵蓋 TablePro 和 OSMates：關於某款產品的事件會註明該產品，同時使用兩款產品的帳戶在 PostHog 中是同一個人。開關停止App事件，不停止必要帳戶請求或伺服器事件。透過[權利](#rights)提出反對或刪除要求。
+我們的合法利益是瞭解使用、修復問題及統計購買。Mac、Windows 和 Linux 傳送[App](#apps)中所述資料。伺服器也向 PostHog 傳送登入、購買、裝置和團隊事件，含帳戶 ID，不含姓名/郵箱。這些 ID 將App使用與服務活動關聯。伺服器事件涵蓋 TablePro 和 OSMates：關於某款產品的事件會註明該產品，同時使用兩款產品的帳戶在 PostHog 中是同一個人。開關停止App事件，不停止必要帳戶請求或伺服器事件。透過[權利](#rights)提出反對或刪除要求。
 
 ### 訂閱郵件和電子郵件 {#newsletter}
 
@@ -105,7 +105,8 @@ Amazon SES 傳送驗證碼、邀請、帳戶通知和訂閱郵件。登入、帳
 | App和版本 | 使用資料 | 控制 |
 | --- | --- | --- |
 | Mac 0.86.0，從 0.86.0-beta.1 起 | 直接發往 PostHog；預設開啟 | Settings > General > Privacy |
-| Windows | App 不傳送 | 無需設定 |
+| Windows 0.1.1 及更早版本 | App 不傳送 | 無需設定 |
+| Windows 0.1.1 之後的版本 | 直接到 PostHog；預設開啟 | Settings > General > Privacy |
 | Linux 從 0.1.0-beta.1 起 | 直接發往 PostHog；預設開啟 | Preferences > General > Privacy |
 | 已發布的 iPhone 和 iPad | 經伺服器報告；同意前關閉 | Settings > Privacy |
 
@@ -137,11 +138,19 @@ App透過 updates.tablepro.app 從 GitHub 獲取更新源和外掛目錄。下�
 
 ### Windows {#windows-app}
 
-App 不傳送使用資料。登入按[帳戶](#account)所述註冊電腦，標識由 Windows 機器 ID 衍生，絕不傳送該 ID 本身。密碼和您的登入資訊留在 Windows 認證管理員中。當機後，App 將報告儲存在您的電腦上，並詢問是否檢視。App 絕不傳送該報告。
+登入按[帳戶](#account)所述註冊電腦，標識由 Windows 機器 ID 衍生，絕不傳送該 ID 本身。密碼和您的登入資訊留在 Windows 認證管理員中。當機後，App 將報告儲存在您的電腦上，並詢問是否檢視。App 絕不傳送該報告。
 
 使用 AI 時，App 從 updates.tablepro.app 取得 AI 模型清單。0.1.0 版還會在啟動時以及每天一次向該位址請求更新檔案。這些請求帶有您的 IP 位址。
 
 App 及其更新來自 Microsoft Store，適用 [Microsoft 隱私權聲明](https://privacy.microsoft.com/privacystatement)。Microsoft 向身為發行者的我們提供以下報告：安裝情況，包括其掌握的國家/地區、年齡層和性別，以及引向我們 Store 頁面的連結的推廣代碼；使用情況，例如活躍裝置、工作階段和解除安裝；當機情況，包括裝置型號和 Windows 組建，有時還有堆疊追蹤或診斷檔案。您裝置的隱私權設定可能會限制當機資料。我們查閱這些報告是基於瞭解使用和修復問題的合法利益。報告的保留時間由 Microsoft 決定。
+
+#### Windows 使用資料 {#windows-usage-data}
+
+0.1.1 之後的版本預設開啟；0.1.1 及更早版本不傳送。首次啟動會傳送資料的版本時，App 顯示一條提示列說明此事，直到您關閉它。在 **Settings > General > Privacy** 關閉 **Share usage data**。您的組織也可以將其關閉。
+
+事件直接到 PostHog EU，涵蓋每日使用及開啟連線的類型/數量、首次嘗試連線、成功連線及首次執行查詢（按資料庫類型）、付費功能限制及原因、升級點選、登入方式/退出，以及授權購買提示的展示和回答。附安裝或帳戶 ID，以及 App 和 Windows 版本。PostHog 接收 IP 並推算大致位置。登入前使用隨機安裝 ID，不建個人檔案。登入後使用帳戶 ID，檔案含版本、架構、顯示語言及推算位置，並關聯使用和購買。退出生成新隨機 ID。公司伺服器上的帳戶絕不傳送。事件不含主機名、SQL、行或憑據。參閱[欄位和端點](https://docs.tablepro.app/account/usage-data)。
+
+關閉停止新傳送，已在途請求可能完成。不會清除舊事件或停止帳戶請求/伺服器分析。參閱[儲存期限](#retention)和[權利](#rights)。
 
 ### iPhone 和 iPad {#ios-app}
 
