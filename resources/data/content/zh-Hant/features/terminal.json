@@ -1,0 +1,108 @@
+{
+    "seo": {
+        "title": "在分頁中使用 psql 和 mysql，以及資料庫命令列",
+        "description": "在分頁中開啟 psql、mysql、redis-cli 等用戶端，無需再次登入；開啟 SSH 伺服器上的 shell，並在指令碼中用 tablepro 查詢或匯出。"
+    },
+    "og": {
+        "kicker": "終端機",
+        "title": "終端機與命令列"
+    },
+    "header": {
+        "title": "終端機與命令列",
+        "lead": "在分頁中開啟資料庫自己的用戶端，無需再次登入，並在命令列中使用已儲存的連線。",
+        "docs": "/mac/terminal",
+        "asset": "features-terminal-client"
+    },
+    "bands": [
+        {
+            "id": "client",
+            "also": [
+                "psql",
+                "shell"
+            ],
+            "title": "資料庫自己的用戶端",
+            "text": [
+                "在 <ui>資料庫</ui> (Database) 選單中選擇 <ui>在 psql 中開啟</ui> (Open in psql)，或您的資料庫對應的用戶端，它會直接使用目前的連線啟動。它經過同一條 SSH 通道，密碼絕不會出現在命令列中。",
+                "同類分頁也可執行一般的 shell。您可以在輸出中尋找文字、在提示字元之間跳轉，並點擊連結。"
+            ],
+            "notes": [
+                "終端機分頁預設關閉，需在設定中開啟，用戶端需自行安裝。Oracle 的用戶端 {oracleClient} 只能在 Mac 上開啟。",
+                "Safe Mode 只在用戶端開啟時詢問一次，之後不檢查您輸入的內容。層級為 Read-Only 時，用戶端不會開啟。"
+            ],
+            "engines": [
+                {
+                    "label": "可開啟以下資料庫的用戶端：",
+                    "list": "terminalEngines"
+                }
+            ],
+            "docs": "/mac/terminal"
+        },
+        {
+            "id": "run-file",
+            "title": "在用戶端中執行指令碼",
+            "text": [
+                "有些指令碼只能在用戶端中執行，例如在 psql 中使用 <code>\\copy</code> 的指令碼。在查詢分頁中開啟指令碼，然後選擇 <ui>在 psql 中執行檔案</ui> (Run File in psql)：用戶端會執行整個檔案，輸出保留在分頁中。"
+            ],
+            "notes": [
+                "psql 遇到錯誤後會繼續執行，請查看輸出以確認是否成功。Redis 不提供執行檔案的命令。"
+            ],
+            "docs": "/mac/terminal",
+            "asset": "features-terminal-run-file"
+        },
+        {
+            "id": "ssh-shell",
+            "title": "伺服器上的 shell",
+            "text": [
+                "連線經過 SSH 時，<ui>開啟 SSH Shell</ui> (Open SSH Shell) 會開啟該伺服器上的 shell，無需再次登入。",
+                "在 Mac 上，資料庫停止運作時也可以開啟。在 shell 中重新啟動資料庫，點擊 <ui>重試</ui> (Try Again)，即可從中斷處繼續。"
+            ],
+            "docs": "/mac/terminal"
+        },
+        {
+            "id": "command",
+            "also": [
+                "command-line",
+                "tablepro"
+            ],
+            "title": "tablepro 命令",
+            "text": [
+                "<code>tablepro query -c Shop \"SELECT …\"</code> 在已儲存的連線上執行查詢，因此指令碼中無需寫入密碼。它還可以列出資料庫和資料表、查看資料表的結構，並匯出為 CSV、JSON 或 SQL。結束代碼會告訴指令碼出了什麼問題。",
+                "在您允許它寫入某個連線之前，它只能讀取。"
+            ],
+            "notes": [
+                "此命令透過 App 的 MCP 伺服器與 App 通訊，請先開啟該伺服器。傳回的列數有限制，大型資料表請在 App 中匯出。"
+            ],
+            "docs": "/mac/command-line",
+            "links": [
+                {
+                    "label": "MCP 用戶端可執行的操作",
+                    "href": "/features/ai-mcp#mcp"
+                }
+            ]
+        }
+    ],
+    "more": [
+        {
+            "id": "open",
+            "title": "開啟檔案和位址",
+            "text": [
+                "<code>tablepro schema.sql</code> 在分頁中開啟指令碼，但不執行。資料庫檔案或連線 URL 也會在 App 中開啟。"
+            ]
+        },
+        {
+            "id": "completion",
+            "title": "用 Tab 鍵補全",
+            "text": [
+                "<code>tablepro completion</code> 輸出適用於 zsh、bash 和 fish 的補全指令碼，在 Windows 上也適用於 PowerShell。"
+            ]
+        },
+        {
+            "id": "ddev",
+            "title": "DDEV 專案",
+            "text": [
+                "在 Mac 上，在專案資料夾中執行 <code>ddev tablepro</code> 會啟動專案並開啟其資料庫。"
+            ],
+            "docs": "/mac/ddev"
+        }
+    ]
+}

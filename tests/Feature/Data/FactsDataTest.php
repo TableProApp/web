@@ -216,6 +216,20 @@ it('keeps the backup tools in step with the engines that dump natively', functio
     expect($fromTools)->toBe($fromEngines);
 });
 
+it('names a command-line client only for a published engine, on the desktop apps', function (): void {
+    $engines = collect(factsData('engines.json'))->where('state', 'published')->pluck('id');
+    $clients = collect(factsJson()['terminal']['clients']);
+
+    expect($clients->pluck('engine')->diff($engines)->all())->toBe([])
+        ->and($clients->pluck('engine')->duplicates()->all())->toBe([])
+        ->and($clients->firstWhere('engine', 'oracle')['platforms'])->toBe(['mac']);
+
+    foreach ($clients as $client) {
+        expect($client['names'])->not->toBeEmpty()
+            ->and(array_diff($client['platforms'], ['mac', 'windows', 'linux']))->toBe([]);
+    }
+});
+
 it('dates no sync category after the current Mac release', function (): void {
     $release = collect(factsData('platforms.json')['platforms'])->firstWhere('id', 'mac')['release']['version'];
 

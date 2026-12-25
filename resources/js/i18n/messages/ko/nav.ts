@@ -11,6 +11,7 @@ export default {
         "importExport": "가져오기 및 내보내기",
         "aiMcp": "AI 및 MCP",
         "connections": "연결",
+        "terminal": "터미널",
         "syncTeams": "동기화 및 팀"
     },
     "databases": "데이터베이스",

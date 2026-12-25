@@ -37,6 +37,10 @@
             "summary": "Kết nối tới server riêng qua SSH và tunnel, đăng nhập bằng tài khoản cloud, và import connection từ ứng dụng khác."
         },
         {
+            "slug": "terminal",
+            "summary": "Mở psql, mysql và các client khác trong tab, đã đăng nhập sẵn, và chạy query từ script bằng lệnh tablepro."
+        },
+        {
             "slug": "sync-and-teams",
             "summary": "Đồng bộ connection qua iCloud hoặc TablePro Sync, chia sẻ chúng dưới dạng file, và đưa connection và query lên cho nhóm."
         }

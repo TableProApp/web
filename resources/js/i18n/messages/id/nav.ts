@@ -11,6 +11,7 @@ export default {
         "importExport": "Impor dan ekspor",
         "aiMcp": "AI dan MCP",
         "connections": "Koneksi",
+        "terminal": "Terminal",
         "syncTeams": "Sinkronisasi dan tim"
     },
     "databases": "Database",

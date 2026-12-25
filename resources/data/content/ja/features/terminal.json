@@ -1,0 +1,108 @@
+{
+    "seo": {
+        "title": "psql や mysql をタブで開く、データベースのコマンドライン",
+        "description": "psql、mysql、redis-cli などのクライアントをサインイン済みの状態でタブに開けます。SSH サーバーのシェルも使え、tablepro コマンドでスクリプトからクエリやエクスポートができます。"
+    },
+    "og": {
+        "kicker": "ターミナル",
+        "title": "ターミナルとコマンドライン"
+    },
+    "header": {
+        "title": "ターミナルとコマンドライン",
+        "lead": "データベース付属のクライアントを、サインイン済みの状態でタブに開けます。保存済み接続はコマンドラインからも使えます。",
+        "docs": "/mac/terminal",
+        "asset": "features-terminal-client"
+    },
+    "bands": [
+        {
+            "id": "client",
+            "also": [
+                "psql",
+                "shell"
+            ],
+            "title": "データベース付属のクライアント",
+            "text": [
+                "<ui>Database</ui> メニューで <ui>Open in psql</ui>（データベースによってクライアント名は変わります）を選ぶと、使用中の接続でクライアントが起動します。同じ SSH トンネルを通り、パスワードがコマンドラインに現れることはありません。",
+                "同じタブで通常のシェルも使えます。出力内のテキストを検索し、プロンプト間を移動し、リンクをクリックできます。"
+            ],
+            "notes": [
+                "ターミナルタブは、設定でオンにするまで使えません。クライアントは自分でインストールします。Oracle 用の {oracleClient} は Mac でのみ開けます。",
+                "Safe Mode はクライアントを開くときに一度だけ確認し、その後の入力は確認しません。Read-Only ではクライアントは開きません。"
+            ],
+            "engines": [
+                {
+                    "label": "開けるクライアント：",
+                    "list": "terminalEngines"
+                }
+            ],
+            "docs": "/mac/terminal"
+        },
+        {
+            "id": "run-file",
+            "title": "スクリプトをクライアントで実行",
+            "text": [
+                "psql の <code>\\copy</code> を使うものなど、クライアントでしか動かないスクリプトがあります。スクリプトをクエリタブで開いて <ui>Run File in psql</ui> を選ぶと、クライアントがファイル全体を実行し、出力はタブに残ります。"
+            ],
+            "notes": [
+                "psql はエラーの後も処理を続けるため、成功したかどうかは出力で確認してください。Redis には Run File がありません。"
+            ],
+            "docs": "/mac/terminal",
+            "asset": "features-terminal-run-file"
+        },
+        {
+            "id": "ssh-shell",
+            "title": "サーバー上のシェル",
+            "text": [
+                "SSH 経由の接続では、<ui>Open SSH Shell</ui> でそのサーバーのシェルを開けます。もう一度サインインする必要はありません。",
+                "Mac では、データベースが停止していても開けます。シェルからデータベースを再起動し、<ui>Try Again</ui> をクリックすれば、作業の続きに戻れます。"
+            ],
+            "docs": "/mac/terminal"
+        },
+        {
+            "id": "command",
+            "also": [
+                "command-line",
+                "tablepro"
+            ],
+            "title": "tablepro コマンド",
+            "text": [
+                "<code>tablepro query -c Shop \"SELECT …\"</code> は保存済み接続でクエリを実行するため、スクリプトにパスワードを書かずに済みます。データベースとテーブルの一覧表示、テーブル構造の表示、CSV、JSON、SQL でのエクスポートもできます。問題が起きたときは、スクリプトが終了コードで原因を判別できます。",
+                "接続ごとに書き込みを許可するまでは、読み取りしか行いません。"
+            ],
+            "notes": [
+                "コマンドはアプリの MCP サーバーを介して動くため、先に MCP サーバーをオンにしてください。行数には上限があります。大きなテーブルはアプリからエクスポートしてください。"
+            ],
+            "docs": "/mac/command-line",
+            "links": [
+                {
+                    "label": "MCP クライアントに許可される操作",
+                    "href": "/features/ai-mcp#mcp"
+                }
+            ]
+        }
+    ],
+    "more": [
+        {
+            "id": "open",
+            "title": "ファイルや URL を開く",
+            "text": [
+                "<code>tablepro schema.sql</code> は、スクリプトを実行せずにタブで開きます。データベースファイルや接続 URL もアプリで開けます。"
+            ]
+        },
+        {
+            "id": "completion",
+            "title": "Tab キーで補完",
+            "text": [
+                "<code>tablepro completion</code> は zsh、bash、fish 用の補完スクリプトを出力します。Windows では PowerShell 用も出力します。"
+            ]
+        },
+        {
+            "id": "ddev",
+            "title": "DDEV プロジェクト",
+            "text": [
+                "Mac では、プロジェクトのフォルダーで <code>ddev tablepro</code> を実行すると、プロジェクトが起動し、そのデータベースが開きます。"
+            ],
+            "docs": "/mac/ddev"
+        }
+    ]
+}

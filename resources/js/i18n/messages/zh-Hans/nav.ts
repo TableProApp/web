@@ -11,6 +11,7 @@ export default {
         "importExport": "导入与导出",
         "aiMcp": "AI 与 MCP",
         "connections": "连接",
+        "terminal": "终端",
         "syncTeams": "同步与团队"
     },
     "databases": "数据库",

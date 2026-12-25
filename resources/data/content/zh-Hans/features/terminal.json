@@ -1,0 +1,108 @@
+{
+    "seo": {
+        "title": "在标签页中使用 psql 和 mysql，以及数据库命令行",
+        "description": "在标签页中打开 psql、mysql、redis-cli 等客户端，无需再次登录；打开 SSH 服务器上的 shell，并在脚本中用 tablepro 查询或导出。"
+    },
+    "og": {
+        "kicker": "终端",
+        "title": "终端与命令行"
+    },
+    "header": {
+        "title": "终端与命令行",
+        "lead": "在标签页中打开数据库自带的客户端，无需再次登录，并在命令行中使用已保存的连接。",
+        "docs": "/mac/terminal",
+        "asset": "features-terminal-client"
+    },
+    "bands": [
+        {
+            "id": "client",
+            "also": [
+                "psql",
+                "shell"
+            ],
+            "title": "数据库自带的客户端",
+            "text": [
+                "在 <ui>数据库</ui> (Database) 菜单中选择 <ui>在 psql 中打开</ui> (Open in psql)，或您的数据库对应的客户端，它会直接使用当前连接启动。它经过同一条 SSH 隧道，密码绝不会出现在命令行中。",
+                "同类标签页也可运行普通 shell。您可以在输出中查找文本、在提示符之间跳转，并点击链接。"
+            ],
+            "notes": [
+                "终端标签页默认关闭，需在设置中开启，客户端需自行安装。Oracle 的客户端 {oracleClient} 只能在 Mac 上打开。",
+                "Safe Mode 只在客户端打开时询问一次，之后不检查您输入的内容。级别为 Read-Only 时，客户端不会打开。"
+            ],
+            "engines": [
+                {
+                    "label": "可打开以下数据库的客户端：",
+                    "list": "terminalEngines"
+                }
+            ],
+            "docs": "/mac/terminal"
+        },
+        {
+            "id": "run-file",
+            "title": "在客户端中运行脚本",
+            "text": [
+                "有些脚本只能在客户端中运行，例如在 psql 中使用 <code>\\copy</code> 的脚本。在查询标签页中打开脚本，然后选择 <ui>在 psql 中运行文件</ui> (Run File in psql)：客户端会运行整个文件，输出保留在标签页中。"
+            ],
+            "notes": [
+                "psql 遇到错误后会继续运行，请查看输出以确认是否成功。Redis 不提供运行文件的命令。"
+            ],
+            "docs": "/mac/terminal",
+            "asset": "features-terminal-run-file"
+        },
+        {
+            "id": "ssh-shell",
+            "title": "服务器上的 shell",
+            "text": [
+                "连接经过 SSH 时，<ui>打开 SSH Shell</ui> (Open SSH Shell) 会打开该服务器上的 shell，无需再次登录。",
+                "在 Mac 上，数据库停止运行时也可以打开。在 shell 中重启数据库，点击 <ui>重试</ui> (Try Again)，即可从中断处继续。"
+            ],
+            "docs": "/mac/terminal"
+        },
+        {
+            "id": "command",
+            "also": [
+                "command-line",
+                "tablepro"
+            ],
+            "title": "tablepro 命令",
+            "text": [
+                "<code>tablepro query -c Shop \"SELECT …\"</code> 在已保存的连接上运行查询，因此脚本中无需写入密码。它还可以列出数据库和表、查看表的结构，并导出为 CSV、JSON 或 SQL。退出代码会告诉脚本出了什么问题。",
+                "在您允许它写入某个连接之前，它只能读取。"
+            ],
+            "notes": [
+                "该命令通过应用的 MCP 服务器与应用通信，请先开启该服务器。返回的行数有限制，大表请在应用中导出。"
+            ],
+            "docs": "/mac/command-line",
+            "links": [
+                {
+                    "label": "MCP 客户端可以执行的操作",
+                    "href": "/features/ai-mcp#mcp"
+                }
+            ]
+        }
+    ],
+    "more": [
+        {
+            "id": "open",
+            "title": "打开文件和地址",
+            "text": [
+                "<code>tablepro schema.sql</code> 在标签页中打开脚本，但不运行。数据库文件或连接 URL 也会在应用中打开。"
+            ]
+        },
+        {
+            "id": "completion",
+            "title": "用 Tab 键补全",
+            "text": [
+                "<code>tablepro completion</code> 输出适用于 zsh、bash 和 fish 的补全脚本，在 Windows 上也适用于 PowerShell。"
+            ]
+        },
+        {
+            "id": "ddev",
+            "title": "DDEV 项目",
+            "text": [
+                "在 Mac 上，在项目文件夹中运行 <code>ddev tablepro</code> 会启动项目并打开其数据库。"
+            ],
+            "docs": "/mac/ddev"
+        }
+    ]
+}

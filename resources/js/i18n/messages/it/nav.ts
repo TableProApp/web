@@ -11,6 +11,7 @@ export default {
         "importExport": "Importazione ed esportazione",
         "aiMcp": "IA e MCP",
         "connections": "Connessioni",
+        "terminal": "Terminale",
         "syncTeams": "Sincronizzazione e team"
     },
     "databases": "Database",

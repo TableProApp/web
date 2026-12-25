@@ -12,7 +12,7 @@ import platformData from '@data/platforms.json';
 import { splitLocale } from '@/i18n/paths';
 import { LOCALES, type Messages } from '@/i18n';
 
-/** The seven feature pages, in the menu's order (sitemap §B.1). */
+/** The eight feature pages, in the menu's order (sitemap §B.1). */
 export const FEATURE_PAGES = [
     { key: 'querying', href: '/features/querying' },
     { key: 'dataEditing', href: '/features/data-editing' },
@@ -20,6 +20,7 @@ export const FEATURE_PAGES = [
     { key: 'importExport', href: '/features/import-export' },
     { key: 'aiMcp', href: '/features/ai-mcp' },
     { key: 'connections', href: '/features/connections' },
+    { key: 'terminal', href: '/features/terminal' },
     { key: 'syncTeams', href: '/features/sync-and-teams' },
 ] as const satisfies readonly { key: keyof Messages['nav']['featureLinks']; href: string }[];
 

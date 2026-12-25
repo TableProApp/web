@@ -11,6 +11,7 @@ export default {
         "importExport": "匯入與匯出",
         "aiMcp": "AI 與 MCP",
         "connections": "連線",
+        "terminal": "終端機",
         "syncTeams": "同步與團隊"
     },
     "databases": "資料庫",

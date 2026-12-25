@@ -4,11 +4,11 @@
 `resources/data/content/{locale}/features/{slug}.json`; `/features` is `pages/Features/Index.tsx` with `index.json`.
 `tests/Feature/Pages/FeaturesTest.php` checks ids, links, facts, slots and every inbound anchor.
 
-Every fact must trace to the app or its docs at a released tag. Do not describe unmerged or HEAD-only behaviour.
+Every fact must trace to the app's `main` branch or its docs. Do not describe unmerged behaviour.
 
 ## What a page renders, in order
 
-1. The area nav: All features and the seven areas, current one underlined. It replaces the breadcrumb.
+1. The area nav: All features and the eight areas, current one underlined. It replaces the breadcrumb.
 2. The hero: H1, lead, Download, the docs link (`header.docs`), and the area's Mac window (`header.asset`), which
    settles in once on load.
 3. Three to five `bands`, one `<section id>` each: the name in the left quarter with a Pro or Team pill when it
@@ -72,6 +72,7 @@ A page may add ids, never drop or rename these. Other pages, redirects, blog top
 | import-export | import, export, data-files, backup, files, iphone |
 | ai-mcp | assistant, agent-mode, **mcp** (target of the 301 from `/blog/mcp-database-claude`), outside-servers, automation, privacy |
 | connections | organize, import, network, cloud-auth, credentials, policies, iphone, project-folder, ssh |
+| terminal | client, run-file, ssh-shell, command |
 | sync-and-teams | icloud-sync, handoff, share, linked-folders, team, seats |
 
 `paid-features.json` `page.anchor` names the band or item that describes each paid feature, and that part carries
@@ -88,13 +89,13 @@ holds it yet.
   `historyEntries`, `historyDays`, `historyEntriesIos`, `resultBufferIos`, `rewindDays`, `rewindMaxValue` (MB),
   `explainNoise` (%), `filterOperatorCount`, `filterOperatorCountIos`, `deviceLimit`,
   `mcpToolCountMac`, `mcpToolCountWindows`, `mcpToolCountLinux`.
-- **Single values**: `macSafeModeDefault`, `iosSafeModeDefault`, `mcpHost`, `mcpPort`.
+- **Single values**: `oracleClient`, `macSafeModeDefault`, `iosSafeModeDefault`, `mcpHost`, `mcpPort`.
 - **Name lists**: `macSafeModeLevels`, `windowsSafeModeLevels`, `linuxSafeModeLevels`, `iosSafeModeLevels`, `aiProviders`,
   `aiProvidersWindows`, `aiProvidersLinux`, `mcpSetupClients`, `connectionImportApps`, `importFormats`,
   `exportFormats`, `exportPluginFormats`, `backupTools`.
 - **Engine lists** (published engines, each linked to its page): `explainDiagram`, `explainText`, `explainCost`,
   `explainNoneSql`, `otherLanguages`, `everyStatementWrites`, `alwaysReadOnly`, `schemaReadOnly`, `schemaPartial`,
-  `dashboard`, `usersRoles`, `noImport`, `noSsh`, `awsIam`, `cloudSqlProxy`, `backupEngines`,
+  `dashboard`, `usersRoles`, `terminalEngines`, `noImport`, `noSsh`, `awsIam`, `cloudSqlProxy`, `backupEngines`,
   `iosPicker`, `iosSyncedOnly`.
 
 In a sentence an engine list reads as plain names. In `engines` it becomes a quiet line of linked names; an empty

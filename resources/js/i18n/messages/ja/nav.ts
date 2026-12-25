@@ -11,6 +11,7 @@ export default {
         "importExport": "インポートとエクスポート",
         "aiMcp": "AI と MCP",
         "connections": "接続",
+        "terminal": "ターミナル",
         "syncTeams": "同期とチーム"
     },
     "databases": "データベース",

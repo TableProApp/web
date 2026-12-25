@@ -162,6 +162,7 @@ final class FeatureFacts
             'aiProviders' => $names($facts['ai']['providers'] ?? []),
             'aiProvidersWindows' => $names($facts['ai']['windows']['providers'] ?? []),
             'aiProvidersLinux' => $names($facts['ai']['linux']['providers'] ?? []),
+            'oracleClient' => ['kind' => 'text', 'value' => (string) (array_column($facts['terminal']['clients'] ?? [], 'names', 'engine')['oracle'][0] ?? '')],
             'mcpHost' => ['kind' => 'text', 'value' => (string) ($facts['mcp']['host'] ?? '')],
             'mcpPort' => ['kind' => 'text', 'value' => (string) ($facts['mcp']['defaultPort'] ?? '')],
             // The sentence says "such as"; the full list is a docs page.
@@ -190,6 +191,7 @@ final class FeatureFacts
         ];
         $capability = fn(array $engine, string $name): mixed => $engine['capabilities'][$name] ?? null;
         $tools = array_column($facts['backup']['tools'] ?? [], 'name', 'id');
+        $clients = array_column($facts['terminal']['clients'] ?? [], 'names', 'engine');
         $iosOrder = $this->iosEngineOrder();
         $byId = array_column($engines, null, 'id');
 
@@ -215,6 +217,10 @@ final class FeatureFacts
             'backupEngines' => $where(
                 fn(array $engine): bool => is_string($capability($engine, 'nativeDump')),
                 fn(array $engine): string => (string) ($tools[$capability($engine, 'nativeDump')] ?? $capability($engine, 'nativeDump')),
+            ),
+            'terminalEngines' => $where(
+                fn(array $engine): bool => isset($clients[$engine['id']]),
+                fn(array $engine): string => (string) $clients[$engine['id']][0],
             ),
             'iosPicker' => [
                 'kind' => 'engines',

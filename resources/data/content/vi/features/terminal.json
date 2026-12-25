@@ -1,0 +1,108 @@
+{
+    "seo": {
+        "title": "psql và mysql trong tab, và dòng lệnh cho cơ sở dữ liệu",
+        "description": "Mở psql, mysql, redis-cli và các client khác trong tab, đã đăng nhập sẵn, mở shell trên SSH server, và chạy query hay export từ script bằng tablepro."
+    },
+    "og": {
+        "kicker": "Terminal",
+        "title": "Terminal và dòng lệnh"
+    },
+    "header": {
+        "title": "Terminal và dòng lệnh",
+        "lead": "Mở client của chính cơ sở dữ liệu trong một tab, đã đăng nhập sẵn, và dùng connection đã lưu từ dòng lệnh.",
+        "docs": "/mac/terminal",
+        "asset": "features-terminal-client"
+    },
+    "bands": [
+        {
+            "id": "client",
+            "also": [
+                "psql",
+                "shell"
+            ],
+            "title": "Client của chính cơ sở dữ liệu",
+            "text": [
+                "Chọn <ui>Mở trong psql</ui> (Open in psql) trong menu <ui>Cơ sở dữ liệu</ui> (Database), hoặc client tương ứng với cơ sở dữ liệu của bạn, và client mở ra trên connection bạn đang dùng. Client đi qua cùng SSH tunnel, và mật khẩu của bạn không bao giờ xuất hiện trên dòng lệnh.",
+                "Loại tab này cũng chạy được shell thông thường. Bạn có thể tìm trong nội dung đã in ra, nhảy giữa các prompt và bấm vào liên kết."
+            ],
+            "notes": [
+                "Tab terminal tắt cho tới khi bạn bật trong Cài đặt, và bạn tự cài client. Client của Oracle, {oracleClient}, chỉ mở được trên Mac.",
+                "Safe Mode hỏi một lần khi client mở, và không kiểm tra những gì bạn gõ sau đó. Ở mức Read-Only, client không mở."
+            ],
+            "engines": [
+                {
+                    "label": "Mở được client của:",
+                    "list": "terminalEngines"
+                }
+            ],
+            "docs": "/mac/terminal"
+        },
+        {
+            "id": "run-file",
+            "title": "Chạy script trong client",
+            "text": [
+                "Có những script chỉ chạy được trong client, chẳng hạn script dùng <code>\\copy</code> của psql. Mở script trong một tab query rồi chọn <ui>Chạy tệp trong psql</ui> (Run File in psql): client chạy cả file, và output nằm lại trong tab."
+            ],
+            "notes": [
+                "psql vẫn chạy tiếp sau khi gặp lỗi, nên hãy đọc output để biết script có chạy đúng không. Với Redis, bạn không chạy file theo cách này được."
+            ],
+            "docs": "/mac/terminal",
+            "asset": "features-terminal-run-file"
+        },
+        {
+            "id": "ssh-shell",
+            "title": "Shell trên server",
+            "text": [
+                "Khi connection đi qua SSH, <ui>Mở shell SSH</ui> (Open SSH Shell) cho bạn một shell trên server đó mà không cần đăng nhập lại.",
+                "Trên Mac, bạn mở được shell cả khi cơ sở dữ liệu đang ngừng chạy. Khởi động lại cơ sở dữ liệu từ shell, bấm <ui>Thử lại</ui> (Try Again), rồi làm tiếp từ chỗ đang dở."
+            ],
+            "docs": "/mac/terminal"
+        },
+        {
+            "id": "command",
+            "also": [
+                "command-line",
+                "tablepro"
+            ],
+            "title": "Lệnh tablepro",
+            "text": [
+                "<code>tablepro query -c Shop \"SELECT …\"</code> chạy query trên một connection đã lưu, nên script của bạn không phải chứa mật khẩu. Lệnh này cũng liệt kê cơ sở dữ liệu và table, mô tả một table, và export ra CSV, JSON hoặc SQL. Exit code cho script biết lỗi nằm ở đâu.",
+                "Lệnh chỉ đọc cho tới khi bạn cho phép ghi trên một connection."
+            ],
+            "notes": [
+                "Lệnh này làm việc với ứng dụng qua MCP server của ứng dụng, nên hãy bật server trước. Số dòng trả về có giới hạn; với table lớn, hãy export từ ứng dụng."
+            ],
+            "docs": "/mac/command-line",
+            "links": [
+                {
+                    "label": "MCP client được làm những gì",
+                    "href": "/features/ai-mcp#mcp"
+                }
+            ]
+        }
+    ],
+    "more": [
+        {
+            "id": "open",
+            "title": "Mở file và địa chỉ",
+            "text": [
+                "<code>tablepro schema.sql</code> mở script trong một tab mà không chạy. File cơ sở dữ liệu hoặc URL kết nối cũng mở được trong ứng dụng."
+            ]
+        },
+        {
+            "id": "completion",
+            "title": "Tự hoàn thành bằng phím Tab",
+            "text": [
+                "<code>tablepro completion</code> in ra script tự hoàn thành cho zsh, bash và fish, và cho PowerShell trên Windows."
+            ]
+        },
+        {
+            "id": "ddev",
+            "title": "Dự án DDEV",
+            "text": [
+                "Trên Mac, <code>ddev tablepro</code> trong thư mục dự án sẽ khởi động dự án và mở cơ sở dữ liệu của dự án đó."
+            ],
+            "docs": "/mac/ddev"
+        }
+    ]
+}
