@@ -1,15 +1,15 @@
 {
     "seo": {
-        "title": "Skema, diagram ER, dan perbandingan",
-        "description": "Edit tabel dengan pratinjau DDL, baca diagram ER, bandingkan database untuk membuat skrip sinkronisasi, dan salin tabel ke mesin lain."
+        "title": "Skema, diagram ER, dan kesehatan tabel",
+        "description": "Edit tabel dengan pratinjau DDL, baca diagram ER, bandingkan dua database, dan temukan indeks yang tidak terpakai serta tabel yang membengkak."
     },
     "og": {
         "kicker": "Skema",
-        "title": "Perbandingan skema dan database"
+        "title": "Skema dan administrasi"
     },
     "header": {
-        "title": "Perbandingan skema dan database",
-        "lead": "Lihat hubungan antartabel, ubah strukturnya dengan SQL di depan Anda, dan bandingkan dua database sebelum menyinkronkannya.",
+        "title": "Skema dan administrasi",
+        "lead": "Ubah tabel dengan SQL di depan Anda, lihat hubungan antartabel, bandingkan dua database, dan rawat servernya.",
         "docs": "/mac/change-table",
         "asset": "mac-home-schema"
     },
@@ -60,15 +60,6 @@
             "asset": "features-schema-compare-sync"
         },
         {
-            "id": "copy",
-            "title": "Salin tabel antar database",
-            "text": [
-                "Copy To memindahkan tabel beserta datanya ke database lain, juga lintas mesin, setelah Anda meninjau DDL, jumlah baris, dan konversi tipe. Konversi dapat kehilangan batasan: MariaDB <code>ENUM</code> menjadi PostgreSQL <code>VARCHAR</code>. Duplicate Database juga gratis."
-            ],
-            "docs": "/mac/copy",
-            "asset": "features-schema-copy"
-        },
-        {
             "id": "administer",
             "also": [
                 "users-roles",
@@ -90,6 +81,19 @@
             ],
             "docs": "/mac/dashboard",
             "asset": "features-schema-dashboard"
+        },
+        {
+            "id": "table-health",
+            "title": "Table Health",
+            "text": [
+                "Di Mac, Table Health mencari indeks yang tidak terpakai atau berlebihan, tabel yang membengkak, kunci asing tanpa indeks, dan kolom ID yang hampir mencapai batasnya. Pemeriksaannya hanya membaca, jadi Anda dapat menjalankannya di database yang sedang dipakai.",
+                "Pilih sebuah temuan untuk melihat apa masalahnya dan SQL yang memperbaikinya. Anda membuka SQL itu di tab dan menjalankannya sendiri. Abaikan temuan yang bisa Anda terima, lalu periksa lagi untuk melihat apa yang sudah teratasi."
+            ],
+            "notes": [
+                "Table Health mencakup PostgreSQL, MySQL, dan MariaDB. “Tidak terpakai” dihitung sejak server terakhir kali mengatur ulang statistiknya, jadi periksa dulu indeks yang dipakai untuk laporan tahunan sebelum menghapusnya."
+            ],
+            "docs": "/mac/table-health",
+            "asset": "features-schema-table-health"
         }
     ],
     "more": [
@@ -102,6 +106,35 @@
             "text": [
                 "Baca routine dan trigger di tab sumber, lalu buka di editor. Kelompokkan tabel dan tampilan ke dalam folder sidebar, yang tersinkron antar Mac dengan iCloud Sync."
             ]
+        },
+        {
+            "id": "copy",
+            "title": "Salin tabel ke database lain",
+            "text": [
+                "Copy To memindahkan tabel beserta datanya, juga lintas mesin."
+            ],
+            "links": [
+                {
+                    "label": "Salin tabel antar database",
+                    "href": "/features/import-export#copy"
+                }
+            ]
+        },
+        {
+            "id": "debugger",
+            "title": "Routine Debugger",
+            "text": [
+                "Di Mac, jalankan routine PL/pgSQL atau PL/SQL baris demi baris, dengan breakpoint dan variabelnya. Routine benar-benar dijalankan: <ui>Stop</ui> membatalkan perubahannya, kecuali yang sudah di-commit oleh prosedur. PostgreSQL memerlukan ekstensi pldebugger, dan debugger diaktifkan di Settings."
+            ],
+            "docs": "/mac/debugger"
+        },
+        {
+            "id": "live-messages",
+            "title": "Live Messages",
+            "text": [
+                "Di Mac, pantau channel NOTIFY PostgreSQL, Redis Pub/Sub, dan topik Kafka saat pesan masuk, jeda untuk membaca, dan kirim pesan uji. Fitur ini diaktifkan di Settings."
+            ],
+            "docs": "/mac/live-messages"
         },
         {
             "id": "iphone",

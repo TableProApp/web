@@ -76,6 +76,18 @@
             ],
             "docs": "/mac/backup",
             "asset": "features-import-export-backup"
+        },
+        {
+            "id": "copy",
+            "title": "Copia tablas entre bases de datos",
+            "text": [
+                "Copy To mueve tablas y sus datos a otra base de datos, también entre motores, después de que revises el DDL, el número de filas y las conversiones de tipos. Una conversión puede perder una restricción: un <code>ENUM</code> de MariaDB pasa a ser un <code>VARCHAR</code> de PostgreSQL. Duplicate Database también es gratis."
+            ],
+            "docs": "/mac/copy",
+            "asset": "features-schema-copy",
+            "also": [
+                "between-databases"
+            ]
         }
     ],
     "more": [
@@ -93,19 +105,6 @@
                 {
                     "label": "DuckDB",
                     "href": "/duckdb-client"
-                }
-            ]
-        },
-        {
-            "id": "between-databases",
-            "title": "De una base de datos a otra",
-            "text": [
-                "Copia o transfiere tablas entre conexiones sin un archivo intermedio."
-            ],
-            "links": [
-                {
-                    "label": "Copy To",
-                    "href": "/features/schema#copy"
                 }
             ]
         },

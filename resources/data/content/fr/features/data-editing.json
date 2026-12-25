@@ -72,6 +72,19 @@
             ],
             "docs": "/mac/undo",
             "asset": "features-data-editing-rewind"
+        },
+        {
+            "id": "masking",
+            "title": "Masking",
+            "text": [
+                "Sur Mac, masquez les adresses e-mail, les numéros de carte et d’autres valeurs privées avant de partager votre écran ou de laisser un client IA lancer des requêtes. Une règle désigne une colonne, une table et une colonne, ou un motif comme <code>*password*</code>, et affiche un masque, les derniers caractères ou un code qui reste le même pour une même valeur.",
+                "Le masque s’applique dans la grille, les résultats, les copies, les exports et les liens partagés, et dans ce que reçoivent les clients IA et les scripts. Touch ID ou votre mot de passe révèle les valeurs dans un seul onglet."
+            ],
+            "notes": [
+                "Masking n’est pas un contrôle d’accès. Dans vos propres requêtes, une règle se fie au nom de la colonne dans le résultat, et les sauvegardes, Copy To et Compare & Sync utilisent les vraies valeurs. Pour des données qui doivent rester privées, utilisez un compte qui ne peut pas les lire."
+            ],
+            "docs": "/mac/data-masking",
+            "asset": "features-data-editing-masking"
         }
     ],
     "more": [
@@ -98,6 +111,22 @@
             "text": [
                 "Copiez des lignes en CSV, JSON, Markdown, liste IN ou instructions INSERT et UPDATE."
             ]
+        },
+        {
+            "id": "manual-commit",
+            "title": "Manual Commit",
+            "text": [
+                "Avec Manual Commit sur Mac, votre première modification ouvre une transaction, et rien n’est définitif tant que vous n’avez pas validé ou annulé. Il n’est pas proposé sur les bases qui valident d’elles-mêmes certaines commandes, comme MySQL, MariaDB et Oracle ; vous pouvez y écrire <code>BEGIN</code> vous-même."
+            ],
+            "docs": "/mac/transactions"
+        },
+        {
+            "id": "test-rows",
+            "title": "Generate Rows",
+            "text": [
+                "Sur Mac, remplissez une table de noms, de dates et de nombres fictifs qui respectent ses colonnes et ses clés étrangères. La même graine redonne les mêmes lignes."
+            ],
+            "docs": "/mac/test-rows"
         },
         {
             "id": "iphone",

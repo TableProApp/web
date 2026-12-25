@@ -1,15 +1,15 @@
 {
     "seo": {
-        "title": "Schema, diagrammi ER e confronto",
-        "description": "Modifica tabelle con anteprima DDL, leggi diagrammi ER, confronta database per generare script di sincronizzazione e copia tabelle su altri motori."
+        "title": "Schema, diagrammi ER e Table Health",
+        "description": "Modifica tabelle con anteprima DDL, leggi uno schema come diagramma ER, confronta due database e trova indici inutilizzati e tabelle gonfie (bloat)."
     },
     "og": {
         "kicker": "Schema",
-        "title": "Confronto di schemi e database"
+        "title": "Schema e amministrazione"
     },
     "header": {
-        "title": "Confronto di schemi e database",
-        "lead": "Guarda come sono collegate le tabelle, modificane la struttura con l’SQL davanti a te e confronta due database prima di sincronizzarli.",
+        "title": "Schema e amministrazione",
+        "lead": "Modifica le tabelle con l’SQL davanti a te, guarda come sono collegate, confronta due database e tieni sotto controllo il server.",
         "docs": "/mac/change-table",
         "asset": "mac-home-schema"
     },
@@ -60,15 +60,6 @@
             "asset": "features-schema-compare-sync"
         },
         {
-            "id": "copy",
-            "title": "Copia tabelle tra database",
-            "text": [
-                "Copy To sposta tabelle e dati in un altro database, anche tra motori diversi, dopo che hai controllato il DDL, il conteggio delle righe e le conversioni dei tipi. Una conversione può perdere un vincolo: un <code>ENUM</code> di MariaDB diventa un <code>VARCHAR</code> di PostgreSQL. Anche Duplicate Database è gratuito."
-            ],
-            "docs": "/mac/copy",
-            "asset": "features-schema-copy"
-        },
-        {
             "id": "administer",
             "also": [
                 "users-roles",
@@ -90,6 +81,19 @@
             ],
             "docs": "/mac/dashboard",
             "asset": "features-schema-dashboard"
+        },
+        {
+            "id": "table-health",
+            "title": "Table Health",
+            "text": [
+                "Sul Mac, Table Health cerca indici inutilizzati e ridondanti, tabelle gonfie (bloat), chiavi esterne senza indice e colonne ID che stanno per esaurire i valori. Il controllo esegue solo letture, quindi puoi avviarlo su un database in produzione.",
+                "Seleziona un problema per vedere cosa non va e l’SQL che lo risolve. Quell’SQL lo apri in una scheda e lo esegui tu. Ignora ciò che accetti e ripeti il controllo per vedere cosa è stato risolto."
+            ],
+            "notes": [
+                "Table Health supporta PostgreSQL, MySQL e MariaDB. “Inutilizzato” si riferisce al periodo dall’ultimo azzeramento delle statistiche del server, quindi verifica un indice che serve a un report annuale prima di eliminarlo."
+            ],
+            "docs": "/mac/table-health",
+            "asset": "features-schema-table-health"
         }
     ],
     "more": [
@@ -102,6 +106,35 @@
             "text": [
                 "Leggi routine e trigger in schede sorgente, poi aprili nell’editor. Raggruppa tabelle e viste in cartelle della barra laterale, che si sincronizzano tra Mac con iCloud Sync."
             ]
+        },
+        {
+            "id": "copy",
+            "title": "Copia tabelle in un altro database",
+            "text": [
+                "Copy To sposta tabelle e dati, anche tra motori diversi."
+            ],
+            "links": [
+                {
+                    "label": "Copia tabelle tra database",
+                    "href": "/features/import-export#copy"
+                }
+            ]
+        },
+        {
+            "id": "debugger",
+            "title": "Routine Debugger",
+            "text": [
+                "Sul Mac, esegui una routine PL/pgSQL o PL/SQL riga per riga, con i breakpoint e le sue variabili. La routine viene eseguita davvero: <ui>Stop</ui> annulla le modifiche, tranne quelle di cui una procedura ha già fatto il commit. PostgreSQL richiede l’estensione pldebugger, e il debugger si attiva nelle Impostazioni."
+            ],
+            "docs": "/mac/debugger"
+        },
+        {
+            "id": "live-messages",
+            "title": "Live Messages",
+            "text": [
+                "Sul Mac, guarda i messaggi dei canali NOTIFY di PostgreSQL, di Redis Pub/Sub e dei topic Kafka man mano che arrivano, metti in pausa per leggere e invia un messaggio di prova. Live Messages si attiva nelle Impostazioni."
+            ],
+            "docs": "/mac/live-messages"
         },
         {
             "id": "iphone",

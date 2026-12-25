@@ -1,15 +1,15 @@
 {
     "seo": {
-        "title": "스키마 편집, ER 다이어그램 및 데이터베이스 비교",
-        "description": "DDL 미리 보기로 테이블 구조를 변경하고 ER 다이어그램으로 스키마를 확인하며 두 데이터베이스를 비교해 동기화 스크립트를 만들고 다른 엔진으로 테이블을 복사합니다."
+        "title": "스키마 편집, ER 다이어그램 및 테이블 상태",
+        "description": "DDL 미리 보기로 테이블 구조를 변경하고 ER 다이어그램으로 스키마를 확인하며 두 데이터베이스를 비교하고 사용되지 않는 인덱스와 비대해진 테이블을 찾습니다."
     },
     "og": {
         "kicker": "스키마",
-        "title": "스키마 및 데이터베이스 비교"
+        "title": "스키마 및 관리"
     },
     "header": {
-        "title": "스키마 및 데이터베이스 비교",
-        "lead": "테이블 관계를 확인하고, SQL을 보면서 구조를 바꾸고, 동기화 전에 두 데이터베이스를 비교하세요.",
+        "title": "스키마 및 관리",
+        "lead": "SQL을 보면서 테이블을 바꾸고, 테이블 관계를 확인하고, 두 데이터베이스를 비교하고, 서버를 관리하세요.",
         "docs": "/mac/change-table",
         "asset": "mac-home-schema"
     },
@@ -60,15 +60,6 @@
             "asset": "features-schema-compare-sync"
         },
         {
-            "id": "copy",
-            "title": "데이터베이스 간 테이블 복사",
-            "text": [
-                "Copy To는 DDL, 행 수, 타입 변환을 검토한 뒤 테이블과 데이터를 다른 데이터베이스로 옮기며 엔진 간에도 가능합니다. 변환 시 제약 조건이 사라질 수 있습니다. 예를 들어 MariaDB <code>ENUM</code>은 PostgreSQL <code>VARCHAR</code>가 됩니다. Duplicate Database도 무료입니다."
-            ],
-            "docs": "/mac/copy",
-            "asset": "features-schema-copy"
-        },
-        {
             "id": "administer",
             "also": [
                 "users-roles",
@@ -90,6 +81,19 @@
             ],
             "docs": "/mac/dashboard",
             "asset": "features-schema-dashboard"
+        },
+        {
+            "id": "table-health",
+            "title": "Table Health",
+            "text": [
+                "Mac에서 Table Health는 사용되지 않는 인덱스와 중복 인덱스, 비대해진 테이블, 인덱스가 없는 외래 키, 곧 한도에 도달할 ID 열을 찾습니다. 검사는 읽기만 하므로 운영 중인 데이터베이스에서도 실행할 수 있습니다.",
+                "항목을 선택하면 무엇이 문제인지와 이를 해결하는 SQL을 볼 수 있습니다. SQL은 탭에서 열어 직접 실행합니다. 그대로 둘 항목은 무시하고, 다시 검사해 무엇이 해결되었는지 확인하세요."
+            ],
+            "notes": [
+                "Table Health는 PostgreSQL, MySQL, MariaDB를 지원합니다. “사용되지 않는” 인덱스는 서버가 통계를 마지막으로 초기화한 이후를 기준으로 판단하므로, 1년에 한 번 보고서에 쓰는 인덱스라면 삭제하기 전에 확인하세요."
+            ],
+            "docs": "/mac/table-health",
+            "asset": "features-schema-table-health"
         }
     ],
     "more": [
@@ -102,6 +106,35 @@
             "text": [
                 "루틴과 트리거를 소스 탭에서 읽고 편집기로 여세요. 테이블과 뷰를 사이드바 폴더로 묶을 수 있으며 폴더는 iCloud Sync로 Mac 간에 동기화됩니다."
             ]
+        },
+        {
+            "id": "copy",
+            "title": "다른 데이터베이스로 테이블 복사",
+            "text": [
+                "Copy To는 테이블과 데이터를 옮기며 엔진 간에도 가능합니다."
+            ],
+            "links": [
+                {
+                    "label": "데이터베이스 간 테이블 복사",
+                    "href": "/features/import-export#copy"
+                }
+            ]
+        },
+        {
+            "id": "debugger",
+            "title": "Routine Debugger",
+            "text": [
+                "Mac에서 PL/pgSQL 또는 PL/SQL 루틴을 한 줄씩 실행하며 중단점을 걸고 변수를 확인하세요. 루틴은 실제로 실행됩니다. <ui>중지</ui> (Stop)를 누르면 변경 사항이 취소되지만, 프로시저가 이미 커밋한 내용은 남습니다. PostgreSQL에는 pldebugger 확장이 필요하며, 디버거는 Settings에서 켭니다."
+            ],
+            "docs": "/mac/debugger"
+        },
+        {
+            "id": "live-messages",
+            "title": "Live Messages",
+            "text": [
+                "Mac에서 PostgreSQL NOTIFY 채널, Redis Pub/Sub, Kafka 토픽의 메시지를 도착하는 대로 확인하고, 일시 정지해 읽고, 테스트 메시지를 보내세요. Settings에서 켭니다."
+            ],
+            "docs": "/mac/live-messages"
         },
         {
             "id": "iphone",

@@ -119,6 +119,14 @@
             ]
         },
         {
+            "id": "join-builder",
+            "title": "Join Builder",
+            "text": [
+                "在 Mac 上，选择表和列，TablePro 会根据外键写出 JOIN；如果两个表只通过第三个表关联，它会自动加入中间的表。"
+            ],
+            "docs": "/mac/join-builder"
+        },
+        {
             "id": "iphone",
             "title": "在 iPhone 和 iPad 上",
             "text": [

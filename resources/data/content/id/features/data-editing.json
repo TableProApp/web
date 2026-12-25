@@ -72,6 +72,19 @@
             ],
             "docs": "/mac/undo",
             "asset": "features-data-editing-rewind"
+        },
+        {
+            "id": "masking",
+            "title": "Masking",
+            "text": [
+                "Di Mac, sembunyikan email, nomor kartu, dan nilai pribadi lainnya sebelum Anda berbagi layar atau membiarkan klien AI menjalankan kueri. Aturan menyebut sebuah kolom, tabel beserta kolomnya, atau pola seperti <code>*password*</code>, lalu menampilkan samaran, beberapa karakter terakhir, atau kode yang selalu sama untuk nilai yang sama.",
+                "Penyamaran berlaku di grid, hasil kueri, salinan, ekspor, dan tautan berbagi, juga pada data yang diterima klien AI dan skrip. Touch ID atau kata sandi Anda menampilkan nilai aslinya di satu tab."
+            ],
+            "notes": [
+                "Masking bukan kontrol akses. Dalam kueri Anda sendiri, aturan mengikuti nama kolom di hasil, sedangkan pencadangan, Copy To, dan Compare & Sync memakai nilai asli. Untuk data yang harus tetap pribadi, gunakan login yang tidak dapat membacanya."
+            ],
+            "docs": "/mac/data-masking",
+            "asset": "features-data-editing-masking"
         }
     ],
     "more": [
@@ -98,6 +111,22 @@
             "text": [
                 "Salin baris sebagai CSV, JSON, Markdown, daftar IN, atau pernyataan INSERT dan UPDATE."
             ]
+        },
+        {
+            "id": "manual-commit",
+            "title": "Manual Commit",
+            "text": [
+                "Dengan Manual Commit di Mac, perubahan pertama Anda membuka transaksi, dan tidak ada yang final sampai Anda melakukan commit atau rollback. Fitur ini tidak tersedia untuk database yang menyimpan sebagian perintah secara otomatis, seperti MySQL, MariaDB, dan Oracle; di sana Anda dapat menulis <code>BEGIN</code> sendiri."
+            ],
+            "docs": "/mac/transactions"
+        },
+        {
+            "id": "test-rows",
+            "title": "Generate Rows",
+            "text": [
+                "Di Mac, isi tabel dengan nama, tanggal, dan angka rekaan yang sesuai dengan kolom dan kunci asingnya. Seed yang sama menghasilkan baris yang sama lagi."
+            ],
+            "docs": "/mac/test-rows"
         },
         {
             "id": "iphone",

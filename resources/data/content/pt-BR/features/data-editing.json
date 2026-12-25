@@ -72,6 +72,19 @@
             ],
             "docs": "/mac/undo",
             "asset": "features-data-editing-rewind"
+        },
+        {
+            "id": "masking",
+            "title": "Masking",
+            "text": [
+                "No Mac, oculte e-mails, números de cartão e outros valores privados antes de compartilhar a tela ou deixar um cliente de IA fazer consultas. Uma regra indica uma coluna, uma tabela e uma coluna, ou um padrão como <code>*password*</code>, e mostra uma máscara, os últimos caracteres ou um código que permanece igual para o mesmo valor.",
+                "A máscara vale na grade, nos resultados, nas cópias, nas exportações e nos links compartilhados, e no que clientes de IA e scripts recebem. O Touch ID ou sua senha revela os valores em uma única aba."
+            ],
+            "notes": [
+                "Masking não é controle de acesso. Nas suas próprias consultas, uma regra segue o nome da coluna no resultado, e backups, Copy To e Compare & Sync usam os valores reais. Para dados que precisam continuar privados, use um login que não possa lê-los."
+            ],
+            "docs": "/mac/data-masking",
+            "asset": "features-data-editing-masking"
         }
     ],
     "more": [
@@ -98,6 +111,22 @@
             "text": [
                 "Copie linhas como CSV, JSON, Markdown, lista IN ou instruções INSERT e UPDATE."
             ]
+        },
+        {
+            "id": "manual-commit",
+            "title": "Manual Commit",
+            "text": [
+                "Com o Manual Commit no Mac, sua primeira alteração abre uma transação, e nada é definitivo até você fazer commit ou rollback. Ele não está disponível em bancos que salvam alguns comandos por conta própria, como MySQL, MariaDB e Oracle; neles, você mesmo pode escrever <code>BEGIN</code>."
+            ],
+            "docs": "/mac/transactions"
+        },
+        {
+            "id": "test-rows",
+            "title": "Generate Rows",
+            "text": [
+                "No Mac, preencha uma tabela com nomes, datas e números fictícios que combinam com as colunas e chaves estrangeiras dela. A mesma seed gera as mesmas linhas de novo."
+            ],
+            "docs": "/mac/test-rows"
         },
         {
             "id": "iphone",

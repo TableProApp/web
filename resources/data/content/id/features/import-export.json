@@ -76,6 +76,18 @@
             ],
             "docs": "/mac/backup",
             "asset": "features-import-export-backup"
+        },
+        {
+            "id": "copy",
+            "title": "Salin tabel antar database",
+            "text": [
+                "Copy To memindahkan tabel beserta datanya ke database lain, juga lintas mesin, setelah Anda meninjau DDL, jumlah baris, dan konversi tipe. Konversi dapat kehilangan batasan: MariaDB <code>ENUM</code> menjadi PostgreSQL <code>VARCHAR</code>. Duplicate Database juga gratis."
+            ],
+            "docs": "/mac/copy",
+            "asset": "features-schema-copy",
+            "also": [
+                "between-databases"
+            ]
         }
     ],
     "more": [
@@ -93,19 +105,6 @@
                 {
                     "label": "DuckDB",
                     "href": "/duckdb-client"
-                }
-            ]
-        },
-        {
-            "id": "between-databases",
-            "title": "Dari satu database ke database lain",
-            "text": [
-                "Salin atau transfer tabel antar koneksi tanpa file perantara."
-            ],
-            "links": [
-                {
-                    "label": "Copy To",
-                    "href": "/features/schema#copy"
                 }
             ]
         },

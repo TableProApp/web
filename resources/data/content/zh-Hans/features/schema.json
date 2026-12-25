@@ -1,15 +1,15 @@
 {
     "seo": {
-        "title": "结构编辑、ER 图和数据库对比",
-        "description": "通过 DDL 预览修改表结构，以 ER 图查看结构，对比两个数据库生成同步脚本，并将表复制到其他引擎。"
+        "title": "结构编辑、ER 图和表健康检查",
+        "description": "通过 DDL 预览修改表结构，以 ER 图查看结构，对比两个数据库，并找出未使用的索引和膨胀的表。"
     },
     "og": {
         "kicker": "结构",
-        "title": "结构与数据库比较"
+        "title": "结构与管理"
     },
     "header": {
-        "title": "结构与数据库比较",
-        "lead": "查看表之间的关系，对照 SQL 更改表结构，并在同步前比较两个数据库。",
+        "title": "结构与管理",
+        "lead": "对照 SQL 更改表，查看表之间的关系，比较两个数据库，并维护服务器。",
         "docs": "/mac/change-table",
         "asset": "mac-home-schema"
     },
@@ -60,15 +60,6 @@
             "asset": "features-schema-compare-sync"
         },
         {
-            "id": "copy",
-            "title": "在数据库间复制表",
-            "text": [
-                "检查 DDL、行数和类型转换后，Copy To 将表及其数据移到另一个数据库，也可跨引擎。转换可能丢失约束：MariaDB <code>ENUM</code> 会变为 PostgreSQL <code>VARCHAR</code>。Duplicate Database 同样免费。"
-            ],
-            "docs": "/mac/copy",
-            "asset": "features-schema-copy"
-        },
-        {
             "id": "administer",
             "also": [
                 "users-roles",
@@ -90,6 +81,19 @@
             ],
             "docs": "/mac/dashboard",
             "asset": "features-schema-dashboard"
+        },
+        {
+            "id": "table-health",
+            "title": "Table Health",
+            "text": [
+                "在 Mac 上，Table Health 会查找未使用和冗余的索引、膨胀的表、没有索引的外键，以及即将用尽的 ID 列。检查只读取数据，因此可以在生产数据库上运行。",
+                "选择一项结果，即可查看问题所在和修复它的 SQL。您在标签页中打开这段 SQL，自行运行。可忽略您接受的问题，再次检查即可看到哪些已解决。"
+            ],
+            "notes": [
+                "Table Health 支持 PostgreSQL、MySQL 和 MariaDB。“未使用”从服务器上次重置统计信息时算起，因此删除索引前，请先确认它是否用于年度报表之类的查询。"
+            ],
+            "docs": "/mac/table-health",
+            "asset": "features-schema-table-health"
         }
     ],
     "more": [
@@ -102,6 +106,35 @@
             "text": [
                 "在源码标签页查看例程和触发器，再在编辑器中打开。将表和视图归入侧边栏文件夹，文件夹通过 iCloud Sync 在 Mac 间同步。"
             ]
+        },
+        {
+            "id": "copy",
+            "title": "将表复制到另一个数据库",
+            "text": [
+                "Copy To 可复制表及其数据，也可跨引擎。"
+            ],
+            "links": [
+                {
+                    "label": "在数据库间复制表",
+                    "href": "/features/import-export#copy"
+                }
+            ]
+        },
+        {
+            "id": "debugger",
+            "title": "Routine Debugger",
+            "text": [
+                "在 Mac 上，逐行执行 PL/pgSQL 或 PL/SQL 例程，可设置断点并查看变量。例程会真正运行：<ui>停止</ui> (Stop) 会撤销更改，但存储过程已提交的内容除外。PostgreSQL 需要 pldebugger 扩展，调试器需在 Settings 中开启。"
+            ],
+            "docs": "/mac/debugger"
+        },
+        {
+            "id": "live-messages",
+            "title": "Live Messages",
+            "text": [
+                "在 Mac 上，实时查看 PostgreSQL NOTIFY 频道、Redis Pub/Sub 和 Kafka 主题收到的消息，可暂停阅读，也可发送测试消息。此功能需在 Settings 中开启。"
+            ],
+            "docs": "/mac/live-messages"
         },
         {
             "id": "iphone",

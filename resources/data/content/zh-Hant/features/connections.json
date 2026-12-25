@@ -11,16 +11,20 @@
         "title": "連線",
         "lead": "儲存和整理連線，透過 SSH 和通道存取私人伺服器，並使用雲端帳戶登入。",
         "docs": "/mac/connections",
-        "asset": "mac-home-connections"
+        "asset": "features-connections-projects"
     },
     "bands": [
         {
             "id": "organize",
             "title": "整理連線",
             "text": [
-                "貼上 URL（包括 <code>jdbc:</code> 和 <code>+ssh</code> URL），表單會自動填入。用巢狀群組、標籤、顏色和喜好項目整理連線，可在一個視窗保留多個連線，或讓單一連線使用獨立視窗，每個連線都會記住上次使用的分頁。"
+                "貼上 URL（包括 <code>jdbc:</code> 和 <code>+ssh</code> URL），表單會自動填入。用巢狀群組、標籤、顏色和喜好項目整理連線，可在一個視窗保留多個連線，或讓單一連線使用獨立視窗，並用鍵盤在連線之間切換。",
+                "專案將清單縮小到一個客戶或產品，已儲存的查詢和歷史也隨之縮小，因此更不容易在錯誤的資料庫上執行陳述式。"
             ],
-            "docs": "/mac/connections"
+            "docs": "/mac/connections",
+            "also": [
+                "projects"
+            ]
         },
         {
             "id": "import",

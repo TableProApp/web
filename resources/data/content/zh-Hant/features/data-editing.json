@@ -72,6 +72,19 @@
             ],
             "docs": "/mac/undo",
             "asset": "features-data-editing-rewind"
+        },
+        {
+            "id": "masking",
+            "title": "Masking",
+            "text": [
+                "在 Mac 上，分享螢幕或讓 AI 用戶端查詢之前，可先遮蓋電子郵件地址、卡號和其他私密值。規則可指定一個欄位、某個資料表中的一個欄位，或 <code>*password*</code> 這樣的模式，並顯示遮罩、末尾幾個字元，或一段代碼，相同的值一律得到相同的代碼。",
+                "遮蓋在表格、結果、複製內容、匯出和分享連結中都有效，AI 用戶端和腳本收到的內容也一樣。使用 Touch ID 或密碼，可在單一分頁中顯示原值。"
+            ],
+            "notes": [
+                "Masking 不是存取控制。在您自己撰寫的查詢中，規則依結果中的欄位名稱比對；備份、Copy To 和 Compare & Sync 使用真實值。對於必須保密的資料，請使用無權讀取它的登入帳號。"
+            ],
+            "docs": "/mac/data-masking",
+            "asset": "features-data-editing-masking"
         }
     ],
     "more": [
@@ -98,6 +111,22 @@
             "text": [
                 "將列複製為 CSV、JSON、Markdown、IN 清單，或 INSERT 與 UPDATE 陳述式。"
             ]
+        },
+        {
+            "id": "manual-commit",
+            "title": "Manual Commit",
+            "text": [
+                "在 Mac 上開啟 Manual Commit 後，第一次變更會開始一個交易，在您提交或復原之前，一切都尚未定案。MySQL、MariaDB 和 Oracle 等會自行提交某些命令的資料庫不提供此功能；在這些資料庫上，您可以自行撰寫 <code>BEGIN</code>。"
+            ],
+            "docs": "/mac/transactions"
+        },
+        {
+            "id": "test-rows",
+            "title": "Generate Rows",
+            "text": [
+                "在 Mac 上，用符合欄位型別和外部索引鍵的虛構姓名、日期和數字填入資料表。使用相同的種子會再次產生相同的列。"
+            ],
+            "docs": "/mac/test-rows"
         },
         {
             "id": "iphone",

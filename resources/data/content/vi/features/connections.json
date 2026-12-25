@@ -11,16 +11,20 @@
         "title": "Connection",
         "lead": "Lưu và sắp xếp connection, kết nối tới server riêng qua SSH và tunnel, và đăng nhập bằng tài khoản cloud của bạn.",
         "docs": "/mac/connections",
-        "asset": "mac-home-connections"
+        "asset": "features-connections-projects"
     },
     "bands": [
         {
             "id": "organize",
             "title": "Sắp xếp connection",
             "text": [
-                "Dán một URL, kể cả URL <code>jdbc:</code> và <code>+ssh</code>, form sẽ tự điền. Sắp xếp connection trong nhóm lồng nhau với tag, màu và mục yêu thích, mở nhiều connection trong một cửa sổ hoặc cho một connection cửa sổ riêng, và mỗi connection nhớ tab gần nhất."
+                "Dán một URL, kể cả URL <code>jdbc:</code> và <code>+ssh</code>, form sẽ tự điền. Sắp xếp connection trong nhóm lồng nhau với tag, màu và mục yêu thích, mở nhiều connection trong một cửa sổ hoặc cho một connection cửa sổ riêng, và chuyển qua lại giữa chúng bằng bàn phím.",
+                "Một project thu gọn danh sách về một khách hàng hoặc sản phẩm. Query đã lưu và lịch sử cũng được thu gọn theo, nên bạn khó chạy nhầm trên cơ sở dữ liệu khác hơn."
             ],
-            "docs": "/mac/connections"
+            "docs": "/mac/connections",
+            "also": [
+                "projects"
+            ]
         },
         {
             "id": "import",

@@ -125,6 +125,12 @@
         },
         "caption": null
     },
+    "features-schema-table-health": {
+        "alt": {
+            "zh-Hans": "Mac 上的 TablePro 中的 Table Health，列出 PostgreSQL 数据库中的问题，并显示修复其中一项的 SQL。"
+        },
+        "caption": null
+    },
     "features-import-export-data-files": {
         "alt": {
             "zh-Hans": "Data Files 窗口打开 orders.csv 并搜索 Hanoi，状态栏显示 20,000 行中的 2,498 行。"
@@ -157,6 +163,12 @@
     "features-data-editing-rewind": {
         "alt": {
             "zh-Hans": "Mac 上 TablePro 的 Data Rewind 检查界面，列出一次保存替换的值，可随时恢复。"
+        },
+        "caption": null
+    },
+    "features-data-editing-masking": {
+        "alt": {
+            "zh-Hans": "Mac 上的 TablePro 中的用户表，邮箱地址已被遮盖。"
         },
         "caption": null
     },
@@ -198,6 +210,12 @@
     "features-connections-network": {
         "alt": {
             "zh-Hans": "Mac 上 TablePro 的连接表单，设置为使用密钥通过 SSH 跳板主机连接。"
+        },
+        "caption": null
+    },
+    "features-connections-projects": {
+        "alt": {
+            "zh-Hans": "Mac 上的 TablePro 中一个项目的连接，按分组排列并带有标签和颜色。"
         },
         "caption": null
     },

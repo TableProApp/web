@@ -11,16 +11,20 @@
         "title": "연결",
         "lead": "연결을 저장하고 정리하며, SSH와 터널로 비공개 서버에 접근하고, 클라우드 계정으로 로그인하세요.",
         "docs": "/mac/connections",
-        "asset": "mac-home-connections"
+        "asset": "features-connections-projects"
     },
     "bands": [
         {
             "id": "organize",
             "title": "연결 정리",
             "text": [
-                "<code>jdbc:</code> 및 <code>+ssh</code> URL을 포함해 URL을 붙여넣으면 양식이 자동으로 채워집니다. 연결을 태그, 색상, 즐겨찾기와 함께 중첩 그룹으로 정리하고, 한 창에서 여러 연결을 쓰거나 연결 하나를 별도 창으로 열 수 있습니다. 각 연결은 마지막 탭을 기억합니다."
+                "<code>jdbc:</code> 및 <code>+ssh</code> URL을 포함해 URL을 붙여넣으면 양식이 자동으로 채워집니다. 연결을 태그, 색상, 즐겨찾기와 함께 중첩 그룹으로 정리하고, 한 창에서 여러 연결을 쓰거나 연결 하나를 별도 창으로 열 수 있습니다. 연결 간 전환은 키보드로 할 수 있습니다.",
+                "프로젝트를 열면 목록이 한 고객이나 제품의 연결로 좁혀집니다. 저장된 쿼리와 기록도 함께 좁혀져 엉뚱한 데이터베이스에서 실행하는 실수를 줄여 줍니다."
             ],
-            "docs": "/mac/connections"
+            "docs": "/mac/connections",
+            "also": [
+                "projects"
+            ]
         },
         {
             "id": "import",

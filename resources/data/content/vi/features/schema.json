@@ -1,15 +1,15 @@
 {
     "seo": {
-        "title": "Sửa schema, ER diagram và so sánh cơ sở dữ liệu",
-        "description": "Sửa cấu trúc table với bản xem trước DDL, xem schema dạng ER diagram, so sánh hai cơ sở dữ liệu để tạo script đồng bộ và sao chép table sang engine khác."
+        "title": "Sửa schema, ER diagram và kiểm tra table",
+        "description": "Sửa cấu trúc table với bản xem trước DDL, xem schema dạng ER diagram, so sánh hai cơ sở dữ liệu, và tìm index không dùng tới cùng table bị phình."
     },
     "og": {
         "kicker": "Schema",
-        "title": "Schema và so sánh cơ sở dữ liệu"
+        "title": "Schema và quản trị"
     },
     "header": {
-        "title": "Schema và so sánh cơ sở dữ liệu",
-        "lead": "Xem quan hệ giữa các table, sửa cấu trúc với câu lệnh SQL ngay trước mắt, và so sánh hai cơ sở dữ liệu trước khi đồng bộ.",
+        "title": "Schema và quản trị",
+        "lead": "Sửa table với câu lệnh SQL ngay trước mắt, xem quan hệ giữa chúng, so sánh hai cơ sở dữ liệu và chăm sóc server.",
         "docs": "/mac/change-table",
         "asset": "mac-home-schema"
     },
@@ -60,15 +60,6 @@
             "asset": "features-schema-compare-sync"
         },
         {
-            "id": "copy",
-            "title": "Sao chép table giữa các cơ sở dữ liệu",
-            "text": [
-                "Copy To chuyển table và dữ liệu của chúng sang cơ sở dữ liệu khác, kể cả khác engine, sau khi bạn đã xem lại DDL, số dòng và các chuyển đổi kiểu. Chuyển đổi có thể làm mất ràng buộc: <code>ENUM</code> của MariaDB thành <code>VARCHAR</code> của PostgreSQL. Duplicate Database cũng miễn phí."
-            ],
-            "docs": "/mac/copy",
-            "asset": "features-schema-copy"
-        },
-        {
             "id": "administer",
             "also": [
                 "users-roles",
@@ -90,6 +81,19 @@
             ],
             "docs": "/mac/dashboard",
             "asset": "features-schema-dashboard"
+        },
+        {
+            "id": "table-health",
+            "title": "Table Health",
+            "text": [
+                "Trên máy Mac, Table Health tìm index không dùng tới hoặc dư thừa, table bị phình, khóa ngoại thiếu index và cột ID sắp hết giá trị. Bước kiểm tra chỉ đọc, nên bạn có thể chạy trên cơ sở dữ liệu đang hoạt động.",
+                "Chọn một mục để xem vấn đề là gì và câu lệnh SQL để sửa. Bạn mở câu lệnh đó trong một tab và tự chạy. Bỏ qua những mục bạn chấp nhận, rồi kiểm tra lại để xem mục nào đã được giải quyết."
+            ],
+            "notes": [
+                "Table Health hỗ trợ PostgreSQL, MySQL và MariaDB. “Không dùng tới” được tính từ lần gần nhất server đặt lại số liệu thống kê, nên hãy kiểm tra index phục vụ báo cáo hằng năm trước khi drop."
+            ],
+            "docs": "/mac/table-health",
+            "asset": "features-schema-table-health"
         }
     ],
     "more": [
@@ -102,6 +106,35 @@
             "text": [
                 "Xem routine và trigger trong tab mã nguồn, rồi mở chúng trong editor. Nhóm table và view vào thư mục trên sidebar; thư mục được đồng bộ giữa các máy Mac qua iCloud Sync."
             ]
+        },
+        {
+            "id": "copy",
+            "title": "Sao chép table sang cơ sở dữ liệu khác",
+            "text": [
+                "Copy To chuyển table và dữ liệu của chúng, kể cả khác engine."
+            ],
+            "links": [
+                {
+                    "label": "Sao chép table giữa các cơ sở dữ liệu",
+                    "href": "/features/import-export#copy"
+                }
+            ]
+        },
+        {
+            "id": "debugger",
+            "title": "Routine Debugger",
+            "text": [
+                "Trên máy Mac, chạy từng dòng một routine PL/pgSQL hoặc PL/SQL, với breakpoint và các biến của routine. Routine được chạy thật: <ui>Dừng</ui> (Stop) hoàn tác các thay đổi, trừ những gì procedure đã commit. PostgreSQL cần extension pldebugger, và bạn bật debugger trong Cài đặt."
+            ],
+            "docs": "/mac/debugger"
+        },
+        {
+            "id": "live-messages",
+            "title": "Live Messages",
+            "text": [
+                "Trên máy Mac, theo dõi channel NOTIFY của PostgreSQL, Pub/Sub của Redis và topic Kafka ngay khi tin nhắn tới, tạm dừng để đọc, và gửi tin nhắn thử. Bạn bật tính năng này trong Cài đặt."
+            ],
+            "docs": "/mac/live-messages"
         },
         {
             "id": "iphone",

@@ -1261,10 +1261,6 @@
         {
           "path": "/",
           "section": "features"
-        },
-        {
-          "path": "/features/connections",
-          "section": "top"
         }
       ],
       "aspect": null,
@@ -2238,6 +2234,88 @@
       },
       "legacySource": null
     },
+    "features-schema-table-health": {
+      "kind": "window-whole",
+      "type": "screenshot",
+      "family": "features",
+      "ownerRepo": "web",
+      "slot": true,
+      "handoffPriority": "P2",
+      "usedOn": [
+        {
+          "path": "/features/schema",
+          "section": "table-health"
+        }
+      ],
+      "aspect": null,
+      "priority": false,
+      "theme": "both",
+      "locale": "shared",
+      "mobile": null,
+      "description": {
+        "en": "Table Health on shop (PostgreSQL): the findings by kind, with an unused index selected, what it means and the DROP INDEX statement that fixes it.",
+        "vi": "Table Health trên cơ sở dữ liệu shop (PostgreSQL): các vấn đề xếp theo loại, với một index không dùng tới đang được chọn, ý nghĩa của nó và câu lệnh DROP INDEX để sửa.",
+        "es": "Table Health en shop (PostgreSQL): los hallazgos por tipo, con un índice sin uso seleccionado, qué significa y la instrucción DROP INDEX que lo corrige.",
+        "de": "Table Health für shop (PostgreSQL): die Befunde nach Art, ein ungenutzter Index ist ausgewählt, mit seiner Bedeutung und der DROP-INDEX-Anweisung, die ihn behebt.",
+        "fr": "Table Health sur la base shop (PostgreSQL) : les constats par type, avec un index inutilisé sélectionné, ce que cela signifie et l’instruction DROP INDEX qui le corrige.",
+        "ja": "shop(PostgreSQL)の Table Health：種類別に並んだ検出項目。使われていないインデックスを選択し、その意味と、直すための DROP INDEX 文を表示。",
+        "pt-BR": "Table Health em shop (PostgreSQL): os problemas por tipo, com um índice sem uso selecionado, o que isso significa e a instrução DROP INDEX que o corrige.",
+        "zh-Hans": "shop (PostgreSQL) 上的 Table Health：按类型列出的检查结果，选中了一个未使用的索引，并显示其含义和修复它的 DROP INDEX 语句。",
+        "ko": "shop(PostgreSQL)의 Table Health: 종류별로 정리된 항목. 사용되지 않는 인덱스를 선택해 그 의미와 이를 해결하는 DROP INDEX 문을 표시.",
+        "zh-Hant": "shop (PostgreSQL) 上的 Table Health：依類型列出的檢查結果，選取了一個未使用的索引，並顯示其含義和修正它的 DROP INDEX 陳述式。",
+        "it": "Table Health su shop (PostgreSQL): i problemi divisi per tipo, con un indice inutilizzato selezionato, il suo significato e l’istruzione DROP INDEX che lo risolve.",
+        "id": "Table Health pada shop (PostgreSQL): temuan menurut jenisnya, dengan satu indeks yang tidak terpakai dipilih, artinya, dan pernyataan DROP INDEX yang memperbaikinya."
+      },
+      "alt": {
+        "en": "Table Health in TablePro on a Mac, listing problems in a PostgreSQL database with the SQL that fixes one of them.",
+        "vi": "Table Health trong TablePro trên Mac, liệt kê các vấn đề của một cơ sở dữ liệu PostgreSQL cùng câu lệnh SQL để sửa một vấn đề.",
+        "es": "Table Health en TablePro en un Mac, con los problemas de una base de datos PostgreSQL y el SQL que corrige uno de ellos.",
+        "de": "Table Health in TablePro auf einem Mac listet Probleme in einer PostgreSQL-Datenbank auf, mit dem SQL, das eines davon behebt.",
+        "fr": "Table Health dans TablePro sur Mac, avec la liste des problèmes d’une base PostgreSQL et le SQL qui corrige l’un d’eux.",
+        "ja": "Mac 版 TablePro の Table Health。PostgreSQL データベースの問題の一覧と、そのうち一つを直す SQL が表示されている。",
+        "pt-BR": "Table Health no TablePro em um Mac, listando problemas em um banco de dados PostgreSQL com o SQL que corrige um deles.",
+        "zh-Hans": "Mac 上的 TablePro 中的 Table Health，列出 PostgreSQL 数据库中的问题，并显示修复其中一项的 SQL。",
+        "ko": "Mac용 TablePro의 Table Health. PostgreSQL 데이터베이스의 문제 목록과 그중 하나를 해결하는 SQL이 표시되어 있습니다.",
+        "zh-Hant": "Mac 上的 TablePro 中的 Table Health，列出 PostgreSQL 資料庫中的問題，並顯示修正其中一項的 SQL。",
+        "it": "Table Health in TablePro su un Mac, con l’elenco dei problemi di un database PostgreSQL e l’SQL che ne risolve uno.",
+        "id": "Table Health di TablePro di Mac, menampilkan daftar masalah di database PostgreSQL dan SQL yang memperbaiki salah satunya."
+      },
+      "caption": null,
+      "replacement": {
+        "dir": "public/images/features",
+        "base": "features-schema-table-health"
+      },
+      "status": "supplied",
+      "src": {
+        "light": {
+          "widths": [
+            720,
+            1216,
+            2432
+          ],
+          "formats": [
+            "avif",
+            "webp"
+          ],
+          "width": 2432,
+          "height": 1368
+        },
+        "dark": {
+          "widths": [
+            720,
+            1216,
+            2432
+          ],
+          "formats": [
+            "avif",
+            "webp"
+          ],
+          "width": 2432,
+          "height": 1368
+        }
+      },
+      "legacySource": null
+    },
     "features-import-export-data-files": {
       "kind": "window-whole",
       "type": "screenshot",
@@ -2703,6 +2781,88 @@
       },
       "legacySource": null
     },
+    "features-data-editing-masking": {
+      "kind": "window-whole",
+      "type": "screenshot",
+      "family": "features",
+      "ownerRepo": "web",
+      "slot": true,
+      "handoffPriority": "P2",
+      "usedOn": [
+        {
+          "path": "/features/data-editing",
+          "section": "masking"
+        }
+      ],
+      "aspect": null,
+      "priority": false,
+      "theme": "both",
+      "locale": "shared",
+      "mobile": null,
+      "description": {
+        "en": "shop.users with a masking rule on email: every address in the grid shows its first letter and domain only.",
+        "vi": "shop.users với một quy tắc che cho cột email: mỗi địa chỉ trong data grid chỉ hiện chữ cái đầu và tên miền.",
+        "es": "shop.users con una regla de enmascaramiento en email: cada dirección de la cuadrícula muestra solo su primera letra y el dominio.",
+        "de": "shop.users mit einer Maskierungsregel für email: Jede Adresse im Raster zeigt nur ihren ersten Buchstaben und die Domain.",
+        "fr": "shop.users avec une règle de masquage sur email : chaque adresse de la grille n’affiche que sa première lettre et son domaine.",
+        "ja": "email にマスクのルールを設定した shop.users：グリッドのどのアドレスも、最初の一文字とドメインだけを表示。",
+        "pt-BR": "shop.users com uma regra de mascaramento em email: cada endereço na grade mostra só a primeira letra e o domínio.",
+        "zh-Hans": "shop.users 的 email 列设有遮盖规则：表格中的每个邮箱地址只显示首字母和域名。",
+        "ko": "email에 마스킹 규칙을 적용한 shop.users: 그리드의 모든 주소가 첫 글자와 도메인만 표시.",
+        "zh-Hant": "shop.users 的 email 欄位設有遮蓋規則：表格中的每個電子郵件地址只顯示首字母和網域。",
+        "it": "shop.users con una regola di mascheramento su email: ogni indirizzo nella griglia mostra solo la prima lettera e il dominio.",
+        "id": "shop.users dengan aturan penyamaran pada email: setiap alamat di grid hanya menampilkan huruf pertama dan domainnya."
+      },
+      "alt": {
+        "en": "A users table in TablePro on a Mac with the email addresses masked.",
+        "vi": "Table người dùng trong TablePro trên Mac với các địa chỉ email đã được che.",
+        "es": "Una tabla de usuarios en TablePro en un Mac con las direcciones de correo ocultas.",
+        "de": "Eine Benutzertabelle in TablePro auf einem Mac mit maskierten E-Mail-Adressen.",
+        "fr": "Une table d’utilisateurs dans TablePro sur Mac, avec les adresses e-mail masquées.",
+        "ja": "Mac 版 TablePro の users テーブル。メールアドレスがマスクされている。",
+        "pt-BR": "Uma tabela de usuários no TablePro em um Mac, com os endereços de e-mail mascarados.",
+        "zh-Hans": "Mac 上的 TablePro 中的用户表，邮箱地址已被遮盖。",
+        "ko": "Mac용 TablePro의 users 테이블. 이메일 주소가 마스킹되어 있습니다.",
+        "zh-Hant": "Mac 上的 TablePro 中的使用者資料表，電子郵件地址已被遮蓋。",
+        "it": "Una tabella di utenti in TablePro su un Mac, con gli indirizzi email mascherati.",
+        "id": "Tabel users di TablePro di Mac dengan alamat email yang disamarkan."
+      },
+      "caption": null,
+      "replacement": {
+        "dir": "public/images/features",
+        "base": "features-data-editing-masking"
+      },
+      "status": "supplied",
+      "src": {
+        "light": {
+          "widths": [
+            720,
+            1216,
+            2432
+          ],
+          "formats": [
+            "avif",
+            "webp"
+          ],
+          "width": 2432,
+          "height": 1368
+        },
+        "dark": {
+          "widths": [
+            720,
+            1216,
+            2432
+          ],
+          "formats": [
+            "avif",
+            "webp"
+          ],
+          "width": 2432,
+          "height": 1368
+        }
+      },
+      "legacySource": null
+    },
     "features-schema-copy": {
       "kind": "window-whole",
       "type": "screenshot",
@@ -2712,7 +2872,7 @@
       "handoffPriority": "P2",
       "usedOn": [
         {
-          "path": "/features/schema",
+          "path": "/features/import-export",
           "section": "copy"
         }
       ],
@@ -3218,6 +3378,88 @@
       "replacement": {
         "dir": "public/images/features",
         "base": "features-connections-network"
+      },
+      "status": "supplied",
+      "src": {
+        "light": {
+          "widths": [
+            720,
+            1216,
+            2432
+          ],
+          "formats": [
+            "avif",
+            "webp"
+          ],
+          "width": 2432,
+          "height": 1368
+        },
+        "dark": {
+          "widths": [
+            720,
+            1216,
+            2432
+          ],
+          "formats": [
+            "avif",
+            "webp"
+          ],
+          "width": 2432,
+          "height": 1368
+        }
+      },
+      "legacySource": null
+    },
+    "features-connections-projects": {
+      "kind": "window-whole",
+      "type": "screenshot",
+      "family": "features",
+      "ownerRepo": "web",
+      "slot": true,
+      "handoffPriority": "P2",
+      "usedOn": [
+        {
+          "path": "/features/connections",
+          "section": "top"
+        }
+      ],
+      "aspect": null,
+      "priority": false,
+      "theme": "both",
+      "locale": "shared",
+      "mobile": null,
+      "description": {
+        "en": "The welcome window with a project open: only its connections, in groups with tags and colors, and the project menu in the toolbar.",
+        "vi": "Cửa sổ chào mừng khi đang mở một project: chỉ có connection của project đó, xếp theo nhóm với tag và màu, và menu project trên thanh công cụ.",
+        "es": "La ventana de bienvenida con un proyecto abierto: solo sus conexiones, en grupos con etiquetas y colores, y el menú de proyectos en la barra de herramientas.",
+        "de": "Das Willkommensfenster mit einem geöffneten Projekt: nur dessen Verbindungen, in Gruppen mit Tags und Farben, und das Projektmenü in der Symbolleiste.",
+        "fr": "La fenêtre de bienvenue avec un projet ouvert : uniquement ses connexions, en groupes avec tags et couleurs, et le menu des projets dans la barre d’outils.",
+        "ja": "プロジェクトを開いたウェルカムウィンドウ：そのプロジェクトの接続だけを、タグと色の付いたグループで表示。ツールバーにはプロジェクトメニュー。",
+        "pt-BR": "A janela de boas-vindas com um projeto aberto: só as conexões dele, em grupos com etiquetas e cores, e o menu de projetos na barra de ferramentas.",
+        "zh-Hans": "打开了一个项目的欢迎窗口：只显示该项目的连接，按分组排列并带有标签和颜色，工具栏中有项目菜单。",
+        "ko": "프로젝트를 연 시작 창: 해당 프로젝트의 연결만 태그와 색상이 있는 그룹으로 표시되고, 도구 막대에 프로젝트 메뉴가 있음.",
+        "zh-Hant": "開啟了一個專案的歡迎視窗：只顯示該專案的連線，依群組排列並帶有標籤和顏色，工具列中有專案選單。",
+        "it": "La finestra di benvenuto con un progetto aperto: solo le sue connessioni, in gruppi con tag e colori, e il menu dei progetti nella barra degli strumenti.",
+        "id": "Jendela selamat datang dengan sebuah proyek terbuka: hanya koneksinya, dalam grup dengan tag dan warna, serta menu proyek di toolbar."
+      },
+      "alt": {
+        "en": "The connections of one project in TablePro on a Mac, in groups with tags and colors.",
+        "vi": "Các connection của một project trong TablePro trên Mac, xếp theo nhóm với tag và màu.",
+        "es": "Las conexiones de un proyecto en TablePro en un Mac, en grupos con etiquetas y colores.",
+        "de": "Die Verbindungen eines Projekts in TablePro auf einem Mac, in Gruppen mit Tags und Farben.",
+        "fr": "Les connexions d’un projet dans TablePro sur Mac, en groupes avec tags et couleurs.",
+        "ja": "Mac 版 TablePro に表示された一つのプロジェクトの接続。グループに分かれ、タグと色が付いている。",
+        "pt-BR": "As conexões de um projeto no TablePro em um Mac, em grupos com etiquetas e cores.",
+        "zh-Hans": "Mac 上的 TablePro 中一个项目的连接，按分组排列并带有标签和颜色。",
+        "ko": "Mac용 TablePro에 표시된 한 프로젝트의 연결. 태그와 색상이 있는 그룹으로 정리되어 있습니다.",
+        "zh-Hant": "Mac 上的 TablePro 中一個專案的連線，依群組排列並帶有標籤和顏色。",
+        "it": "Le connessioni di un progetto in TablePro su un Mac, in gruppi con tag e colori.",
+        "id": "Koneksi dari satu proyek di TablePro di Mac, dalam grup dengan tag dan warna."
+      },
+      "caption": null,
+      "replacement": {
+        "dir": "public/images/features",
+        "base": "features-connections-projects"
       },
       "status": "supplied",
       "src": {

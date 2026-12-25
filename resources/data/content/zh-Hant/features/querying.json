@@ -119,6 +119,14 @@
             ]
         },
         {
+            "id": "join-builder",
+            "title": "Join Builder",
+            "text": [
+                "在 Mac 上，選擇資料表和欄位，TablePro 會依外部索引鍵寫出 JOIN；如果兩個資料表只透過第三個資料表關聯，它會自動加入中間的資料表。"
+            ],
+            "docs": "/mac/join-builder"
+        },
+        {
             "id": "iphone",
             "title": "在 iPhone 與 iPad 上",
             "text": [
