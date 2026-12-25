@@ -6,17 +6,17 @@
     },
     "og": {
         "kicker": "",
-        "title": "原生資料庫用戶端。"
+        "title": "為日常工作打造的資料庫用戶端。"
     },
     "hero": {
-        "title": "原生資料庫用戶端。",
-        "subtitle": "採用各平台自身的 UI 工具組建構，用起來與同平台的其他 App 一致。",
+        "title": "為日常工作打造的資料庫用戶端。",
+        "subtitle": "查一列資料，改一個值，執行一條查詢。TablePro 是電腦、平板和手機上的原生 App。",
         "download": "下載",
         "docs": "文件"
     },
     "databases": {
         "title": "支援的資料庫",
-        "more": "等資料庫"
+        "more": "所有資料庫"
     },
     "sponsors": {
         "title": "贊助者",
@@ -29,21 +29,21 @@
         }
     },
     "features": {
-        "title": "資料庫操作",
+        "title": "日常工作，在你的系統上完成",
         "platform": "顯示平台",
         "tabs": "功能",
         "more": "詳細了解「{feature}」",
         "items": {
-            "querying": "編寫 SQL 時依資料庫結構自動完成，執行後在下方查看結果。",
-            "dataEditing": "在表格中編輯儲存格。變更在儲存前不會生效，也可以捨棄這些變更。",
-            "schema": "新增和變更欄位、索引與外部索引鍵。儲存之前不會有任何改動。",
-            "importExport": "將資料表和查詢結果匯出為檔案，也可以匯入 CSV 和 SQL 檔案。",
-            "aiMcp": "在聊天中詢問資料庫相關的問題，或讓程式設計代理透過 MCP 操作資料庫。",
-            "connections": "透過 SSH 和 TLS 連線，並將伺服器儲存為連線。"
+            "querying": "借助來自 schema 的自動完成撰寫 SQL，執行它，速度慢時查看查詢計畫。",
+            "dataEditing": "篩選出需要的列，在表格中編輯，預覽 SQL，然後儲存或捨棄。",
+            "schema": "修改欄位、索引和外部索引鍵，並在執行前查看 SQL。",
+            "importExport": "匯出為 CSV、Excel、JSON、Markdown 或 SQL，並匯入 CSV 和 SQL 檔案。",
+            "aiMcp": "使用你自己的 AI 供應商或本機模型，並讓程式開發代理透過 MCP 使用你的資料庫。",
+            "connections": "透過 SSH（包括跳板主機）連線到內部伺服器，並讓連線在每次變更前詢問，或保持唯讀。"
         }
     },
     "testimonials": {
-        "title": "開發者怎麼說",
+        "title": "使用者怎麼說",
         "lead": "引自公開貼文，每則都附上原文連結。",
         "postOn": "{name} 在 {platform} 上的貼文",
         "translatedFrom": {
@@ -52,14 +52,14 @@
             "zh": "譯自中文"
         },
         "more": {
-            "one": "查看另外 {count} 則開發者評價",
-            "other": "查看另外 {count} 則開發者評價"
+            "one": "查看另外 {count} 則評價",
+            "other": "查看另外 {count} 則評價"
         },
         "fewer": "收合"
     },
     "pricing": {
         "title": "價格方案",
-        "lead": "免費使用，沒有試用期。Pro 和 Team 增加功能，一個授權可在 {deviceLimit} 台 Mac、Windows 或 Linux 電腦上使用。"
+        "lead": "免費使用，沒有試用期。Pro 和 Team 增加功能。"
     },
     "openSource": {
         "title": "開源",
