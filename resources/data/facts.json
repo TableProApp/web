@@ -347,6 +347,21 @@
             "evidence": "linux/crates/app/src/ui/export/dialog.rs:49-67; linux/ROADMAP.md:120 @3d95564ff"
         }
     },
+    "terminal": {
+        "clients": [
+            { "engine": "postgresql", "names": ["psql"], "platforms": ["mac", "windows", "linux"] },
+            { "engine": "mysql", "names": ["mysql", "mariadb"], "platforms": ["mac", "windows", "linux"] },
+            { "engine": "sqlserver", "names": ["sqlcmd"], "platforms": ["mac", "windows", "linux"] },
+            { "engine": "sqlite", "names": ["sqlite3"], "platforms": ["mac", "windows", "linux"] },
+            { "engine": "mongodb", "names": ["mongosh"], "platforms": ["mac", "windows", "linux"] },
+            { "engine": "redis", "names": ["redis-cli"], "platforms": ["mac", "windows", "linux"] },
+            { "engine": "mariadb", "names": ["mariadb", "mysql"], "platforms": ["mac", "windows", "linux"] },
+            { "engine": "oracle", "names": ["sqlplus"], "platforms": ["mac"] },
+            { "engine": "clickhouse", "names": ["clickhouse-client", "clickhouse"], "platforms": ["mac", "windows", "linux"] }
+        ],
+        "enabledByDefault": false,
+        "evidence": "apple/TablePro/Core/Terminal/TerminalCLIRegistry.swift:20-60; core/crates/terminal/src/cli/clients.rs @58cd67d0d3"
+    },
     "backup": {
         "tools": [
             { "id": "pg_dump", "name": "pg_dump", "engines": ["postgresql", "redshift"], "external": true },

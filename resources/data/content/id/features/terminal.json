@@ -1,0 +1,108 @@
+{
+    "seo": {
+        "title": "psql dan mysql di tab, serta baris perintah database",
+        "description": "Buka psql, mysql, redis-cli, dan klien lain di tab, langsung masuk, buka shell di server SSH, serta jalankan kueri dan ekspor dari skrip dengan tablepro."
+    },
+    "og": {
+        "kicker": "Terminal",
+        "title": "Terminal dan baris perintah"
+    },
+    "header": {
+        "title": "Terminal dan baris perintah",
+        "lead": "Buka klien bawaan database Anda di tab, langsung masuk, dan gunakan koneksi tersimpan dari baris perintah.",
+        "docs": "/mac/terminal",
+        "asset": "features-terminal-client"
+    },
+    "bands": [
+        {
+            "id": "client",
+            "also": [
+                "psql",
+                "shell"
+            ],
+            "title": "Klien bawaan database Anda",
+            "text": [
+                "Pilih <ui>Open in psql</ui> di menu <ui>Database</ui>, atau klien lain sesuai database Anda, dan klien itu berjalan pada koneksi yang sedang Anda gunakan. Klien melewati tunnel SSH yang sama, dan kata sandi Anda tidak pernah muncul di baris perintah.",
+                "Jenis tab yang sama juga menjalankan shell biasa. Cari teks dalam keluarannya, lompat antar-prompt, dan klik tautan."
+            ],
+            "notes": [
+                "Tab terminal nonaktif hingga Anda mengaktifkannya di Pengaturan, dan kliennya Anda instal sendiri. Klien untuk Oracle, {oracleClient}, hanya dapat dibuka di Mac.",
+                "Safe Mode bertanya sekali, saat klien dibuka, dan tidak memeriksa apa yang Anda ketik setelahnya. Pada Read-Only, klien tidak dibuka."
+            ],
+            "engines": [
+                {
+                    "label": "Membuka klien untuk:",
+                    "list": "terminalEngines"
+                }
+            ],
+            "docs": "/mac/terminal"
+        },
+        {
+            "id": "run-file",
+            "title": "Jalankan skrip di klien",
+            "text": [
+                "Beberapa skrip hanya berfungsi di klien, misalnya skrip yang memakai <code>\\copy</code> di psql. Buka skrip di tab kueri dan pilih <ui>Run File in psql</ui>: klien menjalankan seluruh file, dan keluarannya tetap ada di tab."
+            ],
+            "notes": [
+                "psql terus berjalan setelah terjadi kesalahan, jadi baca keluarannya untuk memastikan skrip berhasil. Run File tidak tersedia untuk Redis."
+            ],
+            "docs": "/mac/terminal",
+            "asset": "features-terminal-run-file"
+        },
+        {
+            "id": "ssh-shell",
+            "title": "Shell di server",
+            "text": [
+                "Jika koneksi melewati SSH, <ui>Open SSH Shell</ui> membuka shell di server tersebut tanpa perlu masuk lagi.",
+                "Di Mac, Anda juga dapat membukanya saat database sedang mati. Mulai ulang database dari shell, klik <ui>Try Again</ui>, dan lanjutkan pekerjaan Anda."
+            ],
+            "docs": "/mac/terminal"
+        },
+        {
+            "id": "command",
+            "also": [
+                "command-line",
+                "tablepro"
+            ],
+            "title": "Perintah tablepro",
+            "text": [
+                "<code>tablepro query -c Shop \"SELECT …\"</code> menjalankan kueri pada koneksi yang sudah Anda simpan, sehingga tidak ada kata sandi di skrip Anda. Perintah ini juga mencantumkan database dan tabel, menjelaskan struktur tabel, dan mengekspor sebagai CSV, JSON, atau SQL. Kode keluar memberi tahu skrip apa yang salah.",
+                "Perintah ini hanya membaca hingga Anda mengizinkannya menulis pada suatu koneksi."
+            ],
+            "notes": [
+                "Perintah ini berkomunikasi dengan aplikasi melalui server MCP-nya, jadi aktifkan server itu terlebih dahulu. Jumlah baris dibatasi; ekspor tabel besar dari aplikasi."
+            ],
+            "docs": "/mac/command-line",
+            "links": [
+                {
+                    "label": "Yang boleh dilakukan klien MCP",
+                    "href": "/features/ai-mcp#mcp"
+                }
+            ]
+        }
+    ],
+    "more": [
+        {
+            "id": "open",
+            "title": "Buka file dan alamat",
+            "text": [
+                "<code>tablepro schema.sql</code> membuka skrip di tab tanpa menjalankannya. File database atau URL koneksi juga terbuka di aplikasi."
+            ]
+        },
+        {
+            "id": "completion",
+            "title": "Lengkapi dengan Tab",
+            "text": [
+                "<code>tablepro completion</code> mencetak skrip pelengkapan untuk zsh, bash, dan fish, serta untuk PowerShell di Windows."
+            ]
+        },
+        {
+            "id": "ddev",
+            "title": "Proyek DDEV",
+            "text": [
+                "Di Mac, <code>ddev tablepro</code> di folder proyek memulai proyek dan membuka database-nya."
+            ],
+            "docs": "/mac/ddev"
+        }
+    ]
+}

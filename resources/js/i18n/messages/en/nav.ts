@@ -18,6 +18,7 @@ export default {
         importExport: 'Import & export',
         aiMcp: 'AI & MCP',
         connections: 'Connections',
+        terminal: 'Terminal',
         syncTeams: 'Sync & teams',
     },
     databases: 'Databases',

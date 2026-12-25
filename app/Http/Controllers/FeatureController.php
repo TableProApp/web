@@ -14,7 +14,7 @@ use Inertia\Response;
  * The feature hub, `/features`, and the feature pages, `/features/{slug}` (sitemap §A.2, §E.4, §E.8), in every
  * locale their content exists in; `EnsurePageRenders` decides that before this runs.
  *
- * The words every feature page shares are the hub file's `labels`, so the seven pages cannot drift apart. The facts
+ * The words every feature page shares are the hub file's `labels`, so the eight pages cannot drift apart. The facts
  * the copy quotes through `{tokens}` and engine lists arrive as `facts`, only the ones the page names.
  * `components/features/README.md` documents the content schema.
  */

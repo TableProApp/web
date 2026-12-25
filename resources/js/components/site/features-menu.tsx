@@ -23,7 +23,7 @@ interface FeaturesMenuProps {
  * "Features ▾" in the desktop header (sitemap §B.1; design-system §5.3.17).
  *
  * A disclosure, not an ARIA menu: a button with `aria-expanded` that shows a
- * panel of ordinary links (All features, the seven feature pages, and the
+ * panel of ordinary links (All features, the eight feature pages, and the
  * platform pages from data). Links keep their link semantics, Tab moves through
  * them, Escape closes the panel and puts focus back on the button, and a click
  * outside or focus moving outside closes it.

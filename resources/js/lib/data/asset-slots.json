@@ -1766,6 +1766,92 @@
                 "base": "features-connections-network"
             }
         },
+        "features-terminal-client": {
+            "kind": "window-whole",
+            "type": "screenshot",
+            "slot": true,
+            "aspect": null,
+            "priority": false,
+            "theme": "both",
+            "locale": "shared",
+            "mobile": null,
+            "status": "supplied",
+            "src": {
+                "light": {
+                    "widths": [
+                        720,
+                        1216,
+                        2432
+                    ],
+                    "formats": [
+                        "avif",
+                        "webp"
+                    ],
+                    "width": 2432,
+                    "height": 1368
+                },
+                "dark": {
+                    "widths": [
+                        720,
+                        1216,
+                        2432
+                    ],
+                    "formats": [
+                        "avif",
+                        "webp"
+                    ],
+                    "width": 2432,
+                    "height": 1368
+                }
+            },
+            "replacement": {
+                "dir": "public/images/features",
+                "base": "features-terminal-client"
+            }
+        },
+        "features-terminal-run-file": {
+            "kind": "window-whole",
+            "type": "screenshot",
+            "slot": true,
+            "aspect": null,
+            "priority": false,
+            "theme": "both",
+            "locale": "shared",
+            "mobile": null,
+            "status": "supplied",
+            "src": {
+                "light": {
+                    "widths": [
+                        720,
+                        1216,
+                        2432
+                    ],
+                    "formats": [
+                        "avif",
+                        "webp"
+                    ],
+                    "width": 2432,
+                    "height": 1368
+                },
+                "dark": {
+                    "widths": [
+                        720,
+                        1216,
+                        2432
+                    ],
+                    "formats": [
+                        "avif",
+                        "webp"
+                    ],
+                    "width": 2432,
+                    "height": 1368
+                }
+            },
+            "replacement": {
+                "dir": "public/images/features",
+                "base": "features-terminal-run-file"
+            }
+        },
         "features-sync-and-teams-team": {
             "kind": "window-whole",
             "type": "screenshot",

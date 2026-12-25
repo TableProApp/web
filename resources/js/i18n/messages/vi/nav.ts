@@ -11,6 +11,7 @@ export default {
         importExport: 'Import và export',
         aiMcp: 'AI và MCP',
         connections: 'Kết nối',
+        terminal: 'Terminal',
         syncTeams: 'Đồng bộ và làm việc nhóm',
     },
     databases: 'Cơ sở dữ liệu',

@@ -1,0 +1,108 @@
+{
+    "seo": {
+        "title": "탭에서 여는 psql과 mysql, 데이터베이스 명령줄",
+        "description": "psql, mysql, redis-cli 등의 클라이언트를 로그인된 상태로 탭에서 열고, SSH 서버의 셸을 사용하고, tablepro 명령으로 스크립트에서 쿼리하고 내보내세요."
+    },
+    "og": {
+        "kicker": "터미널",
+        "title": "터미널 및 명령줄"
+    },
+    "header": {
+        "title": "터미널 및 명령줄",
+        "lead": "데이터베이스 자체 클라이언트를 로그인된 상태로 탭에서 열고, 저장된 연결을 명령줄에서 사용하세요.",
+        "docs": "/mac/terminal",
+        "asset": "features-terminal-client"
+    },
+    "bands": [
+        {
+            "id": "client",
+            "also": [
+                "psql",
+                "shell"
+            ],
+            "title": "데이터베이스 자체 클라이언트",
+            "text": [
+                "<ui>데이터베이스</ui> (Database) 메뉴에서 <ui>psql에서 열기</ui> (Open in psql)나 사용 중인 데이터베이스의 클라이언트를 선택하면 현재 연결로 클라이언트가 시작됩니다. 같은 SSH 터널을 거치며, 암호는 명령줄에 절대 나타나지 않습니다.",
+                "같은 종류의 탭에서 일반 셸도 실행할 수 있습니다. 출력된 텍스트를 검색하고, 프롬프트 사이를 이동하고, 링크를 클릭하세요."
+            ],
+            "notes": [
+                "터미널 탭은 설정에서 켜기 전까지 꺼져 있으며, 클라이언트는 직접 설치해야 합니다. Oracle용 클라이언트인 {oracleClient}는 Mac에서만 열립니다.",
+                "Safe Mode는 클라이언트를 열 때 한 번 확인하며, 그 후에 입력하는 내용은 검사하지 않습니다. Read-Only에서는 클라이언트가 열리지 않습니다."
+            ],
+            "engines": [
+                {
+                    "label": "열 수 있는 클라이언트:",
+                    "list": "terminalEngines"
+                }
+            ],
+            "docs": "/mac/terminal"
+        },
+        {
+            "id": "run-file",
+            "title": "클라이언트에서 스크립트 실행",
+            "text": [
+                "psql의 <code>\\copy</code>를 사용하는 스크립트처럼 클라이언트에서만 작동하는 스크립트가 있습니다. 스크립트를 쿼리 탭에서 열고 <ui>psql에서 파일 실행</ui> (Run File in psql)을 선택하면 클라이언트가 파일 전체를 실행하고 출력은 탭에 남습니다."
+            ],
+            "notes": [
+                "psql은 오류가 나도 계속 진행하므로, 제대로 실행되었는지 출력에서 확인하세요. Redis에는 파일 실행 기능이 없습니다."
+            ],
+            "docs": "/mac/terminal",
+            "asset": "features-terminal-run-file"
+        },
+        {
+            "id": "ssh-shell",
+            "title": "서버의 셸",
+            "text": [
+                "SSH를 거치는 연결에서는 <ui>SSH 셸 열기</ui> (Open SSH Shell)로 다시 로그인하지 않고 해당 서버의 셸을 열 수 있습니다.",
+                "Mac에서는 데이터베이스가 중단되었을 때도 열 수 있습니다. 셸에서 데이터베이스를 다시 시작하고 <ui>다시 시도</ui> (Try Again)를 클릭한 다음 하던 작업을 이어가세요."
+            ],
+            "docs": "/mac/terminal"
+        },
+        {
+            "id": "command",
+            "also": [
+                "command-line",
+                "tablepro"
+            ],
+            "title": "tablepro 명령",
+            "text": [
+                "<code>tablepro query -c Shop \"SELECT …\"</code>는 저장된 연결에서 쿼리를 실행하므로 스크립트에 암호를 적어 둘 필요가 없습니다. 데이터베이스와 테이블을 나열하고, 테이블 구조를 보여 주고, CSV, JSON, SQL로 내보낼 수도 있습니다. 문제가 생기면 스크립트가 종료 코드로 원인을 알 수 있습니다.",
+                "연결에 쓰기를 허용하기 전까지는 읽기만 합니다."
+            ],
+            "notes": [
+                "이 명령은 앱의 MCP 서버를 통해 앱과 통신하므로 먼저 MCP 서버를 켜세요. 행 수에는 제한이 있으니 큰 테이블은 앱에서 내보내세요."
+            ],
+            "docs": "/mac/command-line",
+            "links": [
+                {
+                    "label": "MCP 클라이언트에 허용되는 작업",
+                    "href": "/features/ai-mcp#mcp"
+                }
+            ]
+        }
+    ],
+    "more": [
+        {
+            "id": "open",
+            "title": "파일과 주소 열기",
+            "text": [
+                "<code>tablepro schema.sql</code>은 스크립트를 실행하지 않고 탭에서 엽니다. 데이터베이스 파일이나 연결 URL도 앱에서 열립니다."
+            ]
+        },
+        {
+            "id": "completion",
+            "title": "Tab 키로 자동 완성",
+            "text": [
+                "<code>tablepro completion</code>은 zsh, bash, fish용 자동 완성 스크립트를 출력하며, Windows에서는 PowerShell용도 출력합니다."
+            ]
+        },
+        {
+            "id": "ddev",
+            "title": "DDEV 프로젝트",
+            "text": [
+                "Mac에서는 프로젝트 폴더에서 <code>ddev tablepro</code>를 실행하면 프로젝트가 시작되고 해당 데이터베이스가 열립니다."
+            ],
+            "docs": "/mac/ddev"
+        }
+    ]
+}

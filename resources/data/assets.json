@@ -3822,6 +3822,170 @@
       },
       "legacySource": null
     },
+    "features-terminal-client": {
+      "kind": "window-whole",
+      "type": "screenshot",
+      "family": "features",
+      "ownerRepo": "web",
+      "slot": true,
+      "handoffPriority": "P2",
+      "usedOn": [
+        {
+          "path": "/features/terminal",
+          "section": "top"
+        }
+      ],
+      "aspect": null,
+      "priority": false,
+      "theme": "both",
+      "locale": "shared",
+      "mobile": null,
+      "description": {
+        "en": "psql in a tab beside the orders table, signed in to the shop database: \\d order_items, then revenue by order status.",
+        "vi": "psql trong một tab cạnh table orders, đã đăng nhập vào cơ sở dữ liệu shop: \\d order_items, rồi doanh thu theo trạng thái đơn hàng.",
+        "es": "psql en una pestaña junto a la tabla orders, con la sesión iniciada en la base de datos shop: \\d order_items y después los ingresos por estado de pedido.",
+        "de": "psql in einem Tab neben der Tabelle orders, angemeldet an der Datenbank shop: \\d order_items, dann der Umsatz nach Bestellstatus.",
+        "fr": "psql dans un onglet à côté de la table orders, connecté à la base shop : \\d order_items, puis le chiffre d’affaires par statut de commande.",
+        "ja": "orders テーブルの隣のタブで psql を開き、shop データベースにサインインした状態：\\d order_items に続けて、注文ステータス別の売上を表示。",
+        "pt-BR": "psql em uma aba ao lado da tabela orders, conectado ao banco de dados shop: \\d order_items e, depois, a receita por status do pedido.",
+        "zh-Hans": "orders 表旁的标签页中打开了 psql，已登录 shop 数据库：先运行 \\d order_items，再按订单状态统计收入。",
+        "ko": "orders 테이블 옆 탭에서 shop 데이터베이스에 로그인된 psql: \\d order_items와 주문 상태별 매출.",
+        "zh-Hant": "orders 資料表旁的分頁中開啟了 psql，已登入 shop 資料庫：先執行 \\d order_items，再依訂單狀態統計營收。",
+        "it": "psql in una scheda accanto alla tabella orders, connesso al database shop: \\d order_items, poi il fatturato per stato dell’ordine.",
+        "id": "psql di tab di samping tabel orders, sudah masuk ke database shop: \\d order_items, lalu pendapatan menurut status pesanan."
+      },
+      "alt": {
+        "en": "psql open in a tab in TablePro on a Mac, showing the columns of a table and the result of a query.",
+        "vi": "psql mở trong một tab của TablePro trên Mac, hiển thị các cột của một table và kết quả của một query.",
+        "es": "psql abierto en una pestaña de TablePro en un Mac, con las columnas de una tabla y el resultado de una consulta.",
+        "de": "psql in einem Tab in TablePro auf einem Mac, mit den Spalten einer Tabelle und dem Ergebnis einer Abfrage.",
+        "fr": "psql ouvert dans un onglet de TablePro sur Mac, avec les colonnes d’une table et le résultat d’une requête.",
+        "ja": "Mac 版 TablePro のタブで開いた psql。テーブルのカラムとクエリの結果が表示されている。",
+        "pt-BR": "psql aberto em uma aba do TablePro em um Mac, com as colunas de uma tabela e o resultado de uma consulta.",
+        "zh-Hans": "Mac 上的 TablePro 在标签页中打开 psql，显示一张表的列和一条查询的结果。",
+        "ko": "Mac용 TablePro의 탭에 열린 psql. 테이블의 컬럼과 쿼리 결과가 표시되어 있습니다.",
+        "zh-Hant": "Mac 上的 TablePro 在分頁中開啟 psql，顯示一張資料表的欄位和一個查詢的結果。",
+        "it": "psql aperto in una scheda di TablePro su un Mac, con le colonne di una tabella e il risultato di una query.",
+        "id": "psql terbuka di tab TablePro di Mac, menampilkan kolom sebuah tabel dan hasil kueri."
+      },
+      "caption": null,
+      "replacement": {
+        "dir": "public/images/features",
+        "base": "features-terminal-client"
+      },
+      "status": "supplied",
+      "src": {
+        "light": {
+          "widths": [
+            720,
+            1216,
+            2432
+          ],
+          "formats": [
+            "avif",
+            "webp"
+          ],
+          "width": 2432,
+          "height": 1368
+        },
+        "dark": {
+          "widths": [
+            720,
+            1216,
+            2432
+          ],
+          "formats": [
+            "avif",
+            "webp"
+          ],
+          "width": 2432,
+          "height": 1368
+        }
+      },
+      "legacySource": null
+    },
+    "features-terminal-run-file": {
+      "kind": "window-whole",
+      "type": "screenshot",
+      "family": "features",
+      "ownerRepo": "web",
+      "slot": true,
+      "handoffPriority": "P2",
+      "usedOn": [
+        {
+          "path": "/features/terminal",
+          "section": "run-file"
+        }
+      ],
+      "aspect": null,
+      "priority": false,
+      "theme": "both",
+      "locale": "shared",
+      "mobile": null,
+      "description": {
+        "en": "monthly-report.sql after Run File in psql: revenue by country, the best sellers, and the \\copy that wrote orders.csv, with psql Exited, exit code 0.",
+        "vi": "monthly-report.sql sau khi chọn Run File in psql: doanh thu theo quốc gia, các sản phẩm bán chạy nhất và lệnh \\copy đã ghi file orders.csv, kèm dòng psql Exited, exit code 0.",
+        "es": "monthly-report.sql después de Run File in psql: los ingresos por país, los más vendidos y el \\copy que escribió orders.csv, con psql Exited, código de salida 0.",
+        "de": "monthly-report.sql nach Run File in psql: Umsatz nach Land, die meistverkauften Produkte und das \\copy, das orders.csv geschrieben hat, mit psql Exited, Exit-Code 0.",
+        "fr": "monthly-report.sql après Run File in psql : le chiffre d’affaires par pays, les meilleures ventes et le \\copy qui a écrit orders.csv, avec psql Exited, code de sortie 0.",
+        "ja": "Run File in psql で実行した後の monthly-report.sql：国別の売上、売れ筋商品、orders.csv を書き出した \\copy。psql Exited と終了コード 0 も表示。",
+        "pt-BR": "monthly-report.sql depois de Run File in psql: receita por país, os mais vendidos e o \\copy que gravou orders.csv, com psql Exited, código de saída 0.",
+        "zh-Hans": "运行 Run File in psql 后的 monthly-report.sql：按国家统计的收入、最畅销商品，以及写出 orders.csv 的 \\copy，并显示 psql Exited，退出代码为 0。",
+        "ko": "psql에서 파일 실행 (Run File in psql) 후의 monthly-report.sql: 국가별 매출, 가장 많이 팔린 상품, orders.csv를 저장한 \\copy, 그리고 psql Exited와 종료 코드 0.",
+        "zh-Hant": "執行 Run File in psql 後的 monthly-report.sql：依國家統計的營收、最暢銷商品，以及寫出 orders.csv 的 \\copy，並顯示 psql Exited，結束代碼為 0。",
+        "it": "monthly-report.sql dopo Run File in psql: fatturato per paese, i prodotti più venduti e il \\copy che ha scritto orders.csv, con psql Exited, codice di uscita 0.",
+        "id": "monthly-report.sql setelah Run File in psql: pendapatan per negara, produk terlaris, dan \\copy yang menulis orders.csv, dengan psql Exited, kode keluar 0."
+      },
+      "alt": {
+        "en": "The output of a script that ran in psql in TablePro on a Mac: two tables of results and an export.",
+        "vi": "Output của một script chạy trong psql trong TablePro trên Mac: hai bảng kết quả và một lần export.",
+        "es": "La salida de un script ejecutado en psql en TablePro en un Mac: dos tablas de resultados y una exportación.",
+        "de": "Die Ausgabe eines Skripts, das in TablePro auf einem Mac in psql gelaufen ist: zwei Ergebnistabellen und ein Export.",
+        "fr": "La sortie d’un script exécuté dans psql, dans TablePro sur Mac : deux tableaux de résultats et un export.",
+        "ja": "Mac 版 TablePro の psql で実行したスクリプトの出力。結果の表が二つと、エクスポートが一つ表示されている。",
+        "pt-BR": "A saída de um script executado no psql no TablePro em um Mac: duas tabelas de resultados e uma exportação.",
+        "zh-Hans": "Mac 上的 TablePro 在 psql 中运行脚本后的输出：两个结果表和一次导出。",
+        "ko": "Mac용 TablePro의 psql에서 실행한 스크립트의 출력. 결과 표 두 개와 내보내기 한 건이 표시되어 있습니다.",
+        "zh-Hant": "Mac 上的 TablePro 在 psql 中執行指令碼後的輸出：兩個結果表和一次匯出。",
+        "it": "L’output di uno script eseguito in psql in TablePro su un Mac: due tabelle di risultati e un’esportazione.",
+        "id": "Keluaran skrip yang dijalankan di psql di TablePro di Mac: dua tabel hasil dan sebuah ekspor."
+      },
+      "caption": null,
+      "replacement": {
+        "dir": "public/images/features",
+        "base": "features-terminal-run-file"
+      },
+      "status": "supplied",
+      "src": {
+        "light": {
+          "widths": [
+            720,
+            1216,
+            2432
+          ],
+          "formats": [
+            "avif",
+            "webp"
+          ],
+          "width": 2432,
+          "height": 1368
+        },
+        "dark": {
+          "widths": [
+            720,
+            1216,
+            2432
+          ],
+          "formats": [
+            "avif",
+            "webp"
+          ],
+          "width": 2432,
+          "height": 1368
+        }
+      },
+      "legacySource": null
+    },
     "features-sync-and-teams-team": {
       "kind": "window-whole",
       "type": "screenshot",

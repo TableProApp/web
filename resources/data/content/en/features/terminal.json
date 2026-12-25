@@ -1,0 +1,108 @@
+{
+    "seo": {
+        "title": "psql and mysql in a tab, and a database command line",
+        "description": "Open psql, mysql, redis-cli and other clients in a tab, already signed in, get a shell on your SSH server, and query or export from scripts with tablepro."
+    },
+    "og": {
+        "kicker": "Terminal",
+        "title": "Terminal and command line"
+    },
+    "header": {
+        "title": "Terminal and command line",
+        "lead": "Open your database’s own client in a tab, already signed in, and use your saved connections from the command line.",
+        "docs": "/mac/terminal",
+        "asset": "features-terminal-client"
+    },
+    "bands": [
+        {
+            "id": "client",
+            "also": [
+                "psql",
+                "shell"
+            ],
+            "title": "Your database’s own client",
+            "text": [
+                "Choose <ui>Open in psql</ui> in the <ui>Database</ui> menu, or whichever client your database has, and it starts on the connection you are using. It goes through the same SSH tunnel, and your password never appears on a command line.",
+                "The same kind of tab runs an ordinary shell. Find text in what it printed, jump between prompts and click links."
+            ],
+            "notes": [
+                "Terminal tabs are off until you turn them on in Settings, and you install the client yourself. The one for Oracle, {oracleClient}, opens only on the Mac.",
+                "Safe Mode asks once, when the client opens, and does not check what you type after that. On Read-Only the client does not open."
+            ],
+            "engines": [
+                {
+                    "label": "Opens the client of:",
+                    "list": "terminalEngines"
+                }
+            ],
+            "docs": "/mac/terminal"
+        },
+        {
+            "id": "run-file",
+            "title": "Run a script in the client",
+            "text": [
+                "Some scripts only work in the client, such as one that uses <code>\\copy</code> in psql. Open the script in a query tab and choose <ui>Run File in psql</ui>: the client runs the whole file, and its output stays in the tab."
+            ],
+            "notes": [
+                "psql goes on after an error, so read the output to see whether it worked. There is no Run File for Redis."
+            ],
+            "docs": "/mac/terminal",
+            "asset": "features-terminal-run-file"
+        },
+        {
+            "id": "ssh-shell",
+            "title": "A shell on the server",
+            "text": [
+                "When a connection goes through SSH, <ui>Open SSH Shell</ui> gives you a shell on that server, without signing in again.",
+                "On the Mac you can open it when the database is down, too. Restart the database from the shell, click <ui>Try Again</ui>, and carry on where you were."
+            ],
+            "docs": "/mac/terminal"
+        },
+        {
+            "id": "command",
+            "also": [
+                "command-line",
+                "tablepro"
+            ],
+            "title": "The tablepro command",
+            "text": [
+                "<code>tablepro query -c Shop \"SELECT …\"</code> runs a query on a connection you have saved, so no password sits in your script. It also lists databases and tables, describes a table, and exports as CSV, JSON or SQL. Exit codes tell a script what went wrong.",
+                "It only reads until you let it write on a connection."
+            ],
+            "notes": [
+                "The command talks to the app through its MCP server, so turn that on first. The number of rows is limited; export a large table from the app."
+            ],
+            "docs": "/mac/command-line",
+            "links": [
+                {
+                    "label": "What MCP clients may do",
+                    "href": "/features/ai-mcp#mcp"
+                }
+            ]
+        }
+    ],
+    "more": [
+        {
+            "id": "open",
+            "title": "Open files and addresses",
+            "text": [
+                "<code>tablepro schema.sql</code> opens a script in a tab without running it. A database file or a connection URL opens in the app too."
+            ]
+        },
+        {
+            "id": "completion",
+            "title": "Complete with Tab",
+            "text": [
+                "<code>tablepro completion</code> prints a completion script for zsh, bash and fish, and for PowerShell on Windows."
+            ]
+        },
+        {
+            "id": "ddev",
+            "title": "DDEV projects",
+            "text": [
+                "On a Mac, <code>ddev tablepro</code> in a project’s folder starts the project and opens its database."
+            ],
+            "docs": "/mac/ddev"
+        }
+    ]
+}

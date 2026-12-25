@@ -37,6 +37,10 @@
             "summary": "通过 SSH 和隧道访问私有服务器，使用云账户登录，并从其他应用导入连接。"
         },
         {
+            "slug": "terminal",
+            "summary": "在标签页中打开 psql、mysql 等客户端，无需再次登录，并在脚本中用 tablepro 命令查询。"
+        },
+        {
             "slug": "sync-and-teams",
             "summary": "通过 iCloud 或 TablePro Sync 同步连接，以文件形式共享，并向团队发布连接和查询。"
         }

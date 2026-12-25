@@ -3,7 +3,7 @@
 namespace App\Support\Content\Slugs;
 
 /**
- * The slugs `/features/{slug}` answers for: the seven feature pages of the
+ * The slugs `/features/{slug}` answers for: the eight feature pages of the
  * sitemap (§A.2), in the Features menu's order (§B.1).
  *
  * A slug renders only in the locales where
@@ -23,6 +23,7 @@ final class FeatureSlugs
         'import-export',
         'ai-mcp',
         'connections',
+        'terminal',
         'sync-and-teams',
     ];
 }
