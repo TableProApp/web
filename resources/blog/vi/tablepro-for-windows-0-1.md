@@ -2,7 +2,7 @@
 slug: tablepro-for-windows-0-1
 title: "TablePro cho Windows 0.1: Microsoft Store và 13 database"
 description: Bản TablePro đầu tiên cho Windows đã có trên Microsoft Store. Xem và sửa bảng, chạy SQL, vẽ ER diagram trên 13 loại database.
-date: 2026-12-29
+date: 2026-12-25
 release: "TablePro for Windows 0.1"
 author: TablePro Team
 tags: [release, sql-editor, connections, mcp]

@@ -2,7 +2,7 @@
 slug: tablepro-for-windows-0-1
 title: "TablePro for Windows 0.1: Microsoft Store and 13 Engines"
 description: The first TablePro for Windows is in the Microsoft Store. Browse and edit tables, run SQL and draw ER diagrams on 13 database engines.
-date: 2026-12-29
+date: 2026-12-25
 release: "TablePro for Windows 0.1"
 author: TablePro Team
 tags: [release, sql-editor, connections, mcp]
