@@ -139,7 +139,7 @@
     },
     "features-querying-insights": {
         "alt": {
-            "ko": "최근 7일의 Query Insights. Most Run, Slowest, Got Slower 목록 위에 일별 성공 및 실패 쿼리 차트가 있고, 한 쿼리 형태가 Got Slower로 표시됩니다."
+            "ko": "Mac에서 본 최근 7일간의 Query Insights. 쿼리 126개, 실패 1.6%, 일별 성공 및 실패 쿼리 차트와 Most Run 목록이 표시됩니다."
         },
         "caption": null
     },
@@ -157,7 +157,7 @@
     },
     "features-schema-compare-sync": {
         "alt": {
-            "ko": "shop과 shop_staging 간의 Compare & Sync. 길이가 다른 열과 스크립트에서 보류된 DROP COLUMN이 나열됩니다."
+            "ko": "Mac에서 shop과 shop_staging을 비교한 Compare & Sync. 테이블 두 개가 다르고, 스크립트는 열 타입을 변경하며, DROP COLUMN은 데이터 손실 경고와 함께 보류되어 있습니다."
         },
         "caption": null
     },
@@ -276,9 +276,10 @@
         "caption": null
     },
     "features-sync-and-teams-team": {
-        "description": {
-            "ko": "사이드바의 Team Library. 팀원이 게시한 연결과 저장된 쿼리, 각 쿼리를 마지막으로 변경한 사람이 표시됩니다."
-        }
+        "alt": {
+            "ko": "Mac용 TablePro 사이드바의 Team Library. 저장된 쿼리 6개에 각각 마지막으로 변경한 팀원이 표시되고, 그중 하나가 결과와 함께 열려 있습니다."
+        },
+        "caption": null
     },
     "mac-query-insights": {
         "alt": {

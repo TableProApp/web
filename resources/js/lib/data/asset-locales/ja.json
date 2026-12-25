@@ -139,7 +139,7 @@
     },
     "features-querying-insights": {
         "alt": {
-            "ja": "過去 7 日間の Query Insights。Most Run、Slowest、Got Slower のリストの上に日ごとの成功・失敗クエリのグラフがあり、一つのクエリ形式が Got Slower と表示されています。"
+            "ja": "Mac での過去 7 日間の Query Insights。クエリ 126 件、失敗 1.6%、日ごとの成功と失敗のグラフ、Most Run の一覧が表示されています。"
         },
         "caption": null
     },
@@ -157,7 +157,7 @@
     },
     "features-schema-compare-sync": {
         "alt": {
-            "ja": "shop と shop_staging の Compare & Sync。長さの異なる列と、スクリプトへの追加を保留された DROP COLUMN が表示されています。"
+            "ja": "Mac での shop から shop_staging への Compare & Sync。2 つのテーブルに違いがあり、スクリプトは列の型を変更し、DROP COLUMN はデータ損失の警告付きで保留されています。"
         },
         "caption": null
     },
@@ -276,9 +276,10 @@
         "caption": null
     },
     "features-sync-and-teams-team": {
-        "description": {
-            "ja": "サイドバーの Team Library。メンバーが公開した接続と保存済みクエリ、各クエリを最後に変更した人が表示されています。"
-        }
+        "alt": {
+            "ja": "Mac 版 TablePro のサイドバーにある Team Library。保存済みクエリ 6 件に最後に変更したメンバーの名前が付き、そのうち 1 件が結果とともに開かれています。"
+        },
+        "caption": null
     },
     "mac-query-insights": {
         "alt": {

@@ -139,7 +139,7 @@
     },
     "features-querying-insights": {
         "alt": {
-            "vi": "Query Insights trong 7 ngày qua, với biểu đồ số query thành công và thất bại mỗi ngày phía trên các mục Most Run, Slowest và Got Slower, trong đó một dạng query được đánh dấu Got Slower."
+            "vi": "Query Insights trong 7 ngày gần nhất trên máy Mac: 126 query, 1,6% lỗi, biểu đồ số query thành công và lỗi theo ngày, và danh sách Most Run."
         },
         "caption": null
     },
@@ -157,7 +157,7 @@
     },
     "features-schema-compare-sync": {
         "alt": {
-            "vi": "Compare & Sync giữa shop và shop_staging, liệt kê một cột có độ dài khác nhau và một lệnh DROP COLUMN chưa được đưa vào script."
+            "vi": "Compare & Sync từ shop sang shop_staging trên máy Mac: hai bảng khác nhau, script đổi kiểu một cột, còn lệnh DROP COLUMN bị giữ lại kèm cảnh báo mất dữ liệu."
         },
         "caption": null
     },
@@ -276,9 +276,10 @@
         "caption": null
     },
     "features-sync-and-teams-team": {
-        "description": {
-            "vi": "Team Library trong sidebar: connection và query đã lưu do thành viên trong nhóm chia sẻ, kèm người sửa gần nhất của từng query."
-        }
+        "alt": {
+            "vi": "Team Library trong sidebar của TablePro trên máy Mac: sáu query đã lưu, mỗi query kèm tên thành viên sửa gần nhất, và một query đang mở cùng kết quả."
+        },
+        "caption": null
     },
     "mac-query-insights": {
         "alt": {

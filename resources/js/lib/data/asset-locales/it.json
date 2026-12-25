@@ -139,7 +139,7 @@
     },
     "features-querying-insights": {
         "alt": {
-            "it": "Query Insights degli ultimi 7 giorni, con un grafico delle query riuscite e fallite per giorno sopra gli elenchi Most Run, Slowest e Got Slower, dove una forma di query è contrassegnata Got Slower."
+            "it": "Query Insights degli ultimi 7 giorni su un Mac: 126 query, 1,6% non riuscite, un grafico delle query riuscite e non riuscite al giorno e l'elenco Most Run."
         },
         "caption": null
     },
@@ -157,7 +157,7 @@
     },
     "features-schema-compare-sync": {
         "alt": {
-            "it": "Compare & Sync tra shop e shop_staging, con una colonna di lunghezza diversa e un DROP COLUMN trattenuto dallo script."
+            "it": "Compare & Sync da shop a shop_staging su un Mac: due tabelle differiscono, lo script cambia il tipo di una colonna e un DROP COLUMN è trattenuto con un avviso di perdita di dati."
         },
         "caption": null
     },
@@ -276,9 +276,10 @@
         "caption": null
     },
     "features-sync-and-teams-team": {
-        "description": {
-            "it": "La Team Library nella barra laterale: connessioni e query salvate pubblicate dai compagni di team, con chi ha modificato per ultimo ogni query."
-        }
+        "alt": {
+            "it": "La Team Library nella barra laterale di TablePro su un Mac: sei query salvate, ciascuna con il collega che l'ha modificata per ultimo, e una aperta con il suo risultato."
+        },
+        "caption": null
     },
     "mac-query-insights": {
         "alt": {

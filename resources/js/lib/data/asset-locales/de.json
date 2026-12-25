@@ -139,7 +139,7 @@
     },
     "features-querying-insights": {
         "alt": {
-            "de": "Abfrageanalyse der letzten 7 Tage: Diagramm erfolgreicher und fehlgeschlagener Abfragen pro Tag über den Listen Häufigste, Langsamste und Langsamer geworden; eine Abfrageform ist als Langsamer geworden markiert."
+            "de": "Query Insights der letzten 7 Tage auf einem Mac: 126 Abfragen, 1,6 % fehlgeschlagen, ein Diagramm erfolgreicher und fehlgeschlagener Abfragen pro Tag und die Liste Most Run."
         },
         "caption": null
     },
@@ -157,7 +157,7 @@
     },
     "features-schema-compare-sync": {
         "alt": {
-            "de": "Vergleichen und synchronisieren zwischen shop und shop_staging mit einer Spalte unterschiedlicher Länge und einem vom Skript zurückgehaltenen DROP COLUMN."
+            "de": "Compare & Sync von shop nach shop_staging auf einem Mac: Zwei Tabellen unterscheiden sich, das Skript ändert einen Spaltentyp, und ein DROP COLUMN wird mit einer Warnung vor Datenverlust zurückgehalten."
         },
         "caption": null
     },
@@ -276,9 +276,10 @@
         "caption": null
     },
     "features-sync-and-teams-team": {
-        "description": {
-            "de": "Die Team Library in der Seitenleiste: von Teammitgliedern veröffentlichte Verbindungen und gespeicherte Abfragen, mit der Angabe, wer jede Abfrage zuletzt geändert hat."
-        }
+        "alt": {
+            "de": "Die Team Library in der Seitenleiste von TablePro auf einem Mac: sechs gespeicherte Abfragen, jeweils mit dem Teammitglied, das sie zuletzt geändert hat, eine davon mit Ergebnis geöffnet."
+        },
+        "caption": null
     },
     "mac-query-insights": {
         "alt": {
