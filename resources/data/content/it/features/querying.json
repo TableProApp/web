@@ -33,7 +33,7 @@
             "id": "history",
             "title": "Parametri, cronologia e query salvate",
             "text": [
-                "Scrivi <code>:customer_id</code> e TablePro chiede il valore prima di eseguire la query. Cerca nella cronologia per testo, origine, errori o intervallo di tempo: conserva {historyEntries} voci per {historyDays} giorni e non si sincronizza mai.",
+                "Scrivi <code>:customer_id</code> e TablePro chiede il valore prima di eseguire la query. Cerca nella cronologia per testo, origine, errori o intervallo di tempo: conserva {historyEntries} voci per {historyDays} giorni. iCloud non la sincronizza mai; TablePro Sync sì, cifrata end-to-end.",
                 "Salva le query che riutilizzi oppure collega alla barra laterale una cartella di file <code>.sql</code>, con aggiornamenti bidirezionali e stato Git."
             ],
             "notes": [

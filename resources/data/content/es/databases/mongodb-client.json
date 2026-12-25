@@ -30,7 +30,7 @@
             "title": "Conectar",
             "text": [
                 "Introduce un host o una lista <code>host:port</code> de replica set, o pega una URL <code>mongodb://</code> o <code>mongodb+srv://</code>. Inicia sesión con SCRAM-SHA-1, SCRAM-SHA-256, X.509 o AWS IAM, con <ui>Auth Database</ui> configurado con la base de datos que define tu usuario.",
-                "Un host terminado en <code>.mongodb.net</code> activa SRV y TLS, como exige MongoDB Atlas; añade primero tu dirección IP a la lista de acceso del clúster, o la conexión agotará el tiempo. Las conexiones nuevas empiezan sin TLS, y Preferred se comporta como Required. Read Preference y Write Concern se configuran por conexión."
+                "Un host terminado en <code>.mongodb.net</code> activa SRV y TLS, como exige MongoDB Atlas; añade primero tu dirección IP a la lista de acceso del clúster, o la conexión agotará el tiempo. En Windows, conéctate a un único servidor: Atlas, las direcciones SRV y los replica sets aún no son compatibles allí. Las conexiones nuevas empiezan sin TLS, y Preferred se comporta como Required. Read Preference y Write Concern se configuran por conexión."
             ],
             "notes": [
                 "Con un túnel SSH solo se usa el primer host de la lista, así que el descubrimiento del replica set y la conmutación por error se desactivan durante esa sesión."

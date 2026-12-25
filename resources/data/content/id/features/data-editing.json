@@ -26,7 +26,7 @@
                 "Ikuti kunci asing ke barisnya atau pratinjau di tempat, dan buka nilai JSON dalam tampilan pohon."
             ],
             "notes": [
-                "Filter tersimpan dan aturan sorotan tetap di Mac tempat Anda membuatnya."
+                "Filter tersimpan dan aturan sorotan tetap di komputer tempat Anda membuatnya."
             ],
             "docs": "/mac/filter"
         },
@@ -50,10 +50,10 @@
             "id": "safe-mode",
             "title": "Safe Mode",
             "text": [
-                "Beri setiap koneksi sebuah level. Default-nya, {macSafeModeDefault}, menjalankan pernyataan tanpa bertanya; Ask First mengonfirmasi perubahan, Ask with Touch ID or Password juga memastikan bahwa itu Anda, dan Read-Only memblokir penulisan. Sebuah sakelar membuat kedua level Ask juga mencakup pembacaan. DROP, TRUNCATE, dan DELETE tanpa WHERE selalu meminta konfirmasi. Safe Mode gratis."
+                "Beri setiap koneksi sebuah level. Default-nya, {macSafeModeDefault}, menjalankan pernyataan tanpa bertanya; Ask First mengonfirmasi perubahan, Ask with Touch ID or Password juga memastikan bahwa itu Anda, dan Read-Only memblokir penulisan. Sebuah sakelar membuat kedua level Ask juga mencakup pembacaan. DROP, TRUNCATE, dan DELETE tanpa WHERE selalu meminta konfirmasi. UPDATE tanpa WHERE tidak, jadi gunakan Ask First jika hal itu penting. Safe Mode gratis."
             ],
             "notes": [
-                "Windows menawarkan {windowsSafeModeLevels}, dan Linux {linuxSafeModeLevels}. iPhone dan iPad menawarkan {iosSafeModeLevels}."
+                "Windows menawarkan {windowsSafeModeLevels}, dan Linux {linuxSafeModeLevels}. Keduanya juga meminta konfirmasi sebelum UPDATE tanpa WHERE. iPhone dan iPad menawarkan {iosSafeModeLevels}."
             ],
             "docs": "/mac/safe-mode",
             "asset": "features-data-editing-safe-mode"

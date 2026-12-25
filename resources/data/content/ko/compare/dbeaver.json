@@ -32,7 +32,7 @@
         },
         "queryBuilder": {
             "label": "시각적 쿼리 빌더",
-            "tablepro": "없음"
+            "tablepro": "Mac에서는 Build Join Query로 테이블과 열을 고르면 외래 키를 바탕으로 조인을 작성. 완전한 쿼리 디자이너는 없음"
         },
         "scheduler": {
             "label": "예약 작업",
@@ -83,7 +83,7 @@
                 "href": null
             },
             {
-                "text": "<link>AI 어시스턴트와 MCP 서버</link>는 Mac 앱에서 무료입니다. AI 제공업체를 선택할 수 있으며 MCP 서버를 통해 Claude Code나 Cursor 같은 클라이언트가 비밀번호를 보지 않고 저장된 연결을 사용할 수 있습니다.",
+                "text": "<link>AI 어시스턴트와 MCP 서버</link>는 무료입니다. AI 제공업체를 선택할 수 있으며 MCP 서버를 통해 Claude Code나 Cursor 같은 클라이언트가 비밀번호를 보지 않고 저장된 연결을 사용할 수 있습니다.",
                 "cite": [],
                 "feature": null,
                 "href": "/features/ai-mcp"
@@ -112,7 +112,7 @@
                 "href": "/databases"
             },
             {
-                "text": "시각적 쿼리 빌더나 작업 스케줄러는 없습니다.",
+                "text": "완전한 시각적 쿼리 디자이너나 작업 스케줄러는 없습니다.",
                 "cite": [],
                 "feature": null,
                 "href": null
@@ -128,7 +128,7 @@
             "DBeaver를 삭제하기 전에 암호가 있던 연결을 열어 암호가 이전되었는지 확인합니다."
         ],
         "after": [
-            "SQL 스크립트, 쿼리 기록, 키보드 단축키는 DBeaver에 남습니다."
+            "저장된 쿼리는 함께 이전됩니다. 쿼리 기록은 DBeaver에 남습니다."
         ],
         "docs": "/mac/switch"
     },

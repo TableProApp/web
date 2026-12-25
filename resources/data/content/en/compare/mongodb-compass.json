@@ -109,7 +109,7 @@
                 "href": null
             },
             {
-                "text": "The <link>AI assistant</link> works with the AI provider you choose, in the cloud or on your Mac, and the MCP server lets outside AI clients use your saved connections. Both are free. Compass’s AI features use Azure OpenAI.",
+                "text": "The <link>AI assistant</link> works with the AI provider you choose, in the cloud or on your computer, and the MCP server lets outside AI clients use your saved connections. Both are free. Compass’s AI features use Azure OpenAI.",
                 "cite": [
                     "cells.ai"
                 ],
@@ -117,7 +117,7 @@
                 "href": "/features/ai-mcp"
             },
             {
-                "text": "Each connection has a <link>Safe Mode</link> level. On MongoDB, every statement counts as a write, so the stricter levels confirm or block each one.",
+                "text": "Each connection has a <link>Safe Mode</link> level. A single plain call such as db.orders.find() counts as a read. A script with variables or a loop counts as a write, so the stricter levels confirm or block it.",
                 "cite": [],
                 "feature": null,
                 "href": "/features/data-editing#safe-mode"
@@ -167,7 +167,7 @@
         {
             "id": "ai",
             "question": "Which AI does each use?",
-            "answer": "Compass’s natural language queries and its assistant use Azure OpenAI, and you can turn AI features off in its settings. TablePro’s AI assistant uses the provider you choose, including a model on your Mac, and is free in the Mac app. <link>Read about AI in TablePro</link>.",
+            "answer": "Compass’s natural language queries and its assistant use Azure OpenAI, and you can turn AI features off in its settings. TablePro’s AI assistant uses the provider you choose, including a model on your computer, and is free. <link>Read about AI in TablePro</link>.",
             "href": "/features/ai-mcp"
         }
     ],

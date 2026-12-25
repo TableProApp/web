@@ -60,7 +60,7 @@
             "nav": "離開裝置的內容",
             "title": "您的資料庫流量從不經過 TablePro",
             "text": [
-                "除了傳到您的資料庫伺服器和 SSH 主機的內容，各款 App 傳送的全部內容如下。"
+                "除了傳到您的資料庫伺服器和 SSH 主機的內容，各款 App 傳送的內容如下。"
             ],
             "table": {
                 "caption": "App 傳送什麼、何時傳送，以及如何關閉",
@@ -72,7 +72,7 @@
                 ],
                 "rows": [
                     [
-                        "PostHog，來自 Mac 和 Linux",
+                        "PostHog，來自 Mac、Windows 和 Linux",
                         "使用事件，從不包含主機名稱、使用者名稱、密碼、查詢或資料列",
                         "預設開啟",
                         "App 隱私權設定中的<ui>分享使用資料</ui>（Share Usage Data）"
@@ -97,7 +97,7 @@
                     ],
                     [
                         "您的 AI 供應商",
-                        "您的問題、綱要以及目前涉及的查詢",
+                        "您的問題、綱要以及目前涉及的查詢。只有在您允許或讓它執行查詢時才包含資料列",
                         "您向助理提問時",
                         "不加入任何供應商"
                     ],
@@ -118,6 +118,18 @@
                         "您發佈的連線和已儲存查詢，伺服器可以讀取，密碼採端對端加密",
                         "您發佈時",
                         "不發佈任何內容"
+                    ],
+                    [
+                        "分享連結，位於 TablePro 的伺服器",
+                        "您選擇分享的查詢、標題和資料列。隱藏的欄位從不傳送，遮蓋的欄位只傳送遮蓋後的值",
+                        "您建立連結時",
+                        "撤銷連結"
+                    ],
+                    [
+                        "updates.tablepro.app",
+                        "您的 IP 位址，用於取得 Mac 上的外掛清單和 AI 模型清單",
+                        "Mac App 啟動時，以及您使用 Claude、OpenAI、Gemini、xAI 或 Meta 時",
+                        "移除該 AI 供應商；組織可以關閉外掛清單"
                     ]
                 ]
             },
@@ -160,7 +172,7 @@
                     [
                         "助理，使用雲端供應商",
                         "您的供應商，依其條款處理",
-                        "只有在您允許時才會傳送結果列。"
+                        "只有在您允許，或您讓助理執行查詢時，才會傳送結果列。"
                     ],
                     [
                         "助理，使用本機模型",
@@ -233,7 +245,7 @@
             "nav": "Safe Mode",
             "title": "每個連線都有自己的 Safe Mode 等級",
             "text": [
-                "Mac 上的等級為 {macSafeModeLevels}：Ask First 在寫入前詢問，Ask with Touch ID or Password 還會驗證是您本人，Read-Only 拒絕寫入。開啟一個開關後，兩個 Ask 等級也會確認讀取。在任何等級下，DROP、TRUNCATE 和無 WHERE 的 DELETE 都會先詢問。",
+                "Mac 上的等級為 {macSafeModeLevels}：Ask First 在寫入前詢問，Ask with Touch ID or Password 還會驗證是您本人，Read-Only 拒絕寫入。開啟一個開關後，兩個 Ask 等級也會確認讀取。在任何等級下，DROP、TRUNCATE 和無 WHERE 的 DELETE 都會先詢問；在 Windows 和 Linux 上，無 WHERE 的 UPDATE 也會先詢問。",
                 "Windows 上為 {windowsSafeModeLevels}，Linux 上為 {linuxSafeModeLevels}，iPhone 與 iPad 上為 {iosSafeModeLevels}。組織可以為其 Mac 強制設定最低等級。"
             ],
             "notes": [

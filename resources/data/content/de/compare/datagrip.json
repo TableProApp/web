@@ -86,7 +86,7 @@
                 "href": null
             },
             {
-                "text": "TablePros <link>KI-Assistent</link> ist in der Mac-App kostenlos; du wählst einen Cloud-Anbieter oder ein lokales Modell. Anbietergebühren können anfallen. JetBrains AI hat ein Guthabenkontingent und akzeptiert deinen eigenen Anbieterschlüssel oder ein lokales Modell.",
+                "text": "TablePros <link>KI-Assistent</link> ist kostenlos; du wählst einen Cloud-Anbieter oder ein lokales Modell. Anbietergebühren können anfallen. JetBrains AI hat ein Guthabenkontingent und akzeptiert deinen eigenen Anbieterschlüssel oder ein lokales Modell.",
                 "cite": [
                     "cells.ai"
                 ],
@@ -94,7 +94,7 @@
                 "href": "/features/ai-mcp"
             },
             {
-                "text": "Beide haben einen MCP-Server. <link>Der von TablePro</link> ist kostenlos, lauscht nur auf deinem Mac und lässt jede Verbindung festlegen, was externe Apps dürfen: Blocked, Read Only oder Read & Write.",
+                "text": "Beide haben einen MCP-Server. <link>Der von TablePro</link> ist kostenlos, lauscht nur auf deinem Computer und lässt jede Verbindung festlegen, was externe Apps dürfen: Blocked, Read Only oder Read & Write.",
                 "cite": [
                     "cells.mcp"
                 ],
@@ -144,7 +144,7 @@
             "Öffne vor dem Entfernen von DataGrip eine Verbindung mit Passwort, um dessen Übernahme zu prüfen."
         ],
         "after": [
-            "Konsolen, Scratch-Dateien, Abfrageverlauf und Tastenkürzel bleiben in DataGrip.",
+            "Gespeicherte Abfragen werden übernommen. Dein Abfrageverlauf und deine Scratch-Dateien bleiben in DataGrip.",
             "Passwörter, die DataGrip mit einem Master-Passwort schützt, lassen sich nicht lesen. Diese Verbindungen werden ohne Passwörter übernommen; du trägst sie in TablePro ein."
         ],
         "docs": "/mac/switch"

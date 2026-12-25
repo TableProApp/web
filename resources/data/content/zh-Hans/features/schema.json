@@ -63,7 +63,7 @@
             "id": "copy",
             "title": "在数据库间复制表",
             "text": [
-                "检查 DDL、行数和类型转换后，Copy To 将表及其数据移到另一个数据库，也可跨引擎。转换可能丢失约束：MariaDB <code>ENUM</code> 会变为 PostgreSQL <code>VARCHAR</code>。Duplicate Database 和 Transfer To 同样免费。"
+                "检查 DDL、行数和类型转换后，Copy To 将表及其数据移到另一个数据库，也可跨引擎。转换可能丢失约束：MariaDB <code>ENUM</code> 会变为 PostgreSQL <code>VARCHAR</code>。Duplicate Database 同样免费。"
             ],
             "docs": "/mac/copy",
             "asset": "features-schema-copy"

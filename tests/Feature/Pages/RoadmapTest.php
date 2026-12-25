@@ -71,6 +71,7 @@ it('gives each item in Now a status, limits platforms to the ones that differ, a
         ->and($items->map(fn(array $item): array => $item['platforms'])->filter()->all())->toBe([
             'mac-speed' => ['mac'],
             'ios-app' => ['ios'],
+            'edit-without-primary-key' => ['windows', 'linux', 'ios'],
             'linux-windows-parity' => ['linux', 'windows'],
             'android-app' => ['android'],
         ])

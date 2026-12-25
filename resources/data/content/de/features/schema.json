@@ -63,7 +63,7 @@
             "id": "copy",
             "title": "Tabellen zwischen Datenbanken kopieren",
             "text": [
-                "Copy To überträgt Tabellen und ihre Daten in eine andere Datenbank, auch zwischen Engines, nachdem du DDL, Zeilenzahlen und Typkonvertierungen geprüft hast. Eine Konvertierung kann eine Bedingung verlieren: Aus MariaDB <code>ENUM</code> wird PostgreSQL <code>VARCHAR</code>. Duplicate Database und Transfer To sind ebenfalls kostenlos."
+                "Copy To überträgt Tabellen und ihre Daten in eine andere Datenbank, auch zwischen Engines, nachdem du DDL, Zeilenzahlen und Typkonvertierungen geprüft hast. Eine Konvertierung kann eine Bedingung verlieren: Aus MariaDB <code>ENUM</code> wird PostgreSQL <code>VARCHAR</code>. Duplicate Database ist ebenfalls kostenlos."
             ],
             "docs": "/mac/copy",
             "asset": "features-schema-copy"

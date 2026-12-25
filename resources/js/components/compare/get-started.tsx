@@ -21,7 +21,7 @@ export default function GetStarted({ labels, location, hubLink = true }: GetStar
         <Section id="get-started" title={labels.sections.cta} width="text">
             <p className="type-body text-foreground">{labels.cta.body}</p>
             <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-4">
-                <LocaleLink href="/download" onClick={() => trackDownload(location, 'mac')} className={buttonClasses('primary', 'md')}>
+                <LocaleLink href="/download" onClick={() => trackDownload(location)} className={buttonClasses('primary', 'md')}>
                     {m.nav.download}
                 </LocaleLink>
                 <LocaleLink href="/pricing" className={textLinkClasses('standalone')}>

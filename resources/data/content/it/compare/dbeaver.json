@@ -32,7 +32,7 @@
         },
         "queryBuilder": {
             "label": "Generatore visuale di query",
-            "tablepro": "Non disponibile"
+            "tablepro": "Sul Mac, Build Join Query ti fa scegliere tabelle e colonne e scrive i join a partire dalle chiavi esterne. Non c’è un designer di query completo"
         },
         "scheduler": {
             "label": "Attività pianificate",
@@ -83,7 +83,7 @@
                 "href": null
             },
             {
-                "text": "L’<link>assistente IA e il server MCP</link> sono gratuiti nell’app Mac. Scegli il provider IA, e il server MCP permette a client come Claude Code o Cursor di usare le connessioni salvate senza vedere una password.",
+                "text": "L’<link>assistente IA e il server MCP</link> sono gratuiti. Scegli il provider IA, e il server MCP permette a client come Claude Code o Cursor di usare le connessioni salvate senza vedere una password.",
                 "cite": [],
                 "feature": null,
                 "href": "/features/ai-mcp"
@@ -112,7 +112,7 @@
                 "href": "/databases"
             },
             {
-                "text": "Non ci sono né un generatore visuale di query né un pianificatore di attività.",
+                "text": "Non ci sono né un designer visuale di query completo né un pianificatore di attività.",
                 "cite": [],
                 "feature": null,
                 "href": null
@@ -128,7 +128,7 @@
             "Prima di rimuovere DBeaver, apri una connessione che aveva una password per verificarne il trasferimento."
         ],
         "after": [
-            "Script SQL, cronologia delle query e scorciatoie da tastiera restano in DBeaver."
+            "Le query salvate vengono trasferite. La cronologia delle query resta in DBeaver."
         ],
         "docs": "/mac/switch"
     },

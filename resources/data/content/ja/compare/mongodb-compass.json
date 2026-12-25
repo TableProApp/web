@@ -109,7 +109,7 @@
                 "href": null
             },
             {
-                "text": "<link>AI アシスタント</link>はクラウドでも Mac 上でも選んだ AI プロバイダーで動き、MCP サーバーを通じて外部の AI クライアントが保存済みの接続を使えます。どちらも無料です。Compass の AI 機能は Azure OpenAI を使います。",
+                "text": "<link>AI アシスタント</link>はクラウドでもコンピューター上でも選んだ AI プロバイダーで動き、MCP サーバーを通じて外部の AI クライアントが保存済みの接続を使えます。どちらも無料です。Compass の AI 機能は Azure OpenAI を使います。",
                 "cite": [
                     "cells.ai"
                 ],
@@ -117,7 +117,7 @@
                 "href": "/features/ai-mcp"
             },
             {
-                "text": "各接続に <link>Safe Mode</link> レベルがあります。MongoDB ではすべてのステートメントが書き込みとして扱われるため、厳しいレベルでは一つずつ確認または拒否します。",
+                "text": "各接続に <link>Safe Mode</link> レベルがあります。db.orders.find() のような単独の呼び出しは読み取りとして扱われます。変数やループを含むスクリプトは書き込みとして扱われるため、厳しいレベルでは確認または拒否します。",
                 "cite": [],
                 "feature": null,
                 "href": "/features/data-editing#safe-mode"
@@ -167,7 +167,7 @@
         {
             "id": "ai",
             "question": "それぞれどの AI を使いますか？",
-            "answer": "Compass の自然言語クエリとアシスタントは Azure OpenAI を使い、設定で AI 機能をオフにできます。TablePro の AI アシスタントは Mac 上のモデルを含め選んだプロバイダーを使い、Mac アプリで無料です。<link>TablePro の AI について</link>。",
+            "answer": "Compass の自然言語クエリとアシスタントは Azure OpenAI を使い、設定で AI 機能をオフにできます。TablePro の AI アシスタントは コンピューター上のモデルを含め選んだプロバイダーを使い、無料です。<link>TablePro の AI について</link>。",
             "href": "/features/ai-mcp"
         }
     ],

@@ -109,7 +109,7 @@
                 "href": null
             },
             {
-                "text": "Der <link>KI-Assistent</link> arbeitet mit einem KI-Anbieter deiner Wahl, in der Cloud oder auf deinem Mac, und mit dem MCP-Server nutzen externe KI-Clients deine gespeicherten Verbindungen. Beides ist kostenlos. Die KI-Funktionen von Compass nutzen Azure OpenAI.",
+                "text": "Der <link>KI-Assistent</link> arbeitet mit einem KI-Anbieter deiner Wahl, in der Cloud oder auf deinem Computer, und mit dem MCP-Server nutzen externe KI-Clients deine gespeicherten Verbindungen. Beides ist kostenlos. Die KI-Funktionen von Compass nutzen Azure OpenAI.",
                 "cite": [
                     "cells.ai"
                 ],
@@ -117,7 +117,7 @@
                 "href": "/features/ai-mcp"
             },
             {
-                "text": "Jede Verbindung hat eine <link>Safe Mode</link>-Stufe. Bei MongoDB zählt jede Anweisung als Schreibzugriff, daher bestätigen oder blockieren die strengeren Stufen jede einzelne.",
+                "text": "Jede Verbindung hat eine <link>Safe Mode</link>-Stufe. Ein einzelner einfacher Aufruf wie db.orders.find() zählt als Lesezugriff. Ein Skript mit Variablen oder einer Schleife zählt als Schreibzugriff, daher verlangen die strengeren Stufen eine Bestätigung oder blockieren es.",
                 "cite": [],
                 "feature": null,
                 "href": "/features/data-editing#safe-mode"
@@ -167,7 +167,7 @@
         {
             "id": "ai",
             "question": "Welche KI nutzen die beiden?",
-            "answer": "Die Abfragen in natürlicher Sprache und der Assistent von Compass nutzen Azure OpenAI, und du kannst die KI-Funktionen in den Einstellungen abschalten. Der KI-Assistent von TablePro nutzt den Anbieter deiner Wahl, auch ein Modell auf deinem Mac, und ist in der Mac-App kostenlos. <link>Mehr zu KI in TablePro</link>.",
+            "answer": "Die Abfragen in natürlicher Sprache und der Assistent von Compass nutzen Azure OpenAI, und du kannst die KI-Funktionen in den Einstellungen abschalten. Der KI-Assistent von TablePro nutzt den Anbieter deiner Wahl, auch ein Modell auf deinem Computer, und ist kostenlos. <link>Mehr zu KI in TablePro</link>.",
             "href": "/features/ai-mcp"
         }
     ],

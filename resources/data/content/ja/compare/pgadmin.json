@@ -125,7 +125,7 @@
                 "href": "/features/data-editing#safe-mode"
             },
             {
-                "text": "<link>MCP サーバー</link>を通じて、Claude Code や Cursor などの AI クライアントがパスワードを見ずに保存済みの接続を使えます。Mac アプリで無料です。",
+                "text": "<link>MCP サーバー</link>を通じて、Claude Code や Cursor などの AI クライアントがパスワードを見ずに保存済みの接続を使えます。無料です。",
                 "cite": [],
                 "feature": null,
                 "href": "/features/ai-mcp"
@@ -183,13 +183,13 @@
         {
             "id": "ai",
             "question": "どちらにも AI アシスタントがありますか？",
-            "answer": "はい。pgAdmin の Query Tool は自然言語から SQL を書き、AI Reports はセキュリティ、パフォーマンス、設計を診断します。プロバイダーは Anthropic、OpenAI、または Ollama や Docker Model Runner によるローカルモデルです。TablePro の AI アシスタントも Mac アプリで無料でプロバイダーを選べ、さらに外部の AI クライアント向けに MCP サーバーがあります。<link>TablePro の AI について</link>。",
+            "answer": "はい。pgAdmin の Query Tool は自然言語から SQL を書き、AI Reports はセキュリティ、パフォーマンス、設計を診断します。プロバイダーは Anthropic、OpenAI、または Ollama や Docker Model Runner によるローカルモデルです。TablePro の AI アシスタントも無料でプロバイダーを選べ、さらに外部の AI クライアント向けに MCP サーバーがあります。<link>TablePro の AI について</link>。",
             "href": "/features/ai-mcp"
         },
         {
             "id": "web",
             "question": "pgAdmin サーバーのように、チームで TablePro を共有できますか？",
-            "answer": "ブラウザーでは共有できません。TablePro は各 Mac で動作します。接続は接続ファイルで共有するか、Team プランの Team Catalog と Team Library で共有します。<link>共有について</link>。",
+            "answer": "ブラウザーでは共有できません。TablePro はそれぞれのコンピューターで動作します。接続は接続ファイルで共有するか、Team プランの Team Catalog と Team Library で共有します。<link>共有について</link>。",
             "href": "/features/sync-and-teams"
         }
     ],

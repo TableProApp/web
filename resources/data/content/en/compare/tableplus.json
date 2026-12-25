@@ -28,7 +28,7 @@
     "rows": {
         "diagram": {
             "label": "Schema diagram",
-            "tablepro": "A read-only ER diagram, exported as PNG or SQL"
+            "tablepro": "An ER diagram you can edit, exported as PNG, SVG, PDF, Mermaid or Graphviz DOT, free"
         },
         "excelExport": {
             "label": "Export to Excel",
@@ -36,7 +36,7 @@
         },
         "safeMode": {
             "label": "Safe Mode",
-            "tablepro": "Per connection, from Silent to Read-Only, with Touch ID on the stricter levels"
+            "tablepro": "Per connection, from Off to Read-Only, with Touch ID on the stricter levels"
         },
         "setapp": {
             "label": "Setapp",
@@ -118,16 +118,10 @@
         "intro": "",
         "items": [
             {
-                "text": "TablePro’s separate <link>iPhone and iPad app</link> has fewer features than the Mac app: no AI assistant, MCP server or autocomplete.",
+                "text": "TablePro’s separate <link>iPhone and iPad app</link> has fewer features than the Mac app: no AI assistant, MCP server or ER diagram.",
                 "cite": [],
                 "feature": null,
                 "href": "/ios"
-            },
-            {
-                "text": "TablePro is not a schema designer: its ER diagram is a read-only snapshot of the current schema.",
-                "cite": [],
-                "feature": null,
-                "href": null
             },
             {
                 "text": "TablePlus licenses keep working after their year of updates. TablePro one-time purchases do not expire and include every update. TablePro subscriptions lock paid features when they end; the free app keeps working.",
@@ -140,14 +134,14 @@
     "switching": {
         "intro": "Import TablePlus connections, including the Setapp edition’s. TablePlus can stay closed, and its files are not changed.",
         "steps": [
-            "In TablePro, choose <ui>File > Import > Import from Other App…</ui>",
+            "In TablePro, choose <ui>File > Import > Import from Another App…</ui>",
             "Select TablePlus. Turn on <ui>Include passwords</ui> to read saved passwords from the macOS Keychain.",
             "macOS asks for your login password once for each saved password. Choose <ui>Always Allow</ui> on each prompt.",
-            "Review the list, decide what happens to any duplicates, and click <ui>Import</ui>. Groups, SSH tunnels and connection colors come across. A connection to an engine TablePro does not support arrives unchecked.",
+            "Review the list, decide what happens to any duplicates, and click <ui>Import</ui>. Groups, SSH tunnels, connection colors and saved queries come across. A connection to an engine TablePro does not support arrives unchecked.",
             "Before you remove TablePlus, open a connection that had a password to check that it came across."
         ],
         "after": [
-            "Saved queries, query history and keyboard shortcuts stay in TablePlus.",
+            "Your query history stays in TablePlus.",
             "A connection set to ask for its password every time arrives set to prompt for the password."
         ],
         "docs": "/mac/switch"

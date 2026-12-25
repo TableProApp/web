@@ -1,7 +1,7 @@
 {
     "seo": {
         "title": "TablePro vs phpMyAdmin: desktop or browser",
-        "description": "phpMyAdmin runs on a web server and opens in a browser. TablePro runs on your Mac and connects directly or over SSH. Compare databases, setup and access."
+        "description": "phpMyAdmin runs on a web server and opens in a browser. TablePro runs on your computer and connects directly or over SSH. Compare databases, setup and access."
     },
     "og": {
         "kicker": "Compare",
@@ -29,7 +29,7 @@
     "rows": {
         "cpanel": {
             "label": "Included in cPanel",
-            "tablepro": "No. It runs on your Mac and connects to the server"
+            "tablepro": "No. It runs on your computer and connects to the server"
         },
         "languages": {
             "label": "Interface languages",
@@ -103,7 +103,7 @@
         "intro": "",
         "items": [
             {
-                "text": "Nothing is installed on the server. TablePro runs on your Mac and connects to MySQL directly or through an <link>SSH tunnel</link>, with jump hosts on the Mac.",
+                "text": "Nothing is installed on the server. TablePro runs on your computer and connects to MySQL directly or through an <link>SSH tunnel</link>, with jump hosts on the Mac.",
                 "cite": [],
                 "feature": null,
                 "href": "/features/connections#network"
@@ -140,7 +140,7 @@
         "intro": "",
         "items": [
             {
-                "text": "TablePro needs a way to reach the database: its port open to your Mac, or SSH access to the server. If your hosting plan offers neither, phpMyAdmin is the way in.",
+                "text": "TablePro needs a way to reach the database: its port open to your computer, or SSH access to the server. If your hosting plan offers neither, phpMyAdmin is the way in.",
                 "cite": [],
                 "feature": null,
                 "href": null

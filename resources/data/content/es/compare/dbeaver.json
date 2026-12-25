@@ -32,7 +32,7 @@
         },
         "queryBuilder": {
             "label": "Generador visual de consultas",
-            "tablepro": "No disponible"
+            "tablepro": "En el Mac, Build Join Query permite elegir tablas y columnas y escribe los joins a partir de las claves foráneas. No hay un diseñador de consultas completo"
         },
         "scheduler": {
             "label": "Tareas programadas",
@@ -83,7 +83,7 @@
                 "href": null
             },
             {
-                "text": "El <link>asistente de IA y el servidor MCP</link> son gratis en la app para Mac. Tú eliges el proveedor de IA, y el servidor MCP permite que clientes como Claude Code o Cursor usen tus conexiones guardadas sin ver ninguna contraseña.",
+                "text": "El <link>asistente de IA y el servidor MCP</link> son gratis. Tú eliges el proveedor de IA, y el servidor MCP permite que clientes como Claude Code o Cursor usen tus conexiones guardadas sin ver ninguna contraseña.",
                 "cite": [],
                 "feature": null,
                 "href": "/features/ai-mcp"
@@ -112,7 +112,7 @@
                 "href": "/databases"
             },
             {
-                "text": "No hay generador visual de consultas ni programador de tareas.",
+                "text": "No hay un diseñador visual de consultas completo ni programador de tareas.",
                 "cite": [],
                 "feature": null,
                 "href": null
@@ -128,7 +128,7 @@
             "Antes de eliminar DBeaver, abre una conexión que tenía contraseña para comprobar que se ha transferido."
         ],
         "after": [
-            "Los scripts SQL, el historial de consultas y los atajos de teclado se quedan en DBeaver."
+            "Las consultas guardadas se transfieren. El historial de consultas se queda en DBeaver."
         ],
         "docs": "/mac/switch"
     },

@@ -33,7 +33,7 @@
             "id": "history",
             "title": "Parameter, riwayat, dan kueri tersimpan",
             "text": [
-                "Tulis <code>:customer_id</code> dan TablePro meminta nilainya sebelum kueri dijalankan. Cari riwayat Anda berdasarkan teks, sumber, kegagalan, atau rentang waktu: riwayat menyimpan {historyEntries} entri selama {historyDays} hari dan tidak pernah disinkronkan.",
+                "Tulis <code>:customer_id</code> dan TablePro meminta nilainya sebelum kueri dijalankan. Cari riwayat Anda berdasarkan teks, sumber, kegagalan, atau rentang waktu: riwayat menyimpan {historyEntries} entri selama {historyDays} hari. iCloud tidak pernah menyinkronkannya; TablePro Sync menyinkronkannya, terenkripsi end-to-end.",
                 "Simpan kueri yang Anda gunakan kembali, atau tautkan folder file <code>.sql</code> ke sidebar, dengan pembaruan dua arah dan status Git."
             ],
             "notes": [

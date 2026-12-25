@@ -33,6 +33,11 @@
             ],
             "docs": "Plugins and driver updates"
         },
+        "windows": {
+            "title": "On Windows",
+            "text": "The Windows app connects to {engines}.",
+            "link": "Install on Windows"
+        },
         "linux": {
             "title": "On Linux",
             "tested": "The Linux app is tested with {engines}.",

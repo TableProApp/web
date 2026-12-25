@@ -26,7 +26,7 @@
                 "跟随外键访问引用行，或就地预览；JSON 值可在树状视图中打开。"
             ],
             "notes": [
-                "已保存的筛选和高亮规则保留在创建它们的 Mac 上。"
+                "已保存的筛选和高亮规则保留在创建它们的电脑上。"
             ],
             "docs": "/mac/filter"
         },
@@ -50,10 +50,10 @@
             "id": "safe-mode",
             "title": "Safe Mode",
             "text": [
-                "为每个连接选择级别。默认级别 {macSafeModeDefault} 无需确认即执行语句；Ask First 确认更改，Ask with Touch ID or Password 还会验证是您本人，Read-Only 阻止写入。打开一个开关后，两个 Ask 级别也会确认读取。DROP、TRUNCATE 和不带 WHERE 的 DELETE 始终需要确认。Safe Mode 免费。"
+                "为每个连接选择级别。默认级别 {macSafeModeDefault} 无需确认即执行语句；Ask First 确认更改，Ask with Touch ID or Password 还会验证是您本人，Read-Only 阻止写入。打开一个开关后，两个 Ask 级别也会确认读取。DROP、TRUNCATE 和不带 WHERE 的 DELETE 始终需要确认。不带 WHERE 的 UPDATE 则不会，需要防范时请使用 Ask First。Safe Mode 免费。"
             ],
             "notes": [
-                "Windows 提供 {windowsSafeModeLevels}，Linux 提供 {linuxSafeModeLevels}。iPhone 和 iPad 提供 {iosSafeModeLevels}。"
+                "Windows 提供 {windowsSafeModeLevels}，Linux 提供 {linuxSafeModeLevels}。两者在执行不带 WHERE 的 UPDATE 前也会询问。iPhone 和 iPad 提供 {iosSafeModeLevels}。"
             ],
             "docs": "/mac/safe-mode",
             "asset": "features-data-editing-safe-mode"

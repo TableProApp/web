@@ -30,7 +30,7 @@
             "title": "Kết nối",
             "text": [
                 "Nhập host hoặc danh sách <code>host:port</code> của replica set, hoặc dán URL <code>mongodb://</code> hay <code>mongodb+srv://</code>. Đăng nhập bằng SCRAM-SHA-1, SCRAM-SHA-256, X.509 hoặc AWS IAM, với <ui>Auth Database</ui> đặt thành cơ sở dữ liệu định nghĩa user của bạn.",
-                "Host có đuôi <code>.mongodb.net</code> sẽ bật SRV và TLS, đúng như MongoDB Atlas yêu cầu; hãy thêm địa chỉ IP của bạn vào danh sách truy cập của cluster trước, nếu không kết nối sẽ bị timeout. Connection mới để TLS tắt, và Ưu tiên (Preferred) hoạt động như Required. Read Preference và Write Concern được đặt cho từng connection."
+                "Host có đuôi <code>.mongodb.net</code> sẽ bật SRV và TLS, đúng như MongoDB Atlas yêu cầu; hãy thêm địa chỉ IP của bạn vào danh sách truy cập của cluster trước, nếu không kết nối sẽ bị timeout. Trên Windows, hãy kết nối tới một server đơn: Atlas, địa chỉ SRV và replica set chưa được hỗ trợ ở đó. Connection mới để TLS tắt, và Ưu tiên (Preferred) hoạt động như Required. Read Preference và Write Concern được đặt cho từng connection."
             ],
             "notes": [
                 "Khi đi qua SSH tunnel, chỉ host đầu tiên trong danh sách được dùng, nên việc tự phát hiện replica set và failover bị tắt trong phiên đó."

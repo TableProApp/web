@@ -60,7 +60,7 @@
             "nav": "离开设备的内容",
             "title": "您的数据库流量从不经过 TablePro",
             "text": [
-                "除了发往您的数据库服务器和 SSH 主机的内容，各款 App 发送的全部内容如下。"
+                "除了发往您的数据库服务器和 SSH 主机的内容，各款 App 发送的内容如下。"
             ],
             "table": {
                 "caption": "App 发送什么、何时发送，以及如何关闭",
@@ -72,7 +72,7 @@
                 ],
                 "rows": [
                     [
-                        "PostHog，来自 Mac 和 Linux",
+                        "PostHog，来自 Mac、Windows 和 Linux",
                         "使用事件，从不包含主机名、用户名、密码、查询或行数据",
                         "默认开启",
                         "App 隐私设置中的<ui>共享使用数据</ui>（Share Usage Data）"
@@ -97,7 +97,7 @@
                     ],
                     [
                         "您的 AI 提供商",
-                        "您的问题、结构以及当前涉及的查询",
+                        "您的问题、结构以及当前涉及的查询。只有在您允许或让它运行查询时才包含行数据",
                         "您向助手提问时",
                         "不添加任何提供商"
                     ],
@@ -118,6 +118,18 @@
                         "您发布的连接和已保存查询，服务器可以读取，密码端到端加密",
                         "您发布时",
                         "不发布任何内容"
+                    ],
+                    [
+                        "共享链接，位于 TablePro 的服务器",
+                        "您选择共享的查询、标题和行。隐藏的列从不发送，遮盖的列只发送遮盖后的值",
+                        "您创建链接时",
+                        "撤销链接"
+                    ],
+                    [
+                        "updates.tablepro.app",
+                        "您的 IP 地址，用于获取 Mac 上的插件列表和 AI 模型列表",
+                        "Mac 应用启动时，以及您使用 Claude、OpenAI、Gemini、xAI 或 Meta 时",
+                        "移除该 AI 提供商；组织可以关闭插件列表"
                     ]
                 ]
             },
@@ -160,7 +172,7 @@
                     [
                         "助手，使用云端提供商",
                         "您的提供商，按其条款处理",
-                        "只有在您允许时才会发送结果行。"
+                        "只有在您允许，或您让助手运行查询时，才会发送结果行。"
                     ],
                     [
                         "助手，使用本地模型",
@@ -233,7 +245,7 @@
             "nav": "Safe Mode",
             "title": "每个连接都有自己的 Safe Mode 级别",
             "text": [
-                "Mac 上的级别为 {macSafeModeLevels}：Ask First 在写入前询问，Ask with Touch ID or Password 还会验证是您本人，Read-Only 拒绝写入。打开一个开关后，两个 Ask 级别也会确认读取。在任何级别下，DROP、TRUNCATE 和无 WHERE 的 DELETE 都会先询问。",
+                "Mac 上的级别为 {macSafeModeLevels}：Ask First 在写入前询问，Ask with Touch ID or Password 还会验证是您本人，Read-Only 拒绝写入。打开一个开关后，两个 Ask 级别也会确认读取。在任何级别下，DROP、TRUNCATE 和无 WHERE 的 DELETE 都会先询问；在 Windows 和 Linux 上，无 WHERE 的 UPDATE 也会先询问。",
                 "Windows 上为 {windowsSafeModeLevels}，Linux 上为 {linuxSafeModeLevels}，iPhone 和 iPad 上为 {iosSafeModeLevels}。组织可以为其 Mac 强制设定最低级别。"
             ],
             "notes": [

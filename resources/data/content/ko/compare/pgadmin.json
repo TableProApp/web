@@ -125,7 +125,7 @@
                 "href": "/features/data-editing#safe-mode"
             },
             {
-                "text": "<link>MCP 서버</link>로 Claude Code나 Cursor 같은 AI 클라이언트가 비밀번호를 보지 않고 저장된 연결을 사용합니다. Mac 앱에서 무료입니다.",
+                "text": "<link>MCP 서버</link>로 Claude Code나 Cursor 같은 AI 클라이언트가 비밀번호를 보지 않고 저장된 연결을 사용합니다. 무료입니다.",
                 "cite": [],
                 "feature": null,
                 "href": "/features/ai-mcp"
@@ -183,13 +183,13 @@
         {
             "id": "ai",
             "question": "둘 다 AI 도우미가 있나요?",
-            "answer": "네. pgAdmin의 Query Tool은 자연어로 SQL을 작성하고 AI Reports는 보안, 성능, 설계를 검토하며 Anthropic, OpenAI 또는 Ollama·Docker Model Runner의 로컬 모델을 사용합니다. TablePro의 AI 도우미도 Mac 앱에서 무료이고 제공업체를 고를 수 있으며, 외부 AI 클라이언트용 MCP 서버도 있습니다. <link>TablePro의 AI 읽기</link>.",
+            "answer": "네. pgAdmin의 Query Tool은 자연어로 SQL을 작성하고 AI Reports는 보안, 성능, 설계를 검토하며 Anthropic, OpenAI 또는 Ollama·Docker Model Runner의 로컬 모델을 사용합니다. TablePro의 AI 도우미도 무료이고 제공업체를 고를 수 있으며, 외부 AI 클라이언트용 MCP 서버도 있습니다. <link>TablePro의 AI 읽기</link>.",
             "href": "/features/ai-mcp"
         },
         {
             "id": "web",
             "question": "pgAdmin 서버처럼 팀이 TablePro를 함께 쓸 수 있나요?",
-            "answer": "브라우저로는 안 됩니다. TablePro는 각 Mac에서 실행합니다. 연결은 연결 파일로 공유하거나 Team 플랜의 Team Catalog와 Team Library로 공유합니다. <link>공유 읽기</link>.",
+            "answer": "브라우저로는 안 됩니다. TablePro는 각자의 컴퓨터에서 실행합니다. 연결은 연결 파일로 공유하거나 Team 플랜의 Team Catalog와 Team Library로 공유합니다. <link>공유 읽기</link>.",
             "href": "/features/sync-and-teams"
         }
     ],

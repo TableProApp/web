@@ -33,7 +33,7 @@
             "id": "history",
             "title": "Paramètres, historique et requêtes enregistrées",
             "text": [
-                "Écrivez <code>:customer_id</code> et TablePro demande la valeur avant d’exécuter la requête. Recherchez dans l’historique par texte, source, erreurs ou période : il conserve {historyEntries} entrées pendant {historyDays} jours et ne se synchronise jamais.",
+                "Écrivez <code>:customer_id</code> et TablePro demande la valeur avant d’exécuter la requête. Recherchez dans l’historique par texte, source, erreurs ou période : il conserve {historyEntries} entrées pendant {historyDays} jours. iCloud ne le synchronise jamais ; TablePro Sync le fait, avec un chiffrement de bout en bout.",
                 "Enregistrez les requêtes que vous réutilisez, ou liez un dossier de fichiers <code>.sql</code> à la barre latérale, avec mises à jour bidirectionnelles et statut Git."
             ],
             "notes": [

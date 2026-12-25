@@ -1,7 +1,7 @@
 {
     "seo": {
         "title": "TablePro vs phpMyAdmin: desktop atau browser",
-        "description": "phpMyAdmin berjalan di server web dan dibuka di peramban. TablePro berjalan di Mac dan terhubung langsung atau via SSH. Bandingkan database dan akses."
+        "description": "phpMyAdmin berjalan di server web dan dibuka di peramban. TablePro berjalan di komputer dan terhubung langsung atau via SSH. Bandingkan database dan akses."
     },
     "og": {
         "kicker": "Perbandingan",
@@ -29,7 +29,7 @@
     "rows": {
         "cpanel": {
             "label": "Disertakan dalam cPanel",
-            "tablepro": "Tidak. Berjalan di Mac dan terhubung ke server"
+            "tablepro": "Tidak. Berjalan di komputer Anda dan terhubung ke server"
         },
         "languages": {
             "label": "Bahasa antarmuka",
@@ -103,7 +103,7 @@
         "intro": "",
         "items": [
             {
-                "text": "Tidak ada pemasangan pada server. TablePro berjalan di Mac dan terhubung ke MySQL langsung atau melalui <link>tunnel SSH</link>, dengan jump host pada Mac.",
+                "text": "Tidak ada pemasangan pada server. TablePro berjalan di komputer Anda dan terhubung ke MySQL langsung atau melalui <link>tunnel SSH</link>, dengan jump host pada Mac.",
                 "cite": [],
                 "feature": null,
                 "href": "/features/connections#network"
@@ -140,7 +140,7 @@
         "intro": "",
         "items": [
             {
-                "text": "TablePro memerlukan jalur ke database: port yang dapat diakses Mac atau akses SSH ke server. Jika paket hosting tidak menyediakan keduanya, phpMyAdmin adalah jalan masuknya.",
+                "text": "TablePro memerlukan jalur ke database: port yang dapat diakses komputer Anda atau akses SSH ke server. Jika paket hosting tidak menyediakan keduanya, phpMyAdmin adalah jalan masuknya.",
                 "cite": [],
                 "feature": null,
                 "href": null

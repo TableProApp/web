@@ -28,7 +28,7 @@
     "rows": {
         "diagram": {
             "label": "Diagram skema",
-            "tablepro": "Diagram ER hanya baca, diekspor sebagai PNG atau SQL"
+            "tablepro": "Diagram ER yang dapat diedit, diekspor sebagai PNG, SVG, PDF, Mermaid, atau Graphviz DOT, gratis"
         },
         "excelExport": {
             "label": "Ekspor ke Excel",
@@ -36,7 +36,7 @@
         },
         "safeMode": {
             "label": "Safe Mode",
-            "tablepro": "Per koneksi, dari Silent hingga Read-Only, dengan Touch ID pada level yang lebih ketat"
+            "tablepro": "Per koneksi, dari Off hingga Read-Only, dengan Touch ID pada level yang lebih ketat"
         },
         "setapp": {
             "label": "Setapp",
@@ -118,16 +118,10 @@
         "intro": "",
         "items": [
             {
-                "text": "App TablePro terpisah untuk <link>iPhone dan iPad</link> memiliki lebih sedikit fitur daripada app Mac: tanpa asisten AI, server MCP, atau pelengkapan otomatis.",
+                "text": "App TablePro terpisah untuk <link>iPhone dan iPad</link> memiliki lebih sedikit fitur daripada app Mac: tanpa asisten AI, server MCP, atau diagram ER.",
                 "cite": [],
                 "feature": null,
                 "href": "/ios"
-            },
-            {
-                "text": "TablePro bukan perancang skema: diagram ER-nya adalah snapshot hanya baca dari skema saat ini.",
-                "cite": [],
-                "feature": null,
-                "href": null
             },
             {
                 "text": "Lisensi TablePlus tetap berfungsi setelah tahun pembaruannya. Pembelian sekali bayar TablePro tidak kedaluwarsa dan mencakup semua pembaruan. Langganan TablePro mengunci fitur berbayar saat berakhir; aplikasi gratis tetap berfungsi.",
@@ -140,14 +134,14 @@
     "switching": {
         "intro": "Impor koneksi TablePlus, termasuk edisi Setapp. TablePlus bisa tetap tertutup, dan filenya tidak diubah.",
         "steps": [
-            "Di TablePro, pilih <ui>File > Import > Import from Other App…</ui>",
+            "Di TablePro, pilih <ui>File > Import > Import from Another App…</ui>",
             "Pilih TablePlus. Aktifkan <ui>Include passwords</ui> untuk membaca kata sandi tersimpan dari Rantai Kunci macOS.",
             "macOS meminta kata sandi login sekali untuk setiap kata sandi tersimpan. Pilih <ui>Always Allow</ui> pada setiap permintaan.",
-            "Tinjau daftar, tentukan tindakan terhadap duplikat, lalu klik <ui>Import</ui>. Grup, tunnel SSH, dan warna koneksi ikut dipindahkan. Koneksi ke mesin yang tidak didukung TablePro muncul tanpa centang.",
+            "Tinjau daftar, tentukan tindakan terhadap duplikat, lalu klik <ui>Import</ui>. Grup, tunnel SSH, warna koneksi, dan kueri tersimpan ikut dipindahkan. Koneksi ke mesin yang tidak didukung TablePro muncul tanpa centang.",
             "Sebelum menghapus TablePlus, buka koneksi yang memiliki kata sandi untuk memastikan kata sandinya dipindahkan."
         ],
         "after": [
-            "Kueri tersimpan, riwayat kueri, dan pintasan keyboard tetap di TablePlus.",
+            "Riwayat kueri Anda tetap di TablePlus.",
             "Koneksi yang diatur untuk meminta kata sandi setiap kali digunakan tetap meminta kata sandi setelah diimpor."
         ],
         "docs": "/mac/switch"

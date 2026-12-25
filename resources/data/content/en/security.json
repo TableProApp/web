@@ -60,7 +60,7 @@
             "nav": "What leaves your device",
             "title": "Your database traffic never passes through TablePro",
             "text": [
-                "Apart from your database servers and SSH hosts, this is everything the apps send."
+                "Apart from your database servers and SSH hosts, this is what the apps send."
             ],
             "table": {
                 "caption": "What the apps send, when, and how to turn it off",
@@ -72,7 +72,7 @@
                 ],
                 "rows": [
                     [
-                        "PostHog, from Mac and Linux",
+                        "PostHog, from Mac, Windows and Linux",
                         "Usage events, never hostnames, usernames, passwords, queries or rows",
                         "On by default",
                         "<ui>Share Usage Data</ui> in the app’s Privacy settings"
@@ -97,7 +97,7 @@
                     ],
                     [
                         "Your AI provider",
-                        "Your question, the schema and the query in play",
+                        "Your question, the schema and the query in play. Rows only if you allow them or let it run queries",
                         "When you ask the assistant",
                         "Add no provider"
                     ],
@@ -118,6 +118,18 @@
                         "Connections and saved queries you publish, which the server can read, with passwords end-to-end encrypted",
                         "When you publish",
                         "Publish nothing"
+                    ],
+                    [
+                        "Shared links, on TablePro’s server",
+                        "The query, the title and the rows you choose to share. Hidden columns are never sent, and masked ones only as the mask leaves them",
+                        "When you create a link",
+                        "Revoke the link"
+                    ],
+                    [
+                        "updates.tablepro.app",
+                        "Your IP address, to fetch the plugin list on the Mac and the list of AI models",
+                        "When the Mac app starts, and when you use Claude, OpenAI, Gemini, xAI or Meta",
+                        "Remove the AI provider; an organization can turn off the plugin list"
                     ]
                 ]
             },
@@ -160,7 +172,7 @@
                     [
                         "The assistant, with a cloud provider",
                         "Your provider, under its terms",
-                        "Result rows go only if you allow them."
+                        "Result rows go only if you allow them, or if you let the assistant run queries."
                     ],
                     [
                         "The assistant, with a local model",
@@ -233,7 +245,7 @@
             "nav": "Safe Mode",
             "title": "Each connection has its own Safe Mode level",
             "text": [
-                "On the Mac the levels are {macSafeModeLevels}: Ask First asks before a write, Ask with Touch ID or Password also checks that it is you, and Read-Only refuses writes. A switch makes both Ask levels cover reads too. At every level, DROP, TRUNCATE and a DELETE without WHERE ask first.",
+                "On the Mac the levels are {macSafeModeLevels}: Ask First asks before a write, Ask with Touch ID or Password also checks that it is you, and Read-Only refuses writes. A switch makes both Ask levels cover reads too. At every level, DROP, TRUNCATE and a DELETE without WHERE ask first, and on Windows and Linux an UPDATE without WHERE does too.",
                 "Windows has {windowsSafeModeLevels}, Linux {linuxSafeModeLevels}, and iPhone and iPad {iosSafeModeLevels}. An organization can enforce a minimum level on its Macs."
             ],
             "notes": [

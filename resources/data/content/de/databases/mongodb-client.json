@@ -30,7 +30,7 @@
             "title": "Verbinden",
             "text": [
                 "Gib einen Host oder eine <code>host:port</code>-Liste für ein Replica Set ein, oder füge eine <code>mongodb://</code>- oder <code>mongodb+srv://</code>-URL ein. Melde dich mit SCRAM-SHA-1, SCRAM-SHA-256, X.509 oder AWS IAM an, mit <ui>Auth Database</ui> auf der Datenbank, die deinen Benutzer definiert.",
-                "Ein Host mit der Endung <code>.mongodb.net</code> aktiviert SRV und TLS, wie MongoDB Atlas es verlangt; füge zuerst deine IP-Adresse zur Zugriffsliste des Clusters hinzu, sonst läuft die Verbindung ins Zeitlimit. Neue Verbindungen beginnen ohne TLS, und Preferred verhält sich wie Required. Read Preference und Write Concern werden pro Verbindung festgelegt."
+                "Ein Host mit der Endung <code>.mongodb.net</code> aktiviert SRV und TLS, wie MongoDB Atlas es verlangt; füge zuerst deine IP-Adresse zur Zugriffsliste des Clusters hinzu, sonst läuft die Verbindung ins Zeitlimit. Unter Windows verbindest du dich mit einem einzelnen Server: Atlas, SRV-Adressen und Replica Sets werden dort noch nicht unterstützt. Neue Verbindungen beginnen ohne TLS, und Preferred verhält sich wie Required. Read Preference und Write Concern werden pro Verbindung festgelegt."
             ],
             "notes": [
                 "Über einen SSH-Tunnel wird nur der erste Host der Liste genutzt, daher sind Replica-Set-Erkennung und Failover für diese Sitzung deaktiviert."

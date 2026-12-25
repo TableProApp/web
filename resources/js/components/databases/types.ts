@@ -152,7 +152,7 @@ export interface HubPageProps {
     taglines: Record<string, string>;
     // Engine ids in the iPhone and iPad app's picker, in its order.
     iosEngines: string[];
-    platforms: { ios: { deviceNames: string[] } | null; linux: { deviceNames: string[] } | null };
+    platforms: { ios: { deviceNames: string[] } | null; windows: { deviceNames: string[] } | null; linux: { deviceNames: string[] } | null };
     // The GitHub feature request form.
     request: string | null;
 }

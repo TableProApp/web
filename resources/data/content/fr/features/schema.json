@@ -63,7 +63,7 @@
             "id": "copy",
             "title": "Copier des tables entre bases",
             "text": [
-                "Copy To transfère des tables et leurs données vers une autre base, y compris entre moteurs, une fois que vous avez vérifié le DDL, les nombres de lignes et les conversions de types. Une conversion peut perdre une contrainte : un <code>ENUM</code> MariaDB devient un <code>VARCHAR</code> PostgreSQL. Duplicate Database et Transfer To sont aussi gratuits."
+                "Copy To transfère des tables et leurs données vers une autre base, y compris entre moteurs, une fois que vous avez vérifié le DDL, les nombres de lignes et les conversions de types. Une conversion peut perdre une contrainte : un <code>ENUM</code> MariaDB devient un <code>VARCHAR</code> PostgreSQL. Duplicate Database est aussi gratuit."
             ],
             "docs": "/mac/copy",
             "asset": "features-schema-copy"

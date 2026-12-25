@@ -26,7 +26,7 @@
                 "Đi theo khóa ngoại tới dòng được tham chiếu hoặc xem ngay tại chỗ, và mở giá trị JSON dạng cây."
             ],
             "notes": [
-                "Bộ lọc đã lưu và highlight rule chỉ nằm trên máy Mac nơi bạn tạo chúng."
+                "Bộ lọc đã lưu và highlight rule chỉ nằm trên máy tính nơi bạn tạo chúng."
             ],
             "docs": "/mac/filter"
         },
@@ -50,10 +50,10 @@
             "id": "safe-mode",
             "title": "Safe Mode",
             "text": [
-                "Đặt một mức cho từng connection. Mức mặc định, {macSafeModeDefault}, chạy câu lệnh mà không hỏi; Ask First hỏi xác nhận trước khi thay đổi, Ask with Touch ID or Password còn kiểm tra đúng là bạn, và Read-Only chặn ghi. Một công tắc khiến cả hai mức Ask hỏi cả khi đọc. DROP, TRUNCATE và DELETE không có WHERE luôn cần xác nhận. Safe Mode miễn phí."
+                "Đặt một mức cho từng connection. Mức mặc định, {macSafeModeDefault}, chạy câu lệnh mà không hỏi; Ask First hỏi xác nhận trước khi thay đổi, Ask with Touch ID or Password còn kiểm tra đúng là bạn, và Read-Only chặn ghi. Một công tắc khiến cả hai mức Ask hỏi cả khi đọc. DROP, TRUNCATE và DELETE không có WHERE luôn cần xác nhận. UPDATE không có WHERE thì không, nên hãy dùng Ask First ở nơi điều đó quan trọng. Safe Mode miễn phí."
             ],
             "notes": [
-                "Windows có các mức {windowsSafeModeLevels}, còn Linux có {linuxSafeModeLevels}. iPhone và iPad có các mức {iosSafeModeLevels}."
+                "Windows có các mức {windowsSafeModeLevels}, còn Linux có {linuxSafeModeLevels}. Cả hai cũng hỏi trước khi chạy UPDATE không có WHERE. iPhone và iPad có các mức {iosSafeModeLevels}."
             ],
             "docs": "/mac/safe-mode",
             "asset": "features-data-editing-safe-mode"

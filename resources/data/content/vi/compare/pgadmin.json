@@ -125,7 +125,7 @@
                 "href": "/features/data-editing#safe-mode"
             },
             {
-                "text": "<link>MCP server</link> cho phép các AI client như Claude Code hay Cursor dùng connection đã lưu của bạn mà không thấy mật khẩu. Tính năng này miễn phí trong ứng dụng Mac.",
+                "text": "<link>MCP server</link> cho phép các AI client như Claude Code hay Cursor dùng connection đã lưu của bạn mà không thấy mật khẩu. Tính năng này miễn phí.",
                 "cite": [],
                 "feature": null,
                 "href": "/features/ai-mcp"
@@ -183,13 +183,13 @@
         {
             "id": "ai",
             "question": "Cả hai đều có trợ lý AI chứ?",
-            "answer": "Có. Query Tool của pgAdmin viết SQL từ ngôn ngữ tự nhiên, và AI Reports đánh giá bảo mật, hiệu năng và thiết kế, với Anthropic, OpenAI hoặc một model chạy cục bộ qua Ollama hay Docker Model Runner. Trợ lý AI của TablePro miễn phí trong ứng dụng Mac, với nhà cung cấp do bạn chọn, và TablePro có thêm MCP server cho các AI client bên ngoài. <link>Tìm hiểu AI trong TablePro</link>.",
+            "answer": "Có. Query Tool của pgAdmin viết SQL từ ngôn ngữ tự nhiên, và AI Reports đánh giá bảo mật, hiệu năng và thiết kế, với Anthropic, OpenAI hoặc một model chạy cục bộ qua Ollama hay Docker Model Runner. Trợ lý AI của TablePro miễn phí, với nhà cung cấp do bạn chọn, và TablePro có thêm MCP server cho các AI client bên ngoài. <link>Tìm hiểu AI trong TablePro</link>.",
             "href": "/features/ai-mcp"
         },
         {
             "id": "web",
             "question": "Nhóm của tôi có dùng chung TablePro được như dùng chung một server pgAdmin không?",
-            "answer": "Không qua trình duyệt: TablePro chạy trên từng máy Mac. Mọi người chia sẻ connection qua file connection, hoặc qua Team Catalog và Team Library với gói Team. <link>Tìm hiểu cách chia sẻ</link>.",
+            "answer": "Không qua trình duyệt: TablePro chạy trên máy tính của từng người. Mọi người chia sẻ connection qua file connection, hoặc qua Team Catalog và Team Library với gói Team. <link>Tìm hiểu cách chia sẻ</link>.",
             "href": "/features/sync-and-teams"
         }
     ],

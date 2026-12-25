@@ -32,7 +32,7 @@
         },
         "queryBuilder": {
             "label": "Pembuat kueri visual",
-            "tablepro": "Tidak tersedia"
+            "tablepro": "Di Mac, Build Join Query memilih tabel dan kolom lalu menulis join dari foreign key. Tidak ada perancang kueri lengkap"
         },
         "scheduler": {
             "label": "Tugas terjadwal",
@@ -83,7 +83,7 @@
                 "href": null
             },
             {
-                "text": "<link>Asisten AI dan server MCP</link> gratis dalam aplikasi Mac. Anda memilih penyedia AI, dan server MCP memungkinkan klien seperti Claude Code atau Cursor menggunakan koneksi tersimpan tanpa melihat kata sandi.",
+                "text": "<link>Asisten AI dan server MCP</link> gratis. Anda memilih penyedia AI, dan server MCP memungkinkan klien seperti Claude Code atau Cursor menggunakan koneksi tersimpan tanpa melihat kata sandi.",
                 "cite": [],
                 "feature": null,
                 "href": "/features/ai-mcp"
@@ -112,7 +112,7 @@
                 "href": "/databases"
             },
             {
-                "text": "Tidak ada pembuat kueri visual atau penjadwal tugas.",
+                "text": "Tidak ada perancang kueri visual lengkap atau penjadwal tugas.",
                 "cite": [],
                 "feature": null,
                 "href": null
@@ -128,7 +128,7 @@
             "Sebelum menghapus DBeaver, buka koneksi yang memiliki kata sandi untuk memastikan kata sandinya ikut dipindahkan."
         ],
         "after": [
-            "Skrip SQL, riwayat kueri, dan pintasan keyboard tetap di DBeaver."
+            "Kueri tersimpan ikut dipindahkan. Riwayat kueri Anda tetap di DBeaver."
         ],
         "docs": "/mac/switch"
     },

@@ -1,7 +1,7 @@
 {
     "seo": {
         "title": "TablePro 与 phpMyAdmin：桌面或浏览器",
-        "description": "phpMyAdmin 运行于 Web 服务器，在浏览器打开。TablePro 运行于 Mac，直接或经 SSH 连接。对比数据库、设置和访问。"
+        "description": "phpMyAdmin 运行于 Web 服务器，在浏览器打开。TablePro 运行于您的电脑，直接或经 SSH 连接。对比数据库、设置和访问。"
     },
     "og": {
         "kicker": "对比",
@@ -29,7 +29,7 @@
     "rows": {
         "cpanel": {
             "label": "cPanel 内置",
-            "tablepro": "否，在 Mac 运行并连接服务器"
+            "tablepro": "否，在您的电脑运行并连接服务器"
         },
         "languages": {
             "label": "界面语言",
@@ -103,7 +103,7 @@
         "intro": "",
         "items": [
             {
-                "text": "服务器无须安装。TablePro 在 Mac 运行，直接或经 <link>SSH 隧道</link>连接 MySQL，Mac 支持跳板机。",
+                "text": "服务器无须安装。TablePro 在您的电脑运行，直接或经 <link>SSH 隧道</link>连接 MySQL，Mac 支持跳板机。",
                 "cite": [],
                 "feature": null,
                 "href": "/features/connections#network"
@@ -140,7 +140,7 @@
         "intro": "",
         "items": [
             {
-                "text": "TablePro 需能访问数据库：向 Mac 开放端口或服务器 SSH。托管方案两者均无时，用 phpMyAdmin 访问。",
+                "text": "TablePro 需能访问数据库：向您的电脑开放端口或服务器 SSH。托管方案两者均无时，用 phpMyAdmin 访问。",
                 "cite": [],
                 "feature": null,
                 "href": null

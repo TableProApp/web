@@ -25,7 +25,7 @@
                 "在编辑器中审查、解释或优化语句，或修复失败的语句。这些操作不执行任何语句，建议只有在您应用后才会进入编辑器。"
             ],
             "notes": [
-                "除非在 <ui>设置 > AI</ui> (Settings > AI) 中允许，否则消息不包含结果行。Windows 和 Linux 支持 {aiProvidersWindows}。"
+                "除非在 <ui>设置 > AI</ui> (Settings > AI) 中允许，否则消息不包含结果行。如果您让助手运行查询，它会读取查询结果。Windows 和 Linux 支持 {aiProvidersWindows}。"
             ],
             "docs": "/mac/ai"
         },

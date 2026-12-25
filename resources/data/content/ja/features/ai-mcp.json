@@ -25,7 +25,7 @@
                 "エディターから文のレビュー、説明、最適化や、失敗した文の修正を依頼できます。何も実行せず、提案は適用したときだけエディターに入ります。"
             ],
             "notes": [
-                "結果の行は <ui>Settings > AI</ui> で許可しない限りメッセージに含めません。Windows と Linux は {aiProvidersWindows} に対応します。"
+                "結果の行は <ui>Settings > AI</ui> で許可しない限りメッセージに含めません。アシスタントにクエリの実行を許可すると、その結果を読み取ります。Windows と Linux は {aiProvidersWindows} に対応します。"
             ],
             "docs": "/mac/ai"
         },

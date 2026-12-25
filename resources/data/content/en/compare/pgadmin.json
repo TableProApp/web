@@ -125,7 +125,7 @@
                 "href": "/features/data-editing#safe-mode"
             },
             {
-                "text": "The <link>MCP server</link> lets AI clients such as Claude Code or Cursor use your saved connections without seeing a password. It is free in the Mac app.",
+                "text": "The <link>MCP server</link> lets AI clients such as Claude Code or Cursor use your saved connections without seeing a password. It is free.",
                 "cite": [],
                 "feature": null,
                 "href": "/features/ai-mcp"
@@ -183,13 +183,13 @@
         {
             "id": "ai",
             "question": "Do both have an AI assistant?",
-            "answer": "Yes. pgAdmin’s Query Tool writes SQL from plain language, and its AI Reports review security, performance and design, with Anthropic, OpenAI or a local model through Ollama or Docker Model Runner. TablePro’s AI assistant is free in the Mac app, with the provider you choose, and TablePro adds an MCP server for outside AI clients. <link>Read about AI in TablePro</link>.",
+            "answer": "Yes. pgAdmin’s Query Tool writes SQL from plain language, and its AI Reports review security, performance and design, with Anthropic, OpenAI or a local model through Ollama or Docker Model Runner. TablePro’s AI assistant is free, with the provider you choose, and TablePro adds an MCP server for outside AI clients. <link>Read about AI in TablePro</link>.",
             "href": "/features/ai-mcp"
         },
         {
             "id": "web",
             "question": "Can my team share TablePro the way it shares a pgAdmin server?",
-            "answer": "Not in a browser: TablePro runs on each Mac. People share connections through connection files, or through Team Catalog and Team Library on a Team plan. <link>Read about sharing</link>.",
+            "answer": "Not in a browser: TablePro runs on each person’s computer. People share connections through connection files, or through Team Catalog and Team Library on a Team plan. <link>Read about sharing</link>.",
             "href": "/features/sync-and-teams"
         }
     ],

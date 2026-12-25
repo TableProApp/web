@@ -33,7 +33,7 @@
             "id": "history",
             "title": "Parameter, Verlauf und gespeicherte Abfragen",
             "text": [
-                "Schreibe <code>:customer_id</code>, und TablePro fragt vor der Ausführung nach dem Wert. Durchsuche deinen Verlauf nach Text, Quelle, Fehlern oder Zeitraum: Er speichert {historyEntries} Einträge für {historyDays} Tage und wird nie synchronisiert.",
+                "Schreibe <code>:customer_id</code>, und TablePro fragt vor der Ausführung nach dem Wert. Durchsuche deinen Verlauf nach Text, Quelle, Fehlern oder Zeitraum: Er speichert {historyEntries} Einträge für {historyDays} Tage. iCloud synchronisiert ihn nie; TablePro Sync schon, Ende-zu-Ende-verschlüsselt.",
                 "Speichere wiederkehrende Abfragen oder binde einen Ordner mit <code>.sql</code>-Dateien in die Seitenleiste ein, mit beidseitigen Updates und Git-Status."
             ],
             "notes": [

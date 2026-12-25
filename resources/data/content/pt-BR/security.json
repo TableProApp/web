@@ -60,7 +60,7 @@
             "nav": "O que sai do seu dispositivo",
             "title": "O tráfego dos seus bancos de dados nunca passa pelo TablePro",
             "text": [
-                "Além dos seus servidores de banco de dados e hosts SSH, isto é tudo o que os apps enviam."
+                "Além dos seus servidores de banco de dados e hosts SSH, isto é o que os apps enviam."
             ],
             "table": {
                 "caption": "O que os apps enviam, quando e como desativar",
@@ -72,7 +72,7 @@
                 ],
                 "rows": [
                     [
-                        "PostHog, a partir do Mac e do Linux",
+                        "PostHog, a partir do Mac, do Windows e do Linux",
                         "Eventos de uso, nunca nomes de host, nomes de usuário, senhas, consultas ou linhas",
                         "Ativado por padrão",
                         "<ui>Share Usage Data</ui> nas configurações de privacidade do app"
@@ -97,7 +97,7 @@
                     ],
                     [
                         "Seu provedor de IA",
-                        "Sua pergunta, o esquema e a consulta em uso",
+                        "Sua pergunta, o esquema e a consulta em uso. Linhas só se você as permitir ou deixar que ele execute consultas",
                         "Quando você pergunta ao assistente",
                         "Não adicionar nenhum provedor"
                     ],
@@ -118,6 +118,18 @@
                         "Conexões e consultas salvas que você publica, legíveis pelo servidor, com as senhas criptografadas de ponta a ponta",
                         "Quando você publica",
                         "Não publicar nada"
+                    ],
+                    [
+                        "Links compartilhados, no servidor do TablePro",
+                        "A consulta, o título e as linhas que você escolhe compartilhar. Colunas ocultas nunca são enviadas, e as mascaradas só como a máscara as deixa",
+                        "Quando você cria um link",
+                        "Revogar o link"
+                    ],
+                    [
+                        "updates.tablepro.app",
+                        "Seu endereço IP, para buscar a lista de plugins no Mac e a lista de modelos de IA",
+                        "Quando o app para Mac inicia e quando você usa Claude, OpenAI, Gemini, xAI ou Meta",
+                        "Remover o provedor de IA; uma organização pode desativar a lista de plugins"
                     ]
                 ]
             },
@@ -160,7 +172,7 @@
                     [
                         "O assistente, com um provedor na nuvem",
                         "Seu provedor, sob os termos dele",
-                        "Linhas de resultado só vão se você permitir."
+                        "Linhas de resultado só vão se você permitir ou deixar o assistente executar consultas."
                     ],
                     [
                         "O assistente, com um modelo local",
@@ -233,7 +245,7 @@
             "nav": "Safe Mode",
             "title": "Cada conexão tem seu próprio nível de Safe Mode",
             "text": [
-                "No Mac, os níveis são {macSafeModeLevels}: Ask First pede confirmação antes de uma gravação, Ask with Touch ID or Password também verifica que é você e Read-Only recusa gravações. Um interruptor estende os dois níveis Ask às leituras. Em todos os níveis, DROP, TRUNCATE e um DELETE sem WHERE pedem confirmação primeiro.",
+                "No Mac, os níveis são {macSafeModeLevels}: Ask First pede confirmação antes de uma gravação, Ask with Touch ID or Password também verifica que é você e Read-Only recusa gravações. Um interruptor estende os dois níveis Ask às leituras. Em todos os níveis, DROP, TRUNCATE e um DELETE sem WHERE pedem confirmação primeiro, e no Windows e no Linux um UPDATE sem WHERE também.",
                 "O Windows tem {windowsSafeModeLevels}; o Linux, {linuxSafeModeLevels}, e o iPhone e iPad, {iosSafeModeLevels}. Uma organização pode impor um nível mínimo nos Macs dela."
             ],
             "notes": [

@@ -63,7 +63,7 @@
             "id": "copy",
             "title": "Copie tabelas entre bancos de dados",
             "text": [
-                "Copy To move tabelas e seus dados para outro banco de dados, inclusive para outro mecanismo, depois que você revisa o DDL, as contagens de linhas e as conversões de tipo. Uma conversão pode perder uma restrição: um <code>ENUM</code> do MariaDB vira um <code>VARCHAR</code> do PostgreSQL. Duplicate Database e Transfer To também são gratuitos."
+                "Copy To move tabelas e seus dados para outro banco de dados, inclusive para outro mecanismo, depois que você revisa o DDL, as contagens de linhas e as conversões de tipo. Uma conversão pode perder uma restrição: um <code>ENUM</code> do MariaDB vira um <code>VARCHAR</code> do PostgreSQL. Duplicate Database também é gratuito."
             ],
             "docs": "/mac/copy",
             "asset": "features-schema-copy"

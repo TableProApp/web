@@ -60,7 +60,7 @@
             "nav": "Yang keluar dari perangkat Anda",
             "title": "Lalu lintas database Anda tidak pernah melewati TablePro",
             "text": [
-                "Selain server database dan host SSH Anda, inilah semua yang dikirim aplikasi."
+                "Selain server database dan host SSH Anda, inilah yang dikirim aplikasi."
             ],
             "table": {
                 "caption": "Yang dikirim aplikasi, kapan, dan cara mematikannya",
@@ -72,7 +72,7 @@
                 ],
                 "rows": [
                     [
-                        "PostHog, dari Mac dan Linux",
+                        "PostHog, dari Mac, Windows, dan Linux",
                         "Peristiwa penggunaan, tidak pernah nama host, nama pengguna, kata sandi, kueri, atau baris",
                         "Aktif secara default",
                         "<ui>Share Usage Data</ui> di pengaturan Privasi aplikasi"
@@ -97,7 +97,7 @@
                     ],
                     [
                         "Penyedia AI Anda",
-                        "Pertanyaan Anda, skema, dan kueri yang sedang dipakai",
+                        "Pertanyaan Anda, skema, dan kueri yang sedang dipakai. Baris hanya jika Anda mengizinkannya atau membiarkannya menjalankan kueri",
                         "Saat Anda bertanya kepada asisten",
                         "Jangan tambahkan penyedia"
                     ],
@@ -118,6 +118,18 @@
                         "Koneksi dan kueri tersimpan yang Anda publikasikan, dapat dibaca server, dengan kata sandi terenkripsi end-to-end",
                         "Saat Anda memublikasikan",
                         "Jangan publikasikan apa pun"
+                    ],
+                    [
+                        "Tautan berbagi, di server TablePro",
+                        "Kueri, judul, dan baris yang Anda pilih untuk dibagikan. Kolom tersembunyi tidak pernah dikirim, dan kolom yang disamarkan hanya dikirim dalam bentuk tersamar",
+                        "Saat Anda membuat tautan",
+                        "Cabut tautan"
+                    ],
+                    [
+                        "updates.tablepro.app",
+                        "Alamat IP Anda, untuk mengambil daftar plugin di Mac dan daftar model AI",
+                        "Saat aplikasi Mac dibuka, dan saat Anda menggunakan Claude, OpenAI, Gemini, xAI, atau Meta",
+                        "Hapus penyedia AI; organisasi dapat mematikan daftar plugin"
                     ]
                 ]
             },
@@ -160,7 +172,7 @@
                     [
                         "Asisten, dengan penyedia cloud",
                         "Penyedia Anda, sesuai ketentuannya",
-                        "Baris hasil hanya dikirim jika Anda mengizinkannya."
+                        "Baris hasil hanya dikirim jika Anda mengizinkannya, atau jika Anda membiarkan asisten menjalankan kueri."
                     ],
                     [
                         "Asisten, dengan model lokal",
@@ -233,7 +245,7 @@
             "nav": "Safe Mode",
             "title": "Setiap koneksi memiliki level Safe Mode sendiri",
             "text": [
-                "Di Mac, levelnya adalah {macSafeModeLevels}: Ask First meminta konfirmasi sebelum penulisan, Ask with Touch ID or Password juga memastikan bahwa itu Anda, dan Read-Only menolak penulisan. Sebuah sakelar membuat kedua level Ask juga mencakup pembacaan. Di setiap level, DROP, TRUNCATE, dan DELETE tanpa WHERE meminta konfirmasi terlebih dahulu.",
+                "Di Mac, levelnya adalah {macSafeModeLevels}: Ask First meminta konfirmasi sebelum penulisan, Ask with Touch ID or Password juga memastikan bahwa itu Anda, dan Read-Only menolak penulisan. Sebuah sakelar membuat kedua level Ask juga mencakup pembacaan. Di setiap level, DROP, TRUNCATE, dan DELETE tanpa WHERE meminta konfirmasi terlebih dahulu, dan di Windows dan Linux UPDATE tanpa WHERE juga.",
                 "Windows memiliki {windowsSafeModeLevels}, Linux {linuxSafeModeLevels}, dan iPhone dan iPad {iosSafeModeLevels}. Organisasi dapat menerapkan level minimum di Mac miliknya."
             ],
             "notes": [

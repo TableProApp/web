@@ -1,4 +1,5 @@
 import { readConsent } from './consent.ts';
+import { classifyDevice, type DeviceKind } from './device.ts';
 
 interface GtagWindow {
     gtag?: (command: 'event', name: string, params: Record<string, string>) => void;
@@ -20,7 +21,8 @@ export function trackEvent(name: string, params: Record<string, string> = {}): v
     }
 }
 
-// One event name for every download, so the total survives a layout change. `platform` splits it by platform.
-export function trackDownload(location: string, platform: 'mac' | 'ios' | 'windows' | 'linux' = 'mac'): void {
-    trackEvent('download_click', { location, platform });
+// One event name for every download, so the total survives a layout change. A link that only opens /download names no
+// platform, and the reader's own is reported.
+export function trackDownload(location: string, platform?: DeviceKind): void {
+    trackEvent('download_click', { location, platform: platform ?? classifyDevice(navigator.userAgent, navigator.maxTouchPoints) });
 }

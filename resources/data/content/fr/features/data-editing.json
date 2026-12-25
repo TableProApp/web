@@ -26,7 +26,7 @@
                 "Suivez une clé étrangère jusqu’à sa ligne ou prévisualisez-la sur place, et ouvrez les valeurs JSON dans un arbre."
             ],
             "notes": [
-                "Les filtres enregistrés et les règles de surbrillance restent sur le Mac où vous les avez créés."
+                "Les filtres enregistrés et les règles de surbrillance restent sur l’ordinateur où vous les avez créés."
             ],
             "docs": "/mac/filter"
         },
@@ -50,10 +50,10 @@
             "id": "safe-mode",
             "title": "Safe Mode",
             "text": [
-                "Choisissez un niveau par connexion. Le niveau par défaut, {macSafeModeDefault}, exécute les instructions sans demander ; Ask First confirme les modifications, Ask with Touch ID or Password vérifie aussi que c’est bien vous, et Read-Only bloque les écritures. Un interrupteur étend les deux niveaux Ask aux lectures. DROP, TRUNCATE et DELETE sans WHERE demandent toujours confirmation. Safe Mode est gratuit."
+                "Choisissez un niveau par connexion. Le niveau par défaut, {macSafeModeDefault}, exécute les instructions sans demander ; Ask First confirme les modifications, Ask with Touch ID or Password vérifie aussi que c’est bien vous, et Read-Only bloque les écritures. Un interrupteur étend les deux niveaux Ask aux lectures. DROP, TRUNCATE et DELETE sans WHERE demandent toujours confirmation. Pas un UPDATE sans WHERE : utilisez Ask First là où c’est important. Safe Mode est gratuit."
             ],
             "notes": [
-                "Windows propose {windowsSafeModeLevels}, et Linux {linuxSafeModeLevels}. iPhone et iPad proposent {iosSafeModeLevels}."
+                "Windows propose {windowsSafeModeLevels}, et Linux {linuxSafeModeLevels}. Les deux demandent aussi confirmation avant un UPDATE sans WHERE. iPhone et iPad proposent {iosSafeModeLevels}."
             ],
             "docs": "/mac/safe-mode",
             "asset": "features-data-editing-safe-mode"

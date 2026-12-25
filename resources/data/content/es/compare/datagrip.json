@@ -86,7 +86,7 @@
                 "href": null
             },
             {
-                "text": "El <link>asistente de IA</link> de TablePro es gratis en la app para Mac; eliges un proveedor en la nube o un modelo local. El proveedor puede cobrar. JetBrains AI tiene una cuota de créditos y acepta tu propia clave de proveedor o un modelo local.",
+                "text": "El <link>asistente de IA</link> de TablePro es gratis; eliges un proveedor en la nube o un modelo local. El proveedor puede cobrar. JetBrains AI tiene una cuota de créditos y acepta tu propia clave de proveedor o un modelo local.",
                 "cite": [
                     "cells.ai"
                 ],
@@ -94,7 +94,7 @@
                 "href": "/features/ai-mcp"
             },
             {
-                "text": "Ambos tienen servidor MCP. <link>El de TablePro</link> es gratuito, escucha solo en tu Mac y permite que cada conexión decida qué pueden hacer las apps externas: Blocked, Read Only o Read & Write.",
+                "text": "Ambos tienen servidor MCP. <link>El de TablePro</link> es gratuito, escucha solo en tu ordenador y permite que cada conexión decida qué pueden hacer las apps externas: Blocked, Read Only o Read & Write.",
                 "cite": [
                     "cells.mcp"
                 ],
@@ -144,7 +144,7 @@
             "Antes de eliminar DataGrip, abre una conexión que tuviera contraseña para comprobar que se ha trasladado."
         ],
         "after": [
-            "Las consolas, los archivos temporales, el historial de consultas y los atajos de teclado permanecen en DataGrip.",
+            "Las consultas guardadas se transfieren. El historial de consultas y los archivos temporales permanecen en DataGrip.",
             "Las contraseñas que DataGrip protege con una contraseña maestra no se pueden leer. Esas conexiones llegan sin ellas y debes establecerlas en TablePro."
         ],
         "docs": "/mac/switch"

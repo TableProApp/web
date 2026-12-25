@@ -28,7 +28,7 @@
     "rows": {
         "diagram": {
             "label": "Sơ đồ schema",
-            "tablepro": "ER diagram chỉ đọc, export ra PNG hoặc SQL"
+            "tablepro": "ER diagram sửa được, export ra PNG, SVG, PDF, Mermaid hoặc Graphviz DOT, miễn phí"
         },
         "excelExport": {
             "label": "Export ra Excel",
@@ -36,7 +36,7 @@
         },
         "safeMode": {
             "label": "Safe Mode",
-            "tablepro": "Đặt cho từng connection, từ Silent tới Read-Only, dùng Touch ID ở các mức nghiêm ngặt hơn"
+            "tablepro": "Đặt cho từng connection, từ Off tới Read-Only, dùng Touch ID ở các mức nghiêm ngặt hơn"
         },
         "setapp": {
             "label": "Setapp",
@@ -118,16 +118,10 @@
         "intro": "",
         "items": [
             {
-                "text": "<link>Ứng dụng iPhone và iPad</link> riêng của TablePro ít tính năng hơn Mac: không có trợ lý AI, MCP server hay autocomplete.",
+                "text": "<link>Ứng dụng iPhone và iPad</link> riêng của TablePro ít tính năng hơn Mac: không có trợ lý AI, MCP server hay ER diagram.",
                 "cite": [],
                 "feature": null,
                 "href": "/ios"
-            },
-            {
-                "text": "TablePro không phải công cụ thiết kế schema: ER diagram là snapshot chỉ đọc của schema hiện tại.",
-                "cite": [],
-                "feature": null,
-                "href": null
             },
             {
                 "text": "License TablePlus tiếp tục hoạt động sau năm cập nhật. Gói mua một lần của TablePro không hết hạn và bao gồm mọi bản cập nhật. Subscription TablePro khóa tính năng trả phí khi kết thúc; ứng dụng miễn phí vẫn hoạt động.",
@@ -140,14 +134,14 @@
     "switching": {
         "intro": "Import connection TablePlus, gồm bản Setapp. TablePlus có thể đóng, file không bị thay đổi.",
         "steps": [
-            "Trong TablePro, chọn <ui>Tệp > Nhập > Nhập từ ứng dụng khác…</ui> (File > Import > Import from Other App…).",
+            "Trong TablePro, chọn <ui>Tệp > Nhập > Nhập từ ứng dụng khác…</ui> (File > Import > Import from Another App…).",
             "Chọn TablePlus. Bật <ui>Bao gồm mật khẩu</ui> (Include passwords) để đọc mật khẩu đã lưu trong Keychain của macOS.",
             "macOS sẽ hỏi mật khẩu đăng nhập máy một lần cho mỗi mật khẩu đã lưu. Chọn <ui>Luôn cho phép</ui> (Always Allow) ở mỗi lần hỏi.",
-            "Xem lại danh sách, chọn cách xử lý các connection bị trùng, rồi bấm <ui>Nhập</ui> (Import). Nhóm, SSH tunnel và màu của connection đều được chuyển sang. Connection tới engine TablePro không hỗ trợ sẽ không được chọn sẵn.",
+            "Xem lại danh sách, chọn cách xử lý các connection bị trùng, rồi bấm <ui>Nhập</ui> (Import). Nhóm, SSH tunnel, màu của connection và query đã lưu đều được chuyển sang. Connection tới engine TablePro không hỗ trợ sẽ không được chọn sẵn.",
             "Trước khi gỡ TablePlus, hãy mở thử một connection có mật khẩu để chắc rằng mật khẩu đã được chuyển sang."
         ],
         "after": [
-            "Query đã lưu, lịch sử query và phím tắt vẫn nằm lại trong TablePlus.",
+            "Lịch sử query vẫn nằm lại trong TablePlus.",
             "Connection được đặt hỏi mật khẩu mỗi lần kết nối sẽ được chuyển sang với chế độ hỏi mật khẩu."
         ],
         "docs": "/mac/switch"

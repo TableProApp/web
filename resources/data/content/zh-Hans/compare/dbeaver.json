@@ -32,7 +32,7 @@
         },
         "queryBuilder": {
             "label": "可视化查询构建器",
-            "tablepro": "不提供"
+            "tablepro": "Mac 上的 Build Join Query 可选择表和列，并根据外键写出 JOIN。没有完整的查询设计器"
         },
         "scheduler": {
             "label": "计划任务",
@@ -83,7 +83,7 @@
                 "href": null
             },
             {
-                "text": "<link>AI 助手和 MCP 服务器</link>在 Mac 应用中免费。您可选择 AI 提供商，MCP 服务器让 Claude Code 或 Cursor 等客户端在不看到密码的情况下使用已保存连接。",
+                "text": "<link>AI 助手和 MCP 服务器</link>免费。您可选择 AI 提供商，MCP 服务器让 Claude Code 或 Cursor 等客户端在不看到密码的情况下使用已保存连接。",
                 "cite": [],
                 "feature": null,
                 "href": "/features/ai-mcp"
@@ -112,7 +112,7 @@
                 "href": "/databases"
             },
             {
-                "text": "没有可视化查询构建器或任务调度器。",
+                "text": "没有完整的可视化查询设计器或任务调度器。",
                 "cite": [],
                 "feature": null,
                 "href": null
@@ -128,7 +128,7 @@
             "删除 DBeaver 前，打开一个原本有密码的连接，确认密码已成功迁移。"
         ],
         "after": [
-            "SQL 脚本、查询历史和键盘快捷键留在 DBeaver 中。"
+            "已保存查询会一并迁移，查询历史留在 DBeaver 中。"
         ],
         "docs": "/mac/switch"
     },

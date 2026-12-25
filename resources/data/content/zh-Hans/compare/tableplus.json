@@ -28,7 +28,7 @@
     "rows": {
         "diagram": {
             "label": "结构图",
-            "tablepro": "只读 ER 图，可导出为 PNG 或 SQL"
+            "tablepro": "可编辑的 ER 图，可导出为 PNG、SVG、PDF、Mermaid 或 Graphviz DOT，免费"
         },
         "excelExport": {
             "label": "导出到 Excel",
@@ -36,7 +36,7 @@
         },
         "safeMode": {
             "label": "Safe Mode",
-            "tablepro": "每个连接可从 Silent 到 Read-Only 设置级别，较严格级别支持 Touch ID"
+            "tablepro": "每个连接可从 Off 到 Read-Only 设置级别，较严格级别支持 Touch ID"
         },
         "setapp": {
             "label": "Setapp",
@@ -118,16 +118,10 @@
         "intro": "",
         "items": [
             {
-                "text": "[[183]] TablePro 的独立 <link>iPhone 和 iPad 应用程序</link> 的功能比 Mac 应用程序少：没有 AI 助手、MCP 服务器或自动完成功能。",
+                "text": "TablePro 的独立 <link>iPhone 和 iPad 应用程序</link> 的功能比 Mac 应用程序少：没有 AI 助手、MCP 服务器或 ER 图。",
                 "cite": [],
                 "feature": null,
                 "href": "/ios"
-            },
-            {
-                "text": "TablePro 不是结构设计器，其 ER 图是当前结构的只读快照。",
-                "cite": [],
-                "feature": null,
-                "href": null
             },
             {
                 "text": "TablePlus 许可证在一年更新期结束后仍可使用。TablePro 一次性购买不会过期，并包含所有更新。TablePro 订阅结束时会锁定付费功能；免费应用程序仍可使用。",
@@ -140,14 +134,14 @@
     "switching": {
         "intro": "导入 TablePlus 连接，包括 Setapp 版本的连接。 TablePlus 可以保持关闭状态，并且其文件不会更改。",
         "steps": [
-            "在 TablePro 中选择<ui>文件 > 导入 > 从其他应用导入…</ui>（File > Import > Import from Other App…）。",
+            "在 TablePro 中选择<ui>文件 > 导入 > 从其他应用导入…</ui>（File > Import > Import from Another App…）。",
             "选择 TablePlus，开启<ui>包含密码</ui>（Include passwords）以读取 macOS 钥匙串中保存的密码。",
             "macOS 会为每个已保存密码请求一次登录密码。每次提示都选择<ui>始终允许</ui>（Always Allow）。",
-            "检查列表，决定如何处理重复项，然后点击<ui>导入</ui>（Import）。分组、SSH 隧道和连接颜色一并迁移。TablePro 不支持的引擎连接默认不勾选。",
+            "检查列表，决定如何处理重复项，然后点击<ui>导入</ui>（Import）。分组、SSH 隧道、连接颜色和已保存查询一并迁移。TablePro 不支持的引擎连接默认不勾选。",
             "删除 TablePlus 前，打开一个原本有密码的连接，确认密码已成功迁移。"
         ],
         "after": [
-            "已保存查询、查询历史和键盘快捷键留在 TablePlus 中。",
+            "查询历史留在 TablePlus 中。",
             "设置为每次询问密码的连接，导入后仍会提示输入密码。"
         ],
         "docs": "/mac/switch"

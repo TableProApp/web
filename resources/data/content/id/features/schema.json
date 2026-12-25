@@ -63,7 +63,7 @@
             "id": "copy",
             "title": "Salin tabel antar database",
             "text": [
-                "Copy To memindahkan tabel beserta datanya ke database lain, juga lintas mesin, setelah Anda meninjau DDL, jumlah baris, dan konversi tipe. Konversi dapat kehilangan batasan: MariaDB <code>ENUM</code> menjadi PostgreSQL <code>VARCHAR</code>. Duplicate Database dan Transfer To juga gratis."
+                "Copy To memindahkan tabel beserta datanya ke database lain, juga lintas mesin, setelah Anda meninjau DDL, jumlah baris, dan konversi tipe. Konversi dapat kehilangan batasan: MariaDB <code>ENUM</code> menjadi PostgreSQL <code>VARCHAR</code>. Duplicate Database juga gratis."
             ],
             "docs": "/mac/copy",
             "asset": "features-schema-copy"

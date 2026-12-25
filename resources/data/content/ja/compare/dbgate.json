@@ -19,7 +19,7 @@
         ],
         "competitor": [
             "Web サーバーで動くクライアント。",
-            "Firebird、Azure Cosmos DB または Firestore 接続。",
+            "Firebird または Azure Cosmos DB 接続。",
             "{cells.queryDesigner.edition} または DbGate クラウド同期のビジュアル クエリ デザイナー。"
         ]
     },
@@ -108,7 +108,7 @@
                 "href": null
             },
             {
-                "text": "<link>AI アシスタント</link>は Mac アプリで無料で、クラウドでも Mac 上でも、選んだ AI プロバイダーを使えます。DbGate のデータベースチャットは有料版に含まれ、DbGate のゲートウェイ経由で OpenAI を使います。",
+                "text": "<link>AI アシスタント</link>は無料で、クラウドでもコンピューター上でも、選んだ AI プロバイダーを使えます。DbGate のデータベースチャットは有料版に含まれ、DbGate のゲートウェイ経由で OpenAI を使います。",
                 "cite": [
                     "cells.ai"
                 ],
@@ -161,7 +161,7 @@
                 "href": null
             },
             {
-                "text": "ビジュアルクエリデザイナーはありません。",
+                "text": "本格的なビジュアルクエリデザイナーはありません。Mac では <ui>Build Join Query…</ui> が外部キーから結合を書きます。",
                 "cite": [],
                 "feature": null,
                 "href": null

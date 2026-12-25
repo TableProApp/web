@@ -26,7 +26,7 @@
                 "Follow a foreign key to its row or preview it in place, and open JSON values in a tree."
             ],
             "notes": [
-                "Saved filters and highlight rules stay on the Mac where you made them."
+                "Saved filters and highlight rules stay on the computer where you made them."
             ],
             "docs": "/mac/filter"
         },
@@ -50,10 +50,10 @@
             "id": "safe-mode",
             "title": "Safe Mode",
             "text": [
-                "Give each connection a level. The default, {macSafeModeDefault}, runs statements without asking; Ask First confirms changes, Ask with Touch ID or Password also checks that it is you, and Read-Only blocks writes. A switch makes both Ask levels cover reads too. DROP, TRUNCATE and DELETE without WHERE always ask. Safe Mode is free."
+                "Give each connection a level. The default, {macSafeModeDefault}, runs statements without asking; Ask First confirms changes, Ask with Touch ID or Password also checks that it is you, and Read-Only blocks writes. A switch makes both Ask levels cover reads too. DROP, TRUNCATE and DELETE without WHERE always ask. An UPDATE without WHERE does not, so use Ask First where that matters. Safe Mode is free."
             ],
             "notes": [
-                "Windows offers {windowsSafeModeLevels}, and Linux {linuxSafeModeLevels}. iPhone and iPad offer {iosSafeModeLevels}."
+                "Windows offers {windowsSafeModeLevels}, and Linux {linuxSafeModeLevels}. Both also ask before an UPDATE without WHERE. iPhone and iPad offer {iosSafeModeLevels}."
             ],
             "docs": "/mac/safe-mode",
             "asset": "features-data-editing-safe-mode"

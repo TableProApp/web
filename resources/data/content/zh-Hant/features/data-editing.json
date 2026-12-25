@@ -26,7 +26,7 @@
                 "跟隨外部索引鍵前往參照列或原地預覽，並以樹狀檢視開啟 JSON 值。"
             ],
             "notes": [
-                "已儲存的篩選和醒目提示規則保留在建立它們的 Mac 上。"
+                "已儲存的篩選和醒目提示規則保留在建立它們的電腦上。"
             ],
             "docs": "/mac/filter"
         },
@@ -50,10 +50,10 @@
             "id": "safe-mode",
             "title": "Safe Mode",
             "text": [
-                "為每個連線選擇層級。預設的 {macSafeModeDefault} 不經詢問即執行陳述式；Ask First 確認變更，Ask with Touch ID or Password 還會驗證是您本人，Read-Only 封鎖寫入。開啟一個開關後，兩個 Ask 層級也會確認讀取。DROP、TRUNCATE 和不含 WHERE 的 DELETE 一律需要確認。Safe Mode 免費。"
+                "為每個連線選擇層級。預設的 {macSafeModeDefault} 不經詢問即執行陳述式；Ask First 確認變更，Ask with Touch ID or Password 還會驗證是您本人，Read-Only 封鎖寫入。開啟一個開關後，兩個 Ask 層級也會確認讀取。DROP、TRUNCATE 和不含 WHERE 的 DELETE 一律需要確認。不含 WHERE 的 UPDATE 則不會，需要防範時請使用 Ask First。Safe Mode 免費。"
             ],
             "notes": [
-                "Windows 提供 {windowsSafeModeLevels}，Linux 提供 {linuxSafeModeLevels}。iPhone 與 iPad 提供 {iosSafeModeLevels}。"
+                "Windows 提供 {windowsSafeModeLevels}，Linux 提供 {linuxSafeModeLevels}。兩者在執行不含 WHERE 的 UPDATE 前也會詢問。iPhone 與 iPad 提供 {iosSafeModeLevels}。"
             ],
             "docs": "/mac/safe-mode",
             "asset": "features-data-editing-safe-mode"

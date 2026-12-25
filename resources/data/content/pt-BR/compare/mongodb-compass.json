@@ -109,7 +109,7 @@
                 "href": null
             },
             {
-                "text": "O <link>assistente de IA</link> funciona com o provedor de IA que você escolher, na nuvem ou no seu Mac, e o servidor MCP permite que clientes de IA externos usem suas conexões salvas. Ambos são gratuitos. Os recursos de IA do Compass usam Azure OpenAI.",
+                "text": "O <link>assistente de IA</link> funciona com o provedor de IA que você escolher, na nuvem ou no seu computador, e o servidor MCP permite que clientes de IA externos usem suas conexões salvas. Ambos são gratuitos. Os recursos de IA do Compass usam Azure OpenAI.",
                 "cite": [
                     "cells.ai"
                 ],
@@ -117,7 +117,7 @@
                 "href": "/features/ai-mcp"
             },
             {
-                "text": "Cada conexão tem um nível de <link>Safe Mode</link>. No MongoDB, todo comando conta como gravação, então os níveis mais rígidos confirmam ou bloqueiam cada um.",
+                "text": "Cada conexão tem um nível de <link>Safe Mode</link>. Uma única chamada simples, como db.orders.find(), conta como leitura. Um script com variáveis ou um loop conta como gravação, então os níveis mais rígidos pedem confirmação ou o bloqueiam.",
                 "cite": [],
                 "feature": null,
                 "href": "/features/data-editing#safe-mode"
@@ -167,7 +167,7 @@
         {
             "id": "ai",
             "question": "Qual IA cada um usa?",
-            "answer": "As consultas em linguagem natural e o assistente do Compass usam Azure OpenAI, e você pode desativar os recursos de IA nas configurações. O assistente de IA do TablePro usa o provedor que você escolher, inclusive um modelo no seu Mac, e é gratuito no app para Mac. <link>Leia sobre IA no TablePro</link>.",
+            "answer": "As consultas em linguagem natural e o assistente do Compass usam Azure OpenAI, e você pode desativar os recursos de IA nas configurações. O assistente de IA do TablePro usa o provedor que você escolher, inclusive um modelo no seu computador, e é gratuito. <link>Leia sobre IA no TablePro</link>.",
             "href": "/features/ai-mcp"
         }
     ],

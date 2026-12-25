@@ -51,6 +51,7 @@ class DatabaseController extends Controller
             'iosEngines' => $this->platforms->isReleased('ios') ? array_values(array_filter($this->platforms->find('ios')['iosEngines'] ?? [], 'is_string')) : [],
             'platforms' => [
                 'ios' => $this->deviceNames('ios'),
+                'windows' => $this->deviceNames('windows'),
                 'linux' => $this->deviceNames('linux'),
             ],
             'request' => $issues !== null ? rtrim($issues, '/') . '/new?template=feature_request.yml' : null,

@@ -1,7 +1,7 @@
 {
     "seo": {
         "title": "TablePro vs phpMyAdmin : bureau ou navigateur",
-        "description": "phpMyAdmin s’ouvre dans le navigateur depuis un serveur web. TablePro se connecte depuis votre Mac, directement ou par SSH. Comparez moteurs et accès."
+        "description": "phpMyAdmin s’ouvre dans le navigateur depuis un serveur web. TablePro se connecte depuis votre ordinateur, directement ou par SSH. Comparez moteurs et accès."
     },
     "og": {
         "kicker": "Comparer",
@@ -29,7 +29,7 @@
     "rows": {
         "cpanel": {
             "label": "Inclus dans cPanel",
-            "tablepro": "Non. Fonctionne sur votre Mac et se connecte au serveur"
+            "tablepro": "Non. Fonctionne sur votre ordinateur et se connecte au serveur"
         },
         "languages": {
             "label": "Langues de l’interface",
@@ -103,7 +103,7 @@
         "intro": "",
         "items": [
             {
-                "text": "Rien n’est installé sur le serveur. TablePro fonctionne sur votre Mac et se connecte à MySQL directement ou par un <link>tunnel SSH</link>, avec des hôtes de rebond sur Mac.",
+                "text": "Rien n’est installé sur le serveur. TablePro fonctionne sur votre ordinateur et se connecte à MySQL directement ou par un <link>tunnel SSH</link>, avec des hôtes de rebond sur Mac.",
                 "cite": [],
                 "feature": null,
                 "href": "/features/connections#network"
@@ -140,7 +140,7 @@
         "intro": "",
         "items": [
             {
-                "text": "TablePro nécessite un accès à la base : son port ouvert à votre Mac ou un accès SSH au serveur. Si votre offre d’hébergement ne propose ni l’un ni l’autre, phpMyAdmin est le moyen d’accès.",
+                "text": "TablePro nécessite un accès à la base : son port ouvert à votre ordinateur ou un accès SSH au serveur. Si votre offre d’hébergement ne propose ni l’un ni l’autre, phpMyAdmin est le moyen d’accès.",
                 "cite": [],
                 "feature": null,
                 "href": null
