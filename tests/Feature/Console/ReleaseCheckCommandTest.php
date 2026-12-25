@@ -165,6 +165,22 @@ it('checks the Windows version and minimum system against the Microsoft Store', 
         ->assertSuccessful();
 });
 
+it('reads the highest ranked package when the Microsoft Store lists two versions', function (): void {
+    bindReleaseFixturePlatforms(releasedWindowsFixture('0.1.1'));
+    $package = fn(string $version, int $rank): array => [
+        'PackageFullName' => "TablePro.TablePro_{$version}.0_neutral_~_ebgpsz0c828dc",
+        'PackageRank' => $rank,
+        'PlatformDependencies' => [['PlatformName' => 'Windows.Desktop', 'MinVersion' => 2814750931222528]],
+    ];
+    Http::fake(['displaycatalog.mp.microsoft.com/*' => Http::response(['Products' => [['DisplaySkuAvailabilities' => [['Sku' => ['Properties' => ['Packages' => [
+        $package('0.1.0', 30005),
+        $package('0.1.1', 30015),
+    ]]]]]]]])]);
+    fakeReleaseChannels();
+
+    $this->artisan('release:check')->doesntExpectOutputToContain('DRIFT')->assertSuccessful();
+});
+
 it('reports a Microsoft Store that serves something else', function (string $package, int $minimum): void {
     bindReleaseFixturePlatforms(releasedWindowsFixture());
     fakeMicrosoftStore($package, $minimum);
