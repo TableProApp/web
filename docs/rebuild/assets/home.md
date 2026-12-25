@@ -41,14 +41,14 @@ One window per feature tab and platform, so a reader sees the feature as it look
 
 ### Scene (every platform unless noted)
 - querying: a query joining `orders` and `users`, the column completion list open after `o.`, results below.
-- data-editing: three edited prices in `products`, not yet saved (Windows: with a filter on `category`).
+- data-editing: three edited prices in `products`, not yet saved (Linux and Windows: with a filter on `category`).
 - schema: a new `verified boolean NOT NULL DEFAULT false` column on `reviews`, staged (the Mac and Windows show the SQL
   preview).
 - import-export: the Export dialog (Mac: three tables, CSV; Linux: Export Rows, the format list open; Windows: Export
   results, Excel).
 - ai-mcp: the AI chat answering with SQL, through a local model (Ollama), so the model name shows in the panel.
 - connections: Mac, the connection switcher with five saved connections; Linux and Windows, the connection form
-  with an SSH tunnel through a bastion host and SSH agent authentication (Windows: a jump host and Safe Mode too).
+  with an SSH tunnel through a bastion host and SSH agent authentication (both with Safe Mode; Windows: a jump host too).
 
 ### Framing
 The window alone at 1216 × 684 pt (2432 × 1368 px). Mac: captured from a macOS VM and cut at the window's frame with
