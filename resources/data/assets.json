@@ -10837,6 +10837,258 @@
         }
       },
       "legacySource": null
+    },
+    "blog-tablepro-for-windows-0-1-1": {
+      "kind": "figure",
+      "type": "screenshot",
+      "family": "blog",
+      "ownerRepo": "web",
+      "slot": true,
+      "handoffPriority": "P3",
+      "usedOn": [
+        {
+          "path": "/blog/tablepro-for-windows-0-1",
+          "section": "figure-1"
+        }
+      ],
+      "aspect": "2512:1512",
+      "priority": false,
+      "theme": "both",
+      "locale": "shared",
+      "mobile": null,
+      "description": {
+        "en": "The main window with unsaved edits in the customers table.",
+        "vi": "Cửa sổ chính có thay đổi chưa lưu trong bảng customers."
+      },
+      "alt": {
+        "en": "TablePro on Windows with the customers table open: the tree of seven tables on the left, two changed cells in yellow in the grid, and row 12 struck through in red",
+        "vi": "TablePro trên Windows đang mở bảng customers: cây có bảy bảng bên trái, hai cell đã sửa màu vàng trong grid, và dòng 12 bị gạch đỏ"
+      },
+      "caption": {
+        "en": "Two changed cells and one deleted row, waiting for a save.",
+        "vi": "Hai cell đã sửa và một dòng đã xóa, đang chờ lưu."
+      },
+      "replacement": {
+        "dir": "public/images/blog",
+        "base": "blog-tablepro-for-windows-0-1-1"
+      },
+      "status": "supplied",
+      "src": {
+        "light": {
+          "widths": [
+            704,
+            1408
+          ],
+          "formats": [
+            "avif",
+            "webp"
+          ],
+          "width": 1408,
+          "height": 847
+        },
+        "dark": {
+          "widths": [
+            704,
+            1408
+          ],
+          "formats": [
+            "avif",
+            "webp"
+          ],
+          "width": 1408,
+          "height": 847
+        }
+      },
+      "legacySource": null
+    },
+    "blog-tablepro-for-windows-0-1-2": {
+      "kind": "figure",
+      "type": "screenshot",
+      "family": "blog",
+      "ownerRepo": "web",
+      "slot": true,
+      "handoffPriority": "P3",
+      "usedOn": [
+        {
+          "path": "/blog/tablepro-for-windows-0-1",
+          "section": "figure-2"
+        }
+      ],
+      "aspect": "2512:1512",
+      "priority": false,
+      "theme": "both",
+      "locale": "shared",
+      "mobile": null,
+      "description": {
+        "en": "The main window with a grouped query and its result.",
+        "vi": "Cửa sổ chính có một query GROUP BY và result."
+      },
+      "alt": {
+        "en": "Query tab in TablePro on Windows with a query that totals revenue by country, the current statement highlighted, above a result that starts with Vietnam, Germany and Canada",
+        "vi": "Query tab trong TablePro trên Windows có query tính doanh thu theo quốc gia, câu lệnh hiện tại được highlight, bên dưới là result bắt đầu bằng Vietnam, Germany và Canada"
+      },
+      "caption": {
+        "en": "The statement at the caret is highlighted, and its result opens under the editor.",
+        "vi": "Câu lệnh có con trỏ được highlight, result mở ngay dưới editor."
+      },
+      "replacement": {
+        "dir": "public/images/blog",
+        "base": "blog-tablepro-for-windows-0-1-2"
+      },
+      "status": "supplied",
+      "src": {
+        "light": {
+          "widths": [
+            704,
+            1408
+          ],
+          "formats": [
+            "avif",
+            "webp"
+          ],
+          "width": 1408,
+          "height": 847
+        },
+        "dark": {
+          "widths": [
+            704,
+            1408
+          ],
+          "formats": [
+            "avif",
+            "webp"
+          ],
+          "width": 1408,
+          "height": 847
+        }
+      },
+      "legacySource": null
+    },
+    "blog-tablepro-for-windows-0-1-3": {
+      "kind": "figure",
+      "type": "screenshot",
+      "family": "blog",
+      "ownerRepo": "web",
+      "slot": true,
+      "handoffPriority": "P3",
+      "usedOn": [
+        {
+          "path": "/blog/tablepro-for-windows-0-1",
+          "section": "figure-3"
+        }
+      ],
+      "aspect": "2512:1512",
+      "priority": false,
+      "theme": "both",
+      "locale": "shared",
+      "mobile": null,
+      "description": {
+        "en": "The Confirm writes dialog before a save.",
+        "vi": "Hộp thoại Confirm writes trước khi lưu."
+      },
+      "alt": {
+        "en": "Dialog titled Save changes (3 statements) over the customers table. It says Coffee Shop asks before every change to the database, lists two UPDATE statements and one DELETE with their values, and has Save and Cancel buttons",
+        "vi": "Hộp thoại Save changes (3 statements) trên bảng customers. Hộp thoại báo Coffee Shop hỏi trước mỗi thay đổi, liệt kê hai câu UPDATE và một câu DELETE kèm giá trị, bên dưới là nút Save và Cancel"
+      },
+      "caption": {
+        "en": "A save on a connection set to Confirm writes.",
+        "vi": "Lưu trên một connection đặt mức Confirm writes."
+      },
+      "replacement": {
+        "dir": "public/images/blog",
+        "base": "blog-tablepro-for-windows-0-1-3"
+      },
+      "status": "supplied",
+      "src": {
+        "light": {
+          "widths": [
+            704,
+            1408
+          ],
+          "formats": [
+            "avif",
+            "webp"
+          ],
+          "width": 1408,
+          "height": 847
+        },
+        "dark": {
+          "widths": [
+            704,
+            1408
+          ],
+          "formats": [
+            "avif",
+            "webp"
+          ],
+          "width": 1408,
+          "height": 847
+        }
+      },
+      "legacySource": null
+    },
+    "blog-tablepro-for-windows-0-1-4": {
+      "kind": "figure",
+      "type": "screenshot",
+      "family": "blog",
+      "ownerRepo": "web",
+      "slot": true,
+      "handoffPriority": "P3",
+      "usedOn": [
+        {
+          "path": "/blog/tablepro-for-windows-0-1",
+          "section": "figure-4"
+        }
+      ],
+      "aspect": "2512:1512",
+      "priority": false,
+      "theme": "both",
+      "locale": "shared",
+      "mobile": null,
+      "description": {
+        "en": "The main window with an ER diagram of seven tables.",
+        "vi": "Cửa sổ chính có ER diagram của bảy bảng."
+      },
+      "alt": {
+        "en": "ER diagram in TablePro on Windows with customers, orders, order_items, products, categories, suppliers and reviews as cards, and lines from each foreign key to the table it points to",
+        "vi": "ER diagram trong TablePro trên Windows có customers, orders, order_items, products, categories, suppliers và reviews, với đường nối từ mỗi foreign key tới bảng mà nó trỏ đến"
+      },
+      "caption": {
+        "en": "Seven tables of one database, with the foreign keys between them.",
+        "vi": "Bảy bảng của một database, cùng các foreign key giữa chúng."
+      },
+      "replacement": {
+        "dir": "public/images/blog",
+        "base": "blog-tablepro-for-windows-0-1-4"
+      },
+      "status": "supplied",
+      "src": {
+        "light": {
+          "widths": [
+            704,
+            1408
+          ],
+          "formats": [
+            "avif",
+            "webp"
+          ],
+          "width": 1408,
+          "height": 847
+        },
+        "dark": {
+          "widths": [
+            704,
+            1408
+          ],
+          "formats": [
+            "avif",
+            "webp"
+          ],
+          "width": 1408,
+          "height": 847
+        }
+      },
+      "legacySource": null
     }
   }
 }

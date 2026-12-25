@@ -1029,5 +1029,37 @@
         "caption": {
             "vi": "psql chạy toàn bộ text của query tab, kể cả \\echo và \\copy mà chỉ client mới hiểu."
         }
+    },
+    "blog-tablepro-for-windows-0-1-1": {
+        "alt": {
+            "vi": "TablePro trên Windows đang mở bảng customers: cây có bảy bảng bên trái, hai cell đã sửa màu vàng trong grid, và dòng 12 bị gạch đỏ"
+        },
+        "caption": {
+            "vi": "Hai cell đã sửa và một dòng đã xóa, đang chờ lưu."
+        }
+    },
+    "blog-tablepro-for-windows-0-1-2": {
+        "alt": {
+            "vi": "Query tab trong TablePro trên Windows có query tính doanh thu theo quốc gia, câu lệnh hiện tại được highlight, bên dưới là result bắt đầu bằng Vietnam, Germany và Canada"
+        },
+        "caption": {
+            "vi": "Câu lệnh có con trỏ được highlight, result mở ngay dưới editor."
+        }
+    },
+    "blog-tablepro-for-windows-0-1-3": {
+        "alt": {
+            "vi": "Hộp thoại Save changes (3 statements) trên bảng customers. Hộp thoại báo Coffee Shop hỏi trước mỗi thay đổi, liệt kê hai câu UPDATE và một câu DELETE kèm giá trị, bên dưới là nút Save và Cancel"
+        },
+        "caption": {
+            "vi": "Lưu trên một connection đặt mức Confirm writes."
+        }
+    },
+    "blog-tablepro-for-windows-0-1-4": {
+        "alt": {
+            "vi": "ER diagram trong TablePro trên Windows có customers, orders, order_items, products, categories, suppliers và reviews, với đường nối từ mỗi foreign key tới bảng mà nó trỏ đến"
+        },
+        "caption": {
+            "vi": "Bảy bảng của một database, cùng các foreign key giữa chúng."
+        }
     }
 }

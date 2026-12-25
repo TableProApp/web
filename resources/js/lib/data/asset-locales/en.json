@@ -1029,5 +1029,37 @@
         "caption": {
             "en": "psql ran the query tab's whole text, including \\echo and \\copy, which only the client understands."
         }
+    },
+    "blog-tablepro-for-windows-0-1-1": {
+        "alt": {
+            "en": "TablePro on Windows with the customers table open: the tree of seven tables on the left, two changed cells in yellow in the grid, and row 12 struck through in red"
+        },
+        "caption": {
+            "en": "Two changed cells and one deleted row, waiting for a save."
+        }
+    },
+    "blog-tablepro-for-windows-0-1-2": {
+        "alt": {
+            "en": "Query tab in TablePro on Windows with a query that totals revenue by country, the current statement highlighted, above a result that starts with Vietnam, Germany and Canada"
+        },
+        "caption": {
+            "en": "The statement at the caret is highlighted, and its result opens under the editor."
+        }
+    },
+    "blog-tablepro-for-windows-0-1-3": {
+        "alt": {
+            "en": "Dialog titled Save changes (3 statements) over the customers table. It says Coffee Shop asks before every change to the database, lists two UPDATE statements and one DELETE with their values, and has Save and Cancel buttons"
+        },
+        "caption": {
+            "en": "A save on a connection set to Confirm writes."
+        }
+    },
+    "blog-tablepro-for-windows-0-1-4": {
+        "alt": {
+            "en": "ER diagram in TablePro on Windows with customers, orders, order_items, products, categories, suppliers and reviews as cards, and lines from each foreign key to the table it points to"
+        },
+        "caption": {
+            "en": "Seven tables of one database, with the foreign keys between them."
+        }
     }
 }
