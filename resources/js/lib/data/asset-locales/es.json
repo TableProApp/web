@@ -139,7 +139,7 @@
     },
     "features-querying-insights": {
         "alt": {
-            "es": "Análisis de consultas de los últimos 7 días, con un gráfico diario de consultas correctas y fallidas sobre las listas Más ejecutadas, Más lentas y Más lentas que antes, donde una forma está marcada como Más lenta."
+            "es": "Query Insights de los últimos 7 días en un Mac: 126 consultas, 1,6 % con error, un gráfico de consultas correctas y fallidas por día y la lista Most Run."
         },
         "caption": null
     },
@@ -157,7 +157,7 @@
     },
     "features-schema-compare-sync": {
         "alt": {
-            "es": "Comparar y sincronizar entre shop y shop_staging, con una columna de longitud distinta y un DROP COLUMN excluido del script."
+            "es": "Compare & Sync de shop a shop_staging en un Mac: dos tablas difieren, el script cambia el tipo de una columna y un DROP COLUMN queda retenido con un aviso de pérdida de datos."
         },
         "caption": null
     },
@@ -276,9 +276,10 @@
         "caption": null
     },
     "features-sync-and-teams-team": {
-        "description": {
-            "es": "Team Library en la barra lateral: conexiones y consultas guardadas publicadas por compañeros, con quién cambió por última vez cada consulta."
-        }
+        "alt": {
+            "es": "La Team Library en la barra lateral de TablePro en un Mac: seis consultas guardadas, cada una con el compañero que la cambió por última vez, y una de ellas abierta con su resultado."
+        },
+        "caption": null
     },
     "mac-query-insights": {
         "alt": {

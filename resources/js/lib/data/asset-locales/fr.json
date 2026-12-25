@@ -139,7 +139,7 @@
     },
     "features-querying-insights": {
         "alt": {
-            "fr": "Analyse des requêtes sur les 7 derniers jours : graphique quotidien des requêtes réussies et échouées au-dessus des listes Les plus exécutées, Les plus lentes et Devenues plus lentes, où une forme est signalée comme Devenue plus lente."
+            "fr": "Query Insights sur les 7 derniers jours sur un Mac : 126 requêtes, 1,6 % en échec, un graphique des requêtes réussies et échouées par jour et la liste Most Run."
         },
         "caption": null
     },
@@ -157,7 +157,7 @@
     },
     "features-schema-compare-sync": {
         "alt": {
-            "fr": "Comparer et synchroniser entre shop et shop_staging, listant une colonne de longueur différente et un DROP COLUMN retenu du script."
+            "fr": "Compare & Sync de shop vers shop_staging sur un Mac : deux tables diffèrent, le script change le type d'une colonne et un DROP COLUMN est retenu avec un avertissement de perte de données."
         },
         "caption": null
     },
@@ -276,9 +276,10 @@
         "caption": null
     },
     "features-sync-and-teams-team": {
-        "description": {
-            "fr": "Team Library dans la barre latérale : les connexions et requêtes enregistrées publiées par des collègues, avec qui a modifié chaque requête en dernier."
-        }
+        "alt": {
+            "fr": "La Team Library dans la barre latérale de TablePro sur un Mac : six requêtes enregistrées, chacune avec le collègue qui l'a modifiée en dernier, dont une ouverte avec son résultat."
+        },
+        "caption": null
     },
     "mac-query-insights": {
         "alt": {

@@ -139,7 +139,7 @@
     },
     "features-querying-insights": {
         "alt": {
-            "id": "Query Insights selama 7 hari terakhir, dengan grafik kueri berhasil dan gagal per hari di atas daftar Most Run, Slowest, dan Got Slower, dengan satu bentuk kueri ditandai Got Slower."
+            "id": "Query Insights selama 7 hari terakhir di Mac: 126 kueri, 1,6% gagal, grafik kueri yang berhasil dan gagal per hari, serta daftar Most Run."
         },
         "caption": null
     },
@@ -157,7 +157,7 @@
     },
     "features-schema-compare-sync": {
         "alt": {
-            "id": "Compare & Sync antara shop dan shop_staging, mencantumkan kolom dengan panjang berbeda dan DROP COLUMN yang ditahan dari skrip."
+            "id": "Compare & Sync dari shop ke shop_staging di Mac: dua tabel berbeda, skrip mengubah tipe satu kolom, dan DROP COLUMN ditahan dengan peringatan kehilangan data."
         },
         "caption": null
     },
@@ -276,9 +276,10 @@
         "caption": null
     },
     "features-sync-and-teams-team": {
-        "description": {
-            "id": "Team Library di sidebar: koneksi dan kueri tersimpan yang dipublikasikan rekan tim, beserta siapa yang terakhir mengubah setiap kueri."
-        }
+        "alt": {
+            "id": "Team Library di sidebar TablePro di Mac: enam kueri tersimpan, masing-masing dengan rekan tim yang terakhir mengubahnya, dan satu di antaranya terbuka beserta hasilnya."
+        },
+        "caption": null
     },
     "mac-query-insights": {
         "alt": {

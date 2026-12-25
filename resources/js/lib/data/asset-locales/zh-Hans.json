@@ -139,7 +139,7 @@
     },
     "features-querying-insights": {
         "alt": {
-            "zh-Hans": "过去 7 天的 Query Insights，上方图表按日显示成功和失败的查询，下方为 Most Run、Slowest 和 Got Slower 列表，其中一种查询形态标记为 Got Slower。"
+            "zh-Hans": "Mac 上最近 7 天的 Query Insights：126 条查询，1.6% 失败，每日成功与失败查询的图表，以及 Most Run 列表。"
         },
         "caption": null
     },
@@ -157,7 +157,7 @@
     },
     "features-schema-compare-sync": {
         "alt": {
-            "zh-Hans": "shop 和 shop_staging 之间的 Compare & Sync，列出长度不同的列，以及未加入脚本的 DROP COLUMN。"
+            "zh-Hans": "Mac 上从 shop 到 shop_staging 的 Compare & Sync：两个表存在差异，脚本更改一个列的类型，DROP COLUMN 因数据丢失警告而被暂缓执行。"
         },
         "caption": null
     },
@@ -276,9 +276,10 @@
         "caption": null
     },
     "features-sync-and-teams-team": {
-        "description": {
-            "zh-Hans": "侧边栏中的 Team Library：队友发布的连接和已保存查询，并显示每条查询的最后修改者。"
-        }
+        "alt": {
+            "zh-Hans": "Mac 上 TablePro 侧边栏中的 Team Library：六条已保存查询，每条都标有最后修改的队友，其中一条已打开并显示结果。"
+        },
+        "caption": null
     },
     "mac-query-insights": {
         "alt": {

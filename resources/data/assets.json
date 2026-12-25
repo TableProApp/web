@@ -2459,32 +2459,32 @@
       "locale": "shared",
       "mobile": null,
       "description": {
-        "en": "Query Insights for the last 7 days, with one query shape flagged as Got Slower.",
-        "vi": "Query Insights trong 7 ngày qua, một dạng query được đánh dấu Got Slower.",
-        "pt-BR": "Query Insights dos últimos 7 dias, com um formato de consulta sinalizado como Got Slower.",
-        "it": "Query Insights degli ultimi 7 giorni, con una forma di query segnalata come Got Slower.",
-        "id": "Query Insights selama 7 hari terakhir, dengan satu bentuk kueri ditandai Got Slower.",
-        "zh-Hans": "过去 7 天的 Query Insights，其中一种查询形态标记为 Got Slower。",
-        "zh-Hant": "過去 7 天的 Query Insights，其中一種查詢形態標記為 Got Slower。",
-        "es": "Análisis de consultas de los últimos 7 días, con una forma de consulta marcada como Más lenta.",
-        "de": "Abfrageanalyse der letzten 7 Tage mit einer als Langsamer geworden markierten Abfrageform.",
-        "fr": "Analyse des requêtes sur les 7 derniers jours, avec une forme de requête signalée comme Devenue plus lente.",
-        "ja": "過去 7 日間の Query Insights。一つのクエリ形式が Got Slower と表示されています。",
-        "ko": "최근 7일의 Query Insights. 한 쿼리 형태가 Got Slower로 표시됩니다."
+        "en": "Query Insights over the last 7 days on a Mac: 126 queries, 1.6% failed, a chart of succeeded and failed queries per day, and the Most Run list.",
+        "vi": "Query Insights trong 7 ngày gần nhất trên máy Mac: 126 query, 1,6% lỗi, biểu đồ số query thành công và lỗi theo ngày, và danh sách Most Run.",
+        "es": "Query Insights de los últimos 7 días en un Mac: 126 consultas, 1,6 % con error, un gráfico de consultas correctas y fallidas por día y la lista Most Run.",
+        "de": "Query Insights der letzten 7 Tage auf einem Mac: 126 Abfragen, 1,6 % fehlgeschlagen, ein Diagramm erfolgreicher und fehlgeschlagener Abfragen pro Tag und die Liste Most Run.",
+        "fr": "Query Insights sur les 7 derniers jours sur un Mac : 126 requêtes, 1,6 % en échec, un graphique des requêtes réussies et échouées par jour et la liste Most Run.",
+        "ja": "Mac での過去 7 日間の Query Insights。クエリ 126 件、失敗 1.6%、日ごとの成功と失敗のグラフ、Most Run の一覧が表示されています。",
+        "pt-BR": "Query Insights dos últimos 7 dias em um Mac: 126 consultas, 1,6% com falha, um gráfico de consultas bem-sucedidas e com falha por dia e a lista Most Run.",
+        "zh-Hans": "Mac 上最近 7 天的 Query Insights：126 条查询，1.6% 失败，每日成功与失败查询的图表，以及 Most Run 列表。",
+        "ko": "Mac에서 본 최근 7일간의 Query Insights. 쿼리 126개, 실패 1.6%, 일별 성공 및 실패 쿼리 차트와 Most Run 목록이 표시됩니다.",
+        "zh-Hant": "Mac 上最近 7 天的 Query Insights：126 筆查詢，1.6% 失敗，每日成功與失敗查詢的圖表，以及 Most Run 清單。",
+        "it": "Query Insights degli ultimi 7 giorni su un Mac: 126 query, 1,6% non riuscite, un grafico delle query riuscite e non riuscite al giorno e l'elenco Most Run.",
+        "id": "Query Insights selama 7 hari terakhir di Mac: 126 kueri, 1,6% gagal, grafik kueri yang berhasil dan gagal per hari, serta daftar Most Run."
       },
       "alt": {
-        "en": "Query Insights over the last 7 days, with a chart of succeeded and failed queries per day above the Most Run, Slowest and Got Slower lists, where one query shape is marked Got Slower.",
-        "vi": "Query Insights trong 7 ngày qua, với biểu đồ số query thành công và thất bại mỗi ngày phía trên các mục Most Run, Slowest và Got Slower, trong đó một dạng query được đánh dấu Got Slower.",
-        "pt-BR": "Query Insights dos últimos 7 dias, com um gráfico de consultas bem-sucedidas e falhas por dia acima das listas Most Run, Slowest e Got Slower, onde um formato de consulta está marcado como Got Slower.",
-        "it": "Query Insights degli ultimi 7 giorni, con un grafico delle query riuscite e fallite per giorno sopra gli elenchi Most Run, Slowest e Got Slower, dove una forma di query è contrassegnata Got Slower.",
-        "id": "Query Insights selama 7 hari terakhir, dengan grafik kueri berhasil dan gagal per hari di atas daftar Most Run, Slowest, dan Got Slower, dengan satu bentuk kueri ditandai Got Slower.",
-        "zh-Hans": "过去 7 天的 Query Insights，上方图表按日显示成功和失败的查询，下方为 Most Run、Slowest 和 Got Slower 列表，其中一种查询形态标记为 Got Slower。",
-        "zh-Hant": "過去 7 天的 Query Insights，上方圖表按日顯示成功和失敗的查詢，下方為 Most Run、Slowest 和 Got Slower 清單，其中一種查詢形態標記為 Got Slower。",
-        "es": "Análisis de consultas de los últimos 7 días, con un gráfico diario de consultas correctas y fallidas sobre las listas Más ejecutadas, Más lentas y Más lentas que antes, donde una forma está marcada como Más lenta.",
-        "de": "Abfrageanalyse der letzten 7 Tage: Diagramm erfolgreicher und fehlgeschlagener Abfragen pro Tag über den Listen Häufigste, Langsamste und Langsamer geworden; eine Abfrageform ist als Langsamer geworden markiert.",
-        "fr": "Analyse des requêtes sur les 7 derniers jours : graphique quotidien des requêtes réussies et échouées au-dessus des listes Les plus exécutées, Les plus lentes et Devenues plus lentes, où une forme est signalée comme Devenue plus lente.",
-        "ja": "過去 7 日間の Query Insights。Most Run、Slowest、Got Slower のリストの上に日ごとの成功・失敗クエリのグラフがあり、一つのクエリ形式が Got Slower と表示されています。",
-        "ko": "최근 7일의 Query Insights. Most Run, Slowest, Got Slower 목록 위에 일별 성공 및 실패 쿼리 차트가 있고, 한 쿼리 형태가 Got Slower로 표시됩니다."
+        "en": "Query Insights over the last 7 days on a Mac: 126 queries, 1.6% failed, a chart of succeeded and failed queries per day, and the Most Run list.",
+        "vi": "Query Insights trong 7 ngày gần nhất trên máy Mac: 126 query, 1,6% lỗi, biểu đồ số query thành công và lỗi theo ngày, và danh sách Most Run.",
+        "es": "Query Insights de los últimos 7 días en un Mac: 126 consultas, 1,6 % con error, un gráfico de consultas correctas y fallidas por día y la lista Most Run.",
+        "de": "Query Insights der letzten 7 Tage auf einem Mac: 126 Abfragen, 1,6 % fehlgeschlagen, ein Diagramm erfolgreicher und fehlgeschlagener Abfragen pro Tag und die Liste Most Run.",
+        "fr": "Query Insights sur les 7 derniers jours sur un Mac : 126 requêtes, 1,6 % en échec, un graphique des requêtes réussies et échouées par jour et la liste Most Run.",
+        "ja": "Mac での過去 7 日間の Query Insights。クエリ 126 件、失敗 1.6%、日ごとの成功と失敗のグラフ、Most Run の一覧が表示されています。",
+        "pt-BR": "Query Insights dos últimos 7 dias em um Mac: 126 consultas, 1,6% com falha, um gráfico de consultas bem-sucedidas e com falha por dia e a lista Most Run.",
+        "zh-Hans": "Mac 上最近 7 天的 Query Insights：126 条查询，1.6% 失败，每日成功与失败查询的图表，以及 Most Run 列表。",
+        "ko": "Mac에서 본 최근 7일간의 Query Insights. 쿼리 126개, 실패 1.6%, 일별 성공 및 실패 쿼리 차트와 Most Run 목록이 표시됩니다.",
+        "zh-Hant": "Mac 上最近 7 天的 Query Insights：126 筆查詢，1.6% 失敗，每日成功與失敗查詢的圖表，以及 Most Run 清單。",
+        "it": "Query Insights degli ultimi 7 giorni su un Mac: 126 query, 1,6% non riuscite, un grafico delle query riuscite e non riuscite al giorno e l'elenco Most Run.",
+        "id": "Query Insights selama 7 hari terakhir di Mac: 126 kueri, 1,6% gagal, grafik kueri yang berhasil dan gagal per hari, serta daftar Most Run."
       },
       "caption": null,
       "replacement": {
@@ -2705,32 +2705,32 @@
       "locale": "shared",
       "mobile": null,
       "description": {
-        "en": "Compare & Sync from shop to shop_staging: a column length difference and a DROP COLUMN held back.",
-        "vi": "Compare & Sync từ shop sang shop_staging: một cột khác độ dài và một lệnh DROP COLUMN chưa được đưa vào script.",
-        "pt-BR": "Compare & Sync de shop para shop_staging: uma diferença no comprimento da coluna e um DROP COLUMN retido.",
-        "it": "Compare & Sync da shop a shop_staging: una differenza nella lunghezza di una colonna e un DROP COLUMN trattenuto.",
-        "id": "Compare & Sync dari shop ke shop_staging: perbedaan panjang kolom dan DROP COLUMN yang ditahan.",
-        "zh-Hans": "从 shop 到 shop_staging 的 Compare & Sync：列长度不同，一条 DROP COLUMN 被排除。",
-        "zh-Hant": "從 shop 到 shop_staging 的 Compare & Sync：欄位長度不同，一項 DROP COLUMN 被排除。",
-        "es": "Comparar y sincronizar de shop a shop_staging: diferencia en la longitud de una columna y DROP COLUMN retenido.",
-        "de": "Vergleichen und synchronisieren von shop nach shop_staging: unterschiedliche Spaltenlänge und zurückgehaltenes DROP COLUMN.",
-        "fr": "Comparer et synchroniser de shop vers shop_staging : différence de longueur d’une colonne et DROP COLUMN retenu.",
-        "ja": "shop から shop_staging への Compare & Sync。列の長さの差異と、追加を保留された DROP COLUMN。",
-        "ko": "shop에서 shop_staging으로의 Compare & Sync. 열 길이 차이와 보류된 DROP COLUMN입니다."
+        "en": "Compare & Sync from shop to shop_staging on a Mac: two tables differ, the script changes a column type, and a DROP COLUMN is held back with a data loss warning.",
+        "vi": "Compare & Sync từ shop sang shop_staging trên máy Mac: hai bảng khác nhau, script đổi kiểu một cột, còn lệnh DROP COLUMN bị giữ lại kèm cảnh báo mất dữ liệu.",
+        "es": "Compare & Sync de shop a shop_staging en un Mac: dos tablas difieren, el script cambia el tipo de una columna y un DROP COLUMN queda retenido con un aviso de pérdida de datos.",
+        "de": "Compare & Sync von shop nach shop_staging auf einem Mac: Zwei Tabellen unterscheiden sich, das Skript ändert einen Spaltentyp, und ein DROP COLUMN wird mit einer Warnung vor Datenverlust zurückgehalten.",
+        "fr": "Compare & Sync de shop vers shop_staging sur un Mac : deux tables diffèrent, le script change le type d'une colonne et un DROP COLUMN est retenu avec un avertissement de perte de données.",
+        "ja": "Mac での shop から shop_staging への Compare & Sync。2 つのテーブルに違いがあり、スクリプトは列の型を変更し、DROP COLUMN はデータ損失の警告付きで保留されています。",
+        "pt-BR": "Compare & Sync de shop para shop_staging em um Mac: duas tabelas diferem, o script altera o tipo de uma coluna e um DROP COLUMN fica retido com um aviso de perda de dados.",
+        "zh-Hans": "Mac 上从 shop 到 shop_staging 的 Compare & Sync：两个表存在差异，脚本更改一个列的类型，DROP COLUMN 因数据丢失警告而被暂缓执行。",
+        "ko": "Mac에서 shop과 shop_staging을 비교한 Compare & Sync. 테이블 두 개가 다르고, 스크립트는 열 타입을 변경하며, DROP COLUMN은 데이터 손실 경고와 함께 보류되어 있습니다.",
+        "zh-Hant": "Mac 上從 shop 到 shop_staging 的 Compare & Sync：兩個資料表有差異，指令碼會變更一個欄位的型別，DROP COLUMN 則因資料遺失警告而暫緩執行。",
+        "it": "Compare & Sync da shop a shop_staging su un Mac: due tabelle differiscono, lo script cambia il tipo di una colonna e un DROP COLUMN è trattenuto con un avviso di perdita di dati.",
+        "id": "Compare & Sync dari shop ke shop_staging di Mac: dua tabel berbeda, skrip mengubah tipe satu kolom, dan DROP COLUMN ditahan dengan peringatan kehilangan data."
       },
       "alt": {
-        "en": "Compare & Sync between shop and shop_staging, listing a column whose length differs and a DROP COLUMN held back from the script.",
-        "vi": "Compare & Sync giữa shop và shop_staging, liệt kê một cột có độ dài khác nhau và một lệnh DROP COLUMN chưa được đưa vào script.",
-        "pt-BR": "Compare & Sync entre shop e shop_staging, listando uma coluna com comprimento diferente e um DROP COLUMN retido do script.",
-        "it": "Compare & Sync tra shop e shop_staging, con una colonna di lunghezza diversa e un DROP COLUMN trattenuto dallo script.",
-        "id": "Compare & Sync antara shop dan shop_staging, mencantumkan kolom dengan panjang berbeda dan DROP COLUMN yang ditahan dari skrip.",
-        "zh-Hans": "shop 和 shop_staging 之间的 Compare & Sync，列出长度不同的列，以及未加入脚本的 DROP COLUMN。",
-        "zh-Hant": "shop 和 shop_staging 之間的 Compare & Sync，列出長度不同的欄位，以及未加入指令碼的 DROP COLUMN。",
-        "es": "Comparar y sincronizar entre shop y shop_staging, con una columna de longitud distinta y un DROP COLUMN excluido del script.",
-        "de": "Vergleichen und synchronisieren zwischen shop und shop_staging mit einer Spalte unterschiedlicher Länge und einem vom Skript zurückgehaltenen DROP COLUMN.",
-        "fr": "Comparer et synchroniser entre shop et shop_staging, listant une colonne de longueur différente et un DROP COLUMN retenu du script.",
-        "ja": "shop と shop_staging の Compare & Sync。長さの異なる列と、スクリプトへの追加を保留された DROP COLUMN が表示されています。",
-        "ko": "shop과 shop_staging 간의 Compare & Sync. 길이가 다른 열과 스크립트에서 보류된 DROP COLUMN이 나열됩니다."
+        "en": "Compare & Sync from shop to shop_staging on a Mac: two tables differ, the script changes a column type, and a DROP COLUMN is held back with a data loss warning.",
+        "vi": "Compare & Sync từ shop sang shop_staging trên máy Mac: hai bảng khác nhau, script đổi kiểu một cột, còn lệnh DROP COLUMN bị giữ lại kèm cảnh báo mất dữ liệu.",
+        "es": "Compare & Sync de shop a shop_staging en un Mac: dos tablas difieren, el script cambia el tipo de una columna y un DROP COLUMN queda retenido con un aviso de pérdida de datos.",
+        "de": "Compare & Sync von shop nach shop_staging auf einem Mac: Zwei Tabellen unterscheiden sich, das Skript ändert einen Spaltentyp, und ein DROP COLUMN wird mit einer Warnung vor Datenverlust zurückgehalten.",
+        "fr": "Compare & Sync de shop vers shop_staging sur un Mac : deux tables diffèrent, le script change le type d'une colonne et un DROP COLUMN est retenu avec un avertissement de perte de données.",
+        "ja": "Mac での shop から shop_staging への Compare & Sync。2 つのテーブルに違いがあり、スクリプトは列の型を変更し、DROP COLUMN はデータ損失の警告付きで保留されています。",
+        "pt-BR": "Compare & Sync de shop para shop_staging em um Mac: duas tabelas diferem, o script altera o tipo de uma coluna e um DROP COLUMN fica retido com um aviso de perda de dados.",
+        "zh-Hans": "Mac 上从 shop 到 shop_staging 的 Compare & Sync：两个表存在差异，脚本更改一个列的类型，DROP COLUMN 因数据丢失警告而被暂缓执行。",
+        "ko": "Mac에서 shop과 shop_staging을 비교한 Compare & Sync. 테이블 두 개가 다르고, 스크립트는 열 타입을 변경하며, DROP COLUMN은 데이터 손실 경고와 함께 보류되어 있습니다.",
+        "zh-Hant": "Mac 上從 shop 到 shop_staging 的 Compare & Sync：兩個資料表有差異，指令碼會變更一個欄位的型別，DROP COLUMN 則因資料遺失警告而暫緩執行。",
+        "it": "Compare & Sync da shop a shop_staging su un Mac: due tabelle differiscono, lo script cambia il tipo di una colonna e un DROP COLUMN è trattenuto con un avviso di perdita di dati.",
+        "id": "Compare & Sync dari shop ke shop_staging di Mac: dua tabel berbeda, skrip mengubah tipe satu kolom, dan DROP COLUMN ditahan dengan peringatan kehilangan data."
       },
       "caption": null,
       "replacement": {
@@ -4349,40 +4349,67 @@
       "locale": "shared",
       "mobile": null,
       "description": {
-        "en": "The Team Library in the sidebar: connections and saved queries published by teammates, with who last changed each query.",
-        "vi": "Team Library trong sidebar: connection và query đã lưu do thành viên trong nhóm chia sẻ, kèm người sửa gần nhất của từng query.",
-        "es": "Team Library en la barra lateral: conexiones y consultas guardadas publicadas por compañeros, con quién cambió por última vez cada consulta.",
-        "de": "Die Team Library in der Seitenleiste: von Teammitgliedern veröffentlichte Verbindungen und gespeicherte Abfragen, mit der Angabe, wer jede Abfrage zuletzt geändert hat.",
-        "fr": "Team Library dans la barre latérale : les connexions et requêtes enregistrées publiées par des collègues, avec qui a modifié chaque requête en dernier.",
-        "ja": "サイドバーの Team Library。メンバーが公開した接続と保存済みクエリ、各クエリを最後に変更した人が表示されています。",
-        "pt-BR": "A Team Library na barra lateral: conexões e consultas salvas publicadas por colegas, com quem alterou cada consulta por último.",
-        "zh-Hans": "侧边栏中的 Team Library：队友发布的连接和已保存查询，并显示每条查询的最后修改者。",
-        "ko": "사이드바의 Team Library. 팀원이 게시한 연결과 저장된 쿼리, 각 쿼리를 마지막으로 변경한 사람이 표시됩니다.",
-        "zh-Hant": "側邊欄中的 Team Library：隊友發佈的連線與已儲存查詢，並顯示每項查詢的最後修改者。",
-        "it": "La Team Library nella barra laterale: connessioni e query salvate pubblicate dai compagni di team, con chi ha modificato per ultimo ogni query.",
-        "id": "Team Library di sidebar: koneksi dan kueri tersimpan yang dipublikasikan rekan tim, beserta siapa yang terakhir mengubah setiap kueri."
+        "en": "The Team Library in the TablePro sidebar on a Mac: six saved queries, each with the teammate who last changed it, and one of them open with its result.",
+        "vi": "Team Library trong sidebar của TablePro trên máy Mac: sáu query đã lưu, mỗi query kèm tên thành viên sửa gần nhất, và một query đang mở cùng kết quả.",
+        "es": "La Team Library en la barra lateral de TablePro en un Mac: seis consultas guardadas, cada una con el compañero que la cambió por última vez, y una de ellas abierta con su resultado.",
+        "de": "Die Team Library in der Seitenleiste von TablePro auf einem Mac: sechs gespeicherte Abfragen, jeweils mit dem Teammitglied, das sie zuletzt geändert hat, eine davon mit Ergebnis geöffnet.",
+        "fr": "La Team Library dans la barre latérale de TablePro sur un Mac : six requêtes enregistrées, chacune avec le collègue qui l'a modifiée en dernier, dont une ouverte avec son résultat.",
+        "ja": "Mac 版 TablePro のサイドバーにある Team Library。保存済みクエリ 6 件に最後に変更したメンバーの名前が付き、そのうち 1 件が結果とともに開かれています。",
+        "pt-BR": "A Team Library na barra lateral do TablePro em um Mac: seis consultas salvas, cada uma com o colega que a alterou por último, e uma delas aberta com o resultado.",
+        "zh-Hans": "Mac 上 TablePro 侧边栏中的 Team Library：六条已保存查询，每条都标有最后修改的队友，其中一条已打开并显示结果。",
+        "ko": "Mac용 TablePro 사이드바의 Team Library. 저장된 쿼리 6개에 각각 마지막으로 변경한 팀원이 표시되고, 그중 하나가 결과와 함께 열려 있습니다.",
+        "zh-Hant": "Mac 上 TablePro 側邊欄中的 Team Library：六項已儲存查詢，每項都標示最後修改的隊友，其中一項已開啟並顯示結果。",
+        "it": "La Team Library nella barra laterale di TablePro su un Mac: sei query salvate, ciascuna con il collega che l'ha modificata per ultimo, e una aperta con il suo risultato.",
+        "id": "Team Library di sidebar TablePro di Mac: enam kueri tersimpan, masing-masing dengan rekan tim yang terakhir mengubahnya, dan satu di antaranya terbuka beserta hasilnya."
       },
       "alt": {
-        "en": "The Team Library in TablePro on a Mac, with connections and saved queries shared by a team.",
-        "vi": "Team Library trong TablePro trên Mac, với connection và query đã lưu được một nhóm chia sẻ.",
-        "es": "Team Library en TablePro en un Mac, con conexiones y consultas guardadas compartidas por un equipo.",
-        "de": "Die Team Library in TablePro auf einem Mac, mit Verbindungen und gespeicherten Abfragen, die ein Team teilt.",
-        "fr": "Team Library dans TablePro sur Mac, avec les connexions et requêtes enregistrées partagées par une équipe.",
-        "ja": "Mac の TablePro の Team Library。チームで共有した接続と保存済みクエリが表示されています。",
-        "pt-BR": "A Team Library no TablePro em um Mac, com conexões e consultas salvas compartilhadas por uma equipe.",
-        "zh-Hans": "Mac 上 TablePro 的 Team Library，包含团队共享的连接和已保存查询。",
-        "ko": "Mac의 TablePro에 있는 Team Library. 팀이 공유한 연결과 저장된 쿼리가 있습니다.",
-        "zh-Hant": "Mac 上 TablePro 的 Team Library，顯示團隊共用的連線與已儲存查詢。",
-        "it": "La Team Library in TablePro su un Mac, con connessioni e query salvate condivise da un team.",
-        "id": "Team Library di TablePro untuk Mac, dengan koneksi dan kueri tersimpan yang dibagikan oleh tim."
+        "en": "The Team Library in the TablePro sidebar on a Mac: six saved queries, each with the teammate who last changed it, and one of them open with its result.",
+        "vi": "Team Library trong sidebar của TablePro trên máy Mac: sáu query đã lưu, mỗi query kèm tên thành viên sửa gần nhất, và một query đang mở cùng kết quả.",
+        "es": "La Team Library en la barra lateral de TablePro en un Mac: seis consultas guardadas, cada una con el compañero que la cambió por última vez, y una de ellas abierta con su resultado.",
+        "de": "Die Team Library in der Seitenleiste von TablePro auf einem Mac: sechs gespeicherte Abfragen, jeweils mit dem Teammitglied, das sie zuletzt geändert hat, eine davon mit Ergebnis geöffnet.",
+        "fr": "La Team Library dans la barre latérale de TablePro sur un Mac : six requêtes enregistrées, chacune avec le collègue qui l'a modifiée en dernier, dont une ouverte avec son résultat.",
+        "ja": "Mac 版 TablePro のサイドバーにある Team Library。保存済みクエリ 6 件に最後に変更したメンバーの名前が付き、そのうち 1 件が結果とともに開かれています。",
+        "pt-BR": "A Team Library na barra lateral do TablePro em um Mac: seis consultas salvas, cada uma com o colega que a alterou por último, e uma delas aberta com o resultado.",
+        "zh-Hans": "Mac 上 TablePro 侧边栏中的 Team Library：六条已保存查询，每条都标有最后修改的队友，其中一条已打开并显示结果。",
+        "ko": "Mac용 TablePro 사이드바의 Team Library. 저장된 쿼리 6개에 각각 마지막으로 변경한 팀원이 표시되고, 그중 하나가 결과와 함께 열려 있습니다.",
+        "zh-Hant": "Mac 上 TablePro 側邊欄中的 Team Library：六項已儲存查詢，每項都標示最後修改的隊友，其中一項已開啟並顯示結果。",
+        "it": "La Team Library nella barra laterale di TablePro su un Mac: sei query salvate, ciascuna con il collega che l'ha modificata per ultimo, e una aperta con il suo risultato.",
+        "id": "Team Library di sidebar TablePro di Mac: enam kueri tersimpan, masing-masing dengan rekan tim yang terakhir mengubahnya, dan satu di antaranya terbuka beserta hasilnya."
       },
       "caption": null,
       "replacement": {
         "dir": "public/images/features",
         "base": "features-sync-and-teams-team"
       },
-      "status": "placeholder",
-      "src": null,
+      "status": "supplied",
+      "src": {
+        "light": {
+          "widths": [
+            720,
+            1216,
+            2432
+          ],
+          "formats": [
+            "avif",
+            "webp"
+          ],
+          "width": 2432,
+          "height": 1368
+        },
+        "dark": {
+          "widths": [
+            720,
+            1216,
+            2432
+          ],
+          "formats": [
+            "avif",
+            "webp"
+          ],
+          "width": 2432,
+          "height": 1368
+        }
+      },
       "legacySource": null
     },
     "mac-query-insights": {
