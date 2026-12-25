@@ -38,11 +38,6 @@
         "lead": "Plataformas, licenças de código aberto e preços de tabela nos EUA, sem impostos.",
         "caption": "Clientes comparados em {date}. As fontes estão no fim da página."
     },
-    "openSource": {
-        "title": "Opções de código aberto",
-        "lead": "Esses clientes publicam código-fonte sob licenças de código aberto. Sequel Pro não tem manutenção; phpMyAdmin é executado em um servidor web.",
-        "caption": "Clientes de código aberto, verificados em {date}."
-    },
     "switching": {
         "title": "Migre para TablePro",
         "body": "Importe conexões e senhas salvas de {apps}. O Navicat exige um arquivo de conexão exportado.",
@@ -240,7 +235,6 @@
             "noPaid": "Nenhum",
             "freeYes": "Sim",
             "freeNo": "Não",
-            "license": "Licença",
             "status": "Status",
             "latest": "Última versão",
             "latestValue": "{version}, {date}",

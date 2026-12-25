@@ -38,11 +38,6 @@
         "lead": "플랫폼, 오픈 소스 라이선스 및 세금 전 미국 정가.",
         "caption": "{date} 비교한 클라이언트입니다. 출처는 페이지 끝에 있습니다."
     },
-    "openSource": {
-        "title": "오픈 소스 옵션",
-        "lead": "이러한 클라이언트는 오픈 소스 라이센스에 따라 소스 코드를 게시합니다. Sequel Pro는 유지 관리되지 않습니다. phpMyAdmin는 웹 서버에서 실행됩니다.",
-        "caption": "{date} 확인한 오픈 소스 클라이언트입니다."
-    },
     "switching": {
         "title": "TablePro로 이전",
         "body": "{apps}에서 연결 및 저장된 비밀번호를 가져옵니다. Navicat에는 내보낸 연결 파일이 필요합니다.",
@@ -240,7 +235,6 @@
             "noPaid": "없음",
             "freeYes": "예",
             "freeNo": "아니요",
-            "license": "라이선스",
             "status": "상태",
             "latest": "최신 릴리스",
             "latestValue": "{version}, {date}",

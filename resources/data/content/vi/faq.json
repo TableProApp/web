@@ -47,6 +47,11 @@
                     "id": "compare",
                     "question": "TablePro so với các database client khác thế nào?",
                     "answer": "Mỗi <compare>bài so sánh</compare> liệt kê các điểm khác biệt kèm ngày kiểm tra và nguồn, kể cả trường hợp client khác có thể phù hợp hơn."
+                },
+                {
+                    "id": "quit",
+                    "question": "Các tab có mở lại sau khi tôi thoát không?",
+                    "answer": "Có, trên Mac, Windows và Linux các tab mở lại kèm SQL bên trong, trừ khi bạn tắt tính năng này trong cài đặt. Nếu bạn đã sửa dòng mà chưa lưu, ứng dụng hỏi trước khi thoát."
                 }
             ]
         },
@@ -151,7 +156,12 @@
                         "switch-connections"
                     ],
                     "question": "Tôi có mang connection từ ứng dụng khác sang được không?",
-                    "answer": "Có. Ứng dụng cho Mac import miễn phí connection từ {importApps}, kèm mật khẩu đã lưu, SSH tunnel và cài đặt TLS."
+                    "answer": "Có, miễn phí: ứng dụng cho Mac đọc {importApps}, còn ứng dụng cho Windows và Linux đọc phần lớn các ứng dụng đó và DBX. Mật khẩu được chuyển sang khi ứng dụng kia cho phép TablePro đọc, phần còn lại bạn nhập một lần."
+                },
+                {
+                    "id": "left-behind",
+                    "question": "Những gì không được chuyển sang khi đổi ứng dụng?",
+                    "answer": "Lịch sử query, độ rộng cột và bộ lọc bạn đã đặt trong ứng dụng cũ, còn ứng dụng đó vẫn giữ nguyên. Query đã lưu được chuyển sang từ phần lớn ứng dụng, và trên Mac và Windows bạn có thể giữ các phím tắt quen thuộc: <connections>xem cách import</connections>."
                 }
             ]
         },

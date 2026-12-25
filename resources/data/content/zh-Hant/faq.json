@@ -47,6 +47,11 @@
                     "id": "compare",
                     "question": "TablePro 與其他資料庫用戶端相比如何？",
                     "answer": "每篇<compare>比較</compare>都列出差異，並附核查日期和來源，也包括其他用戶端可能更適合的情況。"
+                },
+                {
+                    "id": "quit",
+                    "question": "結束後，分頁會恢復嗎？",
+                    "answer": "會，在 Mac、Windows 和 Linux 上，分頁會連同其中的 SQL 重新開啟，除非您在設定中關閉此功能。如果有已編輯但未儲存的列，App 會在結束前詢問。"
                 }
             ]
         },
@@ -151,7 +156,12 @@
                         "switch-connections"
                     ],
                     "question": "可以從其他 App 匯入連線嗎？",
-                    "answer": "可以。Mac App 可從 {importApps} 免費匯入連線，包括已儲存的密碼、SSH 通道和 TLS 設定。"
+                    "answer": "可以，免費：Mac App 可讀取 {importApps}，Windows 和 Linux App 可讀取其中大部分以及 DBX。如果原本的應用程式允許 TablePro 讀取，密碼會一併匯入，其餘密碼只需輸入一次。"
+                },
+                {
+                    "id": "left-behind",
+                    "question": "更換應用程式時，哪些內容不會移轉？",
+                    "answer": "查詢歷史，以及您在原應用程式中設定的欄寬和篩選條件；原應用程式維持不變。大多數應用程式的已儲存查詢會一併匯入，在 Mac 和 Windows 上還可以沿用熟悉的快速鍵：<connections>查看匯入方式</connections>。"
                 }
             ]
         },

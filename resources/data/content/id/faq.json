@@ -47,6 +47,11 @@
                     "id": "compare",
                     "question": "Bagaimana perbandingan TablePro dengan klien database lain?",
                     "answer": "Setiap <compare>perbandingan</compare> mencantumkan perbedaannya beserta tanggal pemeriksaan dan sumbernya, termasuk saat klien lain mungkin lebih cocok."
+                },
+                {
+                    "id": "quit",
+                    "question": "Apakah tab saya kembali setelah saya keluar?",
+                    "answer": "Ya, di Mac, Windows, dan Linux tab terbuka lagi beserta SQL di dalamnya, kecuali Anda mematikannya di pengaturan. Jika ada baris yang sudah diedit tetapi belum disimpan, aplikasi bertanya sebelum keluar."
                 }
             ]
         },
@@ -151,7 +156,12 @@
                         "switch-connections"
                     ],
                     "question": "Bisakah koneksi dibawa dari aplikasi lain?",
-                    "answer": "Ya. Aplikasi Mac mengimpor koneksi dari {importApps}, beserta kata sandi tersimpan, terowongan SSH, dan pengaturan TLS-nya, secara gratis."
+                    "answer": "Ya, gratis: aplikasi Mac membaca {importApps}, sedangkan aplikasi Windows dan Linux membaca sebagian besar di antaranya serta DBX. Kata sandi ikut terbawa jika aplikasi lain itu mengizinkan TablePro membacanya, dan sisanya Anda masukkan sekali saja."
+                },
+                {
+                    "id": "left-behind",
+                    "question": "Apa yang tertinggal saat saya beralih?",
+                    "answer": "Riwayat kueri, serta lebar kolom dan filter yang Anda atur di aplikasi lama, yang sendiri tidak berubah. Kueri tersimpan ikut terbawa dari sebagian besar aplikasi, dan di Mac serta Windows Anda dapat memakai pintasan yang sudah Anda kenal: <connections>lihat cara kerja impor</connections>."
                 }
             ]
         },

@@ -47,6 +47,11 @@
                     "id": "compare",
                     "question": "¿Cómo se compara TablePro con otros clientes de bases de datos?",
                     "answer": "Cada <compare>comparación</compare> enumera las diferencias con una fecha de verificación y sus fuentes, incluidos los casos en que otro cliente puede encajar mejor."
+                },
+                {
+                    "id": "quit",
+                    "question": "¿Vuelven mis pestañas después de salir?",
+                    "answer": "Sí, en Mac, Windows y Linux se abren de nuevo con su SQL, salvo que lo desactives en los ajustes. Si has editado filas sin guardarlas, la app pregunta antes de salir."
                 }
             ]
         },
@@ -151,7 +156,12 @@
                         "switch-connections"
                     ],
                     "question": "¿Puedo traer mis conexiones desde otra app?",
-                    "answer": "Sí. La app para Mac importa conexiones, con sus contraseñas guardadas, túneles SSH y ajustes TLS, de {importApps}, gratis."
+                    "answer": "Sí, gratis: la app para Mac lee {importApps}, y las apps para Windows y Linux leen la mayoría de ellas y DBX. Las contraseñas vienen cuando la otra app permite que TablePro las lea, y el resto las escribes una vez."
+                },
+                {
+                    "id": "left-behind",
+                    "question": "¿Qué se queda atrás cuando cambio de app?",
+                    "answer": "Tu historial de consultas y los anchos de columna y filtros que definiste en la otra app, que se queda como estaba. Las consultas guardadas vienen desde la mayoría de las apps, y en Mac y Windows puedes conservar los atajos que conoces: <connections>mira cómo funciona la importación</connections>."
                 }
             ]
         },

@@ -47,6 +47,11 @@
                     "id": "compare",
                     "question": "Comment TablePro se compare-t-il aux autres clients de bases de données ?",
                     "answer": "Chaque <compare>comparaison</compare> liste les différences avec une date de vérification et ses sources, y compris les cas où un autre client peut mieux convenir."
+                },
+                {
+                    "id": "quit",
+                    "question": "Mes onglets reviennent-ils après avoir quitté l’app ?",
+                    "answer": "Oui, sur Mac, Windows et Linux, ils se rouvrent avec leur SQL, sauf si vous désactivez cette option dans les réglages. Si des lignes modifiées ne sont pas enregistrées, l’app vous demande quoi faire avant de quitter."
                 }
             ]
         },
@@ -151,7 +156,12 @@
                         "switch-connections"
                     ],
                     "question": "Puis-je importer mes connexions d’une autre application ?",
-                    "answer": "Oui. L’app Mac importe gratuitement les connexions de {importApps}, avec leurs mots de passe enregistrés, tunnels SSH et réglages TLS."
+                    "answer": "Oui, gratuitement : l’app Mac lit {importApps}, et les apps Windows et Linux lisent la plupart d’entre elles ainsi que DBX. Les mots de passe suivent quand l’autre app laisse TablePro les lire, et vous saisissez les autres une seule fois."
+                },
+                {
+                    "id": "left-behind",
+                    "question": "Qu’est-ce qui ne suit pas quand je change d’app ?",
+                    "answer": "L’historique des requêtes, ainsi que les largeurs de colonnes et les filtres définis dans l’autre app, qui reste telle quelle. Les requêtes enregistrées suivent depuis la plupart des apps, et sur Mac et Windows vous pouvez garder vos raccourcis habituels : <connections>voir comment fonctionne l’import</connections>."
                 }
             ]
         },
