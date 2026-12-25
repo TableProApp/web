@@ -47,6 +47,11 @@
                     "id": "compare",
                     "question": "TablePro 与其他数据库客户端相比如何？",
                     "answer": "每篇<compare>比较</compare>都列出差异，并附核查日期和来源，也包括其他客户端可能更适合的情况。"
+                },
+                {
+                    "id": "quit",
+                    "question": "退出后，标签页会恢复吗？",
+                    "answer": "会，在 Mac、Windows 和 Linux 上，标签页会连同其中的 SQL 重新打开，除非您在设置中关闭此功能。如果有已编辑但未保存的行，App 会在退出前询问。"
                 }
             ]
         },
@@ -151,7 +156,12 @@
                         "switch-connections"
                     ],
                     "question": "可以从其他 App 导入连接吗？",
-                    "answer": "可以。Mac App 可从 {importApps} 免费导入连接，包括已保存的密码、SSH 隧道和 TLS 设置。"
+                    "answer": "可以，免费：Mac App 可读取 {importApps}，Windows 和 Linux App 可读取其中大部分以及 DBX。如果原来的应用允许 TablePro 读取，密码会一并导入，其余密码只需输入一次。"
+                },
+                {
+                    "id": "left-behind",
+                    "question": "更换应用时，哪些内容不会迁移？",
+                    "answer": "查询历史，以及您在原应用中设置的列宽和筛选条件；原应用保持不变。大多数应用的已保存查询会一并导入，在 Mac 和 Windows 上还可以沿用熟悉的快捷键：<connections>查看导入方式</connections>。"
                 }
             ]
         },

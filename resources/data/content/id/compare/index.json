@@ -38,11 +38,6 @@
         "lead": "Platform, lisensi open source, dan harga resmi AS sebelum pajak.",
         "caption": "Klien dibandingkan pada {date}. Sumber tercantum di akhir halaman."
     },
-    "openSource": {
-        "title": "Opsi sumber terbuka",
-        "lead": "Klien ini menerbitkan kode sumber di bawah lisensi sumber terbuka. Sequel Pro tidak dirawat; phpMyAdmin berjalan di server web.",
-        "caption": "Klien sumber terbuka, diperiksa pada {date}."
-    },
     "switching": {
         "title": "Beralih ke TablePro",
         "body": "Impor koneksi dan kata sandi tersimpan dari {apps}. Navicat memerlukan file koneksi yang diekspor.",
@@ -240,7 +235,6 @@
             "noPaid": "Tidak ada",
             "freeYes": "Ya",
             "freeNo": "Tidak",
-            "license": "Lisensi",
             "status": "Status",
             "latest": "Rilis terbaru",
             "latestValue": "{version}, {date}",

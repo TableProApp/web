@@ -40,8 +40,8 @@ import { cn } from '@/lib/utils';
  * `/compare` and `/vi/compare` (sitemap §A.4, §E.8): the comparisons in one
  * place, with a dated summary table.
  *
- * Sections and ids: `#by-situation`, `#at-a-glance`, `#open-source` (where
- * the retired open-source roundup post redirects), `#switching`, `#method`,
+ * Sections and ids: `#by-situation`, `#at-a-glance` (where the retired
+ * open-source roundup post redirects), `#switching`, `#method`,
  * `#sources` and `#get-started`. Every competitor fact is the product's `comparisons.json` entry
  * with a numbered, dated source; TablePro's row comes from its own data.
  */
@@ -62,7 +62,6 @@ export default function CompareIndex({ content, products, freeNotes, titles, che
     const checked = keepTogether(dateLabel(dates, checkedAt));
     const numbered = numberSources(products);
     const numbersOf = (id: string) => numbered.find((entry) => entry.productId === id)?.numbers ?? new Map<string, number>();
-    const openSource = products.filter((product) => product.licence.openSource);
     const docsInEnglish = locale !== 'en';
 
     const importers = FACTS.connectionImport.map((entry) => entry.app);
@@ -146,8 +145,6 @@ export default function CompareIndex({ content, products, freeNotes, titles, che
         paidCell(product),
     ];
 
-    const openSourceHeadings = [labels.hub.license, labels.hub.platforms, labels.hub.status, labels.hub.latest];
-
     const productLink = (product: HubProduct) =>
         product.slug !== null ? (
             <LocaleLink href={`/compare/${product.slug}`} className={textLinkClasses('inline')}>
@@ -160,7 +157,6 @@ export default function CompareIndex({ content, products, freeNotes, titles, che
     const sections = [
         { id: 'by-situation', label: content.bySituation.title },
         { id: 'at-a-glance', label: content.atAGlance.title },
-        { id: 'open-source', label: content.openSource.title },
         { id: 'switching', label: content.switching.title },
         { id: 'method', label: content.method.title },
         { id: 'sources', label: labels.sections.sources },
@@ -286,77 +282,6 @@ export default function CompareIndex({ content, products, freeNotes, titles, che
                 </DataTable>
             </Section>
 
-            <Section id="open-source" title={content.openSource.title} lead={content.openSource.lead}>
-                {/* Below 640px the four value columns fold under each client's name (design-system §5.3.10). */}
-                <DataTable wrapperClassName="frame-table" caption={fmt(content.openSource.caption, { date: checked })} captionVisible stickyFirstColumn className="sm:min-w-[44rem]">
-                    <thead>
-                        <tr>
-                            <th scope="col" className={TABLE_HEAD_CELL}>
-                                {labels.hub.client}
-                            </th>
-                            {openSourceHeadings.map((heading) => (
-                                <th key={heading} scope="col" className={cn(TABLE_HEAD_CELL, WIDE_COLUMN)}>
-                                    {heading}
-                                </th>
-                            ))}
-                        </tr>
-                    </thead>
-                    <tbody>
-                        {[
-                            {
-                                id: 'tablepro',
-                                name: m.common.brand as ReactNode,
-                                cells: [
-                                    facts.licence,
-                                    facts.devices,
-                                    <StatusBadge status="success">{labels.status.active}</StatusBadge>,
-                                    <span className="tabular-nums">
-                                        {tablepro.mac !== null && fmt(labels.hub.latestValue, { version: tablepro.mac.version, date: dateLabel(dates, tablepro.mac.date) })}
-                                    </span>,
-                                ] as ReactNode[],
-                            },
-                            ...openSource.map((product) => {
-                                const numbers = numbersOf(product.id);
-                                const view = (text: string, sources: string[]) => (
-                                    <CellContent view={{ mark: 'none', lines: [{ text }], sources }} productId={product.id} numbers={numbers} labels={labels} />
-                                );
-
-                                return {
-                                    id: product.id,
-                                    name: productLink(product),
-                                    cells: [
-                                        view(product.licence.edition ? `${product.licence.name} (${product.licence.edition})` : (product.licence.name ?? ''), [product.licence.source]),
-                                        view(platformNames(product.platforms, labels), product.platformsSource ? [product.platformsSource] : []),
-                                        <StatusBadge status={product.status.state === 'active' ? 'success' : 'neutral'}>{labels.status[product.status.state]}</StatusBadge>,
-                                        <span className="tabular-nums">
-                                            {view(
-                                                fmt(labels.hub.latestValue, {
-                                                    version: product.status.lastRelease.version,
-                                                    date: dateLabel(dates, product.status.lastRelease.date),
-                                                }),
-                                                [product.status.lastRelease.source],
-                                            )}
-                                        </span>,
-                                    ] as ReactNode[],
-                                };
-                            }),
-                        ].map((row) => (
-                            <tr key={row.id} className={TABLE_ROW}>
-                                <th scope="row" className={TABLE_ROW_HEADER}>
-                                    {row.name}
-                                    <FoldedCells cells={openSourceHeadings.map((heading, index) => ({ heading, content: row.cells[index] }))} />
-                                </th>
-                                {row.cells.map((cell, index) => (
-                                    <td key={index} className={cn(TABLE_CELL, WIDE_COLUMN)}>
-                                        {cell}
-                                    </td>
-                                ))}
-                            </tr>
-                        ))}
-                    </tbody>
-                </DataTable>
-            </Section>
-
             <Section id="switching" title={content.switching.title} width="text">
                 <div className="type-body space-y-4 text-foreground">
                     <p>{fmt(content.switching.body, { apps: joinList(importers, m.common.list) })}</p>
@@ -388,7 +313,7 @@ export default function CompareIndex({ content, products, freeNotes, titles, che
                 </div>
             </Section>
 
-            {/* After both tables whose markers it numbers, as the captions say: "Sources are listed at the end of the page". */}
+            {/* After the table whose markers it numbers, as the caption says: "Sources are listed at the end of the page". */}
             <Section id="sources" title={labels.sections.sources} width="text">
                 <div className="space-y-4">
                     {numbered

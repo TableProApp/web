@@ -196,3 +196,12 @@ it('lists Linux and its distributions in TablePro’s platforms cell, and its ve
         ->and(str_contains($sources, $named))->toBe($status === 'released')
         ->and(str_contains($sources, $linux['release']['version']))->toBe($status === 'released');
 })->with(['released', 'prototype'])->group('ssr');
+
+it('puts the switching steps right after the table, and one table on the hub', function (): void {
+    requireSsr();
+    $document = fn(string $path): Dom\HTMLDocument => Dom\HTMLDocument::createFromString((string) get($path)->assertOk()->getContent(), LIBXML_NOERROR);
+    $sections = array_map(fn(Dom\Element $section): string => (string) $section->getAttribute('id'), iterator_to_array($document('/compare/dbeaver')->querySelectorAll('main > section')));
+
+    expect(array_slice($sections, array_search('at-a-glance', $sections, true), 3))->toBe(['at-a-glance', 'switching', 'stronger'])
+        ->and($document('/compare')->querySelectorAll('main table'))->toHaveCount(1);
+})->group('ssr');

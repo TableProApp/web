@@ -47,6 +47,11 @@
                     "id": "compare",
                     "question": "How does TablePro compare with other database clients?",
                     "answer": "Each <compare>comparison</compare> lists the differences with a checked date and its sources, including where another client may fit better."
+                },
+                {
+                    "id": "quit",
+                    "question": "Do my tabs come back after I quit?",
+                    "answer": "Yes, on Mac, Windows and Linux they open again with the SQL in them, unless you turn that off in the settings. If you have edited rows you haven’t saved, the app asks before it quits."
                 }
             ]
         },
@@ -151,7 +156,12 @@
                         "switch-connections"
                     ],
                     "question": "Can I bring my connections from another app?",
-                    "answer": "Yes. The Mac app imports connections, with their saved passwords, SSH tunnels and TLS settings, from {importApps}, for free."
+                    "answer": "Yes, for free: the Mac app reads {importApps}, and the Windows and Linux apps read most of those and DBX. Passwords come along where the other app lets TablePro read them, and you enter the rest once."
+                },
+                {
+                    "id": "left-behind",
+                    "question": "What stays behind when I switch?",
+                    "answer": "Your query history, and the column widths and filters you set in the other app, which stays as it was. Saved queries come along from most apps, and on Mac and Windows you can keep the shortcuts you know: <connections>see how importing works</connections>."
                 }
             ]
         },

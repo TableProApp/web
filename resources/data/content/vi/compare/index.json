@@ -38,11 +38,6 @@
         "lead": "Nền tảng, license mã nguồn mở và giá niêm yết USD trước thuế.",
         "caption": "Các ứng dụng được so sánh, kiểm tra ngày {date}. Nguồn được liệt kê ở cuối trang."
     },
-    "openSource": {
-        "title": "Lựa chọn mã nguồn mở",
-        "lead": "Các client này công khai mã nguồn theo license mã nguồn mở. Sequel Pro không còn được duy trì; phpMyAdmin chạy trên web server.",
-        "caption": "Các client mã nguồn mở, kiểm tra ngày {date}."
-    },
     "switching": {
         "title": "Chuyển sang TablePro",
         "body": "Import connection và mật khẩu đã lưu từ {apps}. Navicat cần file connection đã export.",
@@ -240,7 +235,6 @@
             "noPaid": "Không có",
             "freeYes": "Có",
             "freeNo": "Không",
-            "license": "License",
             "status": "Trạng thái",
             "latest": "Bản phát hành mới nhất",
             "latestValue": "{version}, ngày {date}",

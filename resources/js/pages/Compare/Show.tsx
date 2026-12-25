@@ -152,18 +152,6 @@ export default function CompareShow({ slug, content, labels, product, rows: rowO
                 />
             </Section>
 
-            <Section id="stronger" title={fmt(labels.sections.stronger, { name: product.name })} width="text">
-                <ItemList list={content.stronger} product={product} values={values} numbers={numbers} labels={labels} />
-            </Section>
-
-            <Section id="differs" title={labels.sections.differs} width="text">
-                <ItemList list={content.differs} product={product} values={values} numbers={numbers} labels={labels} />
-            </Section>
-
-            <Section id="limits" title={labels.sections.limits} width="text">
-                <ItemList list={content.limits} product={product} values={values} numbers={numbers} labels={labels} />
-            </Section>
-
             <Section id="switching" title={fmt(labels.sections.switching, { name: product.name })} width="text">
                 <div className="type-body space-y-4 text-foreground">
                     <p>
@@ -196,6 +184,18 @@ export default function CompareShow({ slug, content, labels, product, rows: rowO
                         </p>
                     )}
                 </div>
+            </Section>
+
+            <Section id="stronger" title={fmt(labels.sections.stronger, { name: product.name })} width="text">
+                <ItemList list={content.stronger} product={product} values={values} numbers={numbers} labels={labels} />
+            </Section>
+
+            <Section id="differs" title={labels.sections.differs} width="text">
+                <ItemList list={content.differs} product={product} values={values} numbers={numbers} labels={labels} />
+            </Section>
+
+            <Section id="limits" title={labels.sections.limits} width="text">
+                <ItemList list={content.limits} product={product} values={values} numbers={numbers} labels={labels} />
             </Section>
 
             {content.faq.length > 0 && (

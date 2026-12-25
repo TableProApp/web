@@ -47,6 +47,11 @@
                     "id": "compare",
                     "question": "TablePro는 다른 데이터베이스 클라이언트와 어떻게 다른가요?",
                     "answer": "각 <compare>비교</compare>는 차이점을 확인 날짜, 출처와 함께 정리하며, 다른 클라이언트가 더 적합한 경우도 다룹니다."
+                },
+                {
+                    "id": "quit",
+                    "question": "종료한 뒤에도 탭이 다시 열리나요?",
+                    "answer": "네. Mac, Windows, Linux에서 설정에서 끄지 않는 한 SQL이 담긴 탭이 다시 열립니다. 편집한 행을 저장하지 않았다면 앱이 종료하기 전에 묻습니다."
                 }
             ]
         },
@@ -151,7 +156,12 @@
                         "switch-connections"
                     ],
                     "question": "다른 앱의 연결을 가져올 수 있나요?",
-                    "answer": "네. Mac 앱은 {importApps}에서 저장된 비밀번호, SSH 터널, TLS 설정을 포함한 연결을 무료로 가져옵니다."
+                    "answer": "네, 무료입니다. Mac 앱은 {importApps}에서, Windows와 Linux 앱은 그중 대부분과 DBX에서 연결을 읽습니다. 비밀번호는 다른 앱이 TablePro의 읽기를 허용하면 함께 가져오고, 나머지는 한 번만 입력하면 됩니다."
+                },
+                {
+                    "id": "left-behind",
+                    "question": "앱을 바꾸면 무엇이 옮겨지지 않나요?",
+                    "answer": "쿼리 기록과 이전 앱에서 설정한 열 너비, 필터는 옮겨지지 않으며, 이전 앱은 그대로 유지됩니다. 저장된 쿼리는 대부분의 앱에서 함께 가져오고, Mac과 Windows에서는 익숙한 단축키를 계속 쓸 수 있습니다: <connections>가져오기 방식 보기</connections>."
                 }
             ]
         },

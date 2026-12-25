@@ -323,3 +323,12 @@ it('renders the hub as one band per category with every engine once, and Linux o
         expect($document->getElementById($engine['anchor'])?->textContent)->toContain($engine['name']);
     }
 })->with(['released', 'prototype'])->group('ssr');
+
+it('names the systems an engine opens on', function (string $path, string $sentence): void {
+    requireSsr();
+
+    expect(Dom\HTMLDocument::createFromString((string) get($path)->assertOk()->getContent(), LIBXML_NOERROR)->querySelector('main')->textContent)->toContain($sentence);
+})->with([
+    'every app' => ['/postgresql-client', 'PostgreSQL opens in TablePro for Mac, Windows, Linux, iPhone and iPad.'],
+    'the Mac' => ['/snowflake-client', 'Snowflake opens in TablePro for Mac.'],
+])->group('ssr');

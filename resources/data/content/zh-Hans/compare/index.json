@@ -38,11 +38,6 @@
         "lead": "平台、开源许可证和美国税前标价。",
         "caption": "客户端对比日期 {date}，来源列在页末。"
     },
-    "openSource": {
-        "title": "开源选项",
-        "lead": "这些客户端根据开源许可证发布源代码。 Sequel Pro 未维护； phpMyAdmin 在 Web 服务器上运行。",
-        "caption": "开源客户端，确认于 {date}。"
-    },
     "switching": {
         "title": "迁移到 TablePro",
         "body": "从 {apps} 导入连接和保存的密码。 Navicat 需要导出的连接文件。",
@@ -240,7 +235,6 @@
             "noPaid": "无",
             "freeYes": "是",
             "freeNo": "否",
-            "license": "许可证",
             "status": "状态",
             "latest": "最新发布",
             "latestValue": "{version}，{date}",

@@ -16,7 +16,7 @@ import { absoluteUrl, collectionPageNode, graph } from '@/lib/structured-data';
 const LINK =
     'inline-flex items-center gap-1 text-[0.9375rem] font-medium tracking-[-0.009em] text-foreground underline decoration-rule-strong underline-offset-4 hover:decoration-foreground';
 
-// One band per category, no search or filters: the list is short enough to read whole. Add them back past about
+// One band per category (see groupIntegrations), no search or filters: the list is short enough to read whole. Add them back past about
 // twenty entries (owner, 2026-11-08).
 export default function IntegrationsIndex({ content, integrations }: IntegrationsHubProps) {
     const { canonicalBaseUrl } = usePage().props;
@@ -53,7 +53,7 @@ export default function IntegrationsIndex({ content, integrations }: Integration
             <FeatureHero title={content.header.title} lead={content.header.lead} actions={external(docsUrl('/developers'), content.header.build)} />
 
             {groupIntegrations(integrations).map((group) => (
-                <BandFrame key={group.category} id={group.category} title={content.labels.categories[group.category]}>
+                <BandFrame key={group.category} id={group.category} also={group.also} title={content.labels.categories[group.category]}>
                     <IntegrationList integrations={group.integrations} labels={content.labels} />
                 </BandFrame>
             ))}

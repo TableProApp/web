@@ -66,7 +66,7 @@ it('sends the answers their facts from the data files', function (): void {
         ->missing('facts.commerce'));
 });
 
-it('asks about 22 questions in six topics, each answered in two sentences and one link at most', function (): void {
+it('asks about 24 questions in six topics, each answered in two sentences and one link at most', function (): void {
     $content = faqData('content/en/faq.json');
     $items = faqItems($content);
 
@@ -129,7 +129,7 @@ it('keeps every question and topic id the old FAQ had', function (): void {
         'payment-methods', 'company-invoice', 'refunds', 'lost-license-key', 'priority-support',
         'what-is-sent', 'sign-up', 'ai-data', 'icloud-data',
         'sign-in', 'members', 'seats', 'cancel',
-        'switch-connections', 'compare',
+        'switch-connections', 'compare', 'left-behind', 'quit',
     ];
 
     expect($ids)->toBe(array_values(array_unique($ids)), 'an id is used twice');

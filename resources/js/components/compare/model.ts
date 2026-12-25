@@ -728,7 +728,7 @@ export function joinNames(names: readonly string[], style: ListStyle): string {
     return joinList(names, style);
 }
 
-/** The sources a hub row cites: platforms, license, last release, the free tier and the entry price. */
+/** The sources a hub row cites: platforms, license, the free tier and the entry price. */
 export function hubCitations(product: Pick<ComparisonProduct, 'platformsSource' | 'licence' | 'status' | 'prices' | 'mac'>): string[] {
     const ids: string[] = [];
     const free = freeTier(product);
@@ -738,7 +738,7 @@ export function hubCitations(product: Pick<ComparisonProduct, 'platformsSource' 
         ids.push(product.platformsSource);
     }
 
-    ids.push(product.licence.source, product.status.lastRelease.source);
+    ids.push(product.licence.source);
 
     if (free !== null) {
         ids.push(free.source);

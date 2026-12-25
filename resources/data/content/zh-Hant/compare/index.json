@@ -38,11 +38,6 @@
         "lead": "平台、開源授權和美國稅前標價。",
         "caption": "用戶端比較日期 {date}，來源列在頁末。"
     },
-    "openSource": {
-        "title": "開源選項",
-        "lead": "這些用戶端根據開源授權發布原始程式碼。 Sequel Pro 未維護； phpMyAdmin 在 Web 伺服器上運作。",
-        "caption": "開放原始碼用戶端，確認於 {date}。"
-    },
     "switching": {
         "title": "移轉至 TablePro",
         "body": "從 {apps} 匯入連線和儲存的密碼。 Navicat 需要匯出的連線檔。",
@@ -240,7 +235,6 @@
             "noPaid": "無",
             "freeYes": "是",
             "freeNo": "否",
-            "license": "授權",
             "status": "狀態",
             "latest": "最新發行",
             "latestValue": "{version}，{date}",

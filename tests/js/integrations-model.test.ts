@@ -36,6 +36,23 @@ test('groups entries by category in the order the list first reaches each one, k
     assert.deepEqual(groupIntegrations([]), []);
 });
 
+test('puts the categories with one entry in a last shared group that keeps their anchors', () => {
+    const groups = groupIntegrations([
+        entry({ slug: 'command-line', group: 'command-line' }),
+        entry({}),
+        entry({ slug: 'cursor' }),
+        entry({ slug: 'shortcuts', group: 'automation' }),
+    ]);
+
+    assert.deepEqual(
+        groups.map((group) => [group.category, group.also, group.integrations.map((integration) => integration.slug)]),
+        [
+            ['ai-clients', [], ['claude-code', 'cursor']],
+            ['other', ['command-line', 'automation'], ['command-line', 'shortcuts']],
+        ],
+    );
+});
+
 test('marks only Community links as user content that is not endorsed', () => {
     assert.equal(relFor('community'), 'ugc nofollow');
     assert.equal(relFor('official'), undefined);

@@ -38,11 +38,6 @@
         "lead": "Plattformen, Open-Source-Lizenzen und US-Listenpreise vor Steuern.",
         "caption": "Clients verglichen am {date}. Quellen stehen am Seitenende."
     },
-    "openSource": {
-        "title": "Open-Source-Alternativen",
-        "lead": "Diese Clients veröffentlichen ihren Quellcode unter Open-Source-Lizenzen. Sequel Pro wird nicht mehr gepflegt; phpMyAdmin läuft auf einem Webserver.",
-        "caption": "Open-Source-Clients, geprüft am {date}."
-    },
     "switching": {
         "title": "Zu TablePro wechseln",
         "body": "Importiere Verbindungen und gespeicherte Passwörter aus {apps}. Navicat benötigt eine exportierte Verbindungsdatei.",
@@ -240,7 +235,6 @@
             "noPaid": "Keine",
             "freeYes": "Ja",
             "freeNo": "Nein",
-            "license": "Lizenz",
             "status": "Status",
             "latest": "Letzte Version",
             "latestValue": "{version}, {date}",

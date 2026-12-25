@@ -92,6 +92,7 @@ export default function DatabaseShow({ content, labels, engine, family, copy, pl
                     <Container>
                         <div className="grid md:grid-cols-12 md:gap-x-8">
                             <p className={`max-w-[42rem] md:col-span-8 md:col-start-5 lg:col-span-9 lg:col-start-4 ${BAND_NOTES}`}>
+                                {fmt(labels.apps, { name: engine.name, devices })}{' '}
                                 <Trans
                                     text={labels.common}
                                     values={{ name: engine.name }}
