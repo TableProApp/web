@@ -124,12 +124,12 @@ export default {
         "macs": "Komputer",
         "macsFree": "Tanpa lisensi",
         "macsStarter": {
-            "one": "{count}, Mac, Windows, atau Linux",
-            "other": "Hingga {count}, Mac, Windows, atau Linux"
+            "one": "{count} untuk satu orang, Mac, Windows, atau Linux",
+            "other": "Hingga {count} untuk satu orang, Mac, Windows, atau Linux"
         },
         "macsTeam": {
-            "one": "{count} per seat, Mac, Windows, atau Linux",
-            "other": "Hingga {count} per seat, Mac, Windows, atau Linux"
+            "one": "{count} per orang, Mac, Windows, atau Linux",
+            "other": "Hingga {count} per orang, Mac, Windows, atau Linux"
         },
         "everythingElse": "Semua fitur lain dalam aplikasi",
         "everythingElseDetail": "Semua mesin database yang didukung, editor SQL, asisten AI, server MCP, dan Safe Mode",

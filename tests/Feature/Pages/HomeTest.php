@@ -1,5 +1,7 @@
 <?php
 
+use App\Support\Content\ContentRepository;
+use App\Support\Localization\Locales;
 use App\Support\Localization\LocalizedUrl;
 use App\Support\Pricing\Campaign;
 
@@ -24,6 +26,32 @@ it('renders the sections in order, the sponsors third, under one h1', function (
         ->and($document->querySelectorAll('main'))->toHaveCount(1)
         ->and($sections)->toBe(['top', 'databases', 'sponsors', 'features', 'testimonials', 'pricing', 'open-source']);
 })->with(['en', 'vi'])->group('ssr');
+
+it('says in the hero which platforms it runs on and how many databases /databases counts', function (string $locale, string $devices): void {
+    $lead = homeDocument($locale)->querySelector('#top h1 + p')->textContent;
+    $databases = Dom\HTMLDocument::createFromString((string) get(LocalizedUrl::path('/databases', $locale))->getContent(), LIBXML_NOERROR);
+
+    expect(preg_match('/\d+/', $lead, $count))->toBe(1)
+        ->and($lead)->toContain($devices)
+        ->and($databases->querySelector('#top')->textContent)->toContain($count[0]);
+})->with([
+    ['en', 'Mac, Windows, Linux, iPhone and iPad'],
+    ['vi', 'Mac, Windows, Linux, iPhone và iPad'],
+])->group('ssr');
+
+it('types no platform and no count in the hero copy, and repeats the title on the social card', function (): void {
+    $alt = json_decode((string) file_get_contents(resource_path('data/assets.json')), true)['assets']['og-site']['alt'];
+
+    foreach (Locales::codes() as $locale) {
+        $copy = app(ContentRepository::class)->page('home', $locale);
+        $title = str_replace(["\u{00A0}", "\u{200B}"], [' ', ''], $copy['hero']['title']);
+
+        expect($title . $copy['hero']['subtitle'])->not->toMatch('/Mac|iPhone|iPad|iOS|Windows|Linux|\d/', $locale)
+            ->and($copy['hero']['subtitle'])->toContain('{deviceList}', '{count}')
+            ->and($copy['og']['title'])->toBe($title)
+            ->and($alt[$locale])->toStartWith($title);
+    }
+});
 
 it('keeps every id an old link to the homepage can name', function (): void {
     $document = homeDocument('en');

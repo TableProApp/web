@@ -44,7 +44,7 @@ export default function Home({ content, engines, testimonials }: HomePageProps) 
                 })}
             />
 
-            <Hero content={content.hero} />
+            <Hero content={content.hero} databaseCount={engines.length} />
             <DatabaseBand content={content.databases} engines={engines} />
             <SponsorBand content={content.sponsors} />
             <FeatureTabs content={content.features} />

@@ -124,12 +124,12 @@ export default {
         "macs": "電腦台數",
         "macsFree": "無需授權",
         "macsStarter": {
-            "one": "{count} 台（Mac、Windows 或 Linux）",
-            "other": "最多 {count} 台（Mac、Windows 或 Linux）"
+            "one": "1 人 {count} 台（Mac、Windows 或 Linux）",
+            "other": "1 人最多 {count} 台（Mac、Windows 或 Linux）"
         },
         "macsTeam": {
-            "one": "每席位 {count} 台（Mac、Windows 或 Linux）",
-            "other": "每席位最多 {count} 台（Mac、Windows 或 Linux）"
+            "one": "每人 {count} 台（Mac、Windows 或 Linux）",
+            "other": "每人最多 {count} 台（Mac、Windows 或 Linux）"
         },
         "everythingElse": "App 中的其他所有功能",
         "everythingElseDetail": "所有支援的引擎、SQL 編輯器、AI 助理、MCP 伺服器與 Safe Mode",
