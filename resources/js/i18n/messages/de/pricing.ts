@@ -124,12 +124,12 @@ export default {
         "macs": "Computer",
         "macsFree": "Keine Lizenz",
         "macsStarter": {
-            "one": "{count}, Mac, Windows oder Linux",
-            "other": "Bis zu {count}, Mac, Windows oder Linux"
+            "one": "{count} für eine Person, Mac, Windows oder Linux",
+            "other": "Bis zu {count} für eine Person, Mac, Windows oder Linux"
         },
         "macsTeam": {
-            "one": "{count} pro Arbeitsplatz, Mac, Windows oder Linux",
-            "other": "Bis zu {count} pro Arbeitsplatz, Mac, Windows oder Linux"
+            "one": "{count} pro Person, Mac, Windows oder Linux",
+            "other": "Bis zu {count} pro Person, Mac, Windows oder Linux"
         },
         "everythingElse": "Alles andere in der App",
         "everythingElseDetail": "Alle unterstützten Datenbanksysteme, SQL-Editor, KI-Assistent, MCP-Server und Safe Mode",

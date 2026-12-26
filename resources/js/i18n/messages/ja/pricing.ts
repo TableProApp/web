@@ -124,12 +124,12 @@ export default {
         "macs": "コンピューター台数",
         "macsFree": "ライセンス不要",
         "macsStarter": {
-            "one": "{count} 台（Mac、Windows、または Linux）",
-            "other": "最大 {count} 台（Mac、Windows、または Linux）"
+            "one": "1 人で {count} 台（Mac、Windows、または Linux）",
+            "other": "1 人で最大 {count} 台（Mac、Windows、または Linux）"
         },
         "macsTeam": {
-            "one": "1 シートにつき {count} 台（Mac、Windows、または Linux）",
-            "other": "1 シートにつき最大 {count} 台（Mac、Windows、または Linux）"
+            "one": "1 人につき {count} 台（Mac、Windows、または Linux）",
+            "other": "1 人につき最大 {count} 台（Mac、Windows、または Linux）"
         },
         "everythingElse": "アプリのその他すべての機能",
         "everythingElseDetail": "すべての対応エンジン、SQL エディター、AI アシスタント、MCP サーバー、Safe Mode",

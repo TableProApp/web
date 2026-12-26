@@ -20,8 +20,8 @@ pillar copy. No counts appear in prose.
 
 | Item | English | Tiếng Việt |
 |---|---|---|
-| H1 | A native database client for developers. | Database client native dành cho lập trình viên. |
-| Subtitle | Run queries, browse and edit data in {featuredEngines} and more. | Chạy query, xem và chỉnh sửa dữ liệu trên {featuredEngines} và nhiều cơ sở dữ liệu khác. |
+| H1 | The free, open-source database client. | Database client miễn phí, mã nguồn mở. |
+| Subtitle | TablePro is a native app for {deviceList}. It supports {count} databases. | TablePro là app native cho {deviceList}, hỗ trợ {count} loại cơ sở dữ liệu. |
 | Primary action | Download for Mac | Tải về cho Mac |
 | Caption under it | macOS 13 Ventura or later · Apple silicon or Intel | macOS 13 Ventura trở lên · Apple silicon hoặc Intel |
 | Secondary action | Official App Store badge | Apple's official Vietnamese App Store badge |
@@ -95,16 +95,17 @@ and meta. The Vietnamese column is judged as a fluent Vietnamese developer would
 
 | Slot | English | Tiếng Việt |
 |---|---|---|
-| H1 | A database client for everyday work. | Database client cho công việc hằng ngày. |
-| Subtitle | Look up a row, fix a value, run a query. TablePro is a native app on your computer, tablet and phone. | (in `content/vi/home.json`) |
+| H1 | The free, open-source database client. | Database client miễn phí, mã nguồn mở. |
+| Subtitle | TablePro is a native app for {deviceList}. It supports {count} databases. | TablePro là app native cho {deviceList}, hỗ trợ {count} loại cơ sở dữ liệu. |
 
-**Why this wording (2026-12-25):**
+**Why this wording (2026-12-26, the maintainer's choice):**
 
-- **The H1 names two things:** the category (database client) and what it is for (everyday work). It holds no platform,
-  count or universal, so it never changes.
-- **The subtitle shows that work in three verbs,** then says "native", which is the proof and not the headline.
+- **The H1 says what it costs and what it is:** free, open source, a database client. It holds no platform and no
+  count, so it never changes. The pricing lead further down says that Pro and Team add features.
+- **The subtitle states two facts from data:** `{deviceList}` from `platforms.json` (§3.3) and `{count}`, the
+  published engines in `engines.json`, the same number as `/databases`. Neither is ever typed.
 - **No line of facts under the actions.** The owner rejected the dot-separated requirement and platform lines as the
-  look of generated pages. Versions and requirements live on `/download`; the platforms are in the hero's picture.
+  look of generated pages. Versions and requirements live on `/download`.
 - **Typography:** Vietnamese headings need line-height ≥ 1.2 for stacked diacritics (design-system §3.3).
 
 ### 3.2 Actions
@@ -119,8 +120,7 @@ and meta. The Vietnamese column is judged as a fluent Vietnamese developer would
 layered on one baseline in the platform order of §3.3.
 
 **Deliberately absent from the hero:** a version number, a file size, "Universal", a star count or "#1 trending",
-"No account", "Free" (the free-to-use sentence sits in the pricing lead, next to the paid plans), and any list of
-platforms or requirements in text.
+"No account", and any requirement in text.
 
 ### 3.3 Availability summary (closing CTA, blog CTA)
 
@@ -641,8 +641,9 @@ toàn" appear. Prose keeps "Safe Mode".
 | Free (tier) | Miễn phí | |
 | license (commercial) / license key / activate | license / license key / kích hoạt | Never "giấy phép" for the paid key (prose); the app's pane label is quoted only in click paths |
 | monthly / yearly / one-time | theo tháng / theo năm / mua một lần | The `lifetime` cycle displays as "One-time" / "Mua một lần" with "Pay once. Every update and every new Pro feature is included." / "Trả một lần. Bao gồm mọi bản cập nhật và mọi tính năng Pro mới." The checkout value stays `lifetime` |
-| per seat / seat / minimum {n} seats | mỗi seat / seat / tối thiểu {n} seat | Explain on first use: "mỗi seat là một máy Mac được kích hoạt" |
+| per seat / seat / minimum {n} seats | mỗi seat / seat / tối thiểu {n} seat | Explain on first use: "mỗi seat dành cho một người" |
 | activated Macs | máy Mac đã kích hoạt | |
+| one person, up to {n} computers | một người, tối đa {n} máy tính | A Pro license and each Team seat are for one person. Never give the computer limit without the person |
 | subscription | gói thuê bao | Avoid "đăng ký", which also means sign up |
 | Prices in USD | Giá tính bằng USD | A VI page never implies VND. A regional price appears only as the plan block's regional discount (§9, "Deliberately absent") |
 | merchant of record | merchant of record | "Polar là merchant of record: Polar nhận thanh toán, xử lý thuế và gửi hóa đơn" |
@@ -774,12 +775,13 @@ Structured data and OG cards take their text from those sources, so they need no
 **Two layers:**
 - **Identity keys contain no platform names, versions or digits.** These are `hero.title`, `hero.subtitle`,
   `product.description.short`, `nav.*`, `footer.groups.*` and pillar headings P1–P5. A Pest test asserts that they
-  do not match `\b(Mac|macOS|iPhone|iPad|iOS|iPadOS|Windows|Linux)\b|\d`.
+  do not match `\b(Mac|macOS|iPhone|iPad|iOS|iPadOS|Windows|Linux)\b|\d`. `hero.subtitle` names the platforms and
+  the database count through `{deviceList}` and `{count}` only.
   - The test has no exemptions. The "iPhone & iPad" link in the navigation and footer renders from data (§10.1), and
     the mobile menu's "Download for Mac" and App Store badge use the availability-layer CTA keys (§4).
   - `footer.bottom.*` is not an identity key, because it names the AGPLv3 (§10.2).
 - **Availability keys render from `platforms.json`** (`status: released` only, architecture §1.8). These are:
-  - the captions, `availability.summary` and the title's `{deviceList}`;
+  - the captions, `availability.summary`, and the `{deviceList}` of the title and the hero's subtitle;
   - the P6 heading and the platform cards;
   - the `{paidPlatformApps}` clause;
   - the platform link in the navigation and footer;
@@ -788,7 +790,7 @@ Structured data and OG cards take their text from those sources, so they need no
 
 | When a platform ships, these change (data only) | These do not change |
 |---|---|
-| Its `platforms.json` entry flips to `released` with requirement, architectures, destinations and `deviceNames` | H1, subtitle, short description, nav and footer group labels, P1–P5 headings |
+| Its `platforms.json` entry flips to `released` with requirement, architectures, destinations and `deviceNames` | H1, the subtitle's template, short description, nav and footer group labels, P1–P5 headings |
 | The title's `{deviceList}` re-renders. Above 60 characters it falls back to the "developers" title | Free/paid/open-source paragraph, unless that platform has paid features; then `{paidPlatformApps}` and the iPhone clause re-render from data |
 | A caption, a platform card, a `/download` card, a "TablePro for {Platform}" page and, if it has a page, its platform link in the navigation and footer | AI section wording; its platform scope comes from the feature's platform tag |
 | A JSON-LD app node `/#{platform}-app` | Glossary and banned list |

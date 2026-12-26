@@ -2,13 +2,17 @@ import { ArrowUpRight } from 'lucide-react';
 import { buttonClasses } from '@/components/ui/button';
 import Container from '@/components/ui/container';
 import LocaleLink from '@/components/ui/locale-link';
+import { useI18n } from '@/i18n';
 import { FACTS } from '@/lib/data/facts';
+import { deviceList } from '@/lib/data/platforms';
 import { trackDownload } from '@/lib/analytics';
 import HeroDevices from './hero-devices';
 import type { HomeContent } from './types';
 
-// The identity copy holds no platform, version or count (positioning §13); the devices below show the platforms.
-export default function Hero({ content }: { content: HomeContent['hero'] }) {
+// The platforms and the database count come from data (positioning §3.1), so the copy types neither.
+export default function Hero({ content, databaseCount }: { content: HomeContent['hero']; databaseCount: number }) {
+    const { m, fmt } = useI18n();
+
     return (
         <section id="top" aria-labelledby="top-title" className="overflow-x-clip pt-14 pb-16 md:pt-20 md:pb-24">
             {/* Anchors of the sections this hero replaced, so old links still land on the page. */}
@@ -22,7 +26,7 @@ export default function Hero({ content }: { content: HomeContent['hero'] }) {
                     {content.title}
                 </h1>
                 <p className="mt-5 max-w-[30rem] text-[1.0625rem] leading-[1.5] tracking-[-0.012em] text-pretty text-muted-foreground md:text-[1.1875rem]">
-                    {content.subtitle}
+                    {fmt(content.subtitle, { deviceList: deviceList(m.common.list), count: databaseCount })}
                 </p>
                 <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
                     <LocaleLink href="/download" onClick={() => trackDownload('home-hero')} className={buttonClasses('primary', 'lg', 'min-w-36')}>

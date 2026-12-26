@@ -69,7 +69,7 @@ export interface TableProFacts {
     macArchitectures: ('arm64' | 'x86_64')[];
     /** One app for both architectures, from `platforms.json`'s `universalBinary`. */
     macUniversal: boolean;
-    /** `activations`: the Macs one Pro license covers. */
+    /** `activations`: the computers one person can use a Pro license on. */
     starter: { monthly: number; yearly: number; lifetime: number; activations: number };
     team: { monthly: number; yearly: number; minSeats: number };
     /** The iPhone and iPad app is free and sells nothing. */
@@ -534,10 +534,10 @@ export function tableproCell(row: Exclude<StandardRow, 'import'> | 'technology',
             const lines: CellLine[] = [
                 { text: t.priceFree },
                 {
-                    // Built like a competitor's line, device limit included, so the two columns compare.
+                    // Built like a competitor's line, computer limit included, so the two columns compare.
                     text: interpolate(labels.price.labelled, {
                         label: labels.tiers.starter,
-                        price: context.plural(labels.price.units, facts.starter.activations, {
+                        price: context.plural(labels.price.person, facts.starter.activations, {
                             price: interpolate(t.starter, {
                                 monthly: money(facts.starter.monthly),
                                 yearly: money(facts.starter.yearly),

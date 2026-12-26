@@ -154,6 +154,7 @@ test('builds TablePro’s price cell from the facts it is given', () => {
         assert.ok(cell.lines[2].text.includes(money(amount)), cell.lines[2].text);
     }
 
+    assert.ok(cell.lines[1].text.includes(`one person on up to ${facts.starter.activations} computers`), cell.lines[1].text);
     assert.equal(cell.link?.href, '/pricing');
 });
 

@@ -124,12 +124,12 @@ export default {
         "macs": "컴퓨터 수",
         "macsFree": "라이선스 불필요",
         "macsStarter": {
-            "one": "{count}대 (Mac, Windows 또는 Linux)",
-            "other": "최대 {count}대 (Mac, Windows 또는 Linux)"
+            "one": "한 사람이 {count}대 (Mac, Windows 또는 Linux)",
+            "other": "한 사람이 최대 {count}대 (Mac, Windows 또는 Linux)"
         },
         "macsTeam": {
-            "one": "좌석당 {count}대 (Mac, Windows 또는 Linux)",
-            "other": "좌석당 최대 {count}대 (Mac, Windows 또는 Linux)"
+            "one": "1인당 {count}대 (Mac, Windows 또는 Linux)",
+            "other": "1인당 최대 {count}대 (Mac, Windows 또는 Linux)"
         },
         "everythingElse": "앱의 나머지 모든 기능",
         "everythingElseDetail": "지원하는 모든 엔진, SQL 편집기, AI 어시스턴트, MCP 서버 및 Safe Mode",

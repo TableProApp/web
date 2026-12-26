@@ -118,6 +118,11 @@ html {
   line-break: strict;
 }
 
+/* Japanese page titles break between phrases, not inside a word such as データベース, where the browser can. */
+h1:lang(ja) {
+  word-break: auto-phrase;
+}
+
 /*
  * A German compound wider than a phone ("Datenschutzerklärung" at 320px) breaks at a syllable, with a hyphen.
  * Words under 12 letters stay whole, so a name such as TablePro or DynamoDB is never split.
