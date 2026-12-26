@@ -1,7 +1,7 @@
 {
     "seo": {
         "title": "TablePro vs TablePlus: features and licensing",
-        "description": "Two native database clients with Mac, iPhone and iPad apps: compare platforms, prices, AI and MCP, and importing your TablePlus connections into TablePro."
+        "description": "Compare TablePro and TablePlus on Mac, Windows, Linux, iPhone and iPad: prices, sync, team sharing, AI and MCP, with official sources and check dates."
     },
     "og": {
         "kicker": "Compare",
@@ -9,7 +9,7 @@
     },
     "header": {
         "title": "TablePro vs TablePlus",
-        "lead": "TablePlus and TablePro are native database clients. Compare their free features, licensing and supported platforms. They are separate products from unrelated makers."
+        "lead": "TablePlus and TablePro are database clients for Mac, Windows, Linux, iPhone and iPad. Compare their features, prices and supported platforms. TablePro is an independent project and is not affiliated with TablePlus."
     },
     "shortAnswer": {
         "tablepro": [
@@ -18,17 +18,32 @@
             "A free iPhone and iPad app with no in-app purchases."
         ],
         "competitor": [
-            "Vertica or Greenplum connections.",
+            "End-to-end encrypted team sharing and real-time SQL editing, in its Team subscription.",
+            "The same list of databases on Mac, Windows, Linux, iPhone and iPad.",
+            "Scheduled backups, restores and database syncs.",
+            "Vertica, Greenplum or Amazon Athena connections.",
             "A client available through Setapp."
         ]
     },
     "glance": {
-        "intro": "Both clients have an AI chat, an MCP server, a schema diagram and Excel export. TablePlus added its MCP server, its diagram and Excel export in version {cells.mcp.version}, released {cells.mcp.date}."
+        "intro": "Both Mac apps have an AI chat, an MCP server, a schema diagram and Excel export. TablePlus added the last three in version {cells.mcp.version}, released {cells.mcp.date}."
     },
     "rows": {
+        "sharing": {
+            "label": "Team sharing",
+            "tablepro": "In the Team plan, on Mac and Windows. Team Library shares connections, saved queries and passwords. TablePro’s server can read the connections and queries. Only the passwords are end-to-end encrypted."
+        },
+        "scheduler": {
+            "label": "Scheduled tasks",
+            "tablepro": "Not available"
+        },
+        "databaseCopy": {
+            "label": "Copying a database",
+            "tablepro": "On the Mac. Copy To copies tables to another server or another kind of database, free. Compare & Sync, in Pro, compares two databases and writes the SQL to match them."
+        },
         "diagram": {
             "label": "Schema diagram",
-            "tablepro": "An ER diagram you can edit, exported as PNG, SVG, PDF, Mermaid or Graphviz DOT, free"
+            "tablepro": "Free. On the Mac you can edit it and export PNG, SVG, PDF, Mermaid or Graphviz DOT. On Windows and Linux you can export PNG or SVG."
         },
         "excelExport": {
             "label": "Export to Excel",
@@ -36,7 +51,7 @@
         },
         "safeMode": {
             "label": "Safe Mode",
-            "tablepro": "Per connection, from Off to Read-Only, with Touch ID on the stricter levels"
+            "tablepro": "Per connection, from Off to Read-Only. The Mac app can also ask for Touch ID or your password. Windows and Linux have fewer levels."
         },
         "setapp": {
             "label": "Setapp",
@@ -47,9 +62,41 @@
         "intro": "",
         "items": [
             {
-                "text": "It lists engines that TablePro does not support, such as Vertica and Greenplum.",
+                "text": "Its TablePlus Cloud vaults are end-to-end encrypted, so its servers can’t read shared connections, SQL or Metrics Boards. TablePro’s server can read the connections and queries in Team Library.",
+                "cite": [
+                    "cells.sharing"
+                ],
+                "feature": null,
+                "href": null
+            },
+            {
+                "text": "Team members can edit SQL together in real time. TablePro has no shared editing.",
+                "cite": [
+                    "cells.sharing"
+                ],
+                "feature": null,
+                "href": null
+            },
+            {
+                "text": "It lists the same databases for each of its apps. TablePro supports fewer databases on Windows, Linux, iPhone and iPad than on the Mac.",
                 "cite": [
                     "cells.databases"
+                ],
+                "feature": null,
+                "href": null
+            },
+            {
+                "text": "It supports Vertica, Greenplum and Amazon Athena, which TablePro does not.",
+                "cite": [
+                    "cells.databases"
+                ],
+                "feature": null,
+                "href": null
+            },
+            {
+                "text": "It can run backups, restores and database syncs on a schedule. TablePro has no scheduled tasks.",
+                "cite": [
+                    "cells.scheduler"
                 ],
                 "feature": null,
                 "href": null
@@ -91,7 +138,7 @@
                 "href": "/pricing"
             },
             {
-                "text": "The iPhone and iPad app is free, with no in-app purchases and no license. The TablePlus iPhone app has in-app purchases, or comes with a TablePlus license.",
+                "text": "The iPhone and iPad app is free, with no in-app purchases and no license. The TablePlus app for iPhone and iPad has in-app purchases, or comes with a desktop license while that license includes updates.",
                 "cite": [
                     "cells.ios"
                 ],
@@ -99,7 +146,7 @@
                 "href": null
             },
             {
-                "text": "<link>iCloud Sync</link> syncs connections across Macs, iPhones and iPads. It requires Pro on the Mac and is free on iPhone and iPad. TablePlus syncs its connections through a cloud folder you choose, such as Dropbox or iCloud.",
+                "text": "<link>iCloud Sync</link> syncs connections across Macs, iPhones and iPads. It requires Pro on the Mac and is free on iPhone and iPad. TablePro Sync covers Mac and Windows, also requires Pro, and is end-to-end encrypted. There is no sync on Linux. TablePlus Cloud covers Mac, Windows and Linux and requires its Team subscription.",
                 "cite": [
                     "cells.sync"
                 ],
@@ -107,7 +154,7 @@
                 "href": null
             },
             {
-                "text": "Team plans add <link>{teamExamples}</link> for sharing connections and saved queries with your team.",
+                "text": "The Team plan adds <link>{teamExamples}</link> for sharing connections and saved queries. Team Library works on Mac and Windows, and Team Catalog on the Mac.",
                 "cite": [],
                 "feature": null,
                 "href": "/features/sync-and-teams#team"
@@ -124,25 +171,34 @@
                 "href": "/ios"
             },
             {
-                "text": "TablePlus licenses keep working after their year of updates. TablePro one-time purchases do not expire and include every update. TablePro subscriptions lock paid features when they end; the free app keeps working.",
+                "text": "The Windows and Linux apps have fewer features and <link>databases</link> than the Mac app. On Linux there is no sync and no Team Library.",
                 "cite": [],
+                "feature": null,
+                "href": "/databases"
+            },
+            {
+                "text": "TablePlus one-time licenses keep working after their year of updates. Its subscription goes back to the free version when it ends. A one-time TablePro purchase does not expire and includes every update. TablePro subscriptions lock paid features when they end; the free app keeps working.",
+                "cite": [
+                    "prices"
+                ],
                 "feature": null,
                 "href": null
             }
         ]
     },
     "switching": {
-        "intro": "Import TablePlus connections, including the Setapp edition’s. TablePlus can stay closed, and its files are not changed.",
+        "intro": "On a Mac, import TablePlus connections, including the Setapp edition’s. TablePlus can stay closed, and its files are not changed.",
         "steps": [
             "In TablePro, choose <ui>File > Import > Import from Another App…</ui>",
-            "Select TablePlus. Turn on <ui>Include passwords</ui> to read saved passwords from the macOS Keychain.",
+            "Select TablePlus. Turn on <ui>Include Passwords</ui> to read saved passwords from the macOS Keychain, then click <ui>Continue</ui>.",
             "macOS asks for your login password once for each saved password. Choose <ui>Always Allow</ui> on each prompt.",
-            "Review the list, decide what happens to any duplicates, and click <ui>Import</ui>. Groups, SSH tunnels, connection colors and saved queries come across. A connection to an engine TablePro does not support arrives unchecked.",
+            "Review the list, decide what happens to any duplicates, and click <ui>Import</ui>. Groups, SSH tunnels and saved queries come across, and environment tags such as production become connection colors. A connection to an engine TablePro does not support arrives unchecked.",
             "Before you remove TablePlus, open a connection that had a password to check that it came across."
         ],
         "after": [
             "Your query history stays in TablePlus.",
-            "A connection set to ask for its password every time arrives set to prompt for the password."
+            "A connection set to ask for its password every time arrives set to prompt for the password.",
+            "The Windows and Linux apps import TablePlus connections too, but not the saved passwords."
         ],
         "docs": "/mac/switch"
     },
@@ -161,12 +217,19 @@
         }
     ],
     "notes": {
-        "tableplus-free-limits": "No time limit, but at most {value} open tabs, {value} windows and {value} advanced filters at a time",
-        "tableplus-one-year-updates": "Paid once, with a year of updates. The app keeps working after that.",
-        "tableplus-databases": "Relational, document, key-value and analytical engines, among them PostgreSQL, MySQL, SQL Server, SQLite, Redis, MongoDB, Oracle, Cassandra, Snowflake, Vertica and Greenplum. Some engines are available on only some platforms.",
-        "tableplus-ai": "A chat plugin that works with OpenAI, Anthropic, GitHub Copilot or a local model",
-        "tableplus-ios-purchase": "Free to download, with in-app purchases. An active TablePlus license also covers it on a set number of devices. It needs iOS {value} or later.",
-        "tableplus-sync-folder": "Connections sync through a cloud folder you choose, such as Dropbox or iCloud",
-        "tableplus-safe-mode-levels": "{value} levels, with Touch ID support"
+        "tableplus-free-limits": "No time limit. At most {value} open tabs, {value} windows and {value} advanced filters at a time. The free Windows version has no filters.",
+        "tableplus-one-year-updates": "Paid once, with a year of updates. The app keeps working after that. While updates last, each computer on the license also covers {value} iPhones or iPads.",
+        "tableplus-subscription": "Updates and TablePlus Cloud are included while the subscription lasts. When it ends, TablePlus goes back to the free version.",
+        "tableplus-databases": "Relational, document, key-value and analytical engines, among them PostgreSQL, MySQL, SQL Server, SQLite, Redis, MongoDB, Oracle, Cassandra, Elasticsearch, Snowflake, Amazon Athena, InfluxDB 3, Vertica and Greenplum. TablePlus lists the same databases for its Mac, Windows, Linux and iOS apps.",
+        "tableplus-ai": "A built-in assistant that works with OpenAI, Anthropic, Google AI, GitHub Copilot, a local model in Ollama, or a coding agent such as Codex or Claude Code",
+        "tableplus-mcp": "Built in, with access tokens that can be limited to certain connections. It can also accept remote connections over TLS.",
+        "tableplus-ios-purchase": "Free to download, with in-app purchases. A TablePlus desktop license also covers it while the license includes updates. It needs iOS {value} or later.",
+        "tableplus-sync": "TablePlus Cloud syncs connections, SQL snippets and Metrics Boards on Mac, Windows and Linux, end-to-end encrypted. It needs the Team subscription. Connections can also sync through a folder you choose, such as iCloud Drive or Dropbox, without their passwords.",
+        "tableplus-sharing": "TablePlus Cloud shares connections with their passwords, SQL snippets and Metrics Boards, end-to-end encrypted, with a role for each member. Members can edit SQL together in real time. It needs the Team subscription.",
+        "tableplus-schedule": "Schedule Tasks backs up, restores or syncs databases hourly, daily, weekly, monthly or once. The free version includes one schedule.",
+        "tableplus-sync-database": "Sync Database copies a database or selected tables to another server. It works with PostgreSQL, MySQL and MariaDB.",
+        "tableplus-diagram": "An ER diagram that can also add tables and change columns, indexes and foreign keys",
+        "tableplus-excel": "For tables, views and query results, alongside CSV, JSON and SQL",
+        "tableplus-safe-mode-levels": "{value} levels, from no warning to asking for the database password. On a Mac, Touch ID can replace the password."
     }
 }

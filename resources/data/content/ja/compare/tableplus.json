@@ -1,7 +1,7 @@
 {
     "seo": {
         "title": "TablePro と TablePlus: 機能とライセンス",
-        "description": "Mac、iPhone、iPad 用アプリを持つ二つのネイティブデータベースクライアント。プラットフォーム、価格、AI、MCP、TablePlus の接続を TablePro に移す手順を比較します。"
+        "description": "Mac、Windows、Linux、iPhone、iPad での TablePro と TablePlus を比較します。価格、同期、チーム共有、AI、MCP を、公式の出典と確認日付きで掲載しています。"
     },
     "og": {
         "kicker": "比較",
@@ -9,7 +9,7 @@
     },
     "header": {
         "title": "TablePro vs TablePlus",
-        "lead": "TablePlus および TablePro はネイティブ データベースクライアントです。無料の機能、ライセンス、サポートされているプラットフォームを比較します。無関係なメーカーの別製品です。"
+        "lead": "TablePlus と TablePro は、Mac、Windows、Linux、iPhone、iPad 向けのデータベースクライアントです。機能、価格、対応プラットフォームを比較します。TablePro は独立したプロジェクトで、TablePlus とは提携関係にありません。"
     },
     "shortAnswer": {
         "tablepro": [
@@ -18,17 +18,32 @@
             "アプリ内購入のない無料の iPhone および iPad アプリ。"
         ],
         "competitor": [
-            "Vertica または Greenplum 接続。",
+            "エンドツーエンドで暗号化されたチーム共有と、リアルタイムの SQL 共同編集（TablePlus の Team サブスクリプション）。",
+            "Mac、Windows、Linux、iPhone、iPad で同じデータベース一覧。",
+            "バックアップ、復元、データベース同期のスケジュール実行。",
+            "Vertica、Greenplum、Amazon Athena への接続。",
             "Setapp を通じて利用できるクライアント。"
         ]
     },
     "glance": {
-        "intro": "両クライアントに AI チャット、MCP サーバー、スキーマ図、Excel エクスポートがあります。TablePlus は {cells.mcp.date} 公開のバージョン {cells.mcp.version} で MCP サーバー、図、Excel エクスポートを追加しました。"
+        "intro": "どちらの Mac アプリにも AI チャット、MCP サーバー、スキーマ図、Excel エクスポートがあります。TablePlus は後の三つを {cells.mcp.date} 公開のバージョン {cells.mcp.version} で追加しました。"
     },
     "rows": {
+        "sharing": {
+            "label": "チーム共有",
+            "tablepro": "Team プランで、Mac と Windows に対応。Team Library は接続、保存済みクエリ、パスワードを共有します。TablePro のサーバーは接続とクエリを読み取れます。エンドツーエンドで暗号化されるのはパスワードだけです。"
+        },
+        "scheduler": {
+            "label": "タスクのスケジュール実行",
+            "tablepro": "なし"
+        },
+        "databaseCopy": {
+            "label": "データベースのコピー",
+            "tablepro": "Mac で利用できます。Copy To はテーブルを別のサーバーや別の種類のデータベースに無料でコピーします。Pro の Compare & Sync は二つのデータベースを比較し、一致させる SQL を書き出します。"
+        },
         "diagram": {
             "label": "スキーマ図",
-            "tablepro": "編集できる ER 図。PNG、SVG、PDF、Mermaid、Graphviz DOT に無料で書き出せる"
+            "tablepro": "無料。Mac では編集でき、PNG、SVG、PDF、Mermaid、Graphviz DOT に書き出せます。Windows と Linux では PNG または SVG に書き出せます。"
         },
         "excelExport": {
             "label": "Excel にエクスポート",
@@ -36,7 +51,7 @@
         },
         "safeMode": {
             "label": "Safe Mode",
-            "tablepro": "接続ごとに Off から Read-Only まで設定でき、厳しいレベルでは Touch ID を使用"
+            "tablepro": "接続ごとに Off から Read-Only まで設定できます。Mac アプリでは Touch ID またはパスワードを求めるレベルもあります。Windows と Linux ではレベルの数が少なくなります。"
         },
         "setapp": {
             "label": "Setapp",
@@ -47,9 +62,41 @@
         "intro": "",
         "items": [
             {
-                "text": "Vertica や Greenplum など、TablePro 非対応のエンジンが記載されています。",
+                "text": "TablePlus Cloud の保管庫はエンドツーエンドで暗号化され、同社のサーバーは共有された接続、SQL、Metrics Board を読み取れません。TablePro のサーバーは Team Library の接続とクエリを読み取れます。",
+                "cite": [
+                    "cells.sharing"
+                ],
+                "feature": null,
+                "href": null
+            },
+            {
+                "text": "チームのメンバーがリアルタイムで SQL を共同編集できます。TablePro に共同編集はありません。",
+                "cite": [
+                    "cells.sharing"
+                ],
+                "feature": null,
+                "href": null
+            },
+            {
+                "text": "どのアプリにも同じデータベースが記載されています。TablePro が Windows、Linux、iPhone、iPad で対応するデータベースは、Mac より少なくなります。",
                 "cite": [
                     "cells.databases"
+                ],
+                "feature": null,
+                "href": null
+            },
+            {
+                "text": "Vertica、Greenplum、Amazon Athena に対応しています。TablePro は対応していません。",
+                "cite": [
+                    "cells.databases"
+                ],
+                "feature": null,
+                "href": null
+            },
+            {
+                "text": "バックアップ、復元、データベース同期をスケジュールで実行できます。TablePro にスケジュール実行はありません。",
+                "cite": [
+                    "cells.scheduler"
                 ],
                 "feature": null,
                 "href": null
@@ -91,7 +138,7 @@
                 "href": "/pricing"
             },
             {
-                "text": "iPhone・iPad アプリは無料で、アプリ内課金もライセンスもありません。TablePlus の iPhone アプリにはアプリ内課金があり、TablePlus ライセンスでも利用できます。",
+                "text": "iPhone・iPad アプリは無料で、アプリ内課金もライセンスもありません。TablePlus の iPhone・iPad アプリにはアプリ内課金があり、アップデート期間中のデスクトップ版ライセンスでも利用できます。",
                 "cite": [
                     "cells.ios"
                 ],
@@ -99,7 +146,7 @@
                 "href": null
             },
             {
-                "text": "<link>iCloud Sync</link> は、Mac、iPhone、iPad 間で接続を同期します。 Mac では Pro が必要ですが、iPhone と iPad では無料です。 TablePlus は、Dropbox や iCloud など、選択したクラウド フォルダーを介して接続を同期します。",
+                "text": "<link>iCloud Sync</link> は、Mac、iPhone、iPad 間で接続を同期します。Mac では Pro が必要ですが、iPhone と iPad では無料です。TablePro Sync は Mac と Windows に対応し、こちらも Pro が必要で、エンドツーエンドで暗号化されます。Linux に同期機能はありません。TablePlus Cloud は Mac、Windows、Linux に対応し、TablePlus の Team サブスクリプションが必要です。",
                 "cite": [
                     "cells.sync"
                 ],
@@ -107,7 +154,7 @@
                 "href": null
             },
             {
-                "text": "Team プランは <link>{teamExamples}</link> を追加し、チームで接続や保存済みクエリを共有できます。",
+                "text": "Team プランは <link>{teamExamples}</link> を追加し、接続や保存済みクエリを共有できます。Team Library は Mac と Windows、Team Catalog は Mac で使えます。",
                 "cite": [],
                 "feature": null,
                 "href": "/features/sync-and-teams#team"
@@ -124,25 +171,34 @@
                 "href": "/ios"
             },
             {
-                "text": "TablePlus のライセンスは、1 年間のアップデート期間が終わった後も使えます。TablePro の買い切りには有効期限がなく、すべてのアップデートが含まれます。TablePro のサブスクリプションが終了すると有料機能はロックされますが、無料アプリは引き続き使えます。",
+                "text": "Windows と Linux のアプリは、Mac アプリより機能と<link>対応データベース</link>が少なくなります。Linux には同期と Team Library がありません。",
                 "cite": [],
+                "feature": null,
+                "href": "/databases"
+            },
+            {
+                "text": "TablePlus の買い切りライセンスは、1 年間のアップデート期間が終わった後も使えます。TablePlus のサブスクリプションは、終了すると無料版に戻ります。TablePro の買い切りには有効期限がなく、すべてのアップデートが含まれます。TablePro のサブスクリプションが終了すると有料機能はロックされますが、無料アプリは引き続き使えます。",
+                "cite": [
+                    "prices"
+                ],
                 "feature": null,
                 "href": null
             }
         ]
     },
     "switching": {
-        "intro": "Setapp エディションを含む TablePlus 接続をインポートします。 TablePlus は閉じたままにすることができ、そのファイルは変更されません。",
+        "intro": "Mac で、Setapp エディションを含む TablePlus の接続をインポートします。TablePlus は閉じたままで構いません。そのファイルは変更されません。",
         "steps": [
             "TablePro で <ui>File > Import > Import from Another App…</ui> を選びます。",
-            "TablePlus を選び、<ui>Include passwords</ui> をオンにして macOS キーチェーンの保存済みパスワードを読み取ります。",
+            "TablePlus を選びます。<ui>Include Passwords</ui> をオンにして macOS キーチェーンの保存済みパスワードを読み取り、<ui>Continue</ui> をクリックします。",
             "macOS は保存されたパスワードごとに一度、ログインパスワードを求めます。各ダイアログで <ui>Always Allow</ui> を選びます。",
-            "一覧を確認し、重複の扱いを決めて <ui>Import</ui> をクリックします。グループ、SSH トンネル、接続の色、保存済みクエリも引き継がれます。TablePro 非対応のエンジンへの接続はチェックされていません。",
+            "一覧を確認し、重複の扱いを決めて <ui>Import</ui> をクリックします。グループ、SSH トンネル、保存済みクエリが引き継がれ、production などの環境タグは接続の色になります。TablePro 非対応のエンジンへの接続はチェックされていません。",
             "TablePlus を削除する前に、パスワード付きだった接続を開き、引き継がれたことを確認します。"
         ],
         "after": [
             "クエリ履歴は TablePlus に残ります。",
-            "毎回パスワードを尋ねる設定の接続は、インポート後もパスワードを尋ねる設定になります。"
+            "毎回パスワードを尋ねる設定の接続は、インポート後もパスワードを尋ねる設定になります。",
+            "Windows と Linux のアプリも TablePlus の接続をインポートできますが、保存済みパスワードは引き継がれません。"
         ],
         "docs": "/mac/switch"
     },
@@ -161,12 +217,19 @@
         }
     ],
     "notes": {
-        "tableplus-free-limits": "時間制限はないが、同時に開けるタブ、ウィンドウ、高度なフィルターはそれぞれ最大 {value} 個、{value} 個、{value} 個",
-        "tableplus-one-year-updates": "一度の支払いで 1 年間の更新付き。その後もアプリは使える",
-        "tableplus-databases": "リレーショナル、ドキュメント、キー・バリュー、分析系のエンジンに対応。PostgreSQL、MySQL、SQL Server、SQLite、Redis、MongoDB、Oracle、Cassandra、Snowflake、Vertica、Greenplum など。一部のエンジンは特定のプラットフォームのみ対応。",
-        "tableplus-ai": "OpenAI、Anthropic、GitHub Copilot、ローカルモデルに対応するチャットプラグイン",
-        "tableplus-ios-purchase": "ダウンロードは無料で、アプリ内課金あり。有効な TablePlus ライセンスでも、決められた台数のデバイスで使える。iOS {value} 以降が必要。",
-        "tableplus-sync-folder": "Dropbox や iCloud など、自分で選んだクラウドフォルダーを使って接続を同期",
-        "tableplus-safe-mode-levels": "{value} 段階で Touch ID に対応"
+        "tableplus-free-limits": "時間制限なし。同時に開けるタブ、ウィンドウ、高度なフィルターはそれぞれ最大 {value} 個、{value} 個、{value} 個。Windows の無料版ではフィルターを使えません。",
+        "tableplus-one-year-updates": "一度の支払いで 1 年間の更新付き。その後もアプリは使えます。更新期間中は、ライセンスのコンピューター 1 台につき iPhone または iPad も {value} 台まで使えます。",
+        "tableplus-subscription": "サブスクリプションの期間中は、更新と TablePlus Cloud が含まれます。終了すると、TablePlus は無料版に戻ります。",
+        "tableplus-databases": "リレーショナル、ドキュメント、キー・バリュー、分析系のエンジンに対応。PostgreSQL、MySQL、SQL Server、SQLite、Redis、MongoDB、Oracle、Cassandra、Elasticsearch、Snowflake、Amazon Athena、InfluxDB 3、Vertica、Greenplum など。TablePlus は Mac、Windows、Linux、iOS のアプリに同じデータベースを記載しています。",
+        "tableplus-ai": "OpenAI、Anthropic、Google AI、GitHub Copilot、Ollama のローカルモデル、または Codex や Claude Code などのコーディングエージェントで使える内蔵アシスタント",
+        "tableplus-mcp": "内蔵。アクセストークンの対象を特定の接続に限定できます。TLS 経由のリモート接続も受け付けられます。",
+        "tableplus-ios-purchase": "ダウンロードは無料で、アプリ内課金あり。TablePlus のデスクトップ版ライセンスでも、更新期間中は使えます。iOS {value} 以降が必要です。",
+        "tableplus-sync": "TablePlus Cloud は、Mac、Windows、Linux で接続、SQL スニペット、Metrics Board をエンドツーエンドで暗号化して同期します。Team サブスクリプションが必要です。iCloud Drive や Dropbox など、自分で選んだフォルダーでも接続を同期できますが、パスワードは含まれません。",
+        "tableplus-sharing": "TablePlus Cloud は、パスワードを含む接続、SQL スニペット、Metrics Board をエンドツーエンドで暗号化して共有し、メンバーごとに役割を設定できます。メンバーはリアルタイムで SQL を共同編集できます。Team サブスクリプションが必要です。",
+        "tableplus-schedule": "Schedule Tasks は、データベースのバックアップ、復元、同期を毎時、毎日、毎週、毎月、または一度だけ実行します。無料版で作れるスケジュールは一つです。",
+        "tableplus-sync-database": "Sync Database は、データベース全体または選んだテーブルを別のサーバーにコピーします。PostgreSQL、MySQL、MariaDB に対応しています。",
+        "tableplus-diagram": "テーブルの追加や、カラム、インデックス、外部キーの変更もできる ER 図",
+        "tableplus-excel": "テーブル、ビュー、クエリ結果に対応。CSV、JSON、SQL にも書き出せる",
+        "tableplus-safe-mode-levels": "警告なしからデータベースのパスワード入力まで {value} 段階。Mac ではパスワードの代わりに Touch ID を使えます。"
     }
 }

@@ -16,7 +16,7 @@
         "lead": "Inizia con gli strumenti di cui hai bisogno.",
         "tablepro": "TablePro è un client nativo e open source per diversi tipi di database. La chat IA e MCP sono gratuiti. Importa connessioni da {apps}.",
         "items": {
-            "tableplus": "Connessioni a Vertica e Greenplum.",
+            "tableplus": "Condivisione in team cifrata end-to-end e connessioni a Vertica, Greenplum e Amazon Athena.",
             "dbeaver": "Un client multipiattaforma con supporto del driver JDBC.",
             "datagrip": "Un IDE di database con ispezioni del codice e controllo della versione. Gratuito per lavori non commerciali.",
             "navicat": "Modellazione dei dati e progetti condivisi tramite Navicat Cloud.",
@@ -40,7 +40,7 @@
     },
     "switching": {
         "title": "Passa a TablePro",
-        "body": "Importa connessioni e password salvate da {apps}. Navicat richiede un file di connessione esportato.",
+        "body": "Su un Mac, importa connessioni e password salvate da {apps}. Navicat richiede un file di connessione esportato.",
         "none": "Non esiste alcun importatore per {others}. Aggiungi connessioni manualmente o incolla un URL di connessione.",
         "link": "Importa connessioni",
         "docs": "Guida al cambio"
@@ -152,6 +152,7 @@
                 "other": "{price}, almeno {count} posti"
             },
             "renewal": "Rinnovo",
+            "renewalEdition": "Rinnovo, {edition}",
             "ios": "App per iPhone e iPad",
             "macAppStore": "Mac App Store",
             "audience": {
@@ -181,10 +182,10 @@
             "ai": "Gratuito. Scegli un fornitore cloud o un modello locale; potrebbero essere applicate commissioni del fornitore.",
             "mcp": "Gratuito. Solo localhost, con controlli di accesso per connessione.",
             "ios": "Un’app gratuita separata, senza acquisti in-app",
-            "sync": "iCloud Sync: incluso in {tier} sul Mac, gratuito su iPhone e iPad"
+            "sync": "iCloud Sync: incluso in {tier} sul Mac, gratuito su iPhone e iPad. TablePro Sync: incluso in {tier} su Mac e Windows, cifrato end-to-end. Nessuna sincronizzazione su Linux."
         },
         "import": {
-            "yes": "TablePro importa le connessioni {name}, incluse le password salvate.",
+            "yes": "TablePro importa le connessioni {name}. Su un Mac vengono trasferite anche le password salvate.",
             "yesFile": "TablePro importa le connessioni {name} da un file {format} esportato in {name}, incluse le password salvate.",
             "noPasswords": "TablePro importa le connessioni {name}. Le password non vengono importate.",
             "none": "TablePro non ha un importatore per {name}.",

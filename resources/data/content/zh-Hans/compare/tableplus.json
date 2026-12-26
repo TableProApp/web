@@ -1,7 +1,7 @@
 {
     "seo": {
         "title": "TablePro 与 TablePlus：功能和许可",
-        "description": "比较两款提供 Mac、iPhone 和 iPad 应用的原生数据库客户端：平台、价格、AI、MCP，以及将 TablePlus 连接导入 TablePro 的流程。"
+        "description": "比较 TablePro 与 TablePlus 在 Mac、Windows、Linux、iPhone 和 iPad 上的价格、同步、团队共享、AI 和 MCP，附官方来源和核对日期。"
     },
     "og": {
         "kicker": "对比",
@@ -9,7 +9,7 @@
     },
     "header": {
         "title": "TablePro vs TablePlus",
-        "lead": "TablePlus 和 TablePro 是原生数据库客户端。比较他们的免费功能、许可和支持的平台。它们是来自不相关制造商的独立产品。"
+        "lead": "TablePlus 和 TablePro 是适用于 Mac、Windows、Linux、iPhone 和 iPad 的数据库客户端。比较它们的功能、价格和支持的平台。TablePro 是独立项目，与 TablePlus 没有关联。"
     },
     "shortAnswer": {
         "tablepro": [
@@ -18,17 +18,32 @@
             "一款免费的 iPhone 和 iPad 应用程序，无需应用内购买。"
         ],
         "competitor": [
-            "Vertica 或 Greenplum 连接。",
+            "端到端加密的团队共享和实时 SQL 协作编辑，包含在其 Team 订阅中。",
+            "在 Mac、Windows、Linux、iPhone 和 iPad 上提供相同的数据库列表。",
+            "按计划执行备份、恢复和数据库同步。",
+            "Vertica、Greenplum 或 Amazon Athena 连接。",
             "可通过 Setapp 使用的客户端。"
         ]
     },
     "glance": {
-        "intro": "两个客户端都有 AI 聊天、MCP 服务器、结构图和 Excel 导出。TablePlus 在 {cells.mcp.date} 发布的 {cells.mcp.version} 版本中添加了 MCP 服务器、结构图和 Excel 导出。"
+        "intro": "两款 Mac 应用都有 AI 聊天、MCP 服务器、结构图和 Excel 导出。TablePlus 在 {cells.mcp.date} 发布的 {cells.mcp.version} 版本中添加了后三项。"
     },
     "rows": {
+        "sharing": {
+            "label": "团队共享",
+            "tablepro": "包含在 Team 方案中，支持 Mac 和 Windows。Team Library 共享连接、已保存查询和密码。TablePro 的服务器可以读取连接和查询。只有密码经过端到端加密。"
+        },
+        "scheduler": {
+            "label": "计划任务",
+            "tablepro": "不提供"
+        },
+        "databaseCopy": {
+            "label": "复制数据库",
+            "tablepro": "适用于 Mac。Copy To 可将表复制到其他服务器或其他类型的数据库，免费。Pro 中的 Compare & Sync 比较两个数据库，并编写使其一致的 SQL。"
+        },
         "diagram": {
             "label": "结构图",
-            "tablepro": "可编辑的 ER 图，可导出为 PNG、SVG、PDF、Mermaid 或 Graphviz DOT，免费"
+            "tablepro": "免费。在 Mac 上可以编辑，并导出为 PNG、SVG、PDF、Mermaid 或 Graphviz DOT。在 Windows 和 Linux 上可以导出为 PNG 或 SVG。"
         },
         "excelExport": {
             "label": "导出到 Excel",
@@ -36,7 +51,7 @@
         },
         "safeMode": {
             "label": "Safe Mode",
-            "tablepro": "每个连接可从 Off 到 Read-Only 设置级别，较严格级别支持 Touch ID"
+            "tablepro": "每个连接可从 Off 到 Read-Only 设置级别。Mac 应用还可以要求 Touch ID 或密码。Windows 和 Linux 的级别较少。"
         },
         "setapp": {
             "label": "Setapp",
@@ -47,9 +62,41 @@
         "intro": "",
         "items": [
             {
-                "text": "列出 Vertica 和 Greenplum 等 TablePro 不支持的引擎。",
+                "text": "TablePlus Cloud 的保险库经过端到端加密，因此其服务器无法读取共享的连接、SQL 或 Metrics Board。TablePro 的服务器可以读取 Team Library 中的连接和查询。",
+                "cite": [
+                    "cells.sharing"
+                ],
+                "feature": null,
+                "href": null
+            },
+            {
+                "text": "团队成员可以实时共同编辑 SQL。TablePro 没有协作编辑功能。",
+                "cite": [
+                    "cells.sharing"
+                ],
+                "feature": null,
+                "href": null
+            },
+            {
+                "text": "它为旗下每款应用列出相同的数据库。TablePro 在 Windows、Linux、iPhone 和 iPad 上支持的数据库少于 Mac。",
                 "cite": [
                     "cells.databases"
+                ],
+                "feature": null,
+                "href": null
+            },
+            {
+                "text": "它支持 Vertica、Greenplum 和 Amazon Athena，TablePro 不支持。",
+                "cite": [
+                    "cells.databases"
+                ],
+                "feature": null,
+                "href": null
+            },
+            {
+                "text": "它可以按计划执行备份、恢复和数据库同步。TablePro 没有计划任务。",
+                "cite": [
+                    "cells.scheduler"
                 ],
                 "feature": null,
                 "href": null
@@ -91,7 +138,7 @@
                 "href": "/pricing"
             },
             {
-                "text": "iPhone 和 iPad 应用免费，无应用内购买，也不需要许可证。TablePlus iPhone 应用有应用内购买，或可随 TablePlus 许可证使用。",
+                "text": "iPhone 和 iPad 应用免费，无应用内购买，也不需要许可证。TablePlus 的 iPhone 和 iPad 应用有应用内购买，也可在桌面许可证包含更新期间随其使用。",
                 "cite": [
                     "cells.ios"
                 ],
@@ -99,7 +146,7 @@
                 "href": null
             },
             {
-                "text": "<link>iCloud Sync</link> 同步 Mac、iPhone 和 iPad 之间的连接。它需要 Mac 上的 Pro，并且在 iPhone 和 iPad 上免费。 TablePlus 通过您选择的云文件夹（例如 Dropbox 或 iCloud ）同步其连接。",
+                "text": "<link>iCloud Sync</link> 在 Mac、iPhone 和 iPad 之间同步连接。它在 Mac 上需要 Pro，在 iPhone 和 iPad 上免费。TablePro Sync 支持 Mac 和 Windows，同样需要 Pro，并经过端到端加密。Linux 上没有同步功能。TablePlus Cloud 支持 Mac、Windows 和 Linux，需要 TablePlus 的 Team 订阅。",
                 "cite": [
                     "cells.sync"
                 ],
@@ -107,7 +154,7 @@
                 "href": null
             },
             {
-                "text": "Team 方案添加 <link>{teamExamples}</link>，用于与团队共享连接和已保存查询。",
+                "text": "Team 方案添加 <link>{teamExamples}</link>，用于共享连接和已保存查询。Team Library 可在 Mac 和 Windows 上使用，Team Catalog 可在 Mac 上使用。",
                 "cite": [],
                 "feature": null,
                 "href": "/features/sync-and-teams#team"
@@ -124,25 +171,34 @@
                 "href": "/ios"
             },
             {
-                "text": "TablePlus 许可证在一年更新期结束后仍可使用。TablePro 一次性购买不会过期，并包含所有更新。TablePro 订阅结束时会锁定付费功能；免费应用程序仍可使用。",
+                "text": "Windows 和 Linux 应用的功能和支持的<link>数据库</link>少于 Mac 应用。Linux 上没有同步功能和 Team Library。",
                 "cite": [],
+                "feature": null,
+                "href": "/databases"
+            },
+            {
+                "text": "TablePlus 的一次性许可证在一年更新期结束后仍可使用。其订阅结束后会恢复为免费版本。TablePro 一次性购买不会过期，并包含所有更新。TablePro 订阅结束时会锁定付费功能；免费应用程序仍可使用。",
+                "cite": [
+                    "prices"
+                ],
                 "feature": null,
                 "href": null
             }
         ]
     },
     "switching": {
-        "intro": "导入 TablePlus 连接，包括 Setapp 版本的连接。 TablePlus 可以保持关闭状态，并且其文件不会更改。",
+        "intro": "在 Mac 上导入 TablePlus 连接，包括 Setapp 版本的连接。TablePlus 可以保持关闭状态，其文件不会更改。",
         "steps": [
             "在 TablePro 中选择<ui>文件 > 导入 > 从其他应用导入…</ui>（File > Import > Import from Another App…）。",
-            "选择 TablePlus，开启<ui>包含密码</ui>（Include passwords）以读取 macOS 钥匙串中保存的密码。",
+            "选择 TablePlus。开启<ui>包含密码</ui>（Include Passwords）以读取 macOS 钥匙串中保存的密码，然后点击<ui>继续</ui>（Continue）。",
             "macOS 会为每个已保存密码请求一次登录密码。每次提示都选择<ui>始终允许</ui>（Always Allow）。",
-            "检查列表，决定如何处理重复项，然后点击<ui>导入</ui>（Import）。分组、SSH 隧道、连接颜色和已保存查询一并迁移。TablePro 不支持的引擎连接默认不勾选。",
+            "检查列表，决定如何处理重复项，然后点击<ui>导入</ui>（Import）。分组、SSH 隧道和已保存查询一并迁移，production 等环境标签会变为连接颜色。TablePro 不支持的引擎连接默认不勾选。",
             "删除 TablePlus 前，打开一个原本有密码的连接，确认密码已成功迁移。"
         ],
         "after": [
             "查询历史留在 TablePlus 中。",
-            "设置为每次询问密码的连接，导入后仍会提示输入密码。"
+            "设置为每次询问密码的连接，导入后仍会提示输入密码。",
+            "Windows 和 Linux 应用也可以导入 TablePlus 连接，但不包括已保存的密码。"
         ],
         "docs": "/mac/switch"
     },
@@ -161,12 +217,19 @@
         }
     ],
     "notes": {
-        "tableplus-free-limits": "无时间限制，但同时最多打开 {value} 个标签页、{value} 个窗口和 {value} 个高级筛选器",
-        "tableplus-one-year-updates": "一次付款，包含一年更新，之后应用仍可使用。",
-        "tableplus-databases": "关系型、文档、键值和分析引擎，包括 PostgreSQL、MySQL、SQL Server、SQLite、Redis、MongoDB、Oracle、Cassandra、Snowflake、Vertica 和 Greenplum。部分引擎仅在部分平台可用。",
-        "tableplus-ai": "支持 OpenAI、Anthropic、GitHub Copilot 或本地模型的聊天插件",
-        "tableplus-ios-purchase": "免费下载，有应用内购买。有效 TablePlus 许可证也覆盖指定数量的设备。需要 iOS {value} 或更新版本。",
-        "tableplus-sync-folder": "通过您选择的云端文件夹（如 Dropbox 或 iCloud）同步连接",
-        "tableplus-safe-mode-levels": "{value} 个级别，支持 Touch ID"
+        "tableplus-free-limits": "无时间限制。同时最多打开 {value} 个标签页、{value} 个窗口和 {value} 个高级筛选器。Windows 免费版没有筛选器。",
+        "tableplus-one-year-updates": "一次付款，包含一年更新，之后应用仍可使用。更新期内，许可证中的每台电脑还可覆盖 {value} 台 iPhone 或 iPad。",
+        "tableplus-subscription": "订阅期间包含更新和 TablePlus Cloud。订阅结束后，TablePlus 会恢复为免费版本。",
+        "tableplus-databases": "关系型、文档、键值和分析引擎，包括 PostgreSQL、MySQL、SQL Server、SQLite、Redis、MongoDB、Oracle、Cassandra、Elasticsearch、Snowflake、Amazon Athena、InfluxDB 3、Vertica 和 Greenplum。TablePlus 为其 Mac、Windows、Linux 和 iOS 应用列出相同的数据库。",
+        "tableplus-ai": "内置助手，支持 OpenAI、Anthropic、Google AI、GitHub Copilot、Ollama 中的本地模型，或 Codex、Claude Code 等编程代理",
+        "tableplus-mcp": "内置，访问令牌可限定于特定连接。也可以通过 TLS 接受远程连接。",
+        "tableplus-ios-purchase": "免费下载，有应用内购买。TablePlus 桌面许可证在包含更新期间也覆盖该应用。需要 iOS {value} 或更新版本。",
+        "tableplus-sync": "TablePlus Cloud 在 Mac、Windows 和 Linux 上同步连接、SQL 片段和 Metrics Board，并进行端到端加密。需要 Team 订阅。连接也可以通过您选择的文件夹（如 iCloud Drive 或 Dropbox）同步，但不包括密码。",
+        "tableplus-sharing": "TablePlus Cloud 共享连接及其密码、SQL 片段和 Metrics Board，进行端到端加密，并为每位成员设置角色。成员可以实时共同编辑 SQL。需要 Team 订阅。",
+        "tableplus-schedule": "Schedule Tasks 可每小时、每天、每周、每月或单次备份、恢复或同步数据库。免费版包含一个计划。",
+        "tableplus-sync-database": "Sync Database 将整个数据库或所选的表复制到另一台服务器。支持 PostgreSQL、MySQL 和 MariaDB。",
+        "tableplus-diagram": "ER 图，还可以添加表，以及更改列、索引和外键",
+        "tableplus-excel": "支持表、视图和查询结果，也支持 CSV、JSON 和 SQL",
+        "tableplus-safe-mode-levels": "{value} 个级别，从不提醒到要求输入数据库密码。在 Mac 上，可用 Touch ID 代替密码。"
     }
 }

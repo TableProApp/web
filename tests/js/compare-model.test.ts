@@ -99,6 +99,13 @@ test('lists every price in data order, with a shared note once after its last pr
     assert.deepEqual(cell.sources, ['s1', 's2', 's3']);
 });
 
+test('labels a renewal, and names the edition it renews when the price has one', () => {
+    const renewal = price(59, { per: 'seat', kind: 'renewal' });
+
+    assert.equal(priceLine(renewal, context()), 'Renewal: $59 per seat');
+    assert.equal(priceLine({ ...renewal, edition: 'Team', amount: 79 }, context()), 'Renewal, Team: $79 per seat');
+});
+
 test('picks the cheapest professional way in for the hub', () => {
     const prices = [
         price(0),

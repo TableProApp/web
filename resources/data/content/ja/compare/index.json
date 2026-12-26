@@ -16,7 +16,7 @@
         "lead": "必要なツールから始めます。",
         "tablepro": "TablePro は、いくつかのデータベース タイプに対応するネイティブのオープンソース クライアントです。 AI チャットと MCP は無料です。 {apps} から接続をインポートします。",
         "items": {
-            "tableplus": "Vertica と Greenplum への接続。",
+            "tableplus": "エンドツーエンドで暗号化されたチーム共有と、Vertica、Greenplum、Amazon Athena への接続。",
             "dbeaver": "JDBC ドライバーをサポートするクロスプラットフォーム クライアント。",
             "datagrip": "コードインスペクションとバージョン管理を備えたデータベース IDE。非営利作品の場合は無料です。",
             "navicat": "Navicat Cloud を介したデータ モデリングと共有プロジェクト。",
@@ -40,7 +40,7 @@
     },
     "switching": {
         "title": "TablePro への移行",
-        "body": "{apps} から接続と保存されたパスワードをインポートします。 Navicat には、エクスポートされた接続ファイルが必要です。",
+        "body": "Mac では、{apps} から接続と保存されたパスワードをインポートできます。Navicat には、エクスポートされた接続ファイルが必要です。",
         "none": "{others} からのインポート機能はありません。手動で接続を追加するか、接続 URL を貼り付けてください。",
         "link": "接続をインポート",
         "docs": "切り替えガイド"
@@ -152,6 +152,7 @@
                 "other": "{price}、最低 {count} シート"
             },
             "renewal": "更新",
+            "renewalEdition": "更新、{edition}",
             "ios": "iPhone・iPad アプリ",
             "macAppStore": "Mac App Store",
             "audience": {
@@ -181,10 +182,10 @@
             "ai": "無料です。クラウド プロバイダーまたはローカル モデルを選択します。プロバイダー料金が適用される場合があります。",
             "mcp": "無料です。ローカルホストのみ、接続ごとのアクセス制御あり。",
             "ios": "別の無料アプリ、アプリ内課金なし",
-            "sync": "iCloud Sync：Mac では {tier} に含まれ、iPhone・iPad では無料"
+            "sync": "iCloud Sync：Mac では {tier} に含まれ、iPhone・iPad では無料。TablePro Sync：Mac と Windows で {tier} に含まれ、エンドツーエンドで暗号化。Linux に同期機能はありません。"
         },
         "import": {
-            "yes": "{name} の接続を保存パスワードも含めインポートします。",
+            "yes": "TablePro は {name} の接続をインポートします。Mac では保存済みパスワードも引き継がれます。",
             "yesFile": "{name} でエクスポートした {format} ファイルから {name} の接続と保存パスワードをインポートします。",
             "noPasswords": "{name} の接続をインポートします。パスワードは移しません。",
             "none": "{name} のインポーターはありません。",

@@ -339,6 +339,10 @@ export function priceValue(price: ComparisonPrice, context: ModelContext): strin
 
 /** What a price is for: an edition, an audience, the iPhone app, a store, a renewal; null for a plain free tier. */
 export function priceLabel(price: ComparisonPrice, labels: CompareLabels): string | null {
+    if (price.kind === 'renewal' && price.edition !== null) {
+        return interpolate(labels.price.renewalEdition, { edition: price.edition });
+    }
+
     let label: string | null =
         price.edition ??
         (price.audience ? labels.price.audience[price.audience] : null) ??
@@ -357,7 +361,7 @@ export function priceLabel(price: ComparisonPrice, labels: CompareLabels): strin
     return label;
 }
 
-/** One price as a table line: `Basic: $99 once per license, for one device`. */
+/** One price as a table line: `Single: $99 once per license, for one device`. */
 export function priceLine(price: ComparisonPrice, context: ModelContext): string {
     const value = priceValue(price, context);
     const label = priceLabel(price, context.labels);

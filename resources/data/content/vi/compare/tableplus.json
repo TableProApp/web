@@ -1,7 +1,7 @@
 {
     "seo": {
         "title": "TablePro và TablePlus: tính năng và license",
-        "description": "So sánh hai database client native đều có ứng dụng cho Mac, iPhone và iPad: nền tảng, giá, AI và MCP, cùng cách import connection từ TablePlus sang TablePro."
+        "description": "So sánh TablePro và TablePlus trên Mac, Windows, Linux, iPhone và iPad: giá, sync, chia sẻ trong nhóm, AI và MCP, kèm nguồn chính thức và ngày kiểm tra."
     },
     "og": {
         "kicker": "So sánh",
@@ -9,7 +9,7 @@
     },
     "header": {
         "title": "TablePro vs TablePlus",
-        "lead": "TablePlus và TablePro là database client native. So tính năng miễn phí, license và nền tảng hỗ trợ. Hai sản phẩm riêng từ nhà phát triển không liên quan."
+        "lead": "TablePlus và TablePro là database client cho Mac, Windows, Linux, iPhone và iPad. So sánh tính năng, giá và nền tảng hỗ trợ. TablePro là dự án độc lập, không liên kết với TablePlus."
     },
     "shortAnswer": {
         "tablepro": [
@@ -18,17 +18,32 @@
             "Ứng dụng iPhone và iPad miễn phí, không có mua hàng trong ứng dụng."
         ],
         "competitor": [
-            "Connection Vertica hoặc Greenplum.",
+            "Chia sẻ trong nhóm được mã hóa đầu cuối và cùng sửa SQL theo thời gian thực, thuộc subscription Team của họ.",
+            "Cùng một danh sách database trên Mac, Windows, Linux, iPhone và iPad.",
+            "Backup, restore và sync database theo lịch.",
+            "Connection Vertica, Greenplum hoặc Amazon Athena.",
             "Client có qua Setapp."
         ]
     },
     "glance": {
-        "intro": "Cả hai đều có AI chat, MCP server, sơ đồ schema và export ra Excel. TablePlus bổ sung MCP server, sơ đồ và export Excel ở phiên bản {cells.mcp.version}, phát hành ngày {cells.mcp.date}."
+        "intro": "Cả hai ứng dụng Mac đều có AI chat, MCP server, sơ đồ schema và export ra Excel. TablePlus bổ sung ba tính năng sau ở phiên bản {cells.mcp.version}, phát hành ngày {cells.mcp.date}."
     },
     "rows": {
+        "sharing": {
+            "label": "Chia sẻ trong nhóm",
+            "tablepro": "Thuộc gói Team, trên Mac và Windows. Team Library chia sẻ connection, query đã lưu và mật khẩu. Server của TablePro đọc được connection và query. Chỉ mật khẩu được mã hóa đầu cuối."
+        },
+        "scheduler": {
+            "label": "Lập lịch tác vụ",
+            "tablepro": "Không có"
+        },
+        "databaseCopy": {
+            "label": "Sao chép database",
+            "tablepro": "Trên Mac. Copy To sao chép table sang server khác hoặc sang loại database khác, miễn phí. Compare & Sync, thuộc gói Pro, so sánh hai database và viết SQL để chúng khớp nhau."
+        },
         "diagram": {
             "label": "Sơ đồ schema",
-            "tablepro": "ER diagram sửa được, export ra PNG, SVG, PDF, Mermaid hoặc Graphviz DOT, miễn phí"
+            "tablepro": "Miễn phí. Trên Mac, bạn sửa được và export ra PNG, SVG, PDF, Mermaid hoặc Graphviz DOT. Trên Windows và Linux, bạn export được PNG hoặc SVG."
         },
         "excelExport": {
             "label": "Export ra Excel",
@@ -36,7 +51,7 @@
         },
         "safeMode": {
             "label": "Safe Mode",
-            "tablepro": "Đặt cho từng connection, từ Off tới Read-Only, dùng Touch ID ở các mức nghiêm ngặt hơn"
+            "tablepro": "Đặt cho từng connection, từ Off tới Read-Only. Ứng dụng Mac còn có mức hỏi Touch ID hoặc mật khẩu. Windows và Linux có ít mức hơn."
         },
         "setapp": {
             "label": "Setapp",
@@ -47,9 +62,41 @@
         "intro": "",
         "items": [
             {
-                "text": "Liệt kê engine TablePro không hỗ trợ, như Vertica và Greenplum.",
+                "text": "Các vault của TablePlus Cloud được mã hóa đầu cuối, nên server của họ không đọc được connection, SQL hay Metrics Board được chia sẻ. Server của TablePro đọc được connection và query trong Team Library.",
+                "cite": [
+                    "cells.sharing"
+                ],
+                "feature": null,
+                "href": null
+            },
+            {
+                "text": "Các thành viên có thể cùng sửa SQL theo thời gian thực. TablePro không có tính năng sửa chung.",
+                "cite": [
+                    "cells.sharing"
+                ],
+                "feature": null,
+                "href": null
+            },
+            {
+                "text": "TablePlus liệt kê cùng một danh sách database cho từng ứng dụng của họ. TablePro hỗ trợ ít database hơn trên Windows, Linux, iPhone và iPad so với trên Mac.",
                 "cite": [
                     "cells.databases"
+                ],
+                "feature": null,
+                "href": null
+            },
+            {
+                "text": "TablePlus hỗ trợ Vertica, Greenplum và Amazon Athena, còn TablePro thì không.",
+                "cite": [
+                    "cells.databases"
+                ],
+                "feature": null,
+                "href": null
+            },
+            {
+                "text": "TablePlus chạy được backup, restore và sync database theo lịch. TablePro không có tác vụ theo lịch.",
+                "cite": [
+                    "cells.scheduler"
                 ],
                 "feature": null,
                 "href": null
@@ -91,7 +138,7 @@
                 "href": "/pricing"
             },
             {
-                "text": "Ứng dụng cho iPhone và iPad miễn phí, không có mua hàng trong ứng dụng và không cần license. Ứng dụng iPhone của TablePlus có mua hàng trong ứng dụng, hoặc đi kèm license TablePlus.",
+                "text": "Ứng dụng cho iPhone và iPad miễn phí, không có mua hàng trong ứng dụng và không cần license. Ứng dụng TablePlus cho iPhone và iPad có mua hàng trong ứng dụng, hoặc đi kèm license desktop khi license đó còn được cập nhật.",
                 "cite": [
                     "cells.ios"
                 ],
@@ -99,7 +146,7 @@
                 "href": null
             },
             {
-                "text": "<link>iCloud Sync</link> sync connection giữa Mac, iPhone và iPad. Cần Pro trên Mac và miễn phí trên iPhone và iPad. TablePlus sync connection qua thư mục cloud bạn chọn, như Dropbox hoặc iCloud.",
+                "text": "<link>iCloud Sync</link> sync connection giữa Mac, iPhone và iPad. Cần Pro trên Mac và miễn phí trên iPhone và iPad. TablePro Sync dùng cho Mac và Windows, cũng cần Pro và được mã hóa đầu cuối. Chưa có sync trên Linux. TablePlus Cloud dùng cho Mac, Windows và Linux và cần subscription Team của họ.",
                 "cite": [
                     "cells.sync"
                 ],
@@ -107,7 +154,7 @@
                 "href": null
             },
             {
-                "text": "Gói Team bổ sung <link>{teamExamples}</link> để chia sẻ connection và query đã lưu với các thành viên nhóm.",
+                "text": "Gói Team bổ sung <link>{teamExamples}</link> để chia sẻ connection và query đã lưu. Team Library dùng được trên Mac và Windows, còn Team Catalog trên Mac.",
                 "cite": [],
                 "feature": null,
                 "href": "/features/sync-and-teams#team"
@@ -124,25 +171,34 @@
                 "href": "/ios"
             },
             {
-                "text": "License TablePlus tiếp tục hoạt động sau năm cập nhật. Gói mua một lần của TablePro không hết hạn và bao gồm mọi bản cập nhật. Subscription TablePro khóa tính năng trả phí khi kết thúc; ứng dụng miễn phí vẫn hoạt động.",
+                "text": "Ứng dụng Windows và Linux có ít tính năng và <link>database</link> hơn ứng dụng Mac. Trên Linux chưa có sync và Team Library.",
                 "cite": [],
+                "feature": null,
+                "href": "/databases"
+            },
+            {
+                "text": "License mua một lần của TablePlus vẫn dùng được sau năm cập nhật. Subscription của họ trở về bản miễn phí khi kết thúc. Gói mua một lần của TablePro không hết hạn và bao gồm mọi bản cập nhật. Subscription TablePro khóa tính năng trả phí khi kết thúc; ứng dụng miễn phí vẫn hoạt động.",
+                "cite": [
+                    "prices"
+                ],
                 "feature": null,
                 "href": null
             }
         ]
     },
     "switching": {
-        "intro": "Import connection TablePlus, gồm bản Setapp. TablePlus có thể đóng, file không bị thay đổi.",
+        "intro": "Trên Mac, import connection TablePlus, gồm cả bản Setapp. TablePlus có thể đóng, và file của nó không bị thay đổi.",
         "steps": [
             "Trong TablePro, chọn <ui>Tệp > Nhập > Nhập từ ứng dụng khác…</ui> (File > Import > Import from Another App…).",
-            "Chọn TablePlus. Bật <ui>Bao gồm mật khẩu</ui> (Include passwords) để đọc mật khẩu đã lưu trong Keychain của macOS.",
+            "Chọn TablePlus. Bật <ui>Bao gồm mật khẩu</ui> (Include Passwords) để đọc mật khẩu đã lưu trong Keychain của macOS, rồi bấm <ui>Tiếp tục</ui> (Continue).",
             "macOS sẽ hỏi mật khẩu đăng nhập máy một lần cho mỗi mật khẩu đã lưu. Chọn <ui>Luôn cho phép</ui> (Always Allow) ở mỗi lần hỏi.",
-            "Xem lại danh sách, chọn cách xử lý các connection bị trùng, rồi bấm <ui>Nhập</ui> (Import). Nhóm, SSH tunnel, màu của connection và query đã lưu đều được chuyển sang. Connection tới engine TablePro không hỗ trợ sẽ không được chọn sẵn.",
+            "Xem lại danh sách, chọn cách xử lý các connection bị trùng, rồi bấm <ui>Nhập</ui> (Import). Nhóm, SSH tunnel và query đã lưu đều được chuyển sang, còn tag môi trường như production trở thành màu của connection. Connection tới engine TablePro không hỗ trợ sẽ không được chọn sẵn.",
             "Trước khi gỡ TablePlus, hãy mở thử một connection có mật khẩu để chắc rằng mật khẩu đã được chuyển sang."
         ],
         "after": [
             "Lịch sử query vẫn nằm lại trong TablePlus.",
-            "Connection được đặt hỏi mật khẩu mỗi lần kết nối sẽ được chuyển sang với chế độ hỏi mật khẩu."
+            "Connection được đặt hỏi mật khẩu mỗi lần kết nối sẽ được chuyển sang với chế độ hỏi mật khẩu.",
+            "Ứng dụng Windows và Linux cũng import được connection TablePlus, nhưng không kèm mật khẩu đã lưu."
         ],
         "docs": "/mac/switch"
     },
@@ -161,12 +217,19 @@
         }
     ],
     "notes": {
-        "tableplus-free-limits": "Không giới hạn thời gian, nhưng mỗi lúc chỉ mở được tối đa {value} tab, {value} cửa sổ và {value} bộ lọc nâng cao",
-        "tableplus-one-year-updates": "Trả một lần, kèm một năm cập nhật. Sau đó ứng dụng vẫn tiếp tục dùng được.",
-        "tableplus-databases": "Các engine quan hệ, document, key-value và phân tích, trong đó có PostgreSQL, MySQL, SQL Server, SQLite, Redis, MongoDB, Oracle, Cassandra, Snowflake, Vertica và Greenplum. Một số engine chỉ có trên một số nền tảng.",
-        "tableplus-ai": "Plugin chat dùng OpenAI, Anthropic, GitHub Copilot hoặc một model chạy trên máy",
-        "tableplus-ios-purchase": "Tải về miễn phí, có mua hàng trong ứng dụng. License TablePlus còn hiệu lực cũng dùng được cho ứng dụng này trên một số thiết bị nhất định. Yêu cầu iOS {value} trở lên.",
-        "tableplus-sync-folder": "Đồng bộ connection qua một thư mục cloud do bạn chọn, chẳng hạn Dropbox hoặc iCloud",
-        "tableplus-safe-mode-levels": "{value} mức, có hỗ trợ Touch ID"
+        "tableplus-free-limits": "Không giới hạn thời gian. Mỗi lúc mở tối đa {value} tab, {value} cửa sổ và {value} bộ lọc nâng cao. Bản miễn phí trên Windows không có bộ lọc.",
+        "tableplus-one-year-updates": "Trả một lần, kèm một năm cập nhật. Sau đó ứng dụng vẫn dùng được. Khi còn được cập nhật, mỗi máy tính trong license còn dùng được trên {value} iPhone hoặc iPad.",
+        "tableplus-subscription": "Bao gồm các bản cập nhật và TablePlus Cloud khi subscription còn hiệu lực. Khi kết thúc, TablePlus trở về bản miễn phí.",
+        "tableplus-databases": "Các engine quan hệ, document, key-value và phân tích, trong đó có PostgreSQL, MySQL, SQL Server, SQLite, Redis, MongoDB, Oracle, Cassandra, Elasticsearch, Snowflake, Amazon Athena, InfluxDB 3, Vertica và Greenplum. TablePlus liệt kê cùng một danh sách database cho ứng dụng Mac, Windows, Linux và iOS.",
+        "tableplus-ai": "Trợ lý có sẵn, dùng với OpenAI, Anthropic, Google AI, GitHub Copilot, model chạy trên máy qua Ollama, hoặc coding agent như Codex hay Claude Code",
+        "tableplus-mcp": "Có sẵn, dùng access token có thể giới hạn ở một số connection. Cũng nhận được kết nối từ xa qua TLS.",
+        "tableplus-ios-purchase": "Tải về miễn phí, có mua hàng trong ứng dụng. License desktop của TablePlus cũng dùng được cho ứng dụng này khi license còn được cập nhật. Yêu cầu iOS {value} trở lên.",
+        "tableplus-sync": "TablePlus Cloud sync connection, SQL snippet và Metrics Board trên Mac, Windows và Linux, có mã hóa đầu cuối. Cần subscription Team. Connection cũng có thể sync qua một thư mục bạn chọn, như iCloud Drive hoặc Dropbox, không kèm mật khẩu.",
+        "tableplus-sharing": "TablePlus Cloud chia sẻ connection kèm mật khẩu, SQL snippet và Metrics Board, có mã hóa đầu cuối và vai trò cho từng thành viên. Các thành viên có thể cùng sửa SQL theo thời gian thực. Cần subscription Team.",
+        "tableplus-schedule": "Schedule Tasks backup, restore hoặc sync database theo giờ, ngày, tuần, tháng hoặc một lần. Bản miễn phí có một lịch.",
+        "tableplus-sync-database": "Sync Database sao chép một database hoặc các table được chọn sang server khác. Dùng được với PostgreSQL, MySQL và MariaDB.",
+        "tableplus-diagram": "ER diagram có thể thêm table và sửa column, index và foreign key",
+        "tableplus-excel": "Cho table, view và kết quả query, cùng với CSV, JSON và SQL",
+        "tableplus-safe-mode-levels": "{value} mức, từ không cảnh báo tới hỏi mật khẩu database. Trên Mac, có thể dùng Touch ID thay mật khẩu."
     }
 }
