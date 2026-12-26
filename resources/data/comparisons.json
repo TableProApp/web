@@ -1,15 +1,15 @@
 {
-    "checkedAt": "2026-10-08",
+    "checkedAt": "2026-12-26",
     "rows": ["platforms", "price", "licence", "databases", "ai", "mcp", "ios", "sync", "import"],
     "products": [
         {
             "id": "tableplus",
             "name": "TablePlus",
             "slug": "tableplus",
-            "checkedAt": "2026-10-08",
+            "checkedAt": "2026-12-26",
             "status": {
                 "state": "active",
-                "lastRelease": { "version": "27.0.2", "date": "2026-10-08", "source": "s3" }
+                "lastRelease": { "version": "27.6.0", "date": "2026-12-23", "source": "s3" }
             },
             "platforms": ["mac", "windows", "linux", "ios"],
             "platformsSource": "s1",
@@ -25,26 +25,60 @@
                     "period": null,
                     "value": 2,
                     "note": "tableplus-free-limits",
-                    "source": "s2"
+                    "source": "s11"
                 },
                 {
-                    "edition": "Basic",
+                    "edition": "Single",
                     "amount": 99,
                     "currency": "USD",
                     "per": "license",
                     "period": "once",
                     "units": 1,
+                    "value": 2,
                     "note": "tableplus-one-year-updates",
                     "source": "s2"
                 },
                 {
-                    "edition": "Standard",
+                    "edition": "Combo",
                     "amount": 129,
                     "currency": "USD",
                     "per": "license",
                     "period": "once",
                     "units": 2,
+                    "value": 2,
                     "note": "tableplus-one-year-updates",
+                    "source": "s2"
+                },
+                {
+                    "edition": "Team",
+                    "amount": 99,
+                    "currency": "USD",
+                    "per": "seat",
+                    "period": "once",
+                    "units": 1,
+                    "minUnits": 3,
+                    "value": 2,
+                    "note": "tableplus-one-year-updates",
+                    "source": "s2"
+                },
+                {
+                    "edition": "Team",
+                    "amount": 99,
+                    "currency": "USD",
+                    "per": "seat",
+                    "period": "year",
+                    "units": 1,
+                    "minUnits": 3,
+                    "note": "tableplus-subscription",
+                    "source": "s2"
+                },
+                {
+                    "edition": null,
+                    "amount": 59,
+                    "currency": "USD",
+                    "per": "seat",
+                    "period": "once",
+                    "kind": "renewal",
                     "source": "s2"
                 },
                 {
@@ -52,16 +86,6 @@
                     "amount": 79,
                     "currency": "USD",
                     "per": "seat",
-                    "period": "once",
-                    "minUnits": 3,
-                    "note": "tableplus-one-year-updates",
-                    "source": "s2"
-                },
-                {
-                    "edition": null,
-                    "amount": 59,
-                    "currency": "USD",
-                    "per": "device",
                     "period": "once",
                     "kind": "renewal",
                     "source": "s2"
@@ -99,72 +123,159 @@
                     "state": "qualified",
                     "note": "tableplus-databases",
                     "engines": ["postgresql", "mysql", "sqlserver", "mongodb", "redis"],
-                    "source": ["s8", "s3"]
+                    "source": "s8"
                 },
                 "ai": { "state": "yes", "note": "tableplus-ai", "source": "s4" },
-                "mcp": { "state": "yes", "version": "7.1.8", "date": "2026-06-10", "source": "s3" },
-                "ios": { "state": "yes", "value": 15, "note": "tableplus-ios-purchase", "source": "s5" },
-                "sync": { "state": "qualified", "note": "tableplus-sync-folder", "source": "s3" },
-                "diagram": { "state": "yes", "version": "7.1.8", "date": "2026-06-10", "source": "s3" },
-                "excelExport": { "state": "yes", "version": "7.1.8", "date": "2026-06-10", "source": "s3" },
+                "mcp": {
+                    "state": "yes",
+                    "version": "7.1.8",
+                    "date": "2026-06-10",
+                    "note": "tableplus-mcp",
+                    "source": ["s3", "s16"]
+                },
+                "ios": { "state": "yes", "value": 15, "note": "tableplus-ios-purchase", "source": ["s5", "s2"] },
+                "sync": { "state": "qualified", "note": "tableplus-sync", "source": ["s12", "s13", "s2"] },
+                "sharing": {
+                    "state": "qualified",
+                    "version": "27.6.0",
+                    "date": "2026-12-23",
+                    "note": "tableplus-sharing",
+                    "source": ["s12", "s3", "s2"]
+                },
+                "scheduler": {
+                    "state": "yes",
+                    "version": "27.2.0",
+                    "date": "2026-10-28",
+                    "note": "tableplus-schedule",
+                    "source": ["s15", "s3"]
+                },
+                "databaseCopy": {
+                    "state": "yes",
+                    "version": "27.2.0",
+                    "date": "2026-10-28",
+                    "note": "tableplus-sync-database",
+                    "source": ["s14", "s3"]
+                },
+                "diagram": {
+                    "state": "yes",
+                    "version": "7.1.8",
+                    "date": "2026-06-10",
+                    "note": "tableplus-diagram",
+                    "source": ["s3", "s17"]
+                },
+                "excelExport": {
+                    "state": "yes",
+                    "version": "7.1.8",
+                    "date": "2026-06-10",
+                    "note": "tableplus-excel",
+                    "source": ["s3", "s18"]
+                },
                 "safeMode": { "state": "qualified", "value": 5, "note": "tableplus-safe-mode-levels", "source": "s6" },
                 "setapp": { "state": "yes", "source": "s7" }
             },
             "sources": [
-                { "id": "s1", "url": "https://tableplus.com/", "title": "TablePlus", "retrievedAt": "2026-10-08" },
+                { "id": "s1", "url": "https://tableplus.com/", "title": "TablePlus", "retrievedAt": "2026-12-26" },
                 {
                     "id": "s2",
                     "url": "https://tableplus.com/pricing",
                     "title": "TablePlus pricing",
-                    "retrievedAt": "2026-10-08"
+                    "retrievedAt": "2026-12-26"
                 },
                 {
                     "id": "s3",
                     "url": "https://tableplus.com/blog/2017/02/changelogs.html",
                     "title": "TablePlus changelog",
-                    "retrievedAt": "2026-10-08"
+                    "retrievedAt": "2026-12-26"
                 },
                 {
                     "id": "s4",
-                    "url": "https://docs.tableplus.com/llm-plugin",
+                    "url": "https://tableplus.com/docs/llm-plugin",
                     "title": "TablePlus LLM plugin",
-                    "retrievedAt": "2026-10-08"
+                    "retrievedAt": "2026-12-26"
                 },
                 {
                     "id": "s5",
                     "url": "https://apps.apple.com/us/app/tableplus-database-client/id1465448609",
                     "title": "TablePlus on the App Store",
-                    "retrievedAt": "2026-10-08"
+                    "retrievedAt": "2026-12-26"
                 },
                 {
                     "id": "s6",
-                    "url": "https://docs.tableplus.com/gui-tools/code-review-and-safemode/safe-mode",
+                    "url": "https://tableplus.com/docs/gui-tools/code-review-and-safemode/safe-mode",
                     "title": "TablePlus Safe Mode",
-                    "retrievedAt": "2026-10-08"
+                    "retrievedAt": "2026-12-26"
                 },
                 {
                     "id": "s7",
                     "url": "https://setapp.com/apps/tableplus",
                     "title": "TablePlus on Setapp",
-                    "retrievedAt": "2026-10-02"
+                    "retrievedAt": "2026-12-26"
                 },
                 {
                     "id": "s8",
-                    "url": "https://docs.tableplus.com/",
+                    "url": "https://tableplus.com/docs/overview",
                     "title": "TablePlus documentation",
-                    "retrievedAt": "2026-10-08"
+                    "retrievedAt": "2026-12-26"
                 },
                 {
                     "id": "s9",
                     "url": "https://tableplus.com/blog/2018/01/license-agreement.html",
                     "title": "TablePlus license agreement",
-                    "retrievedAt": "2026-10-08"
+                    "retrievedAt": "2026-12-26"
                 },
                 {
                     "id": "s10",
                     "url": "https://formulae.brew.sh/cask/tableplus",
                     "title": "Homebrew cask tableplus",
-                    "retrievedAt": "2026-10-08"
+                    "retrievedAt": "2026-12-26"
+                },
+                {
+                    "id": "s11",
+                    "url": "https://tableplus.com/docs/utilities/licensing",
+                    "title": "TablePlus licensing",
+                    "retrievedAt": "2026-12-26"
+                },
+                {
+                    "id": "s12",
+                    "url": "https://tableplus.com/docs/gui-tools/tableplus-cloud",
+                    "title": "TablePlus Cloud and vaults",
+                    "retrievedAt": "2026-12-26"
+                },
+                {
+                    "id": "s13",
+                    "url": "https://tableplus.com/docs/gui-tools/manage-connections",
+                    "title": "TablePlus connections",
+                    "retrievedAt": "2026-12-26"
+                },
+                {
+                    "id": "s14",
+                    "url": "https://tableplus.com/docs/gui-tools/sync-database",
+                    "title": "TablePlus Sync Database",
+                    "retrievedAt": "2026-12-26"
+                },
+                {
+                    "id": "s15",
+                    "url": "https://tableplus.com/docs/gui-tools/schedule-tasks",
+                    "title": "TablePlus Schedule Tasks",
+                    "retrievedAt": "2026-12-26"
+                },
+                {
+                    "id": "s16",
+                    "url": "https://tableplus.com/docs/preferences/mcp",
+                    "title": "TablePlus MCP server",
+                    "retrievedAt": "2026-12-26"
+                },
+                {
+                    "id": "s17",
+                    "url": "https://tableplus.com/docs/gui-tools/diagram",
+                    "title": "TablePlus ER diagram",
+                    "retrievedAt": "2026-12-26"
+                },
+                {
+                    "id": "s18",
+                    "url": "https://tableplus.com/docs/gui-tools/import-and-export",
+                    "title": "TablePlus import and export",
+                    "retrievedAt": "2026-12-26"
                 }
             ]
         },

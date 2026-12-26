@@ -16,7 +16,7 @@
         "lead": "Start with the tools you need.",
         "tablepro": "TablePro is a native, open-source client for several database types. AI chat and MCP are free. It imports connections from {apps}.",
         "items": {
-            "tableplus": "Vertica and Greenplum connections.",
+            "tableplus": "End-to-end encrypted team sharing, and Vertica, Greenplum and Amazon Athena connections.",
             "dbeaver": "A cross-platform client with JDBC driver support.",
             "datagrip": "A database IDE with code inspections and version control. Free for non-commercial work.",
             "navicat": "Data modeling and shared projects through Navicat Cloud.",
@@ -40,7 +40,7 @@
     },
     "switching": {
         "title": "Switching to TablePro",
-        "body": "Import connections and saved passwords from {apps}. Navicat requires an exported connection file.",
+        "body": "On a Mac, import connections and saved passwords from {apps}. Navicat requires an exported connection file.",
         "none": "There is no importer for {others}. Add connections manually or paste a connection URL.",
         "link": "Import connections",
         "docs": "Switching guide"
@@ -156,6 +156,7 @@
                 "other": "{price}, at least {count} seats"
             },
             "renewal": "Renewal",
+            "renewalEdition": "Renewal, {edition}",
             "ios": "iPhone and iPad app",
             "macAppStore": "Mac App Store",
             "audience": {
@@ -185,10 +186,10 @@
             "ai": "Free. Choose a cloud provider or local model; provider fees may apply.",
             "mcp": "Free. Localhost only, with per-connection access controls.",
             "ios": "A separate free app, with no in-app purchases",
-            "sync": "iCloud Sync: part of {tier} on the Mac, free on iPhone and iPad"
+            "sync": "iCloud Sync: part of {tier} on the Mac, free on iPhone and iPad. TablePro Sync: part of {tier} on Mac and Windows, end-to-end encrypted. No sync on Linux."
         },
         "import": {
-            "yes": "TablePro imports {name} connections, including saved passwords.",
+            "yes": "TablePro imports {name} connections. On a Mac, saved passwords come along too.",
             "yesFile": "TablePro imports {name} connections from a {format} file you export in {name}, including saved passwords.",
             "noPasswords": "TablePro imports {name} connections. Their passwords stay behind.",
             "none": "TablePro has no importer for {name}.",

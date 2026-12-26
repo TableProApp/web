@@ -51,7 +51,7 @@ Keys and their order are fixed. Both languages have the **same keys in the same 
 ```
 
 - **`seo.title`** already contains "TablePro", so the template does not append the brand. H1 is "TablePro vs {X}" except Sequel Pro ("Sequel Pro alternatives for Mac", sitemap §A.4).
-- **`rows`**: exactly the product's cells that are not standard rows (`platforms`, `price`, `licence`, `databases`, `ai`, `mcp`, `ios`, `sync`, `import`), in data order. TablePlus has `diagram`, `excelExport`, `safeMode`, `setapp`; DBeaver has `diagram`, `queryBuilder`, `scheduler`.
+- **`rows`**: exactly the product's cells that are not standard rows (`platforms`, `price`, `licence`, `databases`, `ai`, `mcp`, `ios`, `sync`, `import`), in data order. TablePlus has `sharing`, `scheduler`, `databaseCopy`, `diagram`, `excelExport`, `safeMode`, `setapp`; DBeaver has `diagram`, `queryBuilder`, `scheduler`.
 - **List items** always have all four keys:
   - `cite`: the facts the sentence rests on. Each becomes a numbered source marker. Allowed: `platforms`, `licence`, `status`, `mac`, `technology`, `prices`, `cells.<key>` (the key must exist in the product's `cells`).
   - `feature`: a `paid-features.json` id (`compare-sync`, `icloud-sync`, …). Shows "Starter plan" / "Team plan" as a badge and links `<link>` to that feature's section. **Do not use `team-catalog` or `team-library` here**: the Vietnamese wording guard reads ids too and rejects the lowercase word "team". Use `"href": "/features/sync-and-teams#team"` instead.

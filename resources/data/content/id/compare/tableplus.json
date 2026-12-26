@@ -1,7 +1,7 @@
 {
     "seo": {
         "title": "TablePro vs TablePlus: fitur dan lisensi",
-        "description": "Bandingkan dua klien native untuk Mac, iPhone, dan iPad: platform, harga, AI, MCP, serta impor koneksi TablePlus ke TablePro."
+        "description": "Bandingkan TablePro dan TablePlus di Mac, Windows, Linux, iPhone, dan iPad: harga, sinkronisasi, berbagi dalam tim, AI, dan MCP, dengan sumber resmi."
     },
     "og": {
         "kicker": "Perbandingan",
@@ -9,7 +9,7 @@
     },
     "header": {
         "title": "TablePro vs TablePlus",
-        "lead": "TablePlus dan TablePro adalah klien database asli. Bandingkan fitur gratis, lisensi, dan platform yang didukung. Mereka adalah produk terpisah dari pembuat yang tidak terkait."
+        "lead": "TablePlus dan TablePro adalah klien database untuk Mac, Windows, Linux, iPhone, dan iPad. Bandingkan fitur, harga, dan platform yang didukung. TablePro adalah proyek independen dan tidak berafiliasi dengan TablePlus."
     },
     "shortAnswer": {
         "tablepro": [
@@ -18,17 +18,32 @@
             "Aplikasi iPhone dan iPad gratis tanpa pembelian dalam aplikasi."
         ],
         "competitor": [
-            "koneksi Vertica atau Greenplum.",
-            "Klien tersedia melalui Setapp."
+            "Berbagi dalam tim dengan enkripsi end-to-end dan mengedit SQL bersama secara real-time, dalam langganan Team.",
+            "Daftar database yang sama di Mac, Windows, Linux, iPhone, dan iPad.",
+            "Pencadangan, pemulihan, dan sinkronisasi database terjadwal.",
+            "Koneksi Vertica, Greenplum, atau Amazon Athena.",
+            "Klien yang tersedia melalui Setapp."
         ]
     },
     "glance": {
-        "intro": "Kedua klien memiliki chat AI, server MCP, diagram skema, dan ekspor Excel. TablePlus menambahkan server MCP, diagram, dan ekspor Excel pada versi {cells.mcp.version}, dirilis {cells.mcp.date}."
+        "intro": "Kedua aplikasi Mac memiliki chat AI, server MCP, diagram skema, dan ekspor Excel. TablePlus menambahkan tiga yang terakhir pada versi {cells.mcp.version}, dirilis {cells.mcp.date}."
     },
     "rows": {
+        "sharing": {
+            "label": "Berbagi dalam tim",
+            "tablepro": "Dalam paket Team, di Mac dan Windows. Team Library membagikan koneksi, kueri tersimpan, dan kata sandi. Server TablePro dapat membaca koneksi dan kueri tersebut. Hanya kata sandi yang terenkripsi end-to-end."
+        },
+        "scheduler": {
+            "label": "Tugas terjadwal",
+            "tablepro": "Tidak tersedia"
+        },
+        "databaseCopy": {
+            "label": "Menyalin database",
+            "tablepro": "Di Mac. Copy To menyalin tabel ke server lain atau jenis database lain, gratis. Compare & Sync, dalam Pro, membandingkan dua database dan menulis SQL untuk menyamakannya."
+        },
         "diagram": {
             "label": "Diagram skema",
-            "tablepro": "Diagram ER yang dapat diedit, diekspor sebagai PNG, SVG, PDF, Mermaid, atau Graphviz DOT, gratis"
+            "tablepro": "Gratis. Di Mac Anda dapat mengeditnya dan mengekspornya sebagai PNG, SVG, PDF, Mermaid, atau Graphviz DOT. Di Windows dan Linux Anda dapat mengekspornya sebagai PNG atau SVG."
         },
         "excelExport": {
             "label": "Ekspor ke Excel",
@@ -36,7 +51,7 @@
         },
         "safeMode": {
             "label": "Safe Mode",
-            "tablepro": "Per koneksi, dari Off hingga Read-Only, dengan Touch ID pada level yang lebih ketat"
+            "tablepro": "Per koneksi, dari Off hingga Read-Only. Aplikasi Mac juga dapat meminta Touch ID atau kata sandi Anda. Windows dan Linux memiliki lebih sedikit level."
         },
         "setapp": {
             "label": "Setapp",
@@ -47,9 +62,41 @@
         "intro": "",
         "items": [
             {
-                "text": "TablePlus mencantumkan mesin yang tidak didukung TablePro, seperti Vertica dan Greenplum.",
+                "text": "Vault TablePlus Cloud terenkripsi end-to-end, sehingga servernya tidak dapat membaca koneksi, SQL, atau Metrics Board yang dibagikan. Server TablePro dapat membaca koneksi dan kueri di Team Library.",
+                "cite": [
+                    "cells.sharing"
+                ],
+                "feature": null,
+                "href": null
+            },
+            {
+                "text": "Anggota tim dapat mengedit SQL bersama secara real-time di TablePlus. TablePro tidak memiliki pengeditan bersama.",
+                "cite": [
+                    "cells.sharing"
+                ],
+                "feature": null,
+                "href": null
+            },
+            {
+                "text": "TablePlus mencantumkan database yang sama untuk setiap aplikasinya. TablePro mendukung lebih sedikit database di Windows, Linux, iPhone, dan iPad daripada di Mac.",
                 "cite": [
                     "cells.databases"
+                ],
+                "feature": null,
+                "href": null
+            },
+            {
+                "text": "TablePlus mendukung Vertica, Greenplum, dan Amazon Athena, sedangkan TablePro tidak.",
+                "cite": [
+                    "cells.databases"
+                ],
+                "feature": null,
+                "href": null
+            },
+            {
+                "text": "TablePlus dapat menjalankan pencadangan, pemulihan, dan sinkronisasi database secara terjadwal. TablePro tidak memiliki tugas terjadwal.",
+                "cite": [
+                    "cells.scheduler"
                 ],
                 "feature": null,
                 "href": null
@@ -91,7 +138,7 @@
                 "href": "/pricing"
             },
             {
-                "text": "Aplikasi iPhone dan iPad gratis, tanpa pembelian dalam aplikasi dan tanpa lisensi. Aplikasi iPhone TablePlus memiliki pembelian dalam aplikasi atau disertakan dengan lisensi TablePlus.",
+                "text": "Aplikasi iPhone dan iPad gratis, tanpa pembelian dalam aplikasi dan tanpa lisensi. Aplikasi TablePlus untuk iPhone dan iPad memiliki pembelian dalam aplikasi, atau disertakan dengan lisensi desktop selama lisensi itu mencakup pembaruan.",
                 "cite": [
                     "cells.ios"
                 ],
@@ -99,7 +146,7 @@
                 "href": null
             },
             {
-                "text": "<link>iCloud Sync</link> menyinkronkan koneksi di Mac, iPhone, dan iPad. Ini memerlukan Pro di Mac dan gratis di iPhone dan iPad. TablePlus menyinkronkan koneksinya melalui folder cloud yang Anda pilih, seperti Dropbox atau iCloud.",
+                "text": "<link>iCloud Sync</link> menyinkronkan koneksi di Mac, iPhone, dan iPad. Ini memerlukan Pro di Mac dan gratis di iPhone dan iPad. TablePro Sync tersedia untuk Mac dan Windows, juga memerlukan Pro, dan terenkripsi end-to-end. Tidak ada sinkronisasi di Linux. TablePlus Cloud tersedia untuk Mac, Windows, dan Linux serta memerlukan langganan Team dari TablePlus.",
                 "cite": [
                     "cells.sync"
                 ],
@@ -107,7 +154,7 @@
                 "href": null
             },
             {
-                "text": "Paket Team menambahkan <link>{teamExamples}</link> untuk berbagi koneksi dan kueri tersimpan dengan tim.",
+                "text": "Paket Team menambahkan <link>{teamExamples}</link> untuk berbagi koneksi dan kueri tersimpan. Team Library berfungsi di Mac dan Windows, dan Team Catalog di Mac.",
                 "cite": [],
                 "feature": null,
                 "href": "/features/sync-and-teams#team"
@@ -124,25 +171,34 @@
                 "href": "/ios"
             },
             {
-                "text": "Lisensi TablePlus tetap berfungsi setelah tahun pembaruannya. Pembelian sekali bayar TablePro tidak kedaluwarsa dan mencakup semua pembaruan. Langganan TablePro mengunci fitur berbayar saat berakhir; aplikasi gratis tetap berfungsi.",
+                "text": "Aplikasi Windows dan Linux memiliki lebih sedikit fitur dan <link>database</link> daripada aplikasi Mac. Di Linux tidak ada sinkronisasi dan Team Library.",
                 "cite": [],
+                "feature": null,
+                "href": "/databases"
+            },
+            {
+                "text": "Lisensi sekali bayar TablePlus tetap berfungsi setelah tahun pembaruannya. Saat langganannya berakhir, TablePlus kembali ke versi gratis. Pembelian sekali bayar TablePro tidak kedaluwarsa dan mencakup semua pembaruan. Langganan TablePro mengunci fitur berbayar saat berakhir; aplikasi gratis tetap berfungsi.",
+                "cite": [
+                    "prices"
+                ],
                 "feature": null,
                 "href": null
             }
         ]
     },
     "switching": {
-        "intro": "Impor koneksi TablePlus, termasuk edisi Setapp. TablePlus bisa tetap tertutup, dan filenya tidak diubah.",
+        "intro": "Di Mac, impor koneksi TablePlus, termasuk dari edisi Setapp. TablePlus bisa tetap tertutup, dan filenya tidak diubah.",
         "steps": [
             "Di TablePro, pilih <ui>File > Import > Import from Another App…</ui>",
-            "Pilih TablePlus. Aktifkan <ui>Include passwords</ui> untuk membaca kata sandi tersimpan dari Rantai Kunci macOS.",
+            "Pilih TablePlus. Aktifkan <ui>Include Passwords</ui> untuk membaca kata sandi tersimpan dari Rantai Kunci macOS, lalu klik <ui>Continue</ui>.",
             "macOS meminta kata sandi login sekali untuk setiap kata sandi tersimpan. Pilih <ui>Always Allow</ui> pada setiap permintaan.",
-            "Tinjau daftar, tentukan tindakan terhadap duplikat, lalu klik <ui>Import</ui>. Grup, tunnel SSH, warna koneksi, dan kueri tersimpan ikut dipindahkan. Koneksi ke mesin yang tidak didukung TablePro muncul tanpa centang.",
+            "Tinjau daftar, tentukan tindakan terhadap duplikat, lalu klik <ui>Import</ui>. Grup, tunnel SSH, dan kueri tersimpan ikut dipindahkan, dan tag lingkungan seperti production menjadi warna koneksi. Koneksi ke mesin yang tidak didukung TablePro muncul tanpa centang.",
             "Sebelum menghapus TablePlus, buka koneksi yang memiliki kata sandi untuk memastikan kata sandinya dipindahkan."
         ],
         "after": [
             "Riwayat kueri Anda tetap di TablePlus.",
-            "Koneksi yang diatur untuk meminta kata sandi setiap kali digunakan tetap meminta kata sandi setelah diimpor."
+            "Koneksi yang diatur untuk meminta kata sandi setiap kali digunakan tetap meminta kata sandi setelah diimpor.",
+            "Aplikasi Windows dan Linux juga mengimpor koneksi TablePlus, tetapi tidak dengan kata sandi tersimpan."
         ],
         "docs": "/mac/switch"
     },
@@ -161,12 +217,19 @@
         }
     ],
     "notes": {
-        "tableplus-free-limits": "Tanpa batas waktu, tetapi maksimum {value} tab terbuka, {value} jendela, dan {value} filter lanjutan sekaligus",
-        "tableplus-one-year-updates": "Sekali bayar dengan satu tahun pembaruan. Aplikasi tetap berfungsi setelahnya.",
-        "tableplus-databases": "Mesin relasional, dokumen, key-value, dan analitik, termasuk PostgreSQL, MySQL, SQL Server, SQLite, Redis, MongoDB, Oracle, Cassandra, Snowflake, Vertica, serta Greenplum. Beberapa mesin hanya tersedia pada platform tertentu.",
-        "tableplus-ai": "Plugin chat yang bekerja dengan OpenAI, Anthropic, GitHub Copilot, atau model lokal",
-        "tableplus-ios-purchase": "Gratis diunduh dengan pembelian dalam aplikasi. Lisensi TablePlus aktif juga mencakupnya pada sejumlah perangkat yang ditentukan. Memerlukan iOS {value} atau lebih baru.",
-        "tableplus-sync-folder": "Koneksi disinkronkan melalui folder cloud pilihan Anda, seperti Dropbox atau iCloud",
-        "tableplus-safe-mode-levels": "{value} level, dengan dukungan Touch ID"
+        "tableplus-free-limits": "Tanpa batas waktu. Maksimum {value} tab terbuka, {value} jendela, dan {value} filter lanjutan sekaligus. Versi gratis untuk Windows tidak memiliki filter.",
+        "tableplus-one-year-updates": "Sekali bayar dengan satu tahun pembaruan. Aplikasi tetap berfungsi setelahnya. Selama masa pembaruan, setiap komputer dalam lisensi juga mencakup {value} iPhone atau iPad.",
+        "tableplus-subscription": "Pembaruan dan TablePlus Cloud disertakan selama langganan berjalan. Saat berakhir, TablePlus kembali ke versi gratis.",
+        "tableplus-databases": "Mesin relasional, dokumen, key-value, dan analitik, termasuk PostgreSQL, MySQL, SQL Server, SQLite, Redis, MongoDB, Oracle, Cassandra, Elasticsearch, Snowflake, Amazon Athena, InfluxDB 3, Vertica, serta Greenplum. TablePlus mencantumkan database yang sama untuk aplikasi Mac, Windows, Linux, dan iOS.",
+        "tableplus-ai": "Asisten bawaan yang bekerja dengan OpenAI, Anthropic, Google AI, GitHub Copilot, model lokal di Ollama, atau agen coding seperti Codex atau Claude Code",
+        "tableplus-mcp": "Bawaan, dengan token akses yang dapat dibatasi untuk koneksi tertentu. Juga dapat menerima koneksi jarak jauh melalui TLS.",
+        "tableplus-ios-purchase": "Gratis diunduh dengan pembelian dalam aplikasi. Lisensi desktop TablePlus juga mencakupnya selama lisensi itu mencakup pembaruan. Memerlukan iOS {value} atau lebih baru.",
+        "tableplus-sync": "TablePlus Cloud menyinkronkan koneksi, snippet SQL, dan Metrics Board di Mac, Windows, dan Linux, dengan enkripsi end-to-end. Memerlukan langganan Team. Koneksi juga dapat disinkronkan melalui folder pilihan Anda, seperti iCloud Drive atau Dropbox, tanpa kata sandinya.",
+        "tableplus-sharing": "TablePlus Cloud membagikan koneksi beserta kata sandinya, snippet SQL, dan Metrics Board, dengan enkripsi end-to-end dan peran untuk setiap anggota. Anggota dapat mengedit SQL bersama secara real-time. Memerlukan langganan Team.",
+        "tableplus-schedule": "Schedule Tasks mencadangkan, memulihkan, atau menyinkronkan database setiap jam, hari, minggu, atau bulan, atau sekali saja. Versi gratis mencakup satu jadwal.",
+        "tableplus-sync-database": "Sync Database menyalin database atau tabel yang dipilih ke server lain. Berfungsi dengan PostgreSQL, MySQL, dan MariaDB.",
+        "tableplus-diagram": "Diagram ER yang juga dapat menambahkan tabel serta mengubah kolom, indeks, dan foreign key",
+        "tableplus-excel": "Untuk tabel, view, dan hasil kueri, bersama CSV, JSON, dan SQL",
+        "tableplus-safe-mode-levels": "{value} level, dari tanpa peringatan hingga meminta kata sandi database. Di Mac, Touch ID dapat menggantikan kata sandi."
     }
 }

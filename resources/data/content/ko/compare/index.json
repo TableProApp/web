@@ -16,7 +16,7 @@
         "lead": "필요한 도구부터 시작하십시오.",
         "tablepro": "TablePro는 여러 데이터베이스 유형에 대한 네이티브 오픈 소스 클라이언트입니다. AI 채팅과 MCP는 무료입니다. {apps} 에서 연결을 가져옵니다.",
         "items": {
-            "tableplus": "Vertica 및 Greenplum 연결.",
+            "tableplus": "종단 간 암호화된 팀 공유와 Vertica, Greenplum, Amazon Athena 연결.",
             "dbeaver": "JDBC 드라이버를 지원하는 크로스 플랫폼 클라이언트입니다.",
             "datagrip": "코드 검사 및 버전 제어 기능이 있는 데이터베이스 IDE입니다. 비상업적 작업에는 무료입니다.",
             "navicat": "Navicat Cloud를 통한 데이터 모델링 및 공유 프로젝트.",
@@ -40,7 +40,7 @@
     },
     "switching": {
         "title": "TablePro로 이전",
-        "body": "{apps}에서 연결 및 저장된 비밀번호를 가져옵니다. Navicat에는 내보낸 연결 파일이 필요합니다.",
+        "body": "Mac에서 {apps}의 연결 및 저장된 비밀번호를 가져옵니다. Navicat에는 내보낸 연결 파일이 필요합니다.",
         "none": "{others}용 가져오기 기능은 없습니다. 연결을 직접 추가하거나 연결 URL을 붙여넣으세요.",
         "link": "연결 가져오기",
         "docs": "전환 가이드"
@@ -156,6 +156,7 @@
                 "other": "최소 {count}좌석, {price}"
             },
             "renewal": "갱신",
+            "renewalEdition": "갱신, {edition}",
             "ios": "iPhone·iPad 앱",
             "macAppStore": "Mac App Store",
             "audience": {
@@ -185,10 +186,10 @@
             "ai": "무료입니다. 클라우드 제공업체 또는 로컬 모델을 선택하세요. 공급자 수수료가 적용될 수 있습니다.",
             "mcp": "무료입니다. 연결당 액세스 제어가 가능한 로컬 호스트 전용입니다.",
             "ios": "별도 무료 앱, 앱 내 구입 없음",
-            "sync": "iCloud Sync: Mac은 {tier}에 포함, iPhone·iPad는 무료"
+            "sync": "iCloud Sync: Mac은 {tier}에 포함, iPhone·iPad는 무료. TablePro Sync: Mac과 Windows에서 {tier}에 포함, 종단 간 암호화. Linux에는 동기화 없음."
         },
         "import": {
-            "yes": "{name} 연결·저장 비밀번호를 가져옵니다.",
+            "yes": "{name} 연결을 가져옵니다. Mac에서는 저장된 비밀번호도 함께 가져옵니다.",
             "yesFile": "{name}에서 내보낸 {format} 파일로 {name} 연결·저장 비밀번호를 가져옵니다.",
             "noPasswords": "TablePro는 {name} 연결을 가져오지만 비밀번호는 가져오지 않습니다.",
             "none": "TablePro에는 {name} 가져오기 기능이 없습니다.",

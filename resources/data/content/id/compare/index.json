@@ -16,7 +16,7 @@
         "lead": "Mulailah dengan alat yang Anda perlukan.",
         "tablepro": "TablePro adalah klien database native dan open source untuk beberapa jenis database. Chat AI dan MCP gratis. Impor koneksi dari {apps}.",
         "items": {
-            "tableplus": "Koneksi Vertica dan Greenplum.",
+            "tableplus": "Berbagi dalam tim dengan enkripsi end-to-end, serta koneksi Vertica, Greenplum, dan Amazon Athena.",
             "dbeaver": "Klien lintas platform dengan dukungan driver JDBC.",
             "datagrip": "IDE database dengan inspeksi kode dan kontrol versi. Gratis untuk pekerjaan non-komersial.",
             "navicat": "Pemodelan data dan proyek bersama melalui Navicat Cloud.",
@@ -40,7 +40,7 @@
     },
     "switching": {
         "title": "Beralih ke TablePro",
-        "body": "Impor koneksi dan kata sandi tersimpan dari {apps}. Navicat memerlukan file koneksi yang diekspor.",
+        "body": "Di Mac, impor koneksi dan kata sandi tersimpan dari {apps}. Navicat memerlukan file koneksi yang diekspor.",
         "none": "Tidak ada importir untuk {others}. Tambahkan koneksi secara manual atau tempelkan URL koneksi.",
         "link": "Impor koneksi",
         "docs": "Panduan peralihan"
@@ -156,6 +156,7 @@
                 "other": "{price}, minimum {count} seat"
             },
             "renewal": "Perpanjangan",
+            "renewalEdition": "Perpanjangan, {edition}",
             "ios": "Aplikasi iPhone dan iPad",
             "macAppStore": "Mac App Store",
             "audience": {
@@ -185,10 +186,10 @@
             "ai": "Gratis. Pilih penyedia cloud atau model lokal; biaya penyedia mungkin berlaku.",
             "mcp": "Gratis. Hanya localhost, dengan kontrol akses per koneksi.",
             "ios": "Aplikasi gratis terpisah, tanpa pembelian dalam aplikasi",
-            "sync": "iCloud Sync: bagian dari {tier} di Mac, gratis di iPhone dan iPad"
+            "sync": "iCloud Sync: bagian dari {tier} di Mac, gratis di iPhone dan iPad. TablePro Sync: bagian dari {tier} di Mac dan Windows, terenkripsi end-to-end. Tidak ada sinkronisasi di Linux."
         },
         "import": {
-            "yes": "TablePro mengimpor koneksi {name}, termasuk kata sandi tersimpan.",
+            "yes": "TablePro mengimpor koneksi {name}. Di Mac, kata sandi tersimpan juga ikut dipindahkan.",
             "yesFile": "TablePro mengimpor koneksi {name} dari file {format} yang Anda ekspor di {name}, termasuk kata sandi tersimpan.",
             "noPasswords": "TablePro mengimpor koneksi {name}. Kata sandinya tidak disertakan.",
             "none": "TablePro tidak memiliki pengimpor untuk {name}.",

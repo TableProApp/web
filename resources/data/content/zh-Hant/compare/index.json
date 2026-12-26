@@ -16,7 +16,7 @@
         "lead": "從您需要的工具開始。",
         "tablepro": "TablePro 是適用於多種資料庫類型的原生開源用戶端。AI 聊天和 MCP 免費。它從 {apps} 匯入連線。",
         "items": {
-            "tableplus": "Vertica 和 Greenplum 連線。",
+            "tableplus": "端對端加密的團隊分享，以及 Vertica、Greenplum 和 Amazon Athena 連線。",
             "dbeaver": "具有 JDBC 驅動程式支援的跨平台用戶端。",
             "datagrip": "具有程式碼檢查和版本控制功能的資料庫 IDE。免費用於非商業工作。",
             "navicat": "透過 Navicat Cloud 進行資料建模和共享專案。",
@@ -40,7 +40,7 @@
     },
     "switching": {
         "title": "移轉至 TablePro",
-        "body": "從 {apps} 匯入連線和儲存的密碼。 Navicat 需要匯出的連線檔。",
+        "body": "在 Mac 上，從 {apps} 匯入連線和儲存的密碼。Navicat 需要匯出的連線檔。",
         "none": "沒有適用於 {others} 的匯入工具。請手動新增連線或貼上連線 URL。",
         "link": "匯入連線",
         "docs": "切換指南"
@@ -156,6 +156,7 @@
                 "other": "{price}，至少 {count} 個席位"
             },
             "renewal": "續費",
+            "renewalEdition": "續費，{edition}",
             "ios": "iPhone、iPad App",
             "macAppStore": "Mac App Store",
             "audience": {
@@ -185,10 +186,10 @@
             "ai": "免費。選擇雲端提供者或本地模型；可能會收取提供者費用。",
             "mcp": "免費。僅本地主機，具有每個連線的存取控制。",
             "ios": "獨立免費 App，無 App 內購買",
-            "sync": "iCloud Sync：Mac 屬於 {tier}，iPhone、iPad 免費"
+            "sync": "iCloud Sync：Mac 屬於 {tier}，iPhone、iPad 免費。TablePro Sync：Mac 和 Windows 屬於 {tier}，端對端加密。Linux 上沒有同步功能。"
         },
         "import": {
-            "yes": "TablePro 匯入 {name} 連線及已儲存密碼。",
+            "yes": "TablePro 匯入 {name} 連線。在 Mac 上，已儲存的密碼也會一併匯入。",
             "yesFile": "TablePro 從 {name} 匯出的 {format} 檔案匯入 {name} 連線及已儲存密碼。",
             "noPasswords": "TablePro 匯入 {name} 連線，密碼不移轉。",
             "none": "TablePro 無 {name} 匯入工具。",
