@@ -66,19 +66,23 @@
             ],
             "title": "Team Catalog and Team Library",
             "text": [
-                "Team Catalog publishes password-free connection files to a folder you share, and teammates add it as a Linked Folder. Team Library publishes connections and saved queries to TablePro’s server: members with a seat pull changes at launch and every 15 minutes, and see who last changed each query. The server can read the library, hosts and SQL included. Only its passwords are end-to-end encrypted, with the team’s key."
+                "Team Catalog publishes password-free connection files to a folder you share, and teammates add it as a Linked Folder. Team Library publishes connections and saved queries to TablePro’s server: members with a seat pull changes at launch and every 15 minutes, and see who last changed each query. The library is end-to-end encrypted with the team’s key: only teammates an owner or admin confirms can open it, and the server can’t."
             ],
             "paid": [
                 "team-catalog",
                 "team-library"
             ],
             "notes": [
-                "Team Catalog is on the Mac, and Team Library on Mac and Windows. A teammate’s computer opens the passwords once an owner or admin confirms that teammate’s keys."
+                "Team Catalog is on the Mac, and Team Library on Mac and Windows. New teams start encrypted. In an older team, the server can read everything but the passwords until the owner turns encryption on, which can’t be undone."
             ],
             "links": [
                 {
                     "label": "What Team Library sends",
                     "href": "/privacy#library"
+                },
+                {
+                    "label": "What the server still sees",
+                    "href": "/security#team-library"
                 }
             ],
             "docs": "/account/team#share-a-connection",

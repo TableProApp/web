@@ -18,7 +18,7 @@
             "Une app gratuite pour iPhone et iPad, sans achats intégrés."
         ],
         "competitor": [
-            "Le partage en équipe chiffré de bout en bout et l’édition de SQL à plusieurs en temps réel, dans son abonnement Team.",
+            "Le partage en équipe sur Linux aussi et l’édition de SQL à plusieurs en temps réel, dans son abonnement Team.",
             "La même liste de bases de données sur Mac, Windows, Linux, iPhone et iPad.",
             "Des sauvegardes, restaurations et synchronisations de bases de données planifiées.",
             "Des connexions à Vertica, Greenplum ou Amazon Athena.",
@@ -31,7 +31,7 @@
     "rows": {
         "sharing": {
             "label": "Partage en équipe",
-            "tablepro": "Dans l’offre Team, sur Mac et Windows. Team Library partage les connexions, les requêtes enregistrées et les mots de passe. Le serveur de TablePro peut lire les connexions et les requêtes. Seuls les mots de passe sont chiffrés de bout en bout."
+            "tablepro": "Dans l’offre Team, sur Mac et Windows. Team Library partage les connexions, les requêtes enregistrées et les mots de passe, chiffrés de bout en bout. Dans une équipe plus ancienne, le serveur peut lire les connexions et les requêtes jusqu’à ce que le propriétaire active le chiffrement."
         },
         "scheduler": {
             "label": "Tâches planifiées",
@@ -62,7 +62,7 @@
         "intro": "",
         "items": [
             {
-                "text": "Ses coffres TablePlus Cloud sont chiffrés de bout en bout : ses serveurs ne peuvent donc pas lire les connexions, le SQL ni les Metrics Boards partagés. Le serveur de TablePro peut lire les connexions et les requêtes de Team Library.",
+                "text": "Le partage en équipe avec TablePlus Cloud fonctionne aussi sur Linux. Team Library n’existe que sur Mac et Windows.",
                 "cite": [
                     "cells.sharing"
                 ],

@@ -115,7 +115,7 @@
                     ],
                     [
                         "Team Library, trên server của TablePro",
-                        "Connection và query đã lưu mà bạn xuất bản, server đọc được, còn mật khẩu được mã hóa đầu cuối",
+                        "Connection, thư mục, query đã lưu và mật khẩu mà bạn xuất bản, được mã hóa đầu cuối. Với nhóm cũ chưa bật mã hóa, server đọc được mọi thứ trừ mật khẩu",
                         "Khi bạn xuất bản",
                         "Không xuất bản gì"
                     ],
@@ -145,6 +145,30 @@
                 {
                     "label": "Mọi request gửi ra ngoài",
                     "docs": "/account/privacy"
+                }
+            ]
+        },
+        {
+            "id": "team-library",
+            "nav": "Team Library",
+            "title": "Chỉ thành viên bạn đã xác nhận mới mở được Team Library",
+            "text": [
+                "Team Library được mã hóa đầu cuối. Tên connection, server và query được khóa ngay trên máy của bạn, và chỉ thành viên bạn đã xác nhận mới mở được. Chúng tôi thì không.",
+                "Chúng tôi vẫn thấy có bao nhiêu mục, kích thước gần đúng, chúng thay đổi khi nào, ai sửa và trên máy nào. Chúng tôi cũng thấy connection nào có mật khẩu, connection đó vốn của ai, và nhóm gồm những ai.",
+                "Nhóm mới được mã hóa ngay từ đầu. Với nhóm tạo từ trước, server đọc được mọi thứ trừ mật khẩu cho tới khi chủ sở hữu bật mã hóa trong ứng dụng Mac hoặc Windows. Đã bật thì không tắt lại được."
+            ],
+            "notes": [
+                "Thay đổi chưa được ký theo từng người. Nếu có server tiếp tay, một thành viên đã được xác nhận có thể ghi dưới tên người khác, và ai là người sửa gần nhất là do server cho biết.",
+                "Người bạn xóa khỏi nhóm vẫn giữ những gì họ đã thấy. Bản sao từ trước khi mã hóa còn trong bản sao lưu của chúng tôi khoảng một năm. Link chia sẻ thì tách riêng, và chúng tôi đọc được."
+            ],
+            "links": [
+                {
+                    "label": "Server vẫn thấy những gì",
+                    "docs": "/account/privacy#team-library"
+                },
+                {
+                    "label": "Bật mã hóa",
+                    "docs": "/account/team#encrypt-the-library"
                 }
             ]
         },

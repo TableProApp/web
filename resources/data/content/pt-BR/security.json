@@ -115,7 +115,7 @@
                     ],
                     [
                         "Team Library, no servidor do TablePro",
-                        "Conexões e consultas salvas que você publica, legíveis pelo servidor, com as senhas criptografadas de ponta a ponta",
+                        "Conexões, pastas, consultas salvas e senhas que você publica, criptografadas de ponta a ponta. Em uma equipe anterior que não ativou isso, o servidor pode ler tudo, exceto as senhas",
                         "Quando você publica",
                         "Não publicar nada"
                     ],
@@ -145,6 +145,30 @@
                 {
                     "label": "Todas as solicitações enviadas",
                     "docs": "/account/privacy"
+                }
+            ]
+        },
+        {
+            "id": "team-library",
+            "nav": "Team Library",
+            "title": "Só os colegas que você confirma podem abrir sua Team Library",
+            "text": [
+                "A Team Library é criptografada de ponta a ponta. Nomes de conexões, servidores e consultas são bloqueados no seu computador, e só os colegas que você confirma podem abri-los. Nós não podemos.",
+                "Ainda vemos quantos itens existem, o tamanho aproximado deles, quando mudam, quem os alterou e em qual computador. Também vemos quais conexões têm senha, de quem era a conexão e quem está na equipe.",
+                "Equipes novas já começam criptografadas. Em uma equipe anterior, o servidor pode ler tudo, exceto as senhas, até o proprietário ativar a criptografia no app para Mac ou Windows. Depois, ela não pode ser desativada."
+            ],
+            "notes": [
+                "As alterações ainda não são assinadas por pessoa. Com a ajuda do servidor, um membro confirmado poderia escrever em nome de outro, e quem alterou um item por último é o que o servidor informa.",
+                "Quem você remove continua com o que já viu. As cópias de antes da criptografia ficam em nossos backups por cerca de um ano. Links compartilhados são à parte, e podemos lê-los."
+            ],
+            "links": [
+                {
+                    "label": "O que o servidor ainda vê",
+                    "docs": "/account/privacy#team-library"
+                },
+                {
+                    "label": "Ativar a criptografia",
+                    "docs": "/account/team#encrypt-the-library"
                 }
             ]
         },

@@ -22,6 +22,11 @@ export function discountedAmount(listUsd: number, percent: number): number {
     return discountedCents(Math.round(listUsd * 100), percent) / 100;
 }
 
+// A yearly price as one month's share, rounded up, so twelve of them never come to less than checkout charges.
+export function monthlyShare(yearlyUsd: number): number {
+    return Math.ceil(Math.round(yearlyUsd * 100) / 12) / 100;
+}
+
 // Any plan off its pricing.json price, a second percentage or other rounding keeps the list prices: a card never shows a price checkout would not charge.
 export function parseRegional(body: unknown, list: ListCents): Regional | null {
     const { country, plans } = record(body);

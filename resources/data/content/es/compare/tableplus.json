@@ -18,7 +18,7 @@
             "Una app gratuita para iPhone y iPad sin compras dentro de la app."
         ],
         "competitor": [
-            "Compartir en equipo con cifrado de extremo a extremo y editar SQL a la vez en tiempo real, en su suscripción Team.",
+            "Compartir en equipo también en Linux y editar SQL juntos en tiempo real, en su suscripción Team.",
             "La misma lista de bases de datos en Mac, Windows, Linux, iPhone y iPad.",
             "Copias de seguridad, restauraciones y sincronizaciones de bases de datos programadas.",
             "Conexiones a Vertica, Greenplum o Amazon Athena.",
@@ -31,7 +31,7 @@
     "rows": {
         "sharing": {
             "label": "Compartir en equipo",
-            "tablepro": "En el plan Team, en Mac y Windows. Team Library comparte conexiones, consultas guardadas y contraseñas. El servidor de TablePro puede leer las conexiones y consultas. Solo las contraseñas van cifradas de extremo a extremo."
+            "tablepro": "En el plan Team, en Mac y Windows. Team Library comparte conexiones, consultas guardadas y contraseñas, cifradas de extremo a extremo. En un equipo anterior, el servidor puede leer las conexiones y consultas hasta que el propietario activa el cifrado."
         },
         "scheduler": {
             "label": "Tareas programadas",
@@ -62,7 +62,7 @@
         "intro": "",
         "items": [
             {
-                "text": "Las bóvedas de TablePlus Cloud van cifradas de extremo a extremo, así que sus servidores no pueden leer las conexiones, el SQL ni los Metrics Boards compartidos. El servidor de TablePro puede leer las conexiones y consultas de Team Library.",
+                "text": "Compartir en equipo con TablePlus Cloud también funciona en Linux. Team Library solo está en Mac y Windows.",
                 "cite": [
                     "cells.sharing"
                 ],

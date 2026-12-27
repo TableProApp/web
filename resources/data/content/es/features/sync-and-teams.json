@@ -66,19 +66,23 @@
             ],
             "title": "Team Catalog y Team Library",
             "text": [
-                "Team Catalog publica archivos de conexión sin contraseñas en una carpeta que compartes, y tus compañeros la añaden como Linked Folder. Team Library publica conexiones y consultas guardadas en el servidor de TablePro: los miembros con puesto descargan los cambios al iniciar la app y cada 15 minutos, y ven quién cambió por última vez cada consulta. El servidor puede leer la biblioteca, hosts y SQL incluidos. Solo sus contraseñas van cifradas de extremo a extremo, con la clave del equipo."
+                "Team Catalog publica archivos de conexión sin contraseñas en una carpeta que compartes, y tus compañeros la añaden como Linked Folder. Team Library publica conexiones y consultas guardadas en el servidor de TablePro: los miembros con puesto descargan los cambios al iniciar la app y cada 15 minutos, y ven quién cambió por última vez cada consulta. La biblioteca va cifrada de extremo a extremo con la clave del equipo: solo pueden abrirla los compañeros que confirma un propietario o administrador, y el servidor no puede."
             ],
             "paid": [
                 "team-catalog",
                 "team-library"
             ],
             "notes": [
-                "Team Catalog está en el Mac, y Team Library, en Mac y Windows. El ordenador de un compañero abre las contraseñas cuando un propietario o administrador confirma sus claves."
+                "Team Catalog está en el Mac, y Team Library, en Mac y Windows. Los equipos nuevos empiezan cifrados. En uno anterior, el servidor puede leer todo menos las contraseñas hasta que el propietario activa el cifrado, y eso no se puede deshacer."
             ],
             "links": [
                 {
                     "label": "Qué envía Team Library",
                     "href": "/privacy#library"
+                },
+                {
+                    "label": "Lo que sigue viendo el servidor",
+                    "href": "/security#team-library"
                 }
             ],
             "docs": "/account/team#share-a-connection",

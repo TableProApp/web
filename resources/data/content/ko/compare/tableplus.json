@@ -18,7 +18,7 @@
             "인앱 구매가 없는 무료 iPhone 및 iPad 앱입니다."
         ],
         "competitor": [
-            "종단 간 암호화된 팀 공유와 실시간 SQL 공동 편집(TablePlus의 Team 구독).",
+            "Linux에서도 되는 팀 공유와 실시간 SQL 공동 편집(Team 구독).",
             "Mac, Windows, Linux, iPhone, iPad에서 동일한 데이터베이스 목록.",
             "예약된 백업, 복원, 데이터베이스 동기화.",
             "Vertica, Greenplum 또는 Amazon Athena 연결.",
@@ -31,7 +31,7 @@
     "rows": {
         "sharing": {
             "label": "팀 공유",
-            "tablepro": "Team 플랜에 포함되며 Mac과 Windows에서 사용할 수 있습니다. Team Library는 연결, 저장된 쿼리, 암호를 공유합니다. TablePro 서버는 연결과 쿼리를 읽을 수 있습니다. 종단 간 암호화되는 것은 암호뿐입니다."
+            "tablepro": "Team 플랜에 포함되며 Mac과 Windows에서 사용할 수 있습니다. Team Library는 연결, 저장된 쿼리, 암호를 종단 간 암호화하여 공유합니다. 이전에 만든 팀은 소유자가 암호화를 켤 때까지 서버가 연결과 쿼리를 읽을 수 있습니다."
         },
         "scheduler": {
             "label": "예약 작업",
@@ -62,7 +62,7 @@
         "intro": "",
         "items": [
             {
-                "text": "TablePlus Cloud 보관함은 종단 간 암호화되므로 TablePlus 서버는 공유된 연결, SQL, Metrics Board를 읽을 수 없습니다. TablePro 서버는 Team Library의 연결과 쿼리를 읽을 수 있습니다.",
+                "text": "TablePlus Cloud의 팀 공유는 Linux에서도 작동합니다. Team Library는 Mac과 Windows에서만 사용할 수 있습니다.",
                 "cite": [
                     "cells.sharing"
                 ],

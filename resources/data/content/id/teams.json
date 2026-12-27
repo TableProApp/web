@@ -1,7 +1,7 @@
 {
     "seo": {
         "title": "TablePro untuk tim",
-        "description": "Bagikan koneksi dan kueri tersimpan dengan tim Anda, dengan kata sandi terenkripsi end-to-end. Harga per seat, bulanan atau tahunan, dengan faktur untuk perusahaan Anda."
+        "description": "Bagikan koneksi, kueri tersimpan, dan kata sandi dengan tim Anda, terenkripsi end-to-end. Harga per seat, bulanan atau tahunan, dengan faktur untuk perusahaan Anda."
     },
     "og": {
         "kicker": "Team",
@@ -10,7 +10,7 @@
     "breadcrumb": "Untuk tim",
     "header": {
         "title": "TablePro untuk tim",
-        "lead": "Bagikan koneksi dan kueri tersimpan dengan tim Anda, dengan kata sandi terenkripsi end-to-end. Setiap seat mendapat Pro, dan perusahaan Anda mendapat faktur.",
+        "lead": "Bagikan koneksi, kueri tersimpan, dan kata sandi dengan tim Anda, terenkripsi end-to-end. Setiap seat mendapat Pro, dan perusahaan Anda mendapat faktur.",
         "pricing": "Lihat harga Team",
         "docs": "Cara kerja Team"
     },
@@ -27,7 +27,7 @@
         "team": {
             "title": "Team menambahkan",
             "items": [
-                { "name": "Team Library", "text": "Admin dan editor memublikasikan koneksi dan kueri tersimpan, dan setiap anggota menemukannya di sidebar." },
+                { "name": "Team Library", "text": "Admin dan editor memublikasikan koneksi dan kueri tersimpan, dan setiap anggota yang sudah dikonfirmasi menemukannya di sidebar." },
                 { "name": "Team Catalog", "text": "File koneksi tanpa kata sandi di folder yang sudah dibagikan tim Anda, seperti repositori Git." }
             ],
             "link": "Cara kerja berbagi"
@@ -57,8 +57,10 @@
     "data": {
         "title": "Data tim Anda",
         "rows": [
-            { "term": "Kata sandi", "text": "Terenkripsi end-to-end dengan kunci tim, yang diterima setiap anggota setelah dikonfirmasi oleh pemilik atau admin." },
-            { "term": "Lokasi penyimpanan", "text": "Di server TablePro. Anggota yang memiliki seat dapat membacanya, begitu juga server, kecuali kata sandi." },
+            { "term": "Enkripsi", "text": "Nama koneksi, server, kueri, dan kata sandi dikunci di komputer Anda. Hanya rekan tim yang dikonfirmasi oleh pemilik atau admin yang dapat membukanya. Kami tidak bisa." },
+            { "term": "Yang masih kami lihat", "text": "Berapa banyak item dan ukurannya, kapan item berubah, siapa yang mengubahnya dan di komputer mana, koneksi mana yang punya kata sandi, dan siapa saja anggota tim." },
+            { "term": "Batasan saat ini", "text": "Perubahan belum ditandatangani per orang. Dengan bantuan server, anggota yang sudah dikonfirmasi bisa saja menulis atas nama anggota lain." },
+            { "term": "Tim yang sudah ada", "text": "Tim baru terenkripsi sejak awal. Di tim yang sudah ada, pemilik mengaktifkan enkripsi di aplikasi, dan tidak dapat mematikannya lagi. Sebelum itu, server dapat membaca semuanya kecuali kata sandi." },
             { "term": "Saat paket berakhir", "text": "Yang sudah dipublikasikan tetap ada hingga pemilik menghapus tim." }
         ],
         "security": "Cara TablePro menangani data Anda",

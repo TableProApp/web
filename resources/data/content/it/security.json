@@ -115,7 +115,7 @@
                     ],
                     [
                         "Team Library, sul server di TablePro",
-                        "Connessioni e query salvate che pubblichi, leggibili dal server, con le password cifrate end-to-end",
+                        "Connessioni, cartelle, query salvate e password che pubblichi, cifrate end-to-end. In un team precedente che non l’ha attivata, il server può leggere tutto tranne le password",
                         "Quando pubblichi",
                         "Non pubblicare nulla"
                     ],
@@ -145,6 +145,30 @@
                 {
                     "label": "Tutte le richieste in uscita",
                     "docs": "/account/privacy"
+                }
+            ]
+        },
+        {
+            "id": "team-library",
+            "nav": "Team Library",
+            "title": "Solo i compagni di team che confermi possono aprire la tua Team Library",
+            "text": [
+                "Team Library è cifrata end-to-end. Nomi delle connessioni, server e query vengono bloccati sul tuo computer, e solo i compagni di team che confermi possono aprirli. Noi no.",
+                "Vediamo ancora quanti elementi ci sono, quanto sono grandi all’incirca, quando cambiano, chi li ha modificati e su quale computer. Vediamo anche quali connessioni hanno una password, di chi era la connessione e chi fa parte del team.",
+                "I nuovi team partono già cifrati. In un team precedente, il server può leggere tutto tranne le password finché il proprietario non attiva la cifratura nell’app per Mac o Windows. Poi non si può più disattivare."
+            ],
+            "notes": [
+                "Le modifiche non sono ancora firmate per persona. Con l’aiuto del server, un membro confermato potrebbe scrivere a nome di un altro, e chi ha modificato per ultimo un elemento è quello che dice il server.",
+                "Chi rimuovi conserva ciò che ha già visto. Le copie precedenti alla cifratura restano nei nostri backup per circa un anno. I link condivisi sono a parte, e possiamo leggerli."
+            ],
+            "links": [
+                {
+                    "label": "Cosa vede ancora il server",
+                    "docs": "/account/privacy#team-library"
+                },
+                {
+                    "label": "Attivare la cifratura",
+                    "docs": "/account/team#encrypt-the-library"
                 }
             ]
         },

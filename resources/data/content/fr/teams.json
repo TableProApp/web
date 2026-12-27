@@ -1,7 +1,7 @@
 {
     "seo": {
         "title": "TablePro pour les équipes",
-        "description": "Partagez connexions et requêtes enregistrées avec votre équipe, mots de passe chiffrés de bout en bout. Prix par poste, au mois ou à l’année, avec facture."
+        "description": "Partagez connexions, requêtes enregistrées et mots de passe avec votre équipe, chiffrés de bout en bout. Prix par poste, au mois ou à l’année, avec facture."
     },
     "og": {
         "kicker": "Team",
@@ -10,7 +10,7 @@
     "breadcrumb": "Pour les équipes",
     "header": {
         "title": "TablePro pour les équipes",
-        "lead": "Partagez connexions et requêtes enregistrées avec votre équipe, mots de passe chiffrés de bout en bout. Chaque poste inclut Pro, et votre entreprise reçoit une facture.",
+        "lead": "Partagez connexions, requêtes enregistrées et mots de passe avec votre équipe, chiffrés de bout en bout. Chaque poste inclut Pro, et votre entreprise reçoit une facture.",
         "pricing": "Voir les tarifs Team",
         "docs": "Comment fonctionne Team"
     },
@@ -27,7 +27,7 @@
         "team": {
             "title": "Team ajoute",
             "items": [
-                { "name": "Team Library", "text": "Les administrateurs et éditeurs publient connexions et requêtes enregistrées, et chaque membre les retrouve dans la barre latérale." },
+                { "name": "Team Library", "text": "Les administrateurs et éditeurs publient connexions et requêtes enregistrées, et chaque membre confirmé les retrouve dans la barre latérale." },
                 { "name": "Team Catalog", "text": "Des fichiers de connexion sans mots de passe, dans un dossier que votre équipe partage déjà, comme un dépôt Git." }
             ],
             "link": "Comment fonctionne le partage"
@@ -57,8 +57,10 @@
     "data": {
         "title": "Les données de votre équipe",
         "rows": [
-            { "term": "Mots de passe", "text": "Chiffrés de bout en bout avec la clé de l’équipe, que reçoit chaque membre confirmé par un propriétaire ou un administrateur." },
-            { "term": "Stockage", "text": "Sur le serveur de TablePro. Les membres qui ont un poste peuvent la lire, et le serveur aussi, sauf les mots de passe." },
+            { "term": "Chiffrement", "text": "Noms des connexions, serveurs, requêtes et mots de passe sont verrouillés sur votre ordinateur. Seuls les collègues confirmés par un propriétaire ou un administrateur peuvent les ouvrir. Pas nous." },
+            { "term": "Ce que nous voyons encore", "text": "Le nombre d’éléments et leur taille, quand ils changent, qui les a modifiés et sur quel ordinateur, quelles connexions ont un mot de passe, et qui fait partie de l’équipe." },
+            { "term": "Une limite pour l’instant", "text": "Les modifications ne sont pas encore signées par personne. Avec l’aide du serveur, un membre confirmé pourrait écrire au nom d’un autre." },
+            { "term": "Équipes plus anciennes", "text": "Les nouvelles équipes sont chiffrées dès le départ. Dans une équipe plus ancienne, le propriétaire active le chiffrement dans l’app, sans retour possible. D’ici là, le serveur peut tout lire sauf les mots de passe." },
             { "term": "Fin de l’offre", "text": "Ce qui a été publié reste jusqu’à ce que le propriétaire supprime l’équipe." }
         ],
         "security": "Comment TablePro traite vos données",

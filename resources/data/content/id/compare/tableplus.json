@@ -18,7 +18,7 @@
             "Aplikasi iPhone dan iPad gratis tanpa pembelian dalam aplikasi."
         ],
         "competitor": [
-            "Berbagi dalam tim dengan enkripsi end-to-end dan mengedit SQL bersama secara real-time, dalam langganan Team.",
+            "Berbagi dalam tim di Linux juga dan mengedit SQL bersama secara real-time, dalam langganan Team miliknya.",
             "Daftar database yang sama di Mac, Windows, Linux, iPhone, dan iPad.",
             "Pencadangan, pemulihan, dan sinkronisasi database terjadwal.",
             "Koneksi Vertica, Greenplum, atau Amazon Athena.",
@@ -31,7 +31,7 @@
     "rows": {
         "sharing": {
             "label": "Berbagi dalam tim",
-            "tablepro": "Dalam paket Team, di Mac dan Windows. Team Library membagikan koneksi, kueri tersimpan, dan kata sandi. Server TablePro dapat membaca koneksi dan kueri tersebut. Hanya kata sandi yang terenkripsi end-to-end."
+            "tablepro": "Dalam paket Team, di Mac dan Windows. Team Library membagikan koneksi, kueri tersimpan, dan kata sandi, terenkripsi end-to-end. Di tim yang sudah ada, server dapat membaca koneksi dan kueri hingga pemilik mengaktifkan enkripsi."
         },
         "scheduler": {
             "label": "Tugas terjadwal",
@@ -62,7 +62,7 @@
         "intro": "",
         "items": [
             {
-                "text": "Vault TablePlus Cloud terenkripsi end-to-end, sehingga servernya tidak dapat membaca koneksi, SQL, atau Metrics Board yang dibagikan. Server TablePro dapat membaca koneksi dan kueri di Team Library.",
+                "text": "Berbagi dalam tim dengan TablePlus Cloud juga berfungsi di Linux. Team Library hanya ada di Mac dan Windows.",
                 "cite": [
                     "cells.sharing"
                 ],

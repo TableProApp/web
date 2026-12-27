@@ -1802,9 +1802,9 @@ Hero         Integrations / {name} · mark 40 · H1 {name} · lead {summary} · 
 Rebuilt 2026-11-08 on the same grid as §8.12.
 
 ```
-Topic row    Credentials · What leaves your device · AI & MCP · Updates & signing · Safe Mode · Open source · Report a vulnerability
+Topic row    Credentials · What leaves your device · Team Library · AI & MCP · Updates & signing · Safe Mode · Open source · Report a vulnerability
 Hero         H1 · one sentence; no actions
-Bands ×7     cols 1–3: H2 that states the band's fact   cols 4–12 at 42rem: text, then at most two limits (15, muted)
+Bands ×8     cols 1–3: H2 that states the band's fact   cols 4–12 at 42rem: text, then at most two limits (15, muted)
              and the band's links. #network and #ai-mcp add a table across cols 4–12, the limits and links under it
 #report      the last band: security@ or a private GitHub advisory · reply time · what to include · no bug bounty
 ```
@@ -1815,7 +1815,7 @@ Bands ×7     cols 1–3: H2 that states the band's fact   cols 4–12 at 42rem:
 
 ### 8.24 Teams (`/teams`, every locale)
 
-Rebuilt 2026-11-08 short, like zed.dev/business: about 320 words, about 530 with Enterprise Self-Hosted and its terms (2026-11-24).
+Rebuilt 2026-11-08 short, like zed.dev/business: about 390 words, about 610 with Enterprise Self-Hosted and its terms, since what the server still sees and the limit of Team Library's encryption are on it.
 
 ```
 Hero         H1 · one sentence · See Team pricing (to #price) · How Team works ↗ (docs)

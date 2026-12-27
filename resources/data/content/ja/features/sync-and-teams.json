@@ -66,19 +66,23 @@
             ],
             "title": "Team Catalog と Team Library",
             "text": [
-                "Team Catalog は共有フォルダーにパスワードなしの接続ファイルを公開し、メンバーはそれを Linked Folder として追加します。Team Library は接続と保存済みクエリを TablePro のサーバーに公開します。席のあるメンバーは起動時と 15 分ごとに変更を取得し、各クエリを最後に変更した人を確認できます。サーバーは Team Library の内容を、ホストや SQL も含めて読み取れます。エンドツーエンドで暗号化されるのはパスワードだけで、チームの鍵を使います。"
+                "Team Catalog は共有フォルダーにパスワードなしの接続ファイルを公開し、メンバーはそれを Linked Folder として追加します。Team Library は接続と保存済みクエリを TablePro のサーバーに公開します。席のあるメンバーは起動時と 15 分ごとに変更を取得し、各クエリを最後に変更した人を確認できます。Team Library はチームの鍵でエンドツーエンドで暗号化されます。開けるのは、オーナーか管理者が確認したメンバーだけで、サーバーには開けません。"
             ],
             "paid": [
                 "team-catalog",
                 "team-library"
             ],
             "notes": [
-                "Team Catalog は Mac、Team Library は Mac と Windows で使えます。メンバーのコンピューターがパスワードを開けるのは、オーナーか管理者がそのメンバーの鍵を確認したあとです。"
+                "Team Catalog は Mac、Team Library は Mac と Windows で使えます。新しいチームは最初から暗号化されます。以前からあるチームでは、オーナーが暗号化をオンにするまで、パスワード以外をサーバーが読み取れます。一度オンにすると元に戻せません。"
             ],
             "links": [
                 {
                     "label": "Team Library が送信する情報",
                     "href": "/privacy#library"
+                },
+                {
+                    "label": "サーバーに見えるもの",
+                    "href": "/security#team-library"
                 }
             ],
             "docs": "/account/team#share-a-connection",

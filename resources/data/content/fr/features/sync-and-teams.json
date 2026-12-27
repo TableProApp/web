@@ -66,19 +66,23 @@
             ],
             "title": "Team Catalog et Team Library",
             "text": [
-                "Team Catalog publie des fichiers de connexion sans mots de passe dans un dossier que vous partagez, et vos collègues l’ajoutent comme Linked Folder. Team Library publie connexions et requêtes enregistrées sur le serveur de TablePro : les membres qui ont un poste récupèrent les modifications au démarrage et toutes les 15 minutes, et voient qui a modifié chaque requête en dernier. Le serveur peut lire la bibliothèque, hôtes et SQL compris. Seuls ses mots de passe sont chiffrés de bout en bout, avec la clé de l’équipe."
+                "Team Catalog publie des fichiers de connexion sans mots de passe dans un dossier que vous partagez, et vos collègues l’ajoutent comme Linked Folder. Team Library publie connexions et requêtes enregistrées sur le serveur de TablePro : les membres qui ont un poste récupèrent les modifications au démarrage et toutes les 15 minutes, et voient qui a modifié chaque requête en dernier. La bibliothèque est chiffrée de bout en bout avec la clé de l’équipe : seuls les collègues confirmés par un propriétaire ou un administrateur peuvent l’ouvrir, pas le serveur."
             ],
             "paid": [
                 "team-catalog",
                 "team-library"
             ],
             "notes": [
-                "Team Catalog existe sur Mac, et Team Library sur Mac et Windows. L’ordinateur d’un collègue ouvre les mots de passe une fois qu’un propriétaire ou un administrateur a confirmé ses clés."
+                "Team Catalog existe sur Mac, et Team Library sur Mac et Windows. Les nouvelles équipes sont chiffrées dès le départ. Dans une équipe plus ancienne, le serveur peut tout lire sauf les mots de passe jusqu’à ce que le propriétaire active le chiffrement, sans retour possible."
             ],
             "links": [
                 {
                     "label": "Ce qu’envoie Team Library",
                     "href": "/privacy#library"
+                },
+                {
+                    "label": "Ce que le serveur voit encore",
+                    "href": "/security#team-library"
                 }
             ],
             "docs": "/account/team#share-a-connection",

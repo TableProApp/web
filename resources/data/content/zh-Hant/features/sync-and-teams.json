@@ -66,19 +66,23 @@
             ],
             "title": "Team Catalog 與 Team Library",
             "text": [
-                "Team Catalog 將不含密碼的連線檔案發佈到您共用的資料夾，隊友將其加入為 Linked Folder。Team Library 將連線和已儲存查詢發佈到 TablePro 伺服器：擁有席位的成員會在啟動時和每 15 分鐘取得變更，並可看到每項查詢的最後修改者。伺服器可以讀取 Team Library 的內容，包括主機和 SQL。只有密碼以團隊金鑰進行端對端加密。"
+                "Team Catalog 將不含密碼的連線檔案發佈到您共用的資料夾，隊友將其加入為 Linked Folder。Team Library 將連線和已儲存查詢發佈到 TablePro 伺服器：擁有席位的成員會在啟動時和每 15 分鐘取得變更，並可看到每項查詢的最後修改者。Team Library 以團隊金鑰進行端對端加密：只有經擁有者或管理員確認的隊友才能開啟，伺服器無法開啟。"
             ],
             "paid": [
                 "team-catalog",
                 "team-library"
             ],
             "notes": [
-                "Team Catalog 適用於 Mac，Team Library 適用於 Mac 與 Windows。擁有者或管理員確認隊友的金鑰後，該隊友的電腦才能開啟這些密碼。"
+                "Team Catalog 適用於 Mac，Team Library 適用於 Mac 與 Windows。新團隊從一開始就加密。對於先前建立的團隊，在擁有者開啟加密之前，伺服器可以讀取密碼以外的所有內容；開啟後無法復原。"
             ],
             "links": [
                 {
                     "label": "Team Library 傳送的內容",
                     "href": "/privacy#library"
+                },
+                {
+                    "label": "伺服器仍能看到的內容",
+                    "href": "/security#team-library"
                 }
             ],
             "docs": "/account/team#share-a-connection",

@@ -66,19 +66,23 @@
             ],
             "title": "Team Catalog và Team Library",
             "text": [
-                "Team Catalog ghi file connection không có mật khẩu vào một thư mục bạn chia sẻ, và thành viên thêm thư mục đó dưới dạng Linked Folder. Team Library đưa connection và query đã lưu lên server của TablePro: thành viên có seat tải thay đổi về khi mở ứng dụng và cứ 15 phút một lần, và thấy ai là người sửa gần nhất của từng query. Server đọc được Team Library, kể cả host và SQL. Chỉ mật khẩu được mã hóa đầu cuối, bằng key của nhóm."
+                "Team Catalog ghi file connection không có mật khẩu vào một thư mục bạn chia sẻ, và thành viên thêm thư mục đó dưới dạng Linked Folder. Team Library đưa connection và query đã lưu lên server của TablePro: thành viên có seat tải thay đổi về khi mở ứng dụng và cứ 15 phút một lần, và thấy ai là người sửa gần nhất của từng query. Team Library được mã hóa đầu cuối bằng key của nhóm: chỉ thành viên đã được chủ sở hữu hoặc quản trị viên xác nhận mới mở được, còn server thì không."
             ],
             "paid": [
                 "team-catalog",
                 "team-library"
             ],
             "notes": [
-                "Team Catalog có trên Mac, còn Team Library có trên Mac và Windows. Máy của một thành viên mở được mật khẩu sau khi chủ sở hữu hoặc quản trị viên xác nhận key của thành viên đó."
+                "Team Catalog có trên Mac, còn Team Library có trên Mac và Windows. Nhóm mới được mã hóa ngay từ đầu. Với nhóm tạo từ trước, server đọc được mọi thứ trừ mật khẩu cho tới khi chủ sở hữu bật mã hóa, và đã bật thì không tắt lại được."
             ],
             "links": [
                 {
                     "label": "Team Library gửi đi những gì",
                     "href": "/privacy#library"
+                },
+                {
+                    "label": "Server vẫn thấy những gì",
+                    "href": "/security#team-library"
                 }
             ],
             "docs": "/account/team#share-a-connection",
