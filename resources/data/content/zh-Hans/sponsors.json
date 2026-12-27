@@ -42,6 +42,7 @@
     "finePrint": {
         "title": "细则",
         "rows": [
+            { "term": "包含 Pro", "text": "本页的每个档位都包含一人使用的 Pro，直到赞助结束。请将您的 TablePro 账户邮箱发送至 {email}。" },
             { "term": "一次性支付", "text": "如有空位，一次性支付月费的 {multiplier} 倍，即可保留同一位置 {months} 个月。" },
             { "term": "结束后", "text": "下次与 GitHub Sponsors 核对时，徽标或名字会被移除。" },
             { "term": "私密赞助", "text": "在 GitHub 上设为私密的赞助，绝不会在本页或 README 中列出名字。" },
