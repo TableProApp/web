@@ -1856,7 +1856,7 @@ Hero         H1 · one sentence (licenses and sponsors pay, no investors) · Spo
 #lead        cols 1–3: tier name, "$250 a month", "or $2,500 once"   cols 4–12: what it gets, then the sponsor, or "Open." first
 #homepage    the same, the open places under the sentence, the logos (SponsorLink at 1.5x) in a wrapping row
 #name        the same, the names as links
-#fine-print  cols 1–3: Fine print   cols 4–12 at 42rem: term rows (paying once, when it ends, private sponsors, your logo)
+#fine-print  cols 1–3: Fine print   cols 4–12 at 42rem: term rows (Pro included, paying once, when it ends, private sponsors, your logo)
 #sponsor     closing band: one sentence with the email, Sponsor on GitHub ↗
 ```
 
