@@ -1,7 +1,7 @@
 {
     "seo": {
         "title": "TablePro for teams",
-        "description": "Share connections and saved queries with your team, with passwords end-to-end encrypted. Priced per seat, monthly or yearly, with an invoice for your company."
+        "description": "Share connections, saved queries and passwords with your team, end-to-end encrypted. Priced per seat, monthly or yearly, with an invoice for your company."
     },
     "og": {
         "kicker": "Team",
@@ -10,7 +10,7 @@
     "breadcrumb": "For teams",
     "header": {
         "title": "TablePro for teams",
-        "lead": "Share connections and saved queries with your team, with passwords end-to-end encrypted. Every seat gets Pro, and your company gets an invoice.",
+        "lead": "Share connections, saved queries and passwords with your team, end-to-end encrypted. Every seat gets Pro, and your company gets an invoice.",
         "pricing": "See Team pricing",
         "docs": "How Team works"
     },
@@ -27,7 +27,7 @@
         "team": {
             "title": "Team adds",
             "items": [
-                { "name": "Team Library", "text": "Admins and editors publish connections and saved queries, and every member finds them in the sidebar." },
+                { "name": "Team Library", "text": "Admins and editors publish connections and saved queries, and every confirmed member finds them in the sidebar." },
                 { "name": "Team Catalog", "text": "Password-free connection files in a folder your team already shares, such as a Git repository." }
             ],
             "link": "How sharing works"
@@ -57,8 +57,10 @@
     "data": {
         "title": "Your team's data",
         "rows": [
-            { "term": "Passwords", "text": "End-to-end encrypted with the team's key, given to each member an owner or admin confirms." },
-            { "term": "Where it lives", "text": "On TablePro's server. Members with a seat read it, as does the server, apart from passwords." },
+            { "term": "Encryption", "text": "Connection names, servers, queries and passwords are locked on your computer. Only teammates an owner or admin confirms can open them. We can't." },
+            { "term": "What we still see", "text": "How many items there are and their size, when they change, who changed them and on which computer, which connections have a password, and who is in the team." },
+            { "term": "A limit for now", "text": "Changes aren't signed per person yet. With the server's help, a confirmed member could write in another member's name." },
+            { "term": "Older teams", "text": "New teams start encrypted. In an older team, the owner turns it on in the app, and can't turn it off again. Until then, the server can read everything but the passwords." },
             { "term": "When the plan ends", "text": "What was published stays until the owner deletes the team." }
         ],
         "security": "How TablePro handles your data",

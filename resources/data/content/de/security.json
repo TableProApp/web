@@ -115,7 +115,7 @@
                     ],
                     [
                         "Team Library, auf dem Server von TablePro",
-                        "Verbindungen und gespeicherte Abfragen, die du veröffentlichst, für den Server lesbar, Passwörter Ende-zu-Ende-verschlüsselt",
+                        "Verbindungen, Ordner, gespeicherte Abfragen und Passwörter, die du veröffentlichst, Ende-zu-Ende-verschlüsselt. In einem älteren Team, das das nicht eingeschaltet hat, kann der Server alles außer den Passwörtern lesen",
                         "Wenn du veröffentlichst",
                         "Nichts veröffentlichen"
                     ],
@@ -145,6 +145,30 @@
                 {
                     "label": "Alle ausgehenden Anfragen",
                     "docs": "/account/privacy"
+                }
+            ]
+        },
+        {
+            "id": "team-library",
+            "nav": "Team Library",
+            "title": "Nur Teammitglieder, die du bestätigst, können deine Team Library öffnen",
+            "text": [
+                "Team Library ist Ende-zu-Ende-verschlüsselt. Verbindungsnamen, Server und Abfragen werden auf deinem Computer verschlüsselt, und nur Teammitglieder, die du bestätigst, können sie öffnen. Wir können es nicht.",
+                "Wir sehen weiterhin, wie viele Einträge es gibt, wie groß sie ungefähr sind, wann sie sich ändern und wer sie auf welchem Computer geändert hat. Wir sehen auch, welche Verbindungen ein Passwort haben, wem die Verbindung gehörte und wer im Team ist.",
+                "Neue Teams starten verschlüsselt. In einem älteren Team kann der Server alles außer den Passwörtern lesen, bis der Inhaber die Verschlüsselung in der App für Mac oder Windows einschaltet. Ausschalten lässt sie sich danach nicht mehr."
+            ],
+            "notes": [
+                "Änderungen sind noch nicht pro Person signiert. Mit Hilfe des Servers könnte ein bestätigtes Mitglied im Namen eines anderen schreiben, und wer etwas zuletzt geändert hat, ist eine Angabe des Servers.",
+                "Wen du entfernst, der behält, was er schon gesehen hat. Kopien aus der Zeit vor der Verschlüsselung bleiben etwa ein Jahr in unseren Backups. Geteilte Links sind davon getrennt, und wir können sie lesen."
+            ],
+            "links": [
+                {
+                    "label": "Was der Server weiterhin sieht",
+                    "docs": "/account/privacy#team-library"
+                },
+                {
+                    "label": "Verschlüsselung einschalten",
+                    "docs": "/account/team#encrypt-the-library"
                 }
             ]
         },

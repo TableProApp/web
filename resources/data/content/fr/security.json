@@ -115,7 +115,7 @@
                     ],
                     [
                         "Team Library, sur le serveur de TablePro",
-                        "Les connexions et requêtes enregistrées que vous publiez, lisibles par le serveur, mots de passe chiffrés de bout en bout",
+                        "Les connexions, dossiers, requêtes enregistrées et mots de passe que vous publiez, chiffrés de bout en bout. Dans une équipe plus ancienne qui ne l’a pas activé, le serveur peut tout lire sauf les mots de passe",
                         "Quand vous publiez",
                         "Ne rien publier"
                     ],
@@ -145,6 +145,30 @@
                 {
                     "label": "Toutes les requêtes sortantes",
                     "docs": "/account/privacy"
+                }
+            ]
+        },
+        {
+            "id": "team-library",
+            "nav": "Team Library",
+            "title": "Seuls les collègues que vous confirmez peuvent ouvrir votre Team Library",
+            "text": [
+                "Team Library est chiffrée de bout en bout. Noms des connexions, serveurs et requêtes sont verrouillés sur votre ordinateur, et seuls les collègues que vous confirmez peuvent les ouvrir. Pas nous.",
+                "Nous voyons encore combien d’éléments il y a, leur taille approximative, quand ils changent, qui les a modifiés et sur quel ordinateur. Nous voyons aussi quelles connexions ont un mot de passe, à qui était la connexion et qui fait partie de l’équipe.",
+                "Les nouvelles équipes sont chiffrées dès le départ. Dans une équipe plus ancienne, le serveur peut tout lire sauf les mots de passe, jusqu’à ce que le propriétaire active le chiffrement dans l’app Mac ou Windows. Il ne peut plus être désactivé ensuite."
+            ],
+            "notes": [
+                "Les modifications ne sont pas encore signées par personne. Avec l’aide du serveur, un membre confirmé pourrait écrire au nom d’un autre, et l’auteur de la dernière modification est celui qu’indique le serveur.",
+                "Les personnes que vous retirez gardent ce qu’elles ont déjà vu. Les copies d’avant le chiffrement restent environ un an dans nos sauvegardes. Les liens partagés sont à part, et nous pouvons les lire."
+            ],
+            "links": [
+                {
+                    "label": "Ce que le serveur voit encore",
+                    "docs": "/account/privacy#team-library"
+                },
+                {
+                    "label": "Activer le chiffrement",
+                    "docs": "/account/team#encrypt-the-library"
                 }
             ]
         },

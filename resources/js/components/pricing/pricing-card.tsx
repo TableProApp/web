@@ -12,7 +12,7 @@ import { formatNumber, formatUsd } from '@/i18n/format';
 import { trackDownload } from '@/lib/analytics';
 import { highlightedFeatures, paidFeaturesForTier } from '@/lib/data/paid-features';
 import { PRICING, sells, teamTotal, tierPrice, type BillingCycle, type PaidTierId, type TierId } from '@/lib/data/pricing';
-import { discountedAmount, type Regional } from '@/lib/regional-pricing';
+import { discountedAmount, monthlyShare, type Regional } from '@/lib/regional-pricing';
 import { cn } from '@/lib/utils';
 import { typedSeats, type SeatBound } from './seats';
 import type { Checkout } from './use-checkout';
@@ -186,32 +186,28 @@ function PaidPrice({ tier, cycle, seats, maxSeats, onSeatsChange, regional, type
     const usd = (amount: number): string => formatUsd(amount, m.pricing.currency);
     const charged = (amount: number): number => (regional ? discountedAmount(amount, regional.percent) : amount);
     const units: Partial<Record<BillingCycle, string>> = m.pricing.units[tier];
-    const shownAmount = (each: BillingCycle): number | undefined => {
-        const amount = tierPrice(tier, each);
-
-        return amount === undefined ? undefined : tier === 'team' && each === 'yearly' ? amount / 12 : amount;
-    };
+    const shownAs = (each: BillingCycle, amount: number): number => (tier === 'team' && each === 'yearly' ? monthlyShare(amount) : amount);
     const saleFor = (each: BillingCycle) => (typedCode !== null && typedCode.toUpperCase() !== PRICING.campaign?.code ? null : offer(tier, each, regional?.percent ?? null));
 
     const others = PRICING.cycles
         .filter((each) => each !== cycle)
         .map((each) => {
-            const shown = shownAmount(each);
+            const list = tierPrice(tier, each);
 
-            if (shown === undefined) {
+            if (list === undefined) {
                 return <OtherPrice key={each} text={m.pricing.tiers.team.subscriptionOnly} />;
             }
 
             const sale = saleFor(each);
 
-            return <OtherPrice key={each} text={usd(sale ? discountedAmount(shown, sale.percent) : charged(shown))} unit={units[each]} />;
+            return <OtherPrice key={each} text={usd(shownAs(each, sale ? discountedAmount(list, sale.percent) : charged(list)))} unit={units[each]} />;
         });
 
-    const shown = shownAmount(cycle);
-    const sale = shown === undefined ? null : saleFor(cycle);
+    const list = tierPrice(tier, cycle);
+    const sale = list === undefined ? null : saleFor(cycle);
 
     const current =
-        shown === undefined ? (
+        list === undefined ? (
             <p className="type-body text-muted-foreground">{m.pricing.tiers.team.subscriptionOnly}</p>
         ) : sale !== null ? (
             <div className="grid gap-1.5">
@@ -219,11 +215,11 @@ function PaidPrice({ tier, cycle, seats, maxSeats, onSeatsChange, regional, type
                     <span aria-hidden="true" className="size-1.5 rounded-full bg-accent" />
                     {fmt(m.campaign.offer.tag, { percent: sale.percent })}
                 </p>
-                <Price amount={discountedAmount(shown, sale.percent)} listAmount={shown} unit={units[cycle]} />
-                {sale.firstChargeOnly && <p className="type-caption text-muted-foreground">{fmt(m.campaign.offer.firstYear, { price: usd(shown) })}</p>}
+                <Price amount={shownAs(cycle, discountedAmount(list, sale.percent))} listAmount={shownAs(cycle, list)} unit={units[cycle]} />
+                {sale.firstChargeOnly && <p className="type-caption text-muted-foreground">{fmt(m.campaign.offer.firstYear, { price: usd(shownAs(cycle, list)) })}</p>}
             </div>
         ) : (
-            <Price amount={charged(shown)} listAmount={regional ? shown : undefined} unit={units[cycle]} />
+            <Price amount={shownAs(cycle, charged(list))} listAmount={regional ? shownAs(cycle, list) : undefined} unit={units[cycle]} />
         );
 
     if (tier === 'starter' || cycle === 'lifetime') {

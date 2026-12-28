@@ -18,7 +18,7 @@
             "Eine kostenlose App für iPhone und iPad ohne In-App-Käufe."
         ],
         "competitor": [
-            "Ende-zu-Ende-verschlüsseltes Teilen im Team und gemeinsames Bearbeiten von SQL in Echtzeit, im Team-Abo.",
+            "Teilen im Team auch unter Linux und gemeinsames Bearbeiten von SQL in Echtzeit, im Team-Abo von TablePlus.",
             "Dieselbe Liste von Datenbanken auf Mac, Windows, Linux, iPhone und iPad.",
             "Geplante Backups, Wiederherstellungen und Datenbank-Syncs.",
             "Verbindungen zu Vertica, Greenplum oder Amazon Athena.",
@@ -31,7 +31,7 @@
     "rows": {
         "sharing": {
             "label": "Teilen im Team",
-            "tablepro": "Im Team-Tarif, auf Mac und Windows. Team Library teilt Verbindungen, gespeicherte Abfragen und Passwörter. Der Server von TablePro kann die Verbindungen und Abfragen lesen. Nur die Passwörter sind Ende-zu-Ende-verschlüsselt."
+            "tablepro": "Im Team-Tarif, auf Mac und Windows. Team Library teilt Verbindungen, gespeicherte Abfragen und Passwörter, Ende-zu-Ende-verschlüsselt. In einem älteren Team kann der Server die Verbindungen und Abfragen lesen, bis der Inhaber die Verschlüsselung einschaltet."
         },
         "scheduler": {
             "label": "Geplante Aufgaben",
@@ -62,7 +62,7 @@
         "intro": "",
         "items": [
             {
-                "text": "Die Vaults von TablePlus Cloud sind Ende-zu-Ende-verschlüsselt, daher können die Server geteilte Verbindungen, SQL und Metrics Boards nicht lesen. Der Server von TablePro kann die Verbindungen und Abfragen in Team Library lesen.",
+                "text": "Das Teilen im Team mit TablePlus Cloud funktioniert auch unter Linux. Team Library gibt es nur auf Mac und Windows.",
                 "cite": [
                     "cells.sharing"
                 ],

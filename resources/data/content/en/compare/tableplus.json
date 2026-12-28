@@ -18,7 +18,7 @@
             "A free iPhone and iPad app with no in-app purchases."
         ],
         "competitor": [
-            "End-to-end encrypted team sharing and real-time SQL editing, in its Team subscription.",
+            "Team sharing on Linux too, and real-time SQL editing, in its Team subscription.",
             "The same list of databases on Mac, Windows, Linux, iPhone and iPad.",
             "Scheduled backups, restores and database syncs.",
             "Vertica, Greenplum or Amazon Athena connections.",
@@ -31,7 +31,7 @@
     "rows": {
         "sharing": {
             "label": "Team sharing",
-            "tablepro": "In the Team plan, on Mac and Windows. Team Library shares connections, saved queries and passwords. TablePro’s server can read the connections and queries. Only the passwords are end-to-end encrypted."
+            "tablepro": "In the Team plan, on Mac and Windows. Team Library shares connections, saved queries and passwords, end-to-end encrypted. In an older team, the server can read the connections and queries until the owner turns encryption on."
         },
         "scheduler": {
             "label": "Scheduled tasks",
@@ -62,7 +62,7 @@
         "intro": "",
         "items": [
             {
-                "text": "Its TablePlus Cloud vaults are end-to-end encrypted, so its servers can’t read shared connections, SQL or Metrics Boards. TablePro’s server can read the connections and queries in Team Library.",
+                "text": "Team sharing in TablePlus Cloud also works on Linux. Team Library is only on Mac and Windows.",
                 "cite": [
                     "cells.sharing"
                 ],

@@ -66,19 +66,23 @@
             ],
             "title": "Team Catalog und Team Library",
             "text": [
-                "Team Catalog veröffentlicht Verbindungsdateien ohne Passwörter in einem Ordner, den du teilst, und Teammitglieder fügen ihn als Linked Folder hinzu. Team Library veröffentlicht Verbindungen und gespeicherte Abfragen auf dem Server von TablePro: Mitglieder mit Arbeitsplatz laden Änderungen beim Start und alle 15 Minuten und sehen, wer jede Abfrage zuletzt geändert hat. Der Server kann die Bibliothek lesen, Hosts und SQL eingeschlossen. Nur ihre Passwörter sind Ende-zu-Ende-verschlüsselt, mit dem Schlüssel des Teams."
+                "Team Catalog veröffentlicht Verbindungsdateien ohne Passwörter in einem Ordner, den du teilst, und Teammitglieder fügen ihn als Linked Folder hinzu. Team Library veröffentlicht Verbindungen und gespeicherte Abfragen auf dem Server von TablePro: Mitglieder mit Arbeitsplatz laden Änderungen beim Start und alle 15 Minuten und sehen, wer jede Abfrage zuletzt geändert hat. Die Bibliothek ist mit dem Schlüssel des Teams Ende-zu-Ende-verschlüsselt: Nur Teammitglieder, die ein Inhaber oder Admin bestätigt hat, können sie öffnen, der Server nicht."
             ],
             "paid": [
                 "team-catalog",
                 "team-library"
             ],
             "notes": [
-                "Team Catalog gibt es auf dem Mac, Team Library auf Mac und Windows. Der Computer eines Teammitglieds öffnet die Passwörter, sobald ein Inhaber oder Admin dessen Schlüssel bestätigt."
+                "Team Catalog gibt es auf dem Mac, Team Library auf Mac und Windows. Neue Teams starten verschlüsselt. In einem älteren Team kann der Server alles außer den Passwörtern lesen, bis der Inhaber die Verschlüsselung einschaltet, und das lässt sich nicht rückgängig machen."
             ],
             "links": [
                 {
                     "label": "Was die Team Library sendet",
                     "href": "/privacy#library"
+                },
+                {
+                    "label": "Was der Server weiterhin sieht",
+                    "href": "/security#team-library"
                 }
             ],
             "docs": "/account/team#share-a-connection",

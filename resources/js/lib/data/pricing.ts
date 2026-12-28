@@ -89,7 +89,7 @@ export function teamTotal(seats: number, cycle: TeamCycle): number {
     return Math.round(PRICING.tiers.team.prices[cycle] * count * 100) / 100;
 }
 
-// Rounded down, so the page never overstates the saving: Pro gives 34 and Team 16 today.
+// Rounded down, so the page never overstates the saving: Pro gives 34 and Team 31 today.
 export function yearlySavingsPercent(tier: PaidTierId): number {
     const { monthly, yearly } = PRICING.tiers[tier].prices;
     const twelveMonths = monthly * 12;

@@ -48,10 +48,10 @@ it('fills every {token} its copy names', function (): void {
     expect(array_values(array_diff(array_unique($tokens[1]), [...$filled, 'count', 'label'])))->toBe([]);
 });
 
-it('covers seven topics in order, with headings that state facts and two limits at most', function (): void {
+it('covers eight topics in order, with headings that state facts and two limits at most', function (): void {
     $content = securityData('content/en/security.json');
 
-    expect(array_column($content['bands'], 'id'))->toBe(['credentials', 'network', 'ai-mcp', 'updates', 'safe-mode', 'open-source', 'report']);
+    expect(array_column($content['bands'], 'id'))->toBe(['credentials', 'network', 'team-library', 'ai-mcp', 'updates', 'safe-mode', 'open-source', 'report']);
 
     foreach ($content['bands'] as $band) {
         expect(count($band['notes'] ?? []))->toBeLessThanOrEqual(2, "#{$band['id']} has more than two limits")
@@ -76,6 +76,29 @@ it('puts what leaves the device in one table, and the AI request paths in anothe
 
     expect(implode(' ', array_column($network['rows'], 0)))->toContain('PostHog')->toContain('iCloud')->toContain('Team Library')->toContain('AI provider');
 });
+
+it('says what Team Library encryption covers, what the server still sees and what it does not prevent', function (): void {
+    $band = collect(securityData('content/en/security.json')['bands'])->firstWhere('id', 'team-library');
+
+    expect($band['text'])->toHaveCount(3)
+        ->and($band['text'][0])->toContain('end-to-end encrypted')->toContain('teammates you confirm')
+        ->and($band['text'][1])->toContain('We still see')
+        ->and($band['text'][2])->toContain('New teams start encrypted')->toContain('can’t be turned off again')
+        ->and($band['notes'][0])->toContain('aren’t signed per person')
+        ->and($band['notes'][1])->toContain('People you remove')->toContain('backups')->toContain('Shared links');
+});
+
+it('never claims more than the encryption does, in any locale', function (string $locale): void {
+    foreach (['security.json', 'teams.json', 'paid-features.json', 'features/sync-and-teams.json', 'compare/tableplus.json'] as $file) {
+        $copy = File::get(resource_path("data/content/{$locale}/{$file}"));
+
+        expect(preg_match('/zero[- ]knowledge/i', $copy))->toBe(0, "{$locale}/{$file}");
+    }
+
+    $band = collect(securityData("content/{$locale}/security.json")['bands'])->firstWhere('id', 'team-library');
+
+    expect($band['text'])->toHaveCount(3)->and($band['notes'])->toHaveCount(2);
+})->with('locales');
 
 it('describes the Linux app in credentials, updates and Safe Mode', function (): void {
     $bands = collect(securityData('content/en/security.json')['bands'])->keyBy('id');
@@ -139,7 +162,7 @@ it('keeps every link into /security landing on an id it still has, the privacy p
         ->and($anchors)->toBeGreaterThanOrEqual(16);
 });
 
-it('renders the topic row, seven bands, both tables and the reporting links', function (): void {
+it('renders the topic row, eight bands, both tables and the reporting links', function (): void {
     $content = securityData('content/en/security.json');
     $facts = securityData('facts.json');
     $document = HTMLDocument::createFromString(ssrHtml('/security'), LIBXML_NOERROR);

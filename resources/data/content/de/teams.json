@@ -1,7 +1,7 @@
 {
     "seo": {
         "title": "TablePro für Teams",
-        "description": "Teile Verbindungen und gespeicherte Abfragen mit deinem Team, Passwörter Ende-zu-Ende-verschlüsselt. Preis pro Arbeitsplatz, monatlich oder jährlich, mit Rechnung."
+        "description": "Teile Verbindungen, gespeicherte Abfragen und Passwörter mit deinem Team, Ende-zu-Ende-verschlüsselt. Preis pro Arbeitsplatz, monatlich oder jährlich, mit Rechnung."
     },
     "og": {
         "kicker": "Team",
@@ -10,7 +10,7 @@
     "breadcrumb": "Für Teams",
     "header": {
         "title": "TablePro für Teams",
-        "lead": "Teile Verbindungen und gespeicherte Abfragen mit deinem Team, Passwörter Ende-zu-Ende-verschlüsselt. Jeder Arbeitsplatz bekommt Pro, und dein Unternehmen bekommt eine Rechnung.",
+        "lead": "Teile Verbindungen, gespeicherte Abfragen und Passwörter mit deinem Team, Ende-zu-Ende-verschlüsselt. Jeder Arbeitsplatz bekommt Pro, und dein Unternehmen bekommt eine Rechnung.",
         "pricing": "Team-Preise ansehen",
         "docs": "So funktioniert Team"
     },
@@ -27,7 +27,7 @@
         "team": {
             "title": "Zusätzlich mit Team",
             "items": [
-                { "name": "Team Library", "text": "Admins und Bearbeiter veröffentlichen Verbindungen und gespeicherte Abfragen, und jedes Mitglied findet sie in der Seitenleiste." },
+                { "name": "Team Library", "text": "Admins und Bearbeiter veröffentlichen Verbindungen und gespeicherte Abfragen, und jedes bestätigte Mitglied findet sie in der Seitenleiste." },
                 { "name": "Team Catalog", "text": "Verbindungsdateien ohne Passwörter in einem Ordner, den dein Team bereits teilt, etwa einem Git-Repository." }
             ],
             "link": "So funktioniert das Teilen"
@@ -57,8 +57,10 @@
     "data": {
         "title": "Die Daten deines Teams",
         "rows": [
-            { "term": "Passwörter", "text": "Ende-zu-Ende-verschlüsselt mit dem Schlüssel des Teams, den jedes Mitglied bekommt, das ein Inhaber oder Admin bestätigt." },
-            { "term": "Speicherort", "text": "Auf TablePros Server. Mitglieder mit Arbeitsplatz können sie lesen, der Server bis auf die Passwörter ebenfalls." },
+            { "term": "Verschlüsselung", "text": "Verbindungsnamen, Server, Abfragen und Passwörter werden auf deinem Computer verschlüsselt. Öffnen können sie nur Teammitglieder, die ein Inhaber oder Admin bestätigt hat. Wir können es nicht." },
+            { "term": "Was wir weiterhin sehen", "text": "Wie viele Einträge es gibt und wie groß sie sind, wann sie sich ändern, wer sie auf welchem Computer geändert hat, welche Verbindungen ein Passwort haben und wer im Team ist." },
+            { "term": "Eine Grenze bisher", "text": "Änderungen sind noch nicht pro Person signiert. Mit Hilfe des Servers könnte ein bestätigtes Mitglied im Namen eines anderen schreiben." },
+            { "term": "Teams von früher", "text": "Neue Teams starten verschlüsselt. In einem älteren Team schaltet der Inhaber die Verschlüsselung in der App ein und kann sie nicht wieder ausschalten. Bis dahin kann der Server alles außer den Passwörtern lesen." },
             { "term": "Wenn der Tarif endet", "text": "Das Veröffentlichte bleibt, bis der Inhaber das Team löscht." }
         ],
         "security": "Wie TablePro mit deinen Daten umgeht",

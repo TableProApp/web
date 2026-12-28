@@ -66,19 +66,23 @@
             ],
             "title": "Team Catalog dan Team Library",
             "text": [
-                "Team Catalog memublikasikan file koneksi tanpa kata sandi ke folder yang Anda bagikan, dan rekan tim menambahkannya sebagai Linked Folder. Team Library memublikasikan koneksi dan kueri tersimpan ke server TablePro: anggota yang memiliki seat mengambil perubahan saat aplikasi dimulai dan setiap 15 menit, serta melihat siapa yang terakhir mengubah setiap kueri. Server dapat membaca library tersebut, termasuk host dan SQL. Hanya kata sandinya yang terenkripsi end-to-end, dengan kunci tim."
+                "Team Catalog memublikasikan file koneksi tanpa kata sandi ke folder yang Anda bagikan, dan rekan tim menambahkannya sebagai Linked Folder. Team Library memublikasikan koneksi dan kueri tersimpan ke server TablePro: anggota yang memiliki seat mengambil perubahan saat aplikasi dimulai dan setiap 15 menit, serta melihat siapa yang terakhir mengubah setiap kueri. Library ini terenkripsi end-to-end dengan kunci tim: hanya rekan tim yang dikonfirmasi oleh pemilik atau admin yang dapat membukanya, sedangkan server tidak bisa."
             ],
             "paid": [
                 "team-catalog",
                 "team-library"
             ],
             "notes": [
-                "Team Catalog tersedia di Mac, dan Team Library di Mac dan Windows. Komputer rekan tim dapat membuka kata sandi setelah pemilik atau admin mengonfirmasi kunci rekan tim tersebut."
+                "Team Catalog tersedia di Mac, dan Team Library di Mac dan Windows. Tim baru terenkripsi sejak awal. Di tim yang sudah ada, server dapat membaca semuanya kecuali kata sandi hingga pemilik mengaktifkan enkripsi, dan itu tidak dapat dibatalkan."
             ],
             "links": [
                 {
                     "label": "Yang dikirim Team Library",
                     "href": "/privacy#library"
+                },
+                {
+                    "label": "Yang masih dilihat server",
+                    "href": "/security#team-library"
                 }
             ],
             "docs": "/account/team#share-a-connection",

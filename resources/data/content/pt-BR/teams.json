@@ -1,7 +1,7 @@
 {
     "seo": {
         "title": "TablePro para equipes",
-        "description": "Compartilhe conexões e consultas salvas com sua equipe, com as senhas criptografadas de ponta a ponta. Preço por vaga, mensal ou anual, com fatura para sua empresa."
+        "description": "Compartilhe conexões, consultas salvas e senhas com sua equipe, com criptografia de ponta a ponta. Preço por vaga, mensal ou anual, com fatura para sua empresa."
     },
     "og": {
         "kicker": "Team",
@@ -10,7 +10,7 @@
     "breadcrumb": "Para equipes",
     "header": {
         "title": "TablePro para equipes",
-        "lead": "Compartilhe conexões e consultas salvas com sua equipe, com as senhas criptografadas de ponta a ponta. Cada vaga inclui o Pro, e sua empresa recebe uma fatura.",
+        "lead": "Compartilhe conexões, consultas salvas e senhas com sua equipe, com criptografia de ponta a ponta. Cada vaga inclui o Pro, e sua empresa recebe uma fatura.",
         "pricing": "Ver preços do Team",
         "docs": "Como o Team funciona"
     },
@@ -27,7 +27,7 @@
         "team": {
             "title": "O Team adiciona",
             "items": [
-                { "name": "Team Library", "text": "Os administradores e editores publicam conexões e consultas salvas, e cada membro as encontra na barra lateral." },
+                { "name": "Team Library", "text": "Os administradores e editores publicam conexões e consultas salvas, e cada membro confirmado as encontra na barra lateral." },
                 { "name": "Team Catalog", "text": "Arquivos de conexão sem senhas em uma pasta que sua equipe já compartilha, como um repositório Git." }
             ],
             "link": "Como o compartilhamento funciona"
@@ -57,8 +57,10 @@
     "data": {
         "title": "Os dados da sua equipe",
         "rows": [
-            { "term": "Senhas", "text": "Criptografadas de ponta a ponta com a chave da equipe, que chega a cada membro confirmado por um proprietário ou administrador." },
-            { "term": "Onde fica", "text": "No servidor do TablePro. Membros com vaga podem lê-la, e o servidor também, exceto as senhas." },
+            { "term": "Criptografia", "text": "Nomes de conexões, servidores, consultas e senhas são bloqueados no seu computador. Só os colegas confirmados por um proprietário ou administrador podem abri-los. Nós não podemos." },
+            { "term": "O que ainda vemos", "text": "Quantos itens existem e o tamanho deles, quando mudam, quem os alterou e em qual computador, quais conexões têm senha e quem está na equipe." },
+            { "term": "Um limite por enquanto", "text": "As alterações ainda não são assinadas por pessoa. Com a ajuda do servidor, um membro confirmado poderia escrever em nome de outro." },
+            { "term": "Equipes anteriores", "text": "Equipes novas já começam criptografadas. Em uma equipe anterior, o proprietário ativa a criptografia no app e não pode desativá-la. Até lá, o servidor pode ler tudo, exceto as senhas." },
             { "term": "Quando o plano termina", "text": "O que foi publicado fica até o proprietário excluir a equipe." }
         ],
         "security": "Como o TablePro trata seus dados",

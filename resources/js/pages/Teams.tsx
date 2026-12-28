@@ -170,7 +170,7 @@ export default function Teams({ content, organizationProfiles }: TeamsProps) {
             <BandFrame id="data" title={content.data.title}>
                 {rows(content.data.rows)}
                 <p className="mt-6 flex flex-wrap gap-x-6 gap-y-2">
-                    <LocaleLink href="/security" className={LINK}>
+                    <LocaleLink href="/security#team-library" className={LINK}>
                         {content.data.security}
                     </LocaleLink>
                     <LocaleLink href="/privacy" className={LINK}>

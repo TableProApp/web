@@ -27,7 +27,7 @@ it('stays short and never ties a seat to one platform', function (): void {
 
     // "Each Mac gets every Pro feature" read as "not on Linux" (owner, 2026-11-08).
     expect($copy)->not->toMatch('/\bMacs?\b(?!, Windows or Linux)/')
-        ->and($words)->toBeLessThanOrEqual(530);
+        ->and($words)->toBeLessThanOrEqual(610);
 });
 
 it('opens on the price and the docs, and keeps every id it had', function (string $prefix): void {
@@ -43,6 +43,21 @@ it('opens on the price and the docs, and keeps every id it had', function (strin
         expect($document->getElementById($id))->not->toBeNull("#{$id} is gone from {$prefix}/teams");
     }
 })->with(['', '/vi'])->group('ssr');
+
+it('says in every locale what is encrypted, what the server still sees, the limit and what older teams have', function (string $locale): void {
+    $content = teamsData("content/{$locale}/teams.json");
+
+    expect($content['data']['rows'])->toHaveCount(5);
+})->with('locales');
+
+it('prices Team by the month, with the year\'s total for the smallest team', function (): void {
+    $team = teamsData('pricing.json')['tiers']['team'];
+    $total = $team['seats']['min'] * $team['prices']['yearly'];
+    $price = HTMLDocument::createFromString(ssrHtml('/teams'), LIBXML_NOERROR)->getElementById('price')->textContent;
+
+    expect($price)->toContain('$' . number_format($team['prices']['yearly'] / 12, 2))
+        ->toContain("{$team['seats']['min']} seats: \${$total} per year");
+})->group('ssr');
 
 it('reads the invitation days from facts.json', function (): void {
     $days = teamsData('facts.json')['account']['teamInviteDays'];

@@ -66,19 +66,23 @@
             ],
             "title": "Team Catalog 및 Team Library",
             "text": [
-                "Team Catalog는 암호 없는 연결 파일을 공유 폴더에 게시하며 팀원은 이 폴더를 Linked Folder로 추가합니다. Team Library는 연결과 저장된 쿼리를 TablePro 서버에 게시합니다. 좌석이 있는 구성원은 시작할 때와 15분마다 변경 사항을 가져오고 각 쿼리를 마지막으로 변경한 사람을 볼 수 있습니다. 서버는 호스트와 SQL을 포함해 Team Library의 내용을 읽을 수 있습니다. 종단 간 암호화되는 것은 팀 키를 쓰는 암호뿐입니다."
+                "Team Catalog는 암호 없는 연결 파일을 공유 폴더에 게시하며 팀원은 이 폴더를 Linked Folder로 추가합니다. Team Library는 연결과 저장된 쿼리를 TablePro 서버에 게시합니다. 좌석이 있는 구성원은 시작할 때와 15분마다 변경 사항을 가져오고 각 쿼리를 마지막으로 변경한 사람을 볼 수 있습니다. Team Library는 팀 키로 종단 간 암호화됩니다. 소유자나 관리자가 확인한 팀원만 열 수 있고, 서버는 열 수 없습니다."
             ],
             "paid": [
                 "team-catalog",
                 "team-library"
             ],
             "notes": [
-                "Team Catalog는 Mac에서, Team Library는 Mac과 Windows에서 사용할 수 있습니다. 팀원의 컴퓨터는 소유자나 관리자가 그 팀원의 키를 확인한 뒤에 암호를 열 수 있습니다."
+                "Team Catalog는 Mac에서, Team Library는 Mac과 Windows에서 사용할 수 있습니다. 새 팀은 처음부터 암호화됩니다. 이전에 만든 팀은 소유자가 암호화를 켤 때까지 서버가 암호를 제외한 모든 내용을 읽을 수 있으며, 한번 켜면 되돌릴 수 없습니다."
             ],
             "links": [
                 {
                     "label": "Team Library가 보내는 정보",
                     "href": "/privacy#library"
+                },
+                {
+                    "label": "서버가 여전히 볼 수 있는 것",
+                    "href": "/security#team-library"
                 }
             ],
             "docs": "/account/team#share-a-connection",

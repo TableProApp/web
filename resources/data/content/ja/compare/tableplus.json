@@ -18,7 +18,7 @@
             "アプリ内購入のない無料の iPhone および iPad アプリ。"
         ],
         "competitor": [
-            "エンドツーエンドで暗号化されたチーム共有と、リアルタイムの SQL 共同編集（TablePlus の Team サブスクリプション）。",
+            "Linux でも使えるチーム共有と、リアルタイムでの SQL 共同編集（Team サブスクリプション）。",
             "Mac、Windows、Linux、iPhone、iPad で同じデータベース一覧。",
             "バックアップ、復元、データベース同期のスケジュール実行。",
             "Vertica、Greenplum、Amazon Athena への接続。",
@@ -31,7 +31,7 @@
     "rows": {
         "sharing": {
             "label": "チーム共有",
-            "tablepro": "Team プランで、Mac と Windows に対応。Team Library は接続、保存済みクエリ、パスワードを共有します。TablePro のサーバーは接続とクエリを読み取れます。エンドツーエンドで暗号化されるのはパスワードだけです。"
+            "tablepro": "Team プランで、Mac と Windows に対応。Team Library は接続、保存済みクエリ、パスワードをエンドツーエンドで暗号化して共有します。以前からあるチームでは、オーナーが暗号化をオンにするまで、サーバーが接続とクエリを読み取れます。"
         },
         "scheduler": {
             "label": "タスクのスケジュール実行",
@@ -62,7 +62,7 @@
         "intro": "",
         "items": [
             {
-                "text": "TablePlus Cloud の保管庫はエンドツーエンドで暗号化され、同社のサーバーは共有された接続、SQL、Metrics Board を読み取れません。TablePro のサーバーは Team Library の接続とクエリを読み取れます。",
+                "text": "TablePlus Cloud のチーム共有は Linux でも使えます。Team Library は Mac と Windows だけに対応しています。",
                 "cite": [
                     "cells.sharing"
                 ],

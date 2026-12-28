@@ -1,12 +1,12 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 
-import { discountedAmount, discountedCents, parseEducationOpen, parseRegional, parseSeatMaximums, type ListCents } from '../../resources/js/lib/regional-pricing.ts';
+import { discountedAmount, discountedCents, monthlyShare, parseEducationOpen, parseRegional, parseSeatMaximums, type ListCents } from '../../resources/js/lib/regional-pricing.ts';
 
 // The list prices the cards strike through, in cents.
 const list: ListCents = {
     starter: { monthly: 499, yearly: 3900, lifetime: 7900 },
-    team: { monthly: 1200, yearly: 12000 },
+    team: { monthly: 1200, yearly: 9900 },
 };
 
 type TeamMax = Record<'monthly' | 'yearly', number | null>;
@@ -128,12 +128,19 @@ test('the discount is rounded to the cent, a half cent up, then taken off', () =
         [3900, 30, 2730],
         [7900, 30, 5530],
         [1200, 30, 840],
-        [12000, 30, 8400],
+        [9900, 30, 6930],
     ];
 
     for (const [list, percent, charged] of cases) {
         assert.equal(discountedCents(list, percent), charged, `${list}¢ at ${percent}%`);
     }
+});
+
+test("a yearly price's monthly share is rounded up, so twelve shares never come to less than the year", () => {
+    assert.equal(monthlyShare(99), 8.25);
+    assert.equal(monthlyShare(discountedAmount(99, 30)), 5.78);
+    assert.equal(monthlyShare(discountedAmount(99, 50)), 4.13);
+    assert.equal(monthlyShare(120), 10);
 });
 
 test('a USD amount goes through cents, so floating point never shows', () => {

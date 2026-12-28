@@ -115,7 +115,7 @@
                     ],
                     [
                         "Team Library, di server TablePro",
-                        "Koneksi dan kueri tersimpan yang Anda publikasikan, dapat dibaca server, dengan kata sandi terenkripsi end-to-end",
+                        "Koneksi, folder, kueri tersimpan, dan kata sandi yang Anda publikasikan, terenkripsi end-to-end. Di tim lama yang belum mengaktifkannya, server dapat membaca semuanya kecuali kata sandi",
                         "Saat Anda memublikasikan",
                         "Jangan publikasikan apa pun"
                     ],
@@ -145,6 +145,30 @@
                 {
                     "label": "Semua permintaan keluar",
                     "docs": "/account/privacy"
+                }
+            ]
+        },
+        {
+            "id": "team-library",
+            "nav": "Team Library",
+            "title": "Hanya rekan tim yang Anda konfirmasi yang dapat membuka Team Library",
+            "text": [
+                "Team Library terenkripsi end-to-end. Nama koneksi, server, dan kueri dikunci di komputer Anda, dan hanya rekan tim yang Anda konfirmasi yang dapat membukanya. Kami tidak bisa.",
+                "Kami masih melihat berapa banyak item, perkiraan ukurannya, kapan item berubah, serta siapa yang mengubahnya dan di komputer mana. Kami juga melihat koneksi mana yang punya kata sandi, milik siapa koneksi itu semula, dan siapa saja anggota tim.",
+                "Tim baru terenkripsi sejak awal. Di tim yang sudah ada, server dapat membaca semuanya kecuali kata sandi hingga pemilik mengaktifkan enkripsi di aplikasi Mac atau Windows. Setelah aktif, enkripsi tidak dapat dimatikan lagi."
+            ],
+            "notes": [
+                "Perubahan belum ditandatangani per orang. Dengan bantuan server, anggota yang sudah dikonfirmasi bisa saja menulis atas nama anggota lain, dan siapa yang terakhir mengubah suatu item adalah menurut server.",
+                "Orang yang Anda keluarkan tetap menyimpan apa yang sudah mereka lihat. Salinan dari sebelum enkripsi tetap ada di cadangan kami selama sekitar satu tahun. Tautan berbagi terpisah, dan kami dapat membacanya."
+            ],
+            "links": [
+                {
+                    "label": "Yang masih dilihat server",
+                    "docs": "/account/privacy#team-library"
+                },
+                {
+                    "label": "Mengaktifkan enkripsi",
+                    "docs": "/account/team#encrypt-the-library"
                 }
             ]
         },

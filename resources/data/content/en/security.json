@@ -115,7 +115,7 @@
                     ],
                     [
                         "Team Library, on TablePro’s server",
-                        "Connections and saved queries you publish, which the server can read, with passwords end-to-end encrypted",
+                        "Connections, folders, saved queries and passwords you publish, end-to-end encrypted. In an older team that hasn’t turned that on, the server can read all but the passwords",
                         "When you publish",
                         "Publish nothing"
                     ],
@@ -145,6 +145,30 @@
                 {
                     "label": "Every outbound request",
                     "docs": "/account/privacy"
+                }
+            ]
+        },
+        {
+            "id": "team-library",
+            "nav": "Team Library",
+            "title": "Only teammates you confirm can open your Team Library",
+            "text": [
+                "Team Library is end-to-end encrypted. Connection names, servers and queries are locked on your computer, and only teammates you confirm can open them. We can’t.",
+                "We still see how many items there are, their approximate size, when they change, and who changed them on which computer. We also see which connections have a password, whose connection it was, and who is in the team.",
+                "New teams start encrypted. In an older team, the server can read everything but the passwords until the owner turns encryption on in the Mac or Windows app. It can’t be turned off again."
+            ],
+            "notes": [
+                "Changes aren’t signed per person yet. With the server’s help, a confirmed member could write in another member’s name, and who last changed an item is what the server says.",
+                "People you remove keep what they already saw. Copies from before a library was encrypted stay in our backups for about a year. Shared links are separate, and we can read them."
+            ],
+            "links": [
+                {
+                    "label": "What the server still sees",
+                    "docs": "/account/privacy#team-library"
+                },
+                {
+                    "label": "Turn on encryption",
+                    "docs": "/account/team#encrypt-the-library"
                 }
             ]
         },

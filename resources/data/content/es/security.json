@@ -115,7 +115,7 @@
                     ],
                     [
                         "Team Library, en el servidor de TablePro",
-                        "Las conexiones y consultas guardadas que publiques, legibles para el servidor, con las contraseñas cifradas de extremo a extremo",
+                        "Las conexiones, carpetas, consultas guardadas y contraseñas que publiques, cifradas de extremo a extremo. En un equipo anterior que no lo haya activado, el servidor puede leer todo menos las contraseñas",
                         "Cuando publicas",
                         "No publicar nada"
                     ],
@@ -145,6 +145,30 @@
                 {
                     "label": "Todas las solicitudes salientes",
                     "docs": "/account/privacy"
+                }
+            ]
+        },
+        {
+            "id": "team-library",
+            "nav": "Team Library",
+            "title": "Solo los compañeros que confirmas pueden abrir tu Team Library",
+            "text": [
+                "Team Library va cifrada de extremo a extremo. Los nombres de las conexiones, los servidores y las consultas se bloquean en tu ordenador, y solo los compañeros que confirmas pueden abrirlos. Nosotros no.",
+                "Seguimos viendo cuántos elementos hay, su tamaño aproximado, cuándo cambian, quién los cambió y en qué ordenador. También vemos qué conexiones tienen contraseña, de quién era cada conexión y quién está en el equipo.",
+                "Los equipos nuevos empiezan cifrados. En uno anterior, el servidor puede leer todo menos las contraseñas hasta que el propietario activa el cifrado en la app para Mac o Windows. Después no se puede desactivar."
+            ],
+            "notes": [
+                "Los cambios aún no van firmados por persona. Con la ayuda del servidor, un miembro confirmado podría escribir en nombre de otro, y quién cambió algo por última vez es lo que dice el servidor.",
+                "Las personas que quitas conservan lo que ya vieron. Las copias de antes de cifrar una biblioteca permanecen alrededor de un año en nuestras copias de seguridad. Los enlaces compartidos van aparte, y podemos leerlos."
+            ],
+            "links": [
+                {
+                    "label": "Lo que sigue viendo el servidor",
+                    "docs": "/account/privacy#team-library"
+                },
+                {
+                    "label": "Activar el cifrado",
+                    "docs": "/account/team#encrypt-the-library"
                 }
             ]
         },

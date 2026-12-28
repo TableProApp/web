@@ -18,7 +18,7 @@
             "免費的 iPhone 和 iPad 應用程序，無需應用程式內購買。"
         ],
         "competitor": [
-            "端對端加密的團隊分享和即時 SQL 共同編輯，包含在其 Team 訂閱中。",
+            "在 Linux 上也能使用的團隊分享，以及即時共同編輯 SQL，包含在其 Team 訂閱中。",
             "在 Mac、Windows、Linux、iPhone 和 iPad 上提供相同的資料庫清單。",
             "依排程執行備份、還原和資料庫同步。",
             "Vertica、Greenplum 或 Amazon Athena 連線。",
@@ -31,7 +31,7 @@
     "rows": {
         "sharing": {
             "label": "團隊分享",
-            "tablepro": "包含在 Team 方案中，支援 Mac 和 Windows。Team Library 分享連線、已儲存查詢和密碼。TablePro 的伺服器可以讀取連線和查詢。只有密碼經過端對端加密。"
+            "tablepro": "包含在 Team 方案中，支援 Mac 和 Windows。Team Library 分享連線、已儲存查詢和密碼，並進行端對端加密。對於先前建立的團隊，在擁有者開啟加密之前，伺服器可以讀取連線和查詢。"
         },
         "scheduler": {
             "label": "排程工作",
@@ -62,7 +62,7 @@
         "intro": "",
         "items": [
             {
-                "text": "TablePlus Cloud 的保險庫經過端對端加密，因此其伺服器無法讀取分享的連線、SQL 或 Metrics Board。TablePro 的伺服器可以讀取 Team Library 中的連線和查詢。",
+                "text": "TablePlus Cloud 的團隊分享也支援 Linux。Team Library 僅支援 Mac 和 Windows。",
                 "cite": [
                     "cells.sharing"
                 ],

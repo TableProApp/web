@@ -18,7 +18,7 @@
             "Ứng dụng iPhone và iPad miễn phí, không có mua hàng trong ứng dụng."
         ],
         "competitor": [
-            "Chia sẻ trong nhóm được mã hóa đầu cuối và cùng sửa SQL theo thời gian thực, thuộc subscription Team của họ.",
+            "Chia sẻ trong nhóm trên cả Linux và cùng sửa SQL theo thời gian thực, trong subscription Team của họ.",
             "Cùng một danh sách database trên Mac, Windows, Linux, iPhone và iPad.",
             "Backup, restore và sync database theo lịch.",
             "Connection Vertica, Greenplum hoặc Amazon Athena.",
@@ -31,7 +31,7 @@
     "rows": {
         "sharing": {
             "label": "Chia sẻ trong nhóm",
-            "tablepro": "Thuộc gói Team, trên Mac và Windows. Team Library chia sẻ connection, query đã lưu và mật khẩu. Server của TablePro đọc được connection và query. Chỉ mật khẩu được mã hóa đầu cuối."
+            "tablepro": "Thuộc gói Team, trên Mac và Windows. Team Library chia sẻ connection, query đã lưu và mật khẩu, được mã hóa đầu cuối. Với nhóm tạo từ trước, server đọc được connection và query cho tới khi chủ sở hữu bật mã hóa."
         },
         "scheduler": {
             "label": "Lập lịch tác vụ",
@@ -62,7 +62,7 @@
         "intro": "",
         "items": [
             {
-                "text": "Các vault của TablePlus Cloud được mã hóa đầu cuối, nên server của họ không đọc được connection, SQL hay Metrics Board được chia sẻ. Server của TablePro đọc được connection và query trong Team Library.",
+                "text": "Chia sẻ trong nhóm qua TablePlus Cloud dùng được cả trên Linux. Team Library chỉ có trên Mac và Windows.",
                 "cite": [
                     "cells.sharing"
                 ],

@@ -68,7 +68,7 @@ const facts: TableProFacts = {
     macArchitectures: ['arm64', 'x86_64'],
     macUniversal: true,
     starter: { monthly: 5, yearly: 40, lifetime: 80, activations: 3 },
-    team: { monthly: 12, yearly: 120, minSeats: 2 },
+    team: { monthly: 12, yearly: 99, minSeats: 2 },
     iosFree: true,
     licence: 'AGPL-3.0',
     featuredEngines: ['PostgreSQL', 'MySQL'],

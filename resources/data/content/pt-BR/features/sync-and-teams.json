@@ -66,19 +66,23 @@
             ],
             "title": "Team Catalog e Team Library",
             "text": [
-                "O Team Catalog publica arquivos de conexão sem senhas em uma pasta que você compartilha, e os colegas a adicionam como Linked Folder. A Team Library publica conexões e consultas salvas no servidor do TablePro: membros com vaga baixam as mudanças ao iniciar e a cada 15 minutos, e veem quem alterou cada consulta por último. O servidor pode ler a biblioteca, incluindo hosts e SQL. Só as senhas dela são criptografadas de ponta a ponta, com a chave da equipe."
+                "O Team Catalog publica arquivos de conexão sem senhas em uma pasta que você compartilha, e os colegas a adicionam como Linked Folder. A Team Library publica conexões e consultas salvas no servidor do TablePro: membros com vaga baixam as mudanças ao iniciar e a cada 15 minutos, e veem quem alterou cada consulta por último. A biblioteca é criptografada de ponta a ponta com a chave da equipe: só os colegas confirmados por um proprietário ou administrador podem abri-la, e o servidor não."
             ],
             "paid": [
                 "team-catalog",
                 "team-library"
             ],
             "notes": [
-                "O Team Catalog está no Mac, e a Team Library, no Mac e no Windows. O computador de um colega abre as senhas quando um proprietário ou administrador confirma as chaves dele."
+                "O Team Catalog está no Mac, e a Team Library, no Mac e no Windows. Equipes novas já começam criptografadas. Em uma equipe anterior, o servidor pode ler tudo, exceto as senhas, até o proprietário ativar a criptografia, e isso não pode ser desfeito."
             ],
             "links": [
                 {
                     "label": "O que a Team Library envia",
                     "href": "/privacy#library"
+                },
+                {
+                    "label": "O que o servidor ainda vê",
+                    "href": "/security#team-library"
                 }
             ],
             "docs": "/account/team#share-a-connection",

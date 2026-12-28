@@ -1,7 +1,7 @@
 {
     "seo": {
         "title": "TablePro para equipos",
-        "description": "Comparte conexiones y consultas guardadas con tu equipo, con las contraseñas cifradas de extremo a extremo. Precio por puesto, con pago mensual o anual y factura para tu empresa."
+        "description": "Comparte conexiones, consultas guardadas y contraseñas con tu equipo, cifradas de extremo a extremo. Precio por puesto, con pago mensual o anual y factura para tu empresa."
     },
     "og": {
         "kicker": "Team",
@@ -10,7 +10,7 @@
     "breadcrumb": "Para equipos",
     "header": {
         "title": "TablePro para equipos",
-        "lead": "Comparte conexiones y consultas guardadas con tu equipo, con las contraseñas cifradas de extremo a extremo. Cada puesto incluye Pro y tu empresa recibe una factura.",
+        "lead": "Comparte conexiones, consultas guardadas y contraseñas con tu equipo, cifradas de extremo a extremo. Cada puesto incluye Pro y tu empresa recibe una factura.",
         "pricing": "Ver precios de Team",
         "docs": "Cómo funciona Team"
     },
@@ -27,7 +27,7 @@
         "team": {
             "title": "Team añade",
             "items": [
-                { "name": "Team Library", "text": "Los administradores y editores publican conexiones y consultas guardadas, y cada miembro las encuentra en la barra lateral." },
+                { "name": "Team Library", "text": "Los administradores y editores publican conexiones y consultas guardadas, y cada miembro confirmado las encuentra en la barra lateral." },
                 { "name": "Team Catalog", "text": "Archivos de conexión sin contraseñas en una carpeta que tu equipo ya comparte, como un repositorio Git." }
             ],
             "link": "Cómo se comparte"
@@ -57,8 +57,10 @@
     "data": {
         "title": "Los datos de tu equipo",
         "rows": [
-            { "term": "Contraseñas", "text": "Cifradas de extremo a extremo con la clave del equipo, que recibe cada miembro que confirma un propietario o administrador." },
-            { "term": "Dónde se guarda", "text": "En el servidor de TablePro. La leen los miembros con puesto y también el servidor, salvo las contraseñas." },
+            { "term": "Cifrado", "text": "Los nombres de las conexiones, los servidores, las consultas y las contraseñas se bloquean en tu ordenador. Solo pueden abrirlos los compañeros que confirma un propietario o administrador. Nosotros no." },
+            { "term": "Lo que seguimos viendo", "text": "Cuántos elementos hay y su tamaño, cuándo cambian, quién los cambió y en qué ordenador, qué conexiones tienen contraseña y quién está en el equipo." },
+            { "term": "Un límite por ahora", "text": "Los cambios aún no van firmados por persona. Con la ayuda del servidor, un miembro confirmado podría escribir en nombre de otro." },
+            { "term": "Equipos anteriores", "text": "Los equipos nuevos empiezan cifrados. En uno anterior, el propietario activa el cifrado en la app, y no se puede desactivar. Hasta entonces, el servidor puede leer todo menos las contraseñas." },
             { "term": "Cuando termina el plan", "text": "Lo publicado se conserva hasta que el propietario elimine el equipo." }
         ],
         "security": "Cómo trata TablePro tus datos",
