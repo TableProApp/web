@@ -12196,6 +12196,195 @@
         }
       },
       "legacySource": null
+    },
+    "blog-tablepro-0-93-1": {
+      "kind": "figure",
+      "type": "screenshot",
+      "family": "blog",
+      "ownerRepo": "web",
+      "slot": true,
+      "handoffPriority": "P3",
+      "usedOn": [
+        {
+          "path": "/blog/tablepro-0-93",
+          "section": "figure-1"
+        }
+      ],
+      "aspect": "2432:1368",
+      "priority": false,
+      "theme": "both",
+      "locale": "shared",
+      "mobile": null,
+      "description": {
+        "en": "A psql tab in the connection window, 0.93.0, on the shop demo database.",
+        "vi": "Một tab psql trong cửa sổ connection, 0.93.0, trên database demo shop."
+      },
+      "alt": {
+        "en": "A psql tab next to the orders and products tabs. It shows order counts and revenue by status, then the products table's columns and indexes.",
+        "vi": "Một tab psql cạnh tab orders và products. Tab hiện số order và doanh thu theo status, rồi tới các cột và index của bảng products."
+      },
+      "caption": {
+        "en": "psql in a tab of the Shop connection, next to its tables.",
+        "vi": "psql trong một tab của connection Shop, cạnh các bảng."
+      },
+      "replacement": {
+        "dir": "public/images/blog",
+        "base": "blog-tablepro-0-93-1"
+      },
+      "status": "supplied",
+      "src": {
+        "light": {
+          "widths": [
+            704,
+            1408
+          ],
+          "formats": [
+            "avif",
+            "webp"
+          ],
+          "width": 1408,
+          "height": 792
+        },
+        "dark": {
+          "widths": [
+            704,
+            1408
+          ],
+          "formats": [
+            "avif",
+            "webp"
+          ],
+          "width": 1408,
+          "height": 792
+        }
+      },
+      "legacySource": null
+    },
+    "blog-tablepro-0-93-2": {
+      "kind": "figure",
+      "type": "screenshot",
+      "family": "blog",
+      "ownerRepo": "web",
+      "slot": true,
+      "handoffPriority": "P3",
+      "usedOn": [
+        {
+          "path": "/blog/tablepro-0-93",
+          "section": "figure-2"
+        }
+      ],
+      "aspect": "1558:1074",
+      "priority": false,
+      "theme": "both",
+      "locale": "shared",
+      "mobile": null,
+      "description": {
+        "en": "The Review Changes sheet, 0.93.0, with one edited row selected.",
+        "vi": "Sheet Review Changes, 0.93.0, đang chọn một dòng đã sửa."
+      },
+      "alt": {
+        "en": "The Review Changes sheet with two edited rows and one deleted. Order 5 is selected: status goes from pending to shipped, total from 533.00 to 549.00, with its UPDATE statement below.",
+        "vi": "Sheet Review Changes với hai dòng đã sửa và một dòng bị xóa. Đang chọn order 5: status từ pending thành shipped, total từ 533.00 thành 549.00, bên dưới là câu lệnh UPDATE."
+      },
+      "caption": {
+        "en": "Three changes waiting in orders. The selected row shows its old and new values and its own SQL.",
+        "vi": "Ba thay đổi đang chờ trong orders. Dòng đang chọn hiện giá trị cũ, giá trị mới và SQL của riêng nó."
+      },
+      "replacement": {
+        "dir": "public/images/blog",
+        "base": "blog-tablepro-0-93-2"
+      },
+      "status": "supplied",
+      "src": {
+        "light": {
+          "widths": [
+            704,
+            1408
+          ],
+          "formats": [
+            "avif",
+            "webp"
+          ],
+          "width": 1408,
+          "height": 971
+        },
+        "dark": {
+          "widths": [
+            704,
+            1408
+          ],
+          "formats": [
+            "avif",
+            "webp"
+          ],
+          "width": 1408,
+          "height": 971
+        }
+      },
+      "legacySource": null
+    },
+    "blog-tablepro-0-93-3": {
+      "kind": "figure",
+      "type": "screenshot",
+      "family": "blog",
+      "ownerRepo": "web",
+      "slot": true,
+      "handoffPriority": "P3",
+      "usedOn": [
+        {
+          "path": "/blog/tablepro-0-93",
+          "section": "figure-3"
+        }
+      ],
+      "aspect": "1502:1246",
+      "priority": false,
+      "theme": "both",
+      "locale": "shared",
+      "mobile": null,
+      "description": {
+        "en": "The Copy To sheet, 0.93.0, with its target chosen.",
+        "vi": "Sheet Copy To, 0.93.0, đã chọn target."
+      },
+      "alt": {
+        "en": "The Copy To sheet. On the left, four choices with Structure and data selected, and the target Analytics. On the right, four tables, all ticked.",
+        "vi": "Sheet Copy To. Bên trái có bốn lựa chọn, đang chọn Structure and data, và target là Analytics. Bên phải là bốn bảng, tất cả đã tick."
+      },
+      "caption": {
+        "en": "Four tables from Shop, going to the Analytics connection.",
+        "vi": "Bốn bảng từ Shop, copy sang connection Analytics."
+      },
+      "replacement": {
+        "dir": "public/images/blog",
+        "base": "blog-tablepro-0-93-3"
+      },
+      "status": "supplied",
+      "src": {
+        "light": {
+          "widths": [
+            704,
+            1408
+          ],
+          "formats": [
+            "avif",
+            "webp"
+          ],
+          "width": 1408,
+          "height": 1168
+        },
+        "dark": {
+          "widths": [
+            704,
+            1408
+          ],
+          "formats": [
+            "avif",
+            "webp"
+          ],
+          "width": 1408,
+          "height": 1168
+        }
+      },
+      "legacySource": null
     }
   }
 }

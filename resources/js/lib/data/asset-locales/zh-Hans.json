@@ -1136,5 +1136,29 @@
         "caption": {
             "en": "Seven tables of one database, with the foreign keys between them."
         }
+    },
+    "blog-tablepro-0-93-1": {
+        "alt": {
+            "en": "A psql tab next to the orders and products tabs. It shows order counts and revenue by status, then the products table's columns and indexes."
+        },
+        "caption": {
+            "en": "psql in a tab of the Shop connection, next to its tables."
+        }
+    },
+    "blog-tablepro-0-93-2": {
+        "alt": {
+            "en": "The Review Changes sheet with two edited rows and one deleted. Order 5 is selected: status goes from pending to shipped, total from 533.00 to 549.00, with its UPDATE statement below."
+        },
+        "caption": {
+            "en": "Three changes waiting in orders. The selected row shows its old and new values and its own SQL."
+        }
+    },
+    "blog-tablepro-0-93-3": {
+        "alt": {
+            "en": "The Copy To sheet. On the left, four choices with Structure and data selected, and the target Analytics. On the right, four tables, all ticked."
+        },
+        "caption": {
+            "en": "Four tables from Shop, going to the Analytics connection."
+        }
     }
 }
