@@ -58,17 +58,25 @@ class Year2026Controller extends Controller
 
         return [
             'date' => $this->day($year['asOf'], Locales::default()),
-            'releases' => number_format($year['releases']['stable']),
-            'computers' => number_format($year['computers']),
-            'downloads' => number_format($downloads['installers'] + $downloads['updates']),
-            'installers' => number_format($downloads['installers']),
-            'updates' => number_format($downloads['updates']),
-            'stars' => number_format($github['stars']),
-            'pullRequests' => number_format($github['pullRequests']),
-            'contributorPullRequests' => number_format($github['contributorPullRequests']),
-            'issues' => number_format($github['issuesClosed']),
-            'contributors' => number_format($github['contributors']),
+            'releases' => $this->rounded($year['releases']['stable']),
+            'computers' => $this->rounded($year['computers']),
+            'downloads' => $this->rounded($downloads['installers'] + $downloads['updates']),
+            'installers' => $this->rounded($downloads['installers']),
+            'updates' => $this->rounded($downloads['updates']),
+            'stars' => $this->rounded($github['stars']),
+            'pullRequests' => $this->rounded($github['pullRequests']),
+            'contributorPullRequests' => $this->rounded($github['contributorPullRequests']),
+            'issues' => $this->rounded($github['issuesClosed']),
+            'contributors' => $this->rounded($github['contributors']),
         ];
+    }
+
+    /**
+     * To two significant digits: 346,087 reads 350,000.
+     */
+    private function rounded(int $count): string
+    {
+        return number_format(round($count, 2 - strlen((string) $count)));
     }
 
     /**
