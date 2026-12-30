@@ -61,6 +61,7 @@ final class StaticPages implements PageFamily
         'landing.security' => 'page',
         'landing.sponsors' => 'page',
         'landing.roadmap' => 'page',
+        'landing.year-2026' => 'page',
         'landing.blog.index' => 'page',
     ];
 

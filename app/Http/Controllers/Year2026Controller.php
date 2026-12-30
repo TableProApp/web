@@ -2,124 +2,162 @@
 
 namespace App\Http\Controllers;
 
+use App\Services\Blog\BlogService;
+use App\Services\Content\SiteFacts;
+use App\Support\Assets\AssetManifest;
 use App\Support\Content\ContentRepository;
+use App\Support\Content\EnginePaths;
 use App\Support\Localization\Locales;
+use Carbon\CarbonImmutable;
+use Illuminate\Support\Arr;
 use Illuminate\Support\Facades\File;
 use Inertia\Inertia;
 use Inertia\Response;
 
 /**
- * `/2026`, in English only: TablePro's first-year review.
+ * `/2026`, in English only: TablePro's first year.
  *
- * The frozen figures are read from `resources/data/wrapped-2026.json`, the
- * engine list from `engines.json` and the platform statuses from
- * `platforms.json`. Active installs is a measured Sparkle figure; the other
- * user-facing numbers (fleet queries, agent %, agent-hours, AI spend) are
- * owner estimates, labelled as such in the copy.
+ * Every number comes from `resources/data/year-2026.json`, which
+ * `scripts/year-2026.py` counts on GitHub and in `engines.json`, except
+ * `computers`, the maintainer's own figure. The page is a
+ * record of one year, so it reads nothing that keeps changing after it.
  */
 class Year2026Controller extends Controller
 {
     public const PAGE = 'year-2026';
 
-    /**
-     * Platforms in release order, then the one on the roadmap, with the status the site already tracks.
-     */
-    private const PLATFORM_ORDER = ['mac', 'ios', 'linux', 'windows', 'android'];
-
-    public function __invoke(ContentRepository $content): Response
+    public function __invoke(ContentRepository $content, BlogService $blog, AssetManifest $assets, SiteFacts $facts): Response
     {
+        $locale = Locales::default();
+        $page = $content->page(self::PAGE, $locale);
+        $year = $this->json('year-2026.json');
+
         return Inertia::render('Year2026', [
-            'content' => $content->page(self::PAGE, Locales::default()),
-            'stats' => $this->stats(),
-            'engines' => $this->engines(),
-            'platforms' => $this->platforms(),
+            'content' => Arr::except($page, ['platforms.items', 'shipped.items']),
+            'numbers' => $this->numbers($year),
+            'releasesByMonth' => $this->releasesByMonth($year, $locale),
+            'platforms' => array_map(
+                fn(array $item): array => [...$item, 'dateFormatted' => $this->day($item['date'], $locale)],
+                $page['platforms']['items'],
+            ),
+            'shipped' => $this->shipped($page['shipped']['items'], $blog, $locale),
+            'databases' => $this->databases($year, $locale),
+            'organizationProfiles' => $facts->organizationProfiles(),
+            'lcpAsset' => $assets->lcpDescriptor('home-hero-mac', $locale),
         ]);
     }
 
     /**
-     * The frozen year's figures.
-     *
-     * @return array<string, mixed>
+     * @param  array<array-key, mixed>  $year
+     * @return array{date: string, releases: string, computers: string, downloads: string, installers: string, updates: string, stars: string, pullRequests: string, contributorPullRequests: string, issues: string, contributors: string}
      */
-    private function stats(): array
+    private function numbers(array $year): array
     {
-        return $this->json('wrapped-2026.json');
+        $github = $year['github'];
+        $downloads = $year['downloads'];
+
+        return [
+            'date' => $this->day($year['asOf'], Locales::default()),
+            'releases' => number_format($year['releases']['stable']),
+            'computers' => number_format($year['computers']),
+            'downloads' => number_format($downloads['installers'] + $downloads['updates']),
+            'installers' => number_format($downloads['installers']),
+            'updates' => number_format($downloads['updates']),
+            'stars' => number_format($github['stars']),
+            'pullRequests' => number_format($github['pullRequests']),
+            'contributorPullRequests' => number_format($github['contributorPullRequests']),
+            'issues' => number_format($github['issuesClosed']),
+            'contributors' => number_format($github['contributors']),
+        ];
     }
 
     /**
-     * Every published engine, name and category, in data order.
+     * From the first month with a release to December.
      *
-     * @return list<array{name: string, category: string}>
+     * @param  array<array-key, mixed>  $year
+     * @return list<array{month: string, short: string, name: string, count: int}>
      */
-    private function engines(): array
+    private function releasesByMonth(array $year, string $locale): array
     {
-        $engines = [];
+        $months = collect($year['releases']['byMonth'])->skipUntil(fn(int $count): bool => $count > 0);
 
-        foreach ($this->json('engines.json') as $engine) {
-            if (! is_array($engine) || ($engine['state'] ?? null) !== 'published') {
-                continue;
-            }
-
-            $name = $engine['name'] ?? null;
-            $category = $engine['category'] ?? null;
-
-            if (! is_string($name) || ! is_string($category)) {
-                continue;
-            }
-
-            $engines[] = ['name' => $name, 'category' => $category];
-        }
-
-        return $engines;
+        return $months->map(fn(int $count, string $month): array => [
+            'month' => $month,
+            'short' => $this->month($month, $locale, 'MMM'),
+            'name' => $this->month($month, $locale, 'MMMM'),
+            'count' => $count,
+        ])->values()->all();
     }
 
     /**
-     * The platforms in milestone order: status from platforms.json (Android
-     * from the wrapped file, as it ships no build yet), date from the wrapped
-     * file's milestones.
+     * Each highlight with the date and address of the post that announced it.
      *
-     * @return list<array{id: string, status: string, date: string|null}>
+     * @param  list<array{post: string, asset: string, title: string, text: string}>  $items
+     * @return list<array{asset: string, title: string, text: string, date: string, dateFormatted: string, url: string}>
      */
-    private function platforms(): array
+    private function shipped(array $items, BlogService $blog, string $locale): array
     {
-        $statuses = [];
+        $shipped = [];
 
-        foreach ($this->json('platforms.json')['platforms'] ?? [] as $platform) {
-            if (is_array($platform) && is_string($platform['id'] ?? null) && is_string($platform['status'] ?? null)) {
-                $statuses[$platform['id']] = $platform['status'];
+        foreach ($items as $item) {
+            $post = $blog->find($item['post'], $locale);
+
+            if ($post === null) {
+                continue;
             }
-        }
 
-        $wrapped = $this->json('wrapped-2026.json');
-        $milestones = is_array($wrapped['platformMilestones'] ?? null) ? $wrapped['platformMilestones'] : [];
-        $androidStatus = is_string($wrapped['androidStatus'] ?? null) ? $wrapped['androidStatus'] : 'roadmap';
-
-        $rows = [];
-
-        foreach (self::PLATFORM_ORDER as $id) {
-            $date = $milestones[$id] ?? null;
-
-            $rows[] = [
-                'id' => $id,
-                'status' => $id === 'android' ? $androidStatus : ($statuses[$id] ?? 'roadmap'),
-                'date' => is_string($date) ? $date : null,
+            $shipped[] = [
+                ...Arr::except($item, 'post'),
+                'date' => $post->date->toDateString(),
+                'dateFormatted' => $post->dateFormatted($locale),
+                'url' => $post->url(),
             ];
         }
 
-        return $rows;
+        return $shipped;
     }
 
     /**
-     * A decoded file in `resources/data`, or an empty array when missing or
-     * malformed.
+     * The databases by the month TablePro first supported them.
      *
+     * @param  array<array-key, mixed>  $year
+     * @return list<array{month: string, name: string, engines: list<array{id: string, name: string, path: string|null}>}>
+     */
+    private function databases(array $year, string $locale): array
+    {
+        $byId = EnginePaths::byId(array_values(array_filter($this->json('engines.json'), 'is_array')));
+        $groups = [];
+
+        foreach ($year['enginesByMonth'] as $month => $ids) {
+            $engines = [];
+
+            foreach ($ids as $id) {
+                if (isset($byId[$id])) {
+                    $engines[] = ['id' => $id, 'name' => $byId[$id]['name'], 'path' => EnginePaths::pathFor($byId[$id], $byId)];
+                }
+            }
+
+            $groups[] = ['month' => $month, 'name' => $this->month($month, $locale, 'MMMM'), 'engines' => $engines];
+        }
+
+        return $groups;
+    }
+
+    private function day(string $date, string $locale): string
+    {
+        return CarbonImmutable::parse($date)->locale($locale)->isoFormat('LL');
+    }
+
+    private function month(string $month, string $locale, string $format): string
+    {
+        return CarbonImmutable::parse($month . '-01')->locale($locale)->isoFormat($format);
+    }
+
+    /**
      * @return array<array-key, mixed>
      */
     private function json(string $file): array
     {
-        $path = resource_path('data/' . $file);
-        $data = File::isFile($path) ? json_decode((string) File::get($path), true) : null;
-
-        return is_array($data) ? $data : [];
+        return File::json(resource_path('data/' . $file), JSON_THROW_ON_ERROR);
     }
 }
