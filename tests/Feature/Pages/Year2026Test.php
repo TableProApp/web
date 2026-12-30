@@ -13,46 +13,80 @@ function year2026Data(string $file): array
     return json_decode(File::get(resource_path("data/{$file}")), true, 512, JSON_THROW_ON_ERROR);
 }
 
+function year2026Props(): array
+{
+    $props = [];
+
+    get('/2026')->assertOk()->assertInertia(function (AssertableInertia $page) use (&$props): void {
+        $props = $page->component('Year2026')->toArray()['props'];
+    });
+
+    return $props;
+}
+
 beforeEach(function (): void {
     withoutVite();
 });
 
-it('renders the year in review from local data, asking GitHub for nothing', function (): void {
+it('renders from local data, asking GitHub for nothing', function (): void {
     Http::fake(['api.github.com/*' => Http::response([], 500), 'github.com/*' => Http::response([], 500)]);
 
-    $engines = collect(year2026Data('engines.json'))
-        ->filter(fn(array $engine): bool => ($engine['state'] ?? null) === 'published'
-            && is_string($engine['name'] ?? null)
-            && is_string($engine['category'] ?? null))
-        ->count();
-
-    get('/2026')->assertOk()->assertInertia(fn(AssertableInertia $page) => $page
-        ->component('Year2026')
-        ->where('stats.releases.stable', 89)
-        ->where('engines', fn($list): bool => count($list) === $engines));
+    year2026Props();
 
     Http::assertNotSent(fn(Request $request): bool => str_contains($request->url(), 'github'));
 });
 
-it('reads platform statuses from platforms.json and lists the released ones by date, before the roadmap', function (): void {
-    $statuses = collect(year2026Data('platforms.json')['platforms'])->pluck('status', 'id');
-    $rows = null;
+it('shows the counted numbers, downloads as installers plus updates', function (): void {
+    $year = year2026Data('year-2026.json');
+    $numbers = year2026Props()['numbers'];
 
-    get('/2026')->assertOk()->assertInertia(function (AssertableInertia $page) use (&$rows): void {
-        $rows = collect($page->toArray()['props']['platforms']);
-    });
-
-    $released = $rows->where('status', 'released');
-
-    expect($released->pluck('status', 'id')->all())->toBe($released->mapWithKeys(fn(array $row): array => [$row['id'] => $statuses[$row['id']]])->all())
-        ->and($rows->pluck('id')->all())->toBe(['mac', 'ios', 'linux', 'windows', 'android'])
-        ->and($released->pluck('date')->all())->toBe($released->pluck('date')->sort()->values()->all())
-        ->and($rows->firstWhere('id', 'windows')['date'])->toBe('2026-12-23');
+    expect($numbers['releases'])->toBe(number_format($year['releases']['stable']))
+        ->and($numbers['downloads'])->toBe(number_format($year['downloads']['installers'] + $year['downloads']['updates']))
+        ->and($numbers['pullRequests'])->toBe(number_format($year['github']['pullRequests']));
 });
 
-it('is indexed', function (): void {
+it('charts every stable release from the first month to December', function (): void {
+    $year = year2026Data('year-2026.json');
+    $months = collect(year2026Props()['releasesByMonth']);
+
+    expect($months->sum('count'))->toBe($year['releases']['stable'])
+        ->and($months->first()['month'])->toBe('2026-02')
+        ->and($months->last()['month'])->toBe('2026-12');
+});
+
+it('lists the platforms in the order they came out', function (): void {
+    $platforms = collect(year2026Props()['platforms']);
+
+    expect($platforms->pluck('id')->all())->toBe(['mac', 'ios', 'linux', 'windows'])
+        ->and($platforms->pluck('date')->all())->toBe($platforms->pluck('date')->sort()->values()->all());
+});
+
+it('links every highlight to its post, oldest first', function (): void {
+    $items = year2026Data('content/en/year-2026.json')['shipped']['items'];
+    $shipped = collect(year2026Props()['shipped']);
+
+    expect($shipped)->toHaveCount(count($items))
+        ->and($shipped->pluck('date')->all())->toBe($shipped->pluck('date')->sort()->values()->all());
+
+    $shipped->pluck('url')->each(fn(string $url) => get($url)->assertOk());
+});
+
+it('names each database once, all of them published engines', function (): void {
+    $published = collect(year2026Data('engines.json'))
+        ->filter(fn(mixed $engine): bool => is_array($engine) && ($engine['state'] ?? null) === 'published')
+        ->pluck('id');
+    $recorded = collect(year2026Data('year-2026.json')['enginesByMonth'])->flatten();
+    $shown = collect(year2026Props()['databases'])->pluck('engines')->flatten(1)->pluck('id');
+
+    expect($recorded->duplicates()->all())->toBe([])
+        ->and($recorded->diff($published)->all())->toBe([])
+        ->and($shown->all())->toBe($recorded->all());
+});
+
+it('is indexed and has a card of its own', function (): void {
     get('/2026')->assertOk()->assertInertia(fn(AssertableInertia $page) => $page
-        ->where('seo.robots', 'index, follow'));
+        ->where('seo.robots', 'index, follow')
+        ->where('seo.ogImage.url', fn(string $url): bool => str_contains($url, '/og/page/')));
 });
 
 it('renders in English only', function (): void {
@@ -60,12 +94,4 @@ it('renders in English only', function (): void {
         ->component('Error')
         ->where('suggestion.href', '/2026')
         ->where('suggestion.hreflang', 'en'));
-});
-
-it('labels the build figures and fleet queries as estimates, active installs as measured', function (): void {
-    get('/2026')->assertOk()->assertInertia(fn(AssertableInertia $page) => $page
-        ->where('content.build.estimateTag', 'estimate')
-        ->where('content.users.roughTag', 'rough estimate')
-        ->where('content.users.realTag', 'measured')
-        ->where('stats.metrics.activeInstalls', 40000));
 });

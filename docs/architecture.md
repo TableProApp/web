@@ -10,6 +10,7 @@ database and no credentials: every page is built from markdown in
 /                          homepage
 /download  /ios  /pricing  /faq  /about  /security
 /roadmap                   English only: content/en/roadmap.json (StaticPages::DEFAULT_LOCALE_ONLY)
+/2026                      English only: the first year. Numbers from resources/data/year-2026.json, rewritten by scripts/year-2026.py
 /features  /features/{slug}
 /databases /{database}-client  /{database}-gui
 /compare   /compare/{slug}
@@ -126,9 +127,9 @@ derived, never typed. A feature newer than the oldest Mac build still served
 carries a "0.77"-style label from its `sinceAppVersion`; bumping the floor
 removes every such label at once.
 
-The roadmap is the one page written in English alone, by the owner's choice:
-`StaticPages::DEFAULT_LOCALE_ONLY` keeps it to the default locale, and it is
-the one content file the other locales do not mirror. Its item ids are a
+The roadmap and `/2026` are written in English alone, by the owner's choice:
+`StaticPages::DEFAULT_LOCALE_ONLY` keeps them to the default locale, and the
+other locales do not mirror their content files. The roadmap's item ids are a
 contract with tablepro-cloud, which stores votes under them: `/roadmap.json`
 serves them with their column, status and platforms, the portal links each
 vote back to `/roadmap#{id}`, and `GET /v2/roadmap/votes` answers with them.

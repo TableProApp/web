@@ -1,110 +1,70 @@
 {
     "seo": {
-        "title": "2026 in Review",
-        "description": "A year in review for TablePro: born in December 2025, shipped across four platforms, and built by one person and a team of AI agents.",
+        "title": "TablePro in 2026",
+        "description": "TablePro’s first year: the releases, the platforms, the databases added each month and the features that shipped.",
         "indexable": true
     },
     "og": {
-        "title": "TablePro 2026",
-        "subtitle": "A year in review"
+        "kicker": "2026",
+        "title": "TablePro in 2026"
     },
-    "hero": {
-        "kicker": "TablePro · Year in Review",
-        "metricLabel": "Releases",
-        "metricYear": "in 2026.",
-        "lead": "A year ago TablePro did not exist. The first commit landed on 16 Dec 2025, v0.1.0 went out on 8 Feb 2026, and it has run without a break since. This is its whole first year.",
-        "arc": {
-            "first": "First",
-            "latest": "Latest",
-            "journey": "Journey"
-        }
+    "breadcrumb": "2026",
+    "header": {
+        "title": "TablePro in 2026",
+        "lead": "The first version came out for Mac on February 8. By the end of the year there were native apps for Windows, Linux, iPhone and iPad too."
     },
-    "cadence": {
-        "eyebrow": "01 · Cadence",
-        "unit": "days / build",
-        "note": "A new stable build every few days, all year, with a steady run of betas alongside. Honestly, I didn't think I'd hold that pace this long."
+    "numbers": {
+        "title": "The year in numbers",
+        "tiles": {
+            "releases": "Stable releases for Mac",
+            "downloads": "Mac app downloads, updates included",
+            "stars": "GitHub stars",
+            "pullRequests": "Pull requests merged",
+            "issues": "Issues closed",
+            "contributors": "People who contributed code"
+        },
+        "note": "Counted on GitHub on {date}. The downloads are {installers} installers, Homebrew’s among them, and {updates} updates fetched by the app."
     },
-    "scale": {
-        "eyebrow": "02 · Scale",
-        "meta": "GitHub · 2026",
-        "title": "A whole year, in a handful of numbers.",
-        "commits": "Commits",
-        "prs": "PRs merged",
-        "issues": "Issues closed",
-        "issuesNote": "of {opened} opened",
-        "contributors": "Contributors",
-        "contributorsNote": "people + agents",
-        "locLabel": "lines of code",
-        "locScale": "Swift · Rust · C#"
+    "releases": {
+        "title": "Releases",
+        "body": "In the first months a stable version went out every day or two. A beta channel opened in October, so changes now usually run as a beta first, and stable versions are fewer and larger.",
+        "chart": "Stable releases for Mac by month, 2026",
+        "changelog": "Every release in the changelog"
     },
     "platforms": {
-        "eyebrow": "03 · Multi-platform",
-        "title": "Started on macOS, now across four platforms, with Android on the way.",
-        "status": {
-            "released": "Shipping",
-            "none": "Coming",
-            "beta": "Beta",
-            "roadmap": "Roadmap"
-        },
-        "rows": {
-            "mac": { "desc": "First release", "sub": "v0.1.0, where it all started" },
-            "ios": { "desc": "On iPhone and iPad", "sub": "TablePro for iOS" },
-            "windows": { "desc": "WinUI 3 app on the shared Rust core", "sub": "v0.1.0 on the Microsoft Store" },
-            "linux": { "desc": "GTK 4 build", "sub": "linux-v0.1.0 line" },
-            "android": { "desc": "Kotlin + Compose on the shared core", "sub": "Just added to the roadmap" }
-        }
-    },
-    "engines": {
-        "eyebrow": "04 · Connect to anything",
-        "title": "{count} database engines, reaching nearly everything you run."
-    },
-    "features": {
-        "eyebrow": "05 · Not just more, deeper",
-        "meta": "Big features / 2026",
+        "title": "Platforms",
         "items": [
-            { "index": "F.01", "title": "TablePro Sync", "body": "Connections, history and queries synced across your machines. End-to-end encrypted, with team and self-hosted options." },
-            { "index": "F.02", "title": "Built-in AI", "body": "A choice of model providers, a catalog that updates itself, and MCP that always asks before it runs anything." },
-            { "index": "F.03", "title": "Share links", "body": "Send a query result as a link, with sensitive columns masked. Works from the app and the web." },
-            { "index": "F.04", "title": "Shared Rust core", "body": "One core for Linux, Windows and, in time, macOS. Write a driver once, run it everywhere." }
+            { "id": "mac", "name": "Mac", "date": "2026-02-08", "href": "/mac", "text": "Version 0.1.0, written in Swift with AppKit and SwiftUI." },
+            { "id": "ios", "name": "iPhone and iPad", "date": "2026-09-22", "href": "/blog/tablepro-for-iphone", "text": "On the App Store, free, with every driver built in." },
+            { "id": "linux", "name": "Linux", "date": "2026-12-16", "href": "/blog/tablepro-for-linux-0-1", "text": "A GTK 4 app for apt, dnf and Flatpak, after a public beta from November." },
+            { "id": "windows", "name": "Windows", "date": "2026-12-23", "href": "/blog/tablepro-for-windows-0-1", "text": "A WinUI 3 app in the Microsoft Store, on the same Rust core as Linux." }
         ]
     },
-    "languages": {
-        "eyebrow": "06 · Languages",
-        "title": "A native UI in seven languages, and counting.",
-        "more": "more on the way"
-    },
-    "reach": {
-        "stars": "GitHub stars",
-        "forks": "Forks",
-        "ageValue": "<1",
-        "ageLabel": "year old"
-    },
-    "build": {
-        "eyebrow": "07 · How it was built",
-        "flex": "Honest flex",
-        "title": "One person steering, a team of AI agents doing the rest.",
-        "note": "A pace no ordinary team keeps. This is the part of the year I most want to tell straight: the numbers below are estimates from the real cadence, not measured, so take them as that.",
-        "estimateTag": "estimate",
-        "cards": [
-            { "label": "PRs written by agents", "source": "source: internal" },
-            { "label": "Total agent-hours", "source": "source: internal" },
-            { "label": "AI spend for the year", "source": "source: billing" }
+    "shipped": {
+        "title": "What shipped",
+        "items": [
+            { "post": "tablepro-0-68", "asset": "features-schema-compare-sync", "title": "Compare & Sync", "text": "See how two databases differ and get the script that makes one match the other. You review it before it runs." },
+            { "post": "tablepro-0-69", "asset": "features-data-editing-rewind", "title": "Restore Previous Values", "text": "Take back an edit, a delete or a paste after it was saved. If someone changed the row since, the restore stops." },
+            { "post": "tablepro-0-72", "asset": "features-import-export-backup", "title": "Backups with the database’s own tools", "text": "Back up and restore with pg_dump, mysqldump, mongodump and others, so the files work outside TablePro too." },
+            { "post": "tablepro-0-89", "asset": "features-sync-and-teams-team", "title": "TablePro Sync and Team Library passwords", "text": "Keep connections, saved queries and history the same on your Mac and Windows computers, end-to-end encrypted. Teams share connections with their passwords." },
+            { "post": "tablepro-0-92", "asset": "mac-home-ai-mcp", "title": "Assistant suggestions", "text": "A new conversation with the AI assistant starts with questions built from the tables of your connection." },
+            { "post": "tablepro-0-93", "asset": "features-terminal-client", "title": "Terminal tabs", "text": "Open psql, mysql or an SSH shell in a tab next to your tables, already signed in." }
         ]
     },
-    "users": {
-        "eyebrow": "08 · People",
-        "title": "And in the end: on how many people's machines.",
-        "realTag": "measured",
-        "roughTag": "rough estimate",
-        "cards": [
-            { "label": "Active installs", "source": "source: Sparkle / update server" },
-            { "label": "Fleet queries run", "source": "source: PostHog (opt-in, a lower bound)" }
-        ],
-        "note": "For the record: GitHub asset downloads are driver-plugin zips, not app users. The real numbers live in Sparkle, the Homebrew cask and PostHog."
+    "databases": {
+        "title": "Databases",
+        "body": "The first version opened {first}. By December, TablePro supported {count} databases. Each one is listed under the month it first worked on the Mac.",
+        "link": "All supported databases"
     },
-    "footer": {
-        "end": "See you in",
-        "endYear": "2027.",
-        "signoff": "built by Dat + AI agents"
+    "thanks": {
+        "title": "Thank you",
+        "body": "{contributors} people contributed code, and contributors opened {pullRequests} of the pull requests merged this year. Others reported bugs, tested betas and answered questions. Licenses and sponsors paid for the work.",
+        "contributors": "Contributors on GitHub",
+        "sponsors": "Sponsors"
+    },
+    "closing": {
+        "title": "Next",
+        "sentence": "The roadmap shows what is being built now and what comes after it.",
+        "roadmap": "See the roadmap"
     }
 }

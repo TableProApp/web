@@ -31,7 +31,7 @@ function pageFamilies(): array
         'landing.sponsors' => ['Sponsors', ['content.header.title', 'content.tiers.items.name.benefit', 'organizationProfiles']],
         'landing.roadmap' => ['Roadmap', ['content.promises.items', 'items.0.id', 'items.0.status', 'updated.date', 'activity', 'shipped', 'organizationProfiles']],
         'landing.black-friday' => ['BlackFriday', ['content.hero.title', 'paidFeatures', 'organizationProfiles', 'campaign.phase']],
-        'landing.year-2026' => ['Year2026', ['content.hero.lead', 'stats.releases.stable', 'engines.0.name', 'platforms.0.id']],
+        'landing.year-2026' => ['Year2026', ['content.header.lead', 'numbers.releases', 'releasesByMonth.0.count', 'platforms.0.id', 'shipped.0.url', 'databases.0.engines.0.name', 'organizationProfiles']],
         'landing.privacy' => ['Privacy', ['document.title', 'document.html', 'document.toc']],
         'landing.terms' => ['Terms', ['document.title', 'document.html', 'document.toc']],
         'landing.refundPolicy' => ['RefundPolicy', ['document.title', 'document.html', 'document.toc']],
