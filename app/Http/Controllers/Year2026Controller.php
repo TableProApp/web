@@ -18,7 +18,8 @@ use Inertia\Response;
  * `/2026`, in English only: TablePro's first year.
  *
  * Every number comes from `resources/data/year-2026.json`, which
- * `scripts/year-2026.py` counts on GitHub and in `engines.json`. The page is a
+ * `scripts/year-2026.py` counts on GitHub and in `engines.json`, except
+ * `computers`, the maintainer's own figure. The page is a
  * record of one year, so it reads nothing that keeps changing after it.
  */
 class Year2026Controller extends Controller
@@ -48,7 +49,7 @@ class Year2026Controller extends Controller
 
     /**
      * @param  array<array-key, mixed>  $year
-     * @return array{date: string, releases: string, downloads: string, installers: string, updates: string, stars: string, pullRequests: string, contributorPullRequests: string, issues: string, contributors: string}
+     * @return array{date: string, releases: string, computers: string, downloads: string, installers: string, updates: string, stars: string, pullRequests: string, contributorPullRequests: string, issues: string, contributors: string}
      */
     private function numbers(array $year): array
     {
@@ -58,6 +59,7 @@ class Year2026Controller extends Controller
         return [
             'date' => $this->day($year['asOf'], Locales::default()),
             'releases' => number_format($year['releases']['stable']),
+            'computers' => number_format($year['computers']),
             'downloads' => number_format($downloads['installers'] + $downloads['updates']),
             'installers' => number_format($downloads['installers']),
             'updates' => number_format($downloads['updates']),

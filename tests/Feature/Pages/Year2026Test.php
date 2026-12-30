@@ -42,6 +42,7 @@ it('shows the counted numbers, downloads as installers plus updates', function (
 
     expect($numbers['releases'])->toBe(number_format($year['releases']['stable']))
         ->and($numbers['downloads'])->toBe(number_format($year['downloads']['installers'] + $year['downloads']['updates']))
+        ->and($numbers['computers'])->toBe(number_format($year['computers']))
         ->and($numbers['pullRequests'])->toBe(number_format($year['github']['pullRequests']));
 });
 

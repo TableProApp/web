@@ -16,14 +16,14 @@
     "numbers": {
         "title": "The year in numbers",
         "tiles": {
-            "releases": "Stable releases for Mac",
+            "computers": "Computers TablePro was installed on",
             "downloads": "Mac app downloads, updates included",
+            "releases": "Stable releases for Mac",
             "stars": "GitHub stars",
             "pullRequests": "Pull requests merged",
-            "issues": "Issues closed",
-            "contributors": "People who contributed code"
+            "issues": "Issues closed"
         },
-        "note": "Counted on GitHub on {date}. The downloads are {installers} installers, Homebrew’s among them, and {updates} updates fetched by the app."
+        "note": "The computers are the team’s own rounded figure since the first version. The rest was counted on GitHub on {date}. The downloads are {installers} installers, Homebrew’s among them, and {updates} updates fetched by the app."
     },
     "releases": {
         "title": "Releases",

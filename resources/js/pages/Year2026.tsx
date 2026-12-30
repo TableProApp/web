@@ -57,7 +57,7 @@ interface DatabaseMonth {
 }
 
 type Numbers = Record<
-    'date' | 'releases' | 'downloads' | 'installers' | 'updates' | 'stars' | 'pullRequests' | 'contributorPullRequests' | 'issues' | 'contributors',
+    'date' | 'releases' | 'computers' | 'downloads' | 'installers' | 'updates' | 'stars' | 'pullRequests' | 'contributorPullRequests' | 'issues' | 'contributors',
     string
 >;
 
@@ -71,7 +71,7 @@ interface Year2026Props {
     organizationProfiles: string[];
 }
 
-const TILES = ['releases', 'downloads', 'stars', 'pullRequests', 'issues', 'contributors'] as const;
+const TILES = ['computers', 'downloads', 'releases', 'stars', 'pullRequests', 'issues'] as const;
 
 const BODY = 'text-[1.0625rem] leading-[1.55] tracking-[-0.011em] text-pretty text-foreground';
 const CELL_WINDOW_SIZES = '(min-width: 1280px) 576px, (min-width: 768px) calc(50vw - 48px), calc(100vw - 32px)';
@@ -119,7 +119,7 @@ function ReleaseChart({ months, label }: { months: Month[]; label: string }) {
     );
 }
 
-// `/2026`, in English only: a record of the first year. Every number is counted by scripts/year-2026.py, none is typed.
+// `/2026`, in English only: a record of the first year. scripts/year-2026.py writes every number.
 export default function Year2026({ content, numbers, releasesByMonth, platforms, shipped, databases, organizationProfiles }: Year2026Props) {
     const { canonicalBaseUrl } = usePage().props;
     const { locale, m, fmt, path } = useI18n();
