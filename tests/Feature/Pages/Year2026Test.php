@@ -36,14 +36,24 @@ it('renders from local data, asking GitHub for nothing', function (): void {
     Http::assertNotSent(fn(Request $request): bool => str_contains($request->url(), 'github'));
 });
 
-it('shows the counted numbers, downloads as installers plus updates', function (): void {
+it('rounds the numbers to two digits, downloads as installers plus updates', function (): void {
     $year = year2026Data('year-2026.json');
+    $counts = [
+        'computers' => $year['computers'],
+        'downloads' => $year['downloads']['installers'] + $year['downloads']['updates'],
+        'releases' => $year['releases']['stable'],
+        'stars' => $year['github']['stars'],
+        'pullRequests' => $year['github']['pullRequests'],
+        'issues' => $year['github']['issuesClosed'],
+    ];
     $numbers = year2026Props()['numbers'];
 
-    expect($numbers['releases'])->toBe(number_format($year['releases']['stable']))
-        ->and($numbers['downloads'])->toBe(number_format($year['downloads']['installers'] + $year['downloads']['updates']))
-        ->and($numbers['computers'])->toBe(number_format($year['computers']))
-        ->and($numbers['pullRequests'])->toBe(number_format($year['github']['pullRequests']));
+    foreach ($counts as $id => $count) {
+        $shown = (int) str_replace(',', '', $numbers[$id]);
+
+        expect(rtrim((string) $shown, '0'))->toMatch('/^\d{1,2}$/')
+            ->and(abs($shown - $count) / $count)->toBeLessThanOrEqual(0.05);
+    }
 });
 
 it('charts every stable release from the first month to December', function (): void {
