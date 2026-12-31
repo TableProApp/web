@@ -1,16 +1,16 @@
 import type { Messages } from '../../types.ts';
 
 export default {
-    "name": "Black Friday",
+    "name": "Tahun Baru",
     "banner": {
-        "label": "Promo Black Friday",
+        "label": "Promo Tahun Baru",
         "message": "Diskon {percent}% Pro sekali bayar dan tahunan.",
         "short": "Diskon {percent}% Pro",
         "cta": "Lihat promo",
-        "close": "Tutup pemberitahuan Black Friday",
+        "close": "Tutup pemberitahuan Tahun Baru",
     },
     "offer": {
-        "tag": "Black Friday: diskon {percent}%",
+        "tag": "Tahun Baru: diskon {percent}%",
         "firstYear": "Untuk tahun pertama, lalu {price} per tahun.",
         "listPrice": "Harga normal {price}",
     },
@@ -44,7 +44,7 @@ export default {
         "both": "Lihat kedua penawaran",
         "later": "Nanti saja",
         "footnote": "Pro bulanan dan Team tidak termasuk promo. Harga normal sejak {listPriceSince}.",
-        "card": "Black Friday: diskon {percent}% Pro",
+        "card": "Tahun Baru: diskon {percent}% Pro",
         "cardPrice": "Pro sekali bayar seharga {price}."
     },
 } satisfies Messages['campaign'];

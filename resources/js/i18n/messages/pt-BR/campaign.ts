@@ -1,16 +1,16 @@
 import type { Messages } from '../../types.ts';
 
 export default {
-    "name": "Black Friday",
+    "name": "Ano Novo",
     "banner": {
-        "label": "Promoção de Black Friday",
+        "label": "Oferta de Ano Novo",
         "message": "−{percent}% no Pro, pagamento único e anual.",
         "short": "−{percent}% no Pro",
         "cta": "Veja a oferta",
-        "close": "Fechar o aviso da Black Friday"
+        "close": "Fechar o aviso do Ano Novo"
     },
     "offer": {
-        "tag": "Black Friday: −{percent}%",
+        "tag": "Ano Novo: −{percent}%",
         "firstYear": "No primeiro ano; depois, {price} por ano.",
         "listPrice": "Preço de tabela {price}"
     },
@@ -45,7 +45,7 @@ export default {
         "both": "Ver as duas ofertas",
         "later": "Agora não",
         "footnote": "O Pro mensal e o Team não estão em promoção. Preços normais desde {listPriceSince}.",
-        "card": "Black Friday: −{percent}% no Pro",
+        "card": "Ano Novo: −{percent}% no Pro",
         "cardPrice": "Pro de pagamento único por {price}."
     }
 } satisfies Messages['campaign'];

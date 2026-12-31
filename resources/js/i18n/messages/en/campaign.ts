@@ -1,16 +1,16 @@
 // Positioning "Dated sales": say what it takes off as "% off" and how long is left. Never "save N%", never the regional discount.
 // Display columns (CJK counts two): `name` + `banner.message` + `banner.cta` within 64 from 1024px; below it `name` + `banner.short` + `banner.cta` within 36, to fit 360px.
 export default {
-    name: 'Black Friday',
+    name: 'New Year',
     banner: {
-        label: 'Black Friday sale',
+        label: 'New Year sale',
         message: '{percent}% off Pro, one-time and yearly.',
         short: '{percent}% off Pro',
         cta: 'See the deal',
-        close: 'Close the Black Friday notice',
+        close: 'Close the New Year notice',
     },
     offer: {
-        tag: 'Black Friday: {percent}% off',
+        tag: 'New Year: {percent}% off',
         firstYear: 'For the first year, then {price} a year.',
         listPrice: 'List price {price}',
     },
@@ -43,7 +43,7 @@ export default {
         both: 'See both offers',
         later: 'Not now',
         footnote: 'Pro monthly and Team are not on sale. Regular prices since {listPriceSince}.',
-        card: 'Black Friday: {percent}% off Pro',
+        card: 'New Year: {percent}% off Pro',
         cardPrice: 'Pro one-time for {price}.',
     },
 };

@@ -1,16 +1,16 @@
 import type { Messages } from '../../types.ts';
 
 export default {
-    "name": "Black Friday",
+    "name": "새해",
     "banner": {
-        "label": "Black Friday 할인",
+        "label": "새해 세일",
         "message": "Pro 일회성과 연간 플랜 {percent}% 할인.",
         "short": "Pro {percent}% 할인",
         "cta": "자세히 보기",
-        "close": "Black Friday 알림 닫기",
+        "close": "새해 알림 닫기",
     },
     "offer": {
-        "tag": "Black Friday: {percent}% 할인",
+        "tag": "새해: {percent}% 할인",
         "firstYear": "첫해 가격입니다. 이후에는 연 {price}입니다.",
         "listPrice": "정가 {price}",
     },
@@ -44,7 +44,7 @@ export default {
         "both": "두 가지 혜택 보기",
         "later": "나중에",
         "footnote": "Pro 월간과 Team은 할인 대상이 아닙니다. 정가는 {listPriceSince}부터 적용되었습니다.",
-        "card": "Black Friday: Pro {percent}% 할인",
+        "card": "새해: Pro {percent}% 할인",
         "cardPrice": "Pro 일회성 {price}."
     },
 } satisfies Messages['campaign'];
