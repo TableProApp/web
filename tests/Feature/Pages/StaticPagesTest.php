@@ -166,6 +166,18 @@ it('covers the Windows app in the privacy policy and the terms', function (strin
         ->and($terms)->toContain('Microsoft Store');
 })->with('locales');
 
+// A shared link is readable by us and by whoever holds it, and part of it outlives a revoke.
+it('covers shared links in the privacy policy, with how long they are kept', function (string $locale): void {
+    $privacy = (string) file_get_contents(resource_path("data/legal/{$locale}/privacy.md"));
+    preg_match('/^## [^\n]*\{#summary\}\n\n(.*?)\n\n/ms', $privacy, $summary);
+    preg_match('/^### ([^\n]+) \{#shared-links\}\n\n(.*?)(?=^### )/ms', $privacy, $section);
+    preg_match('/^\| ' . preg_quote($section[1] ?? '-', '/') . ' \|[^|]+\|$/mu', $privacy, $retention);
+
+    expect($summary[1] ?? '')->toContain('](#shared-links)')
+        ->and($section[2] ?? '')->toContain('SQL')->toContain('**Report this link**')->toContain('](#retention)')
+        ->and($retention[0] ?? '')->toMatch('/\b7\D.*\D7\D.*\D180\D/su');
+})->with('locales');
+
 // The sections these anchors named became questions of one FAQ; sites and posts still link them.
 it('keeps every pricing anchor other pages link to, and states each cycle\'s price', function (string $locale): void {
     // A running sale prints its own prices in the plans.

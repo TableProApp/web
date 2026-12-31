@@ -1,14 +1,14 @@
 ---
 title: Kebijakan privasi
 description: Data yang dikumpulkan TablePro, tujuan, penerima, masa penyimpanan, pilihan dan hak Anda.
-updatedAt: "2026-12-25"
+updatedAt: "2027-01-01"
 ---
 
 Kebijakan ini mencakup TablePro untuk Mac, Windows, Linux, iPhone dan iPad; tablepro.app; docs.tablepro.app; serta layanan akun, pembelian, dukungan dan newsletter. [Inventaris teknis](https://docs.tablepro.app/account/privacy) memuat kolom, tujuan jaringan dan kontrol. Kode ada di [repositori publik]({github}). Akun TablePro juga merupakan akun untuk OSMates, jadi kebijakan ini mencakup apa yang dikirim OSMates ke akun itu dan pembelian OSMates. [Kebijakan privasi OSMates](https://osmates.com/privacy) mencakup aplikasi dan situsnya.
 
 ## Ringkasan {#summary}
 
-Kueri dan hasil biasa berjalan antara perangkat dan database Anda. Data penggunaan tidak memuat SQL, baris atau kredensial. Konten yang Anda pilih untuk disinkronkan dengan TablePro Sync atau diterbitkan ke Team Library berbeda: konten itu disimpan di server kami, atau di server organisasi Anda bila Anda memakainya. Konten TablePro Sync dikirim ke sana terenkripsi end-to-end, dan kami tidak dapat membacanya; kami tetap melihat metadata, seperti berapa banyak item dari tiap jenis yang Anda sinkronkan, perkiraan ukurannya dan kapan item itu berubah. Konten Team Library tetap dapat kami baca, kecuali kata sandinya, yang dikirim terenkripsi end-to-end. Konten yang Anda kirim ke dukungan atau bagikan ke AI dan alat eksternal diterima oleh pihak tersebut.
+Kueri dan hasil biasa berjalan antara perangkat dan database Anda. Data penggunaan tidak memuat SQL, baris atau kredensial. Konten yang Anda pilih untuk disinkronkan dengan TablePro Sync atau diterbitkan ke Team Library berbeda: konten itu disimpan di server kami, atau di server organisasi Anda bila Anda memakainya. Konten TablePro Sync dikirim ke sana terenkripsi end-to-end, dan kami tidak dapat membacanya; kami tetap melihat metadata, seperti berapa banyak item dari tiap jenis yang Anda sinkronkan, perkiraan ukurannya dan kapan item itu berubah. Konten Team Library tetap dapat kami baca, kecuali kata sandinya, yang dikirim terenkripsi end-to-end. [Tautan berbagi](#shared-links) juga disimpan di server kami: kami dapat membacanya, dan siapa pun yang memiliki tautannya dapat membukanya, dengan kata sandi bila Anda menetapkannya. Konten yang Anda kirim ke dukungan atau bagikan ke AI dan alat eksternal diterima oleh pihak tersebut.
 
 Data penggunaan Mac, Windows, dan Linux aktif secara bawaan, dengan sakelar untuk mematikannya. Versi Windows hingga 0.1.1 tidak mengirimnya. Aplikasi iPhone/iPad yang dirilis hanya mengirim setelah persetujuan. Analitik langsung dapat dikaitkan dengan akun dan pembelian. Mematikannya tidak menghentikan permintaan akun atau analitik server.
 
@@ -74,6 +74,14 @@ Pengundang memberikan email, peran dan seat. Pemilik/admin melihat nama/email, u
 
 Di Mac dan Windows, menerbitkan ke Team Library mengirim pengaturan koneksi dan kueri tersimpan ke server untuk anggota berizin. Isinya host, port, database, nama pengguna, SSH/SSL, perintah awal, Tunnel Command dan AI. Kueri memuat nama, SQL, kata kunci dan folder. Kami dapat membacanya. Kata sandi koneksi, kata sandi SSH dan rahasia TOTP dikirim terenkripsi end-to-end dengan kunci tim, yang sampai ke anggota setelah pemilik atau admin mengonfirmasi anggota itu; kami menyimpannya sebagai ciphertext. Semua itu hanya dikirim selama tim menyinkronkan kata sandi, dan mematikannya menghapus kata sandi tim yang tersimpan dari server kami. Frasa sandi kunci tetap di komputer Anda. Rahasia yang diketik dalam SQL atau teks bebas lain tidak dihapus dan tetap dapat dibaca. Pustaka menunjukkan pengubah terakhir. Anggota juga melihat kapan kunci anggota lain berubah dan siapa mengonfirmasi siapa. Keluar dari tim tidak menghapus kontennya. Lihat [waktu penghapusan](#retention). Team Catalog menulis file ke folder bersama pilihan Anda.
 
+### Tautan berbagi {#shared-links}
+
+Tautan berbagi menaruh kueri atau hasil di server kami. Siapa pun yang memiliki tautan itu, dan kata sandinya bila Anda menetapkannya, dapat membukanya tanpa akun. Kami menyimpan judul, catatan, jenis database, SQL dan tanggal berakhir yang Anda pilih, serta baris dan nama kolom dari hasil. SQL disimpan meskipun **Hide SQL** aktif. Kolom dihapus atau disamarkan di komputer Anda: nilai kolom yang dihapus tidak pernah sampai ke kami, dan nilai kolom yang disamarkan hanya sebagaimana disisakan penyamaran. Isi tautan tidak terenkripsi end-to-end, dan kami dapat membacanya. Kami menyimpan kata sandinya sebagai hash.
+
+Kami menghitung berapa kali tautan dibuka dan menyimpan waktu tampilan terakhir, tanpa catatan per pengunjung. Log server tetap mencatat alamat IP, user agent dan halaman dari setiap permintaan, seperti di [situs](#website) kami. Tujuan dan dasarnya ialah menyediakan tautan yang Anda buat berdasarkan kontrak.
+
+**Report this link** mengirimkan alasan Anda kepada kami, beserta detail dan email kontak bila Anda memberikannya. Kami menyimpannya untuk meninjau tautan, dengan hash berkunci dari alamat IP Anda sebagai pengganti alamatnya. Formulir memuat Cloudflare Turnstile. Kepentingan sah kami ialah mencegah penyalahgunaan. Lihat [waktu penghapusan](#retention).
+
 ### TablePro Sync {#sync}
 
 TablePro Sync mati sampai Anda memilihnya di aplikasi Mac atau Windows, dan memerlukan Pro, seat Team atau seat di server organisasi Anda. TablePro Sync mengirim apa yang Anda sinkronkan ke server kami, atau ke server organisasi Anda bila Anda masuk ke server itu. Organisasi itu menjalankan servernya dan menentukan berapa lama data disimpan di sana; bagian ini membahas server kami.
@@ -114,7 +122,7 @@ Pesan, lampiran dan diagnostik diterima kami dan layanan pilihan Anda. Isinya da
 
 ### Data di perangkat {#local-data}
 
-Log lokal dan tab tetap di perangkat. Daftar koneksi dan riwayat kueri juga tetap di sana kecuali Anda mengaktifkan [TablePro Sync](#sync), yang mengirim keduanya terenkripsi end-to-end, atau memilih fitur berbagi. Lalu lintas database menuju server pilihan. Kata sandi memakai penyimpanan kredensial platform; TablePro Sync dan Team Library juga mengirimnya, terenkripsi end-to-end. Mac merujuk kunci SSH di lokasi disk. Analitik tidak memuat host, pengguna, SQL, baris atau kredensial. TablePro Sync, Team Library, [integrasi](#integrations) dan dukungan memiliki pengecualian yang dijelaskan.
+Log lokal dan tab tetap di perangkat. Daftar koneksi dan riwayat kueri juga tetap di sana kecuali Anda mengaktifkan [TablePro Sync](#sync), yang mengirim keduanya terenkripsi end-to-end, atau memilih fitur berbagi. Lalu lintas database menuju server pilihan. Kata sandi memakai penyimpanan kredensial platform; TablePro Sync dan Team Library juga mengirimnya, terenkripsi end-to-end. Mac merujuk kunci SSH di lokasi disk. Analitik tidak memuat host, pengguna, SQL, baris atau kredensial. TablePro Sync, Team Library, [tautan berbagi](#shared-links), [integrasi](#integrations) dan dukungan memiliki pengecualian yang dijelaskan.
 
 ### Mac {#mac-app}
 
@@ -253,6 +261,7 @@ Kami belum menetapkan batas bila tabel menyatakan demikian. Menghapus akun tidak
 | Pesanan dan notifikasi penyedia | Pesanan pajak/akuntansi tanpa batas. Tautan akun/email dihapus. Peristiwa {merchant}, Amazon SES dan Apple tetap; data pribadi pembelian dan penerima/interaksi email dibersihkan untuk akun yang dihapus. |
 | TablePro Sync | Catatan tersinkron dan riwayat kueri disimpan sampai Anda menghapusnya, mengatur ulang kunci atau menghapus akun, termasuk setelah paket berakhir. Item yang dihapus meninggalkan penanda tanpa isinya, sehingga perangkat Anda yang lain juga menghapusnya. Pengaturan ulang kunci yang dimulai kosong menghapus catatan tersinkron dan riwayat Anda. Menghapus akun menghapus semuanya segera, beserta kunci dan perangkat Anda; perubahan Anda pada pustaka tim tetap di tim tanpa nama Anda. Backup menyimpan salinan sebelumnya. |
 | Team Library | Item dihapus mempertahankan versi terakhir untuk sync. Penghapusan tim biasa menghapus pustaka setelah 30 hari, dapat dipulihkan sebelumnya. Menghapus akun pemilik tunggal menghapus keduanya segera. Lisensi berakhir tidak menghapus. |
+| Tautan berbagi | Tautan disimpan sampai tanggal berakhirnya atau sampai dicabut. Mencabut hasil menghapus barisnya segera, kecuali ada laporan tentang tautan itu yang masih terbuka. Sisanya, termasuk SQL, dihapus setelah 7 hari. Tautan kedaluwarsa dihapus beserta barisnya 7 hari setelah kedaluwarsa. Tautan yang kami tarik dihapus setelah 180 hari. Laporan dihapus bersama tautannya. Menghapus akun pembuat menghapus tautan segera. Tautan milik tim yang dihapus segera berhenti berfungsi dan dihapus bersama timnya. Backup menyimpan salinan sebelumnya. |
 | Laporan Mac OSMates | Satu laporan per Mac, diganti oleh setiap laporan baru, dengan jam kedatangannya. Dihapus saat pemilik atau admin tim mengeluarkan Mac atau mematikan laporan, saat anggotanya keluar dari akun atau kehilangan seat, saat paket tim tidak lagi mencakup laporan atau profil menyebut tim lain, dan saat akun atau tim dihapus. Catatan setiap penghapusan (ID perangkat dan tim, alasan dan waktu) disimpan tanpa batas waktu, agar pemulihan menghapus laporan itu lagi. Backup menyimpan salinan sebelumnya. |
 | Autentikasi | Link/kode kedaluwarsa 15 menit, dihapus 7 hari kemudian. Sesi 30 hari. Token kedaluwarsa 90 hari setelah dipakai, dihapus 30 hari kemudian. Job email menyimpan teks biasa sampai pembersihan: sehari setelah kirim atau 7 hari setelah menyerah. |
 | Newsletter | Alamat baru belum dikonfirmasi dihapus setelah 30 hari. Terkonfirmasi/migrasi sampai diminta atau akun dengan alamat itu dihapus. Berhenti tetap menyimpan alamat sebagai berhenti. |

@@ -1,14 +1,14 @@
 ---
 title: Política de privacidade
 description: Dados coletados pelo TablePro, finalidades, destinatários, retenção, escolhas e direitos.
-updatedAt: "2026-12-25"
+updatedAt: "2027-01-01"
 ---
 
 Esta política cobre TablePro para Mac, Windows, Linux, iPhone e iPad; tablepro.app; docs.tablepro.app; e serviços de conta, compras, suporte e newsletter. O [inventário técnico](https://docs.tablepro.app/account/privacy) lista campos, destinos e controles. O código está no [repositório público]({github}). A conta TablePro também é a conta do OSMates, então esta política cobre o que o OSMates envia a ela e as compras do OSMates. A [política de privacidade do OSMates](https://osmates.com/privacy) cobre o app e o site dele.
 
 ## Resumo {#summary}
 
-Consultas e resultados comuns passam entre seu dispositivo e seu banco de dados. Dados de uso não contêm SQL, linhas ou credenciais. Conteúdo que você escolhe sincronizar com o TablePro Sync ou publicar na Team Library é diferente: é armazenado no nosso servidor, ou no da sua organização, se você usar um. O conteúdo do TablePro Sync vai para lá com criptografia ponta a ponta, e não podemos lê-lo; ainda vemos metadados, como quantos itens de cada tipo você sincroniza, o tamanho aproximado deles e quando mudam. O conteúdo da Team Library continua legível para nós, exceto as senhas, que vão com criptografia ponta a ponta. Conteúdo enviado ao suporte ou compartilhado com IA e ferramentas externas chega a esses destinatários.
+Consultas e resultados comuns passam entre seu dispositivo e seu banco de dados. Dados de uso não contêm SQL, linhas ou credenciais. Conteúdo que você escolhe sincronizar com o TablePro Sync ou publicar na Team Library é diferente: é armazenado no nosso servidor, ou no da sua organização, se você usar um. O conteúdo do TablePro Sync vai para lá com criptografia ponta a ponta, e não podemos lê-lo; ainda vemos metadados, como quantos itens de cada tipo você sincroniza, o tamanho aproximado deles e quando mudam. O conteúdo da Team Library continua legível para nós, exceto as senhas, que vão com criptografia ponta a ponta. Os [links compartilhados](#shared-links) também ficam no nosso servidor: podemos lê-los, e qualquer pessoa com o link pode abri-los, com a senha, se você definir uma. Conteúdo enviado ao suporte ou compartilhado com IA e ferramentas externas chega a esses destinatários.
 
 Dados de uso vêm ativados no Mac, Windows e Linux, com opção de desativar. As versões para Windows até a 0.1.1 não enviam nenhum. O app publicado para iPhone e iPad só envia após consentimento. A análise direta pode se ligar à conta e às compras. Desativar não interrompe solicitações da conta ou análises do servidor.
 
@@ -74,6 +74,14 @@ Quem convida fornece e-mail, função e assento. Proprietários e administradore
 
 No Mac e no Windows, publicar na Team Library envia configurações de conexão e consultas salvas ao servidor para membros autorizados. Inclui host, porta, banco, usuário, SSH/SSL, comandos iniciais, Tunnel Command e IA. Consultas incluem nomes, SQL, palavras-chave e pastas. Podemos ler esses dados. A senha da conexão, a senha SSH e o segredo TOTP vão com criptografia ponta a ponta usando a chave da equipe, que chega a um membro quando um proprietário ou administrador o confirma; nós os guardamos como texto criptografado. Eles só vão enquanto a equipe sincroniza senhas, e desativar isso remove do nosso servidor as senhas guardadas da equipe. Frases secretas de chaves ficam no seu computador. Segredos escritos em SQL ou texto livre não são removidos e continuam legíveis. A biblioteca mostra o último autor. Os membros também veem quando as chaves de outro membro mudaram e quem confirmou quem. Sair da equipe não apaga o conteúdo. Veja [prazos de exclusão](#retention). Team Catalog grava arquivos na pasta compartilhada escolhida.
 
+### Links compartilhados {#shared-links}
+
+Um link compartilhado coloca uma consulta ou um resultado no nosso servidor. Qualquer pessoa com o link, e com a senha, se você definir uma, pode abri-lo sem conta. Guardamos título, nota, tipo de banco de dados, SQL e a data de término que você escolhe, além das linhas e dos nomes das colunas de um resultado. O SQL é guardado mesmo com **Hide SQL** ativado. As colunas são removidas ou mascaradas no seu computador: os valores de uma coluna removida nunca chegam até nós, e os de uma coluna mascarada chegam só como a máscara os deixa. O conteúdo de um link não tem criptografia ponta a ponta, e podemos lê-lo. Guardamos a senha como hash.
+
+Contamos quantas vezes um link é aberto e guardamos a hora da última visualização, sem um registro por visitante. Os logs do servidor ainda registram o endereço IP, o user agent e a página de cada solicitação, como nos nossos [sites](#website). A finalidade e a base são fornecer o link que você cria, por contrato.
+
+**Report this link** nos envia seu motivo, com detalhes e um e-mail de contato, se você os informar. Nós os guardamos para analisar o link, com um hash com chave do seu endereço IP no lugar do endereço. O formulário carrega o Cloudflare Turnstile. Nosso interesse legítimo é prevenir abusos. Veja [prazos de exclusão](#retention).
+
 ### TablePro Sync {#sync}
 
 O TablePro Sync fica desativado até você escolhê-lo no app para Mac ou Windows e exige Pro, um assento Team ou um assento no servidor da sua organização. Ele envia o que você sincroniza ao nosso servidor, ou ao servidor da sua organização, se você fez login em um. Essa organização opera o próprio servidor e decide por quanto tempo os dados ficam lá; esta seção cobre o nosso.
@@ -114,7 +122,7 @@ Mensagens, anexos e diagnósticos chegam a nós e ao serviço escolhido. Podem c
 
 ### Dados no dispositivo {#local-data}
 
-Logs locais e abas abertas ficam no dispositivo. Listas de conexões e histórico de consultas também ficam lá, salvo se você ativar o [TablePro Sync](#sync), que os envia com criptografia ponta a ponta, ou escolher um recurso de compartilhamento. Tráfego de banco vai aos seus servidores. Senhas usam o armazenamento de credenciais da plataforma; TablePro Sync e Team Library também as enviam, com criptografia ponta a ponta. Mac referencia chaves SSH onde estão no disco. Análise não inclui hosts, usuários, SQL, linhas ou credenciais. TablePro Sync, Team Library, [integrações](#integrations) e suporte têm as exceções descritas.
+Logs locais e abas abertas ficam no dispositivo. Listas de conexões e histórico de consultas também ficam lá, salvo se você ativar o [TablePro Sync](#sync), que os envia com criptografia ponta a ponta, ou escolher um recurso de compartilhamento. Tráfego de banco vai aos seus servidores. Senhas usam o armazenamento de credenciais da plataforma; TablePro Sync e Team Library também as enviam, com criptografia ponta a ponta. Mac referencia chaves SSH onde estão no disco. Análise não inclui hosts, usuários, SQL, linhas ou credenciais. TablePro Sync, Team Library, [links compartilhados](#shared-links), [integrações](#integrations) e suporte têm as exceções descritas.
 
 ### Mac {#mac-app}
 
@@ -253,6 +261,7 @@ Não fixamos limite onde indicado. Excluir conta não exclui PostHog ou Crisp. E
 | Pedidos e avisos provedores | Pedidos fiscais/contábeis sem limite. Vínculos conta/e-mail removidos. Eventos {merchant}, Amazon SES e Apple ficam; dados pessoais de compra e destinatário/interação de e-mail são limpos para a conta excluída. |
 | TablePro Sync | Registros sincronizados e histórico de consultas ficam até você excluí-los, redefinir suas chaves ou excluir a conta, inclusive após o fim do plano. Item excluído deixa um marcador sem o conteúdo, para que seus outros dispositivos também o excluam. Uma redefinição de chaves que começa sem dados exclui seus registros sincronizados e histórico. Excluir a conta os exclui imediatamente, com suas chaves e dispositivos; suas alterações na biblioteca de uma equipe ficam com a equipe sem seu nome. Backups mantêm cópias anteriores. |
 | Team Library | Item excluído mantém última versão para sync. Exclusão normal de equipe remove biblioteca após 30 dias, restaurável antes. Excluir conta do único proprietário remove ambos imediatamente. Fim da licença não exclui. |
+| Links compartilhados | Um link fica até sua data de término ou até ser revogado. Revogar um resultado exclui suas linhas imediatamente, salvo se houver uma denúncia aberta sobre o link. O restante, incluindo o SQL, é excluído após 7 dias. Um link expirado é excluído com suas linhas 7 dias após expirar. Um link que removemos é excluído após 180 dias. Denúncias são excluídas com o link. Excluir a conta de quem criou o link o exclui imediatamente. Os links de uma equipe excluída param de funcionar imediatamente e são excluídos com a equipe. Backups mantêm cópias anteriores. |
 | Relatórios de Macs do OSMates | Um relatório por Mac, substituído a cada novo, com a hora em que chegou. Excluído quando um proprietário ou administrador da equipe remove o Mac ou desativa os relatórios, quando o membro sai da conta ou perde o assento, quando o plano da equipe não inclui mais relatórios ou o perfil nomeia outra equipe, e quando a conta ou a equipe é excluída. Um registro de cada exclusão (IDs do dispositivo e da equipe, motivo e hora) fica sem prazo, para que uma restauração exclua o relatório de novo. Backups guardam cópias anteriores. |
 | Autenticação | Links/códigos expiram em 15 minutos, excluídos 7 dias depois. Sessões 30 dias. Tokens expiram 90 dias após uso, excluídos 30 depois. Jobs e-mail guardam texto claro até limpeza: um dia após enviar ou 7 após desistir. |
 | Newsletter | Novos endereços não confirmados após 30 dias. Confirmados/migrados até solicitação ou exclusão da conta com o endereço. Cancelar mantém endereço marcado cancelado. |
