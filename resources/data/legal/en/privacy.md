@@ -1,14 +1,14 @@
 ---
 title: Privacy policy
 description: What TablePro collects, why it is used, who receives it, how long it stays, and your choices and rights.
-updatedAt: "2026-12-25"
+updatedAt: "2027-01-01"
 ---
 
 This policy covers TablePro for Mac, Windows, Linux, iPhone and iPad; tablepro.app; docs.tablepro.app; and our account, purchase, support and newsletter services. The [technical inventory](https://docs.tablepro.app/account/privacy) lists app fields, endpoints and controls. The apps' source is in the [public repository]({github}). The TablePro Account is also the account for OSMates, so this policy covers what OSMates sends to it and OSMates purchases. [OSMates' privacy policy](https://osmates.com/privacy) covers its app and website.
 
 ## In brief {#summary}
 
-Ordinary database queries and results travel between your device and your database. Usage data contains no SQL, rows or credentials. Content you choose to sync with TablePro Sync or publish to Team Library is different: it is stored on our server, or your organization's if you use one. TablePro Sync content goes there end-to-end encrypted, and we cannot read it; we still see metadata, such as how many items of each kind you sync, their approximate sizes and when they change. Team Library content stays readable to us, except its passwords, which go there end-to-end encrypted. Content you send to support or share with AI and external tools reaches those recipients.
+Ordinary database queries and results travel between your device and your database. Usage data contains no SQL, rows or credentials. Content you choose to sync with TablePro Sync or publish to Team Library is different: it is stored on our server, or your organization's if you use one. TablePro Sync content goes there end-to-end encrypted, and we cannot read it; we still see metadata, such as how many items of each kind you sync, their approximate sizes and when they change. Team Library content stays readable to us, except its passwords, which go there end-to-end encrypted. [Shared links](#shared-links) are stored on our server too: we can read them, and anyone with the link can open them, with the password if you set one. Content you send to support or share with AI and external tools reaches those recipients.
 
 Usage data from the Mac, Windows and Linux apps is on by default, with an off switch. Windows versions up to 0.1.1 send none. The shipped iPhone and iPad app sends its usage report only after you opt in. Direct app analytics can link to your account and purchases. Turning it off does not stop account traffic or server analytics.
 
@@ -74,6 +74,14 @@ An inviter supplies an email, role and seat choice. Owners and admins see member
 
 On Mac and Windows, publishing to Team Library sends connection settings and saved queries to our server for members with access. Settings include host, port, database, username, SSH/SSL options, startup commands, Tunnel Command and AI settings. Queries include names, SQL text, keywords and folders. We can read these. A connection's password, SSH password and TOTP secret go end-to-end encrypted with the team's key, which reaches a member once an owner or admin confirms them; we store them as ciphertext. They go only while the team syncs passwords, and turning that off removes the team's stored passwords from our server. Key passphrases stay on your computer. Secrets typed into SQL or other free text are not removed and stay readable. The library shows who last changed an item. Members also see when another member's keys changed and who confirmed whom. Leaving a team does not by itself erase its shared content. See [deletion timing](#retention). Team Catalog instead writes files to a shared folder you choose.
 
+### Shared links {#shared-links}
+
+A shared link puts a query or a result on our server. Anyone with the link, and its password if you set one, can open it without an account. We store its title, note, database type, SQL and the end date you choose, and a result's rows and column names. The SQL is stored even when **Hide SQL** is on. Columns are removed or masked on your computer: the values of a removed column never reach us, and those of a masked one only as the mask leaves them. A link's content is not end-to-end encrypted, and we can read it. We store the password as a hash.
+
+We count how often a link is opened and keep the time of the last view, with no record per visitor. Server logs still record the IP address, user agent and page of each request, as on our [websites](#website). The purpose and basis are providing the link you create, under contract.
+
+**Report this link** sends us your reason, with details and a contact email if you give them. We keep them to review the link, with a keyed hash of your IP address instead of the address. The form loads Cloudflare Turnstile. Our legitimate interest is preventing abuse. See [deletion timing](#retention).
+
 ### TablePro Sync {#sync}
 
 TablePro Sync is off until you choose it in the Mac or Windows app, and needs Pro, a Team seat or a seat on your organization's server. It sends what you sync to our server, or to your organization's server if you signed in to one. That organization runs its server and decides how long data stays there; this section covers ours.
@@ -114,7 +122,7 @@ Messages, attachments and diagnostics you send reach us and the support service 
 
 ### Data on your device {#local-data}
 
-Local logs and open tabs stay on the device. Connection lists and query history stay there too unless you turn on [TablePro Sync](#sync), which sends them end-to-end encrypted, or choose a sharing feature. Database traffic goes to your chosen servers. Passwords use the platform's credential store; TablePro Sync and Team Library also send them, end-to-end encrypted. On Mac, SSH keys are referenced where they are on disk. Usage analytics never includes hostnames, usernames, SQL, rows or credentials. TablePro Sync, Team Library, [integrations](#integrations) and support have the exceptions described here.
+Local logs and open tabs stay on the device. Connection lists and query history stay there too unless you turn on [TablePro Sync](#sync), which sends them end-to-end encrypted, or choose a sharing feature. Database traffic goes to your chosen servers. Passwords use the platform's credential store; TablePro Sync and Team Library also send them, end-to-end encrypted. On Mac, SSH keys are referenced where they are on disk. Usage analytics never includes hostnames, usernames, SQL, rows or credentials. TablePro Sync, Team Library, [shared links](#shared-links), [integrations](#integrations) and support have the exceptions described here.
 
 ### Mac {#mac-app}
 
@@ -253,6 +261,7 @@ We have not set a time limit where the table says so. Deleting an account does n
 | Orders and provider notifications | Orders stay for tax/accounting, without a set time limit. Deletion removes account/email links. {merchant}, Amazon SES and Apple event records remain; personal purchase details and email recipient/engagement details are scrubbed for the deleted account. |
 | TablePro Sync | Synced records and query history stay until you delete them, reset your keys or delete your account, including after your plan ends. A deleted item leaves a marker without its content, so your other devices delete it too. A key reset that starts empty deletes your synced records and history. Deleting your account deletes them, with your keys and devices, at once; your changes to a team's library stay with the team without your name. Backups keep earlier copies. |
 | Team Library | A deleted item keeps its last version for sync. Ordinary team deletion removes its library after 30 days, during which it is restorable. Deleting its sole owner's account removes the team and library at once. A license ending does not delete the library. |
+| Shared links | A link stays until its end date or until it is revoked. Revoking a result deletes its rows at once, unless a report about the link is open. The rest, SQL included, is deleted after 7 days. An expired link is deleted with its rows 7 days after it expires. A link we remove is deleted after 180 days. Reports are deleted with their link. Deleting the creator's account deletes the link at once. A deleted team's links stop working at once and are deleted with the team. Backups keep earlier copies. |
 | OSMates Mac reports | One report per Mac, replaced by each new one, with the hour it arrived. Deleted when an owner or admin of the team removes the Mac or turns reports off, when its member signs out or loses the seat, when the team's plan no longer includes reports or the profile names another team, and when the account or team is deleted. A record of each deletion (device and team IDs, reason and time) stays without a time limit, so a restore deletes the report again. Backups keep earlier copies. |
 | Authentication | Sign-in links/codes expire after 15 minutes and are deleted 7 days later. Portal sessions last 30 days. App tokens expire 90 days after last use and are deleted 30 days later. Email jobs retain plain-text codes/links until cleanup: a day after sending, or 7 days after giving up. |
 | Newsletter | Unconfirmed new addresses are deleted after 30 days. Confirmed and migrated addresses stay until deletion on request or deletion of the account using that address. Unsubscribe keeps the address marked unsubscribed. |
