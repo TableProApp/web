@@ -1,16 +1,16 @@
 import type { Messages } from '../../types.ts';
 
 export default {
-    "name": "Black Friday",
+    "name": "新年",
     "banner": {
-        "label": "Black Friday 优惠",
+        "label": "新年促销",
         "message": "Pro 一次性和年付方案享 {percent}% 折扣。",
         "short": "Pro {percent}% 折扣",
         "cta": "查看优惠",
-        "close": "关闭 Black Friday 通知",
+        "close": "关闭新年通知",
     },
     "offer": {
-        "tag": "Black Friday：{percent}% 折扣",
+        "tag": "新年：{percent}% 折扣",
         "firstYear": "此为首年价格，之后每年 {price}。",
         "listPrice": "原价 {price}",
     },
@@ -44,7 +44,7 @@ export default {
         "both": "查看两种优惠",
         "later": "以后再说",
         "footnote": "Pro 月付和 Team 不参加此次优惠。原价自 {listPriceSince} 起执行。",
-        "card": "Black Friday：Pro {percent}% 折扣",
+        "card": "新年：Pro {percent}% 折扣",
         "cardPrice": "Pro 一次性 {price}。"
     },
 } satisfies Messages['campaign'];

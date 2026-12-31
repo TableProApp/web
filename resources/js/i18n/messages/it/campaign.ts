@@ -1,16 +1,16 @@
 import type { Messages } from '../../types.ts';
 
 export default {
-    "name": "Black Friday",
+    "name": "Capodanno",
     "banner": {
-        "label": "Promozione Black Friday",
+        "label": "Offerta di Capodanno",
         "message": "−{percent}% su Pro, una tantum e annuale.",
         "short": "−{percent}% su Pro",
         "cta": "Vedi l’offerta",
-        "close": "Chiudi l’avviso del Black Friday"
+        "close": "Chiudi l’avviso di Capodanno"
     },
     "offer": {
-        "tag": "Black Friday: −{percent}%",
+        "tag": "Capodanno: −{percent}%",
         "firstYear": "Per il primo anno, poi {price} all’anno.",
         "listPrice": "Prezzo di listino {price}"
     },
@@ -45,7 +45,7 @@ export default {
         "both": "Vedi le due offerte",
         "later": "Non ora",
         "footnote": "Pro mensile e Team non sono in promozione. Prezzi di listino dal {listPriceSince}.",
-        "card": "Black Friday: −{percent}% su Pro",
+        "card": "Capodanno: −{percent}% su Pro",
         "cardPrice": "Pro una tantum a {price}."
     }
 } satisfies Messages['campaign'];

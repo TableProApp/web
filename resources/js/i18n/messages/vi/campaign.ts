@@ -1,16 +1,16 @@
 import type { Messages } from '../../types.ts';
 
 export default {
-    name: 'Black Friday',
+    name: 'Năm Mới',
     banner: {
-        label: 'Ưu đãi Black Friday',
+        label: 'Ưu đãi Năm Mới',
         message: 'Giảm {percent}% gói Pro mua một lần và theo năm.',
         short: 'Giảm {percent}% Pro',
         cta: 'Xem ưu đãi',
-        close: 'Đóng thông báo Black Friday',
+        close: 'Đóng thông báo Năm Mới',
     },
     offer: {
-        tag: 'Black Friday: giảm {percent}%',
+        tag: 'Năm Mới: giảm {percent}%',
         firstYear: 'Cho năm đầu tiên, sau đó {price} mỗi năm.',
         listPrice: 'Giá gốc {price}',
     },
@@ -42,7 +42,7 @@ export default {
         both: 'Xem cả hai ưu đãi',
         later: 'Để sau',
         footnote: 'Pro theo tháng và Team không được giảm giá. Giá thường áp dụng từ {listPriceSince}.',
-        card: 'Black Friday: giảm {percent}% Pro',
+        card: 'Năm Mới: giảm {percent}% Pro',
         cardPrice: 'Pro mua một lần giá {price}.',
     },
 } satisfies Messages['campaign'];
