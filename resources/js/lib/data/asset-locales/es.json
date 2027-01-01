@@ -1200,5 +1200,13 @@
         "caption": {
             "en": "Modules is at the top of the Plugins pane."
         }
+    },
+    "blog-terminal-tabs-6": {
+        "alt": {
+            "en": "Three steps, left to right. psql runs your command and sends back text, colors and cursor moves. libghostty reads that and knows what the screen should show. TablePro draws that screen in a tab, next to your tables."
+        },
+        "caption": {
+            "en": "libghostty ships inside TablePro. You don't need to install Ghostty."
+        }
     }
 }

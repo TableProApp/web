@@ -1,14 +1,24 @@
 ---
 slug: terminal-tabs
-title: "TablePro đã có terminal"
-description: "Vào server bật lại database, gõ lệnh psql, chạy file .sql. Làm ngay trong TablePro, không cần mở app khác."
+title: "Terminal mới của TablePro dùng libghostty"
+description: "Lõi terminal của Ghostty, chạy trong một tab cạnh các bảng. Vào server, gõ lệnh psql, chạy file .sql mà không cần mở app khác."
 date: 2027-01-01
 kind: news
 author: Ngô Quốc Đạt
 tags: [ssh, postgresql, mysql, sql-editor]
 ---
 
-Có những việc query không làm được, như bật lại một database đã tắt. Lúc đó bạn cần terminal, tức là chỗ để gõ lệnh cho máy chạy. Từ bản 0.93, TablePro trên Mac mở terminal thành một tab. Nó mặc định tắt, cách bật ở [cuối bài](#turn-on).
+Có những việc query không làm được, như bật lại một database đã tắt. Lúc đó bạn cần terminal, tức là chỗ để gõ lệnh cho máy chạy.
+
+Từ bản 0.93, TablePro trên Mac mở terminal thành một tab. Nó dùng [libghostty](https://ghostty.org/docs/about), phần lõi của Ghostty, một app terminal mã nguồn mở. Terminal mặc định tắt, cách bật ở [cuối bài](#turn-on).
+
+## libghostty làm gì {#libghostty}
+
+<asset-slot id="blog-terminal-tabs-6"></asset-slot>
+
+Một chương trình như `psql` không chỉ trả về chữ. Nó còn gửi kèm các mã để đổi màu và dời con trỏ. libghostty đọc các mã đó và nhớ màn hình đang hiện gì.
+
+Đây là phần khó của một terminal, và nhóm làm Ghostty đã làm xong rồi. TablePro lo phần còn lại: vẽ màn hình ra, đăng nhập sẵn và đưa bạn vào server.
 
 ## Vào server khi database tắt {#database-down}
 
@@ -49,4 +59,4 @@ Hai điều nên biết trước khi gõ:
 - Lệnh chạy ngay khi bạn nhấn Enter. TablePro không hỏi lại từng lệnh.
 - Connection đang để Read-Only (chỉ xem) không mở được `psql` hay terminal trên server.
 
-Linux và Windows cũng có terminal, chỉ chưa có nút **Open SSH Shell** dưới thông báo lỗi. Phần còn lại nằm trong [docs](https://docs.tablepro.app/mac/terminal) (tiếng Anh).
+Terminal trên Linux và Windows cũng dùng libghostty, chỉ chưa có nút **Open SSH Shell** dưới thông báo lỗi. Phần còn lại nằm trong [docs](https://docs.tablepro.app/mac/terminal) (tiếng Anh).

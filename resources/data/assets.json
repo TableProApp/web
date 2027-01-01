@@ -12812,6 +12812,97 @@
         }
       },
       "legacySource": null
+    },
+    "blog-terminal-tabs-6": {
+      "kind": "figure",
+      "type": "detail",
+      "family": "blog",
+      "ownerRepo": "web",
+      "slot": true,
+      "handoffPriority": "P3",
+      "usedOn": [
+        {
+          "path": "/blog/terminal-tabs",
+          "section": "figure-6"
+        }
+      ],
+      "aspect": "1408:704",
+      "priority": false,
+      "theme": "both",
+      "locale": "per-locale",
+      "mobile": null,
+      "description": {
+        "en": "Diagram: psql sends its output to libghostty, which keeps track of the screen, and TablePro draws it.",
+        "vi": "Sơ đồ: psql gửi kết quả cho libghostty, libghostty theo dõi màn hình, TablePro vẽ ra."
+      },
+      "alt": {
+        "en": "Three steps, left to right. psql runs your command and sends back text, colors and cursor moves. libghostty reads that and knows what the screen should show. TablePro draws that screen in a tab, next to your tables.",
+        "vi": "Ba bước từ trái sang phải. psql chạy lệnh của bạn, trả về chữ, màu và vị trí con trỏ. libghostty đọc những thứ đó và biết màn hình phải hiện gì. TablePro vẽ màn hình đó trong một tab, cạnh các bảng."
+      },
+      "caption": {
+        "en": "libghostty ships inside TablePro. You don't need to install Ghostty.",
+        "vi": "libghostty có sẵn trong TablePro, bạn không cần cài Ghostty."
+      },
+      "replacement": {
+        "dir": "public/images/blog",
+        "base": "blog-terminal-tabs-6"
+      },
+      "status": "supplied",
+      "src": {
+        "en": {
+          "light": {
+            "widths": [
+              704,
+              1408
+            ],
+            "formats": [
+              "avif",
+              "webp"
+            ],
+            "width": 1408,
+            "height": 704
+          },
+          "dark": {
+            "widths": [
+              704,
+              1408
+            ],
+            "formats": [
+              "avif",
+              "webp"
+            ],
+            "width": 1408,
+            "height": 704
+          }
+        },
+        "vi": {
+          "light": {
+            "widths": [
+              704,
+              1408
+            ],
+            "formats": [
+              "avif",
+              "webp"
+            ],
+            "width": 1408,
+            "height": 704
+          },
+          "dark": {
+            "widths": [
+              704,
+              1408
+            ],
+            "formats": [
+              "avif",
+              "webp"
+            ],
+            "width": 1408,
+            "height": 704
+          }
+        }
+      },
+      "legacySource": null
     }
   }
 }
