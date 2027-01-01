@@ -2,7 +2,7 @@
 slug: terminal-tabs
 title: "TablePro đã có terminal"
 description: "Vào server bật lại database, gõ lệnh psql, chạy file .sql. Làm ngay trong TablePro, không cần mở app khác."
-date: 2027-01-02
+date: 2027-01-01
 kind: news
 author: Ngô Quốc Đạt
 tags: [ssh, postgresql, mysql, sql-editor]

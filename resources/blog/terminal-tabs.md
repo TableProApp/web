@@ -2,7 +2,7 @@
 slug: terminal-tabs
 title: "TablePro now has a terminal"
 description: "Get into the server when your database stops, use psql without signing in, and run .sql files that need it, all in a tab next to your tables."
-date: 2027-01-02
+date: 2027-01-01
 kind: news
 author: Ngô Quốc Đạt
 tags: [ssh, postgresql, mysql, sql-editor]
