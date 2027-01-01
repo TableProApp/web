@@ -1,14 +1,24 @@
 ---
 slug: terminal-tabs
-title: "TablePro now has a terminal"
-description: "Get into the server when your database stops, use psql without signing in, and run .sql files that need it, all in a tab next to your tables."
+title: "TablePro's new terminal is built on libghostty"
+description: "The core of the Ghostty terminal, in a tab next to your tables. Get into a server, use psql without signing in, and run .sql files that need it."
 date: 2027-01-01
 kind: news
 author: Ngô Quốc Đạt
 tags: [ssh, postgresql, mysql, sql-editor]
 ---
 
-Some jobs can't be done with a query, like starting a database that has stopped. For those you need a terminal, a window where you type commands for a computer to run. Since version 0.93, TablePro for Mac opens one in a tab. It's off at first, and [the last section](#turn-on) shows how to turn it on.
+Some jobs can't be done with a query, like starting a database that has stopped. For those you need a terminal, a window where you type commands for a computer to run.
+
+Since version 0.93, TablePro for Mac opens one in a tab. It's built on [libghostty](https://ghostty.org/docs/about), the core of the Ghostty terminal app. It's off at first, and [the last section](#turn-on) shows how to turn it on.
+
+## What libghostty does {#libghostty}
+
+<asset-slot id="blog-terminal-tabs-6"></asset-slot>
+
+A program like `psql` sends back more than text. It also sends codes that set colors and move the cursor. libghostty reads those codes and keeps track of what's on screen.
+
+That's the hard part of a terminal, and the people behind Ghostty have already done it. TablePro does the rest: it draws the screen, signs you in and gets you to your server.
 
 ## Fix a database that stopped {#database-down}
 
@@ -49,4 +59,4 @@ Two things to know before you type:
 - A command runs as soon as you press Return. TablePro doesn't ask about each one.
 - A Read-Only connection can't open `psql` or a terminal on the server.
 
-Linux and Windows have a terminal too, just not the **Open SSH Shell** button under the error. Everything else is in [the docs](https://docs.tablepro.app/mac/terminal).
+The terminal is built on libghostty on Linux and Windows too. They just don't have the **Open SSH Shell** button under the error. Everything else is in [the docs](https://docs.tablepro.app/mac/terminal).

@@ -6715,6 +6715,75 @@
                 "dir": "public/images/blog",
                 "base": "blog-terminal-tabs-5"
             }
+        },
+        "blog-terminal-tabs-6": {
+            "kind": "figure",
+            "type": "detail",
+            "slot": true,
+            "aspect": "1408:704",
+            "priority": false,
+            "theme": "both",
+            "locale": "per-locale",
+            "mobile": null,
+            "status": "supplied",
+            "src": {
+                "en": {
+                    "light": {
+                        "widths": [
+                            704,
+                            1408
+                        ],
+                        "formats": [
+                            "avif",
+                            "webp"
+                        ],
+                        "width": 1408,
+                        "height": 704
+                    },
+                    "dark": {
+                        "widths": [
+                            704,
+                            1408
+                        ],
+                        "formats": [
+                            "avif",
+                            "webp"
+                        ],
+                        "width": 1408,
+                        "height": 704
+                    }
+                },
+                "vi": {
+                    "light": {
+                        "widths": [
+                            704,
+                            1408
+                        ],
+                        "formats": [
+                            "avif",
+                            "webp"
+                        ],
+                        "width": 1408,
+                        "height": 704
+                    },
+                    "dark": {
+                        "widths": [
+                            704,
+                            1408
+                        ],
+                        "formats": [
+                            "avif",
+                            "webp"
+                        ],
+                        "width": 1408,
+                        "height": 704
+                    }
+                }
+            },
+            "replacement": {
+                "dir": "public/images/blog",
+                "base": "blog-terminal-tabs-6"
+            }
         }
     }
 }
