@@ -1163,34 +1163,42 @@
     },
     "blog-terminal-tabs-1": {
         "alt": {
-            "vi": "Cửa sổ TablePro báo không kết nối được tới Shop. Bấm Open SSH Shell thì shell mở ngay trong cửa sổ đó, bốn lệnh dọn ổ đĩa đầy và khởi động PostgreSQL, rồi Try Again mở lại bảng products."
+            "vi": "TablePro không kết nối được tới database. Open SSH Shell mở terminal trên server, vài lệnh dọn ổ đĩa đầy và khởi động PostgreSQL. Bấm Try Again thì bảng products hiện lại."
         },
         "caption": {
-            "vi": "Từ lúc báo lỗi tới lúc thấy lại các bảng, trong một cửa sổ. Đoạn chờ đã cắt bớt."
+            "vi": "Database này tắt vì ổ đĩa đầy. Sửa xong trong cùng một cửa sổ."
         }
     },
     "blog-terminal-tabs-2": {
         "alt": {
-            "vi": "Trên máy Mac có ba tab: orders, psql và deploy@shop-db. Cả ba đi qua cùng một kết nối SSH ở port 22. Hai tab đầu tới PostgreSQL ở localhost:5432 trên server, tab thứ ba tới bash."
+            "vi": "TablePro trên máy bạn và một server. Bảng và query không được PostgreSQL trả lời vì nó đang tắt. Open SSH Shell vẫn vào được terminal trên cùng server đó."
         },
         "caption": {
-            "vi": "Port của PostgreSQL vẫn không phải mở ra ngoài."
+            "vi": "Bảng không mở được, nhưng server vẫn cho bạn vào."
         }
     },
     "blog-terminal-tabs-3": {
         "alt": {
-            "vi": "Một tab psql cạnh tab orders và products. Số order theo tuần có mỗi status một cột, còn order lớn nhất hiện mỗi field một dòng."
+            "vi": "Open in psql mở một tab psql cạnh các bảng. Gõ \\dt thì hiện customers, order_items, orders và products, rồi một query tìm các món còn dưới 20 cái."
         },
         "caption": {
-            "vi": "Số order theo tuần với \\crosstabview, rồi một dòng với \\gx."
+            "vi": "Gõ \\dt để xem các bảng."
         }
     },
     "blog-terminal-tabs-4": {
         "alt": {
-            "vi": "Tab psql sau khi chạy refunds.sql: bảng tám khách hàng kèm số lần và số tiền refund, rồi dòng COPY. Thanh bên dưới báo psql thoát với code 0, có nút Run Again và Close Tab."
+            "vi": "Bước 1: file stock.sql trong editor, dòng bắt đầu bằng \\copy được khoanh. Bước 2: sau khi chọn Run File in psql, tab psql liệt kê năm món và kết thúc bằng COPY 12, tức là đã lưu 12 dòng vào products.csv."
         },
         "caption": {
-            "vi": "refunds.sql sau khi chạy xong, file CSV đã nằm trên máy."
+            "vi": "Dấu ~ là thư mục cá nhân của bạn, file products.csv nằm ở đó."
+        }
+    },
+    "blog-terminal-tabs-5": {
+        "alt": {
+            "vi": "Settings của TablePro. Số 1 chỉ mục Plugins ở thanh bên, số 2 chỉ công tắc Terminal trong mục Modules, đang bật."
+        },
+        "caption": {
+            "vi": "Mục Modules nằm ngay đầu trang Plugins."
         }
     }
 }

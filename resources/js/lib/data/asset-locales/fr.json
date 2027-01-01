@@ -1163,34 +1163,42 @@
     },
     "blog-terminal-tabs-1": {
         "alt": {
-            "en": "A TablePro window that couldn't connect to Shop. Open SSH Shell puts a shell in the same window, four commands free the full disk and start PostgreSQL, and Try Again brings back the products table."
+            "en": "TablePro can't connect to a database. Open SSH Shell opens a terminal on the server, where a few commands free the full disk and start PostgreSQL. Try Again brings back the products table."
         },
         "caption": {
-            "en": "From the error to the tables, in one window. Waiting time is cut."
+            "en": "A full disk stopped this database. It took one window to fix."
         }
     },
     "blog-terminal-tabs-2": {
         "alt": {
-            "en": "On the Mac, three tabs: orders, psql and deploy@shop-db. All three go through one SSH connection on port 22. The first two reach PostgreSQL on localhost:5432 of the server, the third reaches bash."
+            "en": "TablePro on a Mac and a server. Tables and queries get no answer from PostgreSQL, which has stopped. Open SSH Shell still reaches a terminal on the same server."
         },
         "caption": {
-            "en": "The port PostgreSQL listens on stays closed to the outside."
+            "en": "Your tables can't load, but the server still lets you in."
         }
     },
     "blog-terminal-tabs-3": {
         "alt": {
-            "en": "A psql tab next to the orders and products tabs. Order counts per week have a column for each status, and the largest order is shown with one field per line."
+            "en": "Open in psql opens a psql tab next to the tables. Typing \\dt lists customers, order_items, orders and products, then a query lists the products with fewer than 20 in stock."
         },
         "caption": {
-            "en": "Orders per week with \\crosstabview, then one row with \\gx."
+            "en": "Type \\dt to see your tables."
         }
     },
     "blog-terminal-tabs-4": {
         "alt": {
-            "en": "A psql tab after refunds.sql ran: a table of eight customers with their refunds and amounts, then the COPY line. A bar below says psql exited with code 0, with Run Again and Close Tab."
+            "en": "Step 1: stock.sql in the editor, with the line that starts with \\copy ringed. Step 2: after Run File in psql, a psql tab lists five products and ends with COPY 12, which means 12 rows were saved to products.csv."
         },
         "caption": {
-            "en": "refunds.sql after it ran, with the CSV already on disk."
+            "en": "The ~ is your home folder, so that's where products.csv goes."
+        }
+    },
+    "blog-terminal-tabs-5": {
+        "alt": {
+            "en": "TablePro's Settings. Number 1 marks Plugins in the sidebar, number 2 marks the Terminal switch under Modules, turned on."
+        },
+        "caption": {
+            "en": "Modules is at the top of the Plugins pane."
         }
     }
 }

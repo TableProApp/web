@@ -6406,33 +6406,61 @@
             "aspect": "1408:880",
             "priority": false,
             "theme": "both",
-            "locale": "shared",
+            "locale": "per-locale",
             "mobile": null,
             "status": "supplied",
             "src": {
-                "light": {
-                    "widths": [
-                        1408
-                    ],
-                    "formats": [
-                        "webp",
-                        "webm",
-                        "mp4"
-                    ],
-                    "width": 1408,
-                    "height": 880
+                "en": {
+                    "light": {
+                        "widths": [
+                            1408
+                        ],
+                        "formats": [
+                            "webp",
+                            "webm",
+                            "mp4"
+                        ],
+                        "width": 1408,
+                        "height": 880
+                    },
+                    "dark": {
+                        "widths": [
+                            1408
+                        ],
+                        "formats": [
+                            "webp",
+                            "webm",
+                            "mp4"
+                        ],
+                        "width": 1408,
+                        "height": 880
+                    }
                 },
-                "dark": {
-                    "widths": [
-                        1408
-                    ],
-                    "formats": [
-                        "webp",
-                        "webm",
-                        "mp4"
-                    ],
-                    "width": 1408,
-                    "height": 880
+                "vi": {
+                    "light": {
+                        "widths": [
+                            1408
+                        ],
+                        "formats": [
+                            "webp",
+                            "webm",
+                            "mp4"
+                        ],
+                        "width": 1408,
+                        "height": 880
+                    },
+                    "dark": {
+                        "widths": [
+                            1408
+                        ],
+                        "formats": [
+                            "webp",
+                            "webm",
+                            "mp4"
+                        ],
+                        "width": 1408,
+                        "height": 880
+                    }
                 }
             },
             "replacement": {
@@ -6510,39 +6538,67 @@
             }
         },
         "blog-terminal-tabs-3": {
-            "kind": "figure",
-            "type": "screenshot",
+            "kind": "video",
+            "type": "video",
             "slot": true,
-            "aspect": "1920:1200",
+            "aspect": "1408:880",
             "priority": false,
             "theme": "both",
-            "locale": "shared",
+            "locale": "per-locale",
             "mobile": null,
             "status": "supplied",
             "src": {
-                "light": {
-                    "widths": [
-                        704,
-                        1408
-                    ],
-                    "formats": [
-                        "avif",
-                        "webp"
-                    ],
-                    "width": 1408,
-                    "height": 880
+                "en": {
+                    "light": {
+                        "widths": [
+                            1408
+                        ],
+                        "formats": [
+                            "webp",
+                            "webm",
+                            "mp4"
+                        ],
+                        "width": 1408,
+                        "height": 880
+                    },
+                    "dark": {
+                        "widths": [
+                            1408
+                        ],
+                        "formats": [
+                            "webp",
+                            "webm",
+                            "mp4"
+                        ],
+                        "width": 1408,
+                        "height": 880
+                    }
                 },
-                "dark": {
-                    "widths": [
-                        704,
-                        1408
-                    ],
-                    "formats": [
-                        "avif",
-                        "webp"
-                    ],
-                    "width": 1408,
-                    "height": 880
+                "vi": {
+                    "light": {
+                        "widths": [
+                            1408
+                        ],
+                        "formats": [
+                            "webp",
+                            "webm",
+                            "mp4"
+                        ],
+                        "width": 1408,
+                        "height": 880
+                    },
+                    "dark": {
+                        "widths": [
+                            1408
+                        ],
+                        "formats": [
+                            "webp",
+                            "webm",
+                            "mp4"
+                        ],
+                        "width": 1408,
+                        "height": 880
+                    }
                 }
             },
             "replacement": {
@@ -6552,9 +6608,78 @@
         },
         "blog-terminal-tabs-4": {
             "kind": "figure",
+            "type": "detail",
+            "slot": true,
+            "aspect": "1408:990",
+            "priority": false,
+            "theme": "both",
+            "locale": "per-locale",
+            "mobile": null,
+            "status": "supplied",
+            "src": {
+                "en": {
+                    "light": {
+                        "widths": [
+                            704,
+                            1408
+                        ],
+                        "formats": [
+                            "avif",
+                            "webp"
+                        ],
+                        "width": 1408,
+                        "height": 990
+                    },
+                    "dark": {
+                        "widths": [
+                            704,
+                            1408
+                        ],
+                        "formats": [
+                            "avif",
+                            "webp"
+                        ],
+                        "width": 1408,
+                        "height": 990
+                    }
+                },
+                "vi": {
+                    "light": {
+                        "widths": [
+                            704,
+                            1408
+                        ],
+                        "formats": [
+                            "avif",
+                            "webp"
+                        ],
+                        "width": 1408,
+                        "height": 990
+                    },
+                    "dark": {
+                        "widths": [
+                            704,
+                            1408
+                        ],
+                        "formats": [
+                            "avif",
+                            "webp"
+                        ],
+                        "width": 1408,
+                        "height": 990
+                    }
+                }
+            },
+            "replacement": {
+                "dir": "public/images/blog",
+                "base": "blog-terminal-tabs-4"
+            }
+        },
+        "blog-terminal-tabs-5": {
+            "kind": "figure",
             "type": "screenshot",
             "slot": true,
-            "aspect": "1920:1200",
+            "aspect": "1408:824",
             "priority": false,
             "theme": "both",
             "locale": "shared",
@@ -6571,7 +6696,7 @@
                         "webp"
                     ],
                     "width": 1408,
-                    "height": 880
+                    "height": 824
                 },
                 "dark": {
                     "widths": [
@@ -6583,12 +6708,12 @@
                         "webp"
                     ],
                     "width": 1408,
-                    "height": 880
+                    "height": 824
                 }
             },
             "replacement": {
                 "dir": "public/images/blog",
-                "base": "blog-terminal-tabs-4"
+                "base": "blog-terminal-tabs-5"
             }
         }
     }

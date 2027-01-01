@@ -1,91 +1,52 @@
 ---
 slug: terminal-tabs
-title: "Database chết, sửa luôn trong TablePro"
-description: "Mở shell trên server khi PostgreSQL chết, mở psql đã đăng nhập sẵn, chạy script có \\copy. Tất cả nằm trong tab, ngay cạnh các bảng."
+title: "TablePro đã có terminal"
+description: "Vào server bật lại database, gõ lệnh psql, chạy file .sql. Làm ngay trong TablePro, không cần mở app khác."
 date: 2027-01-02
 kind: news
 author: Ngô Quốc Đạt
 tags: [ssh, postgresql, mysql, sql-editor]
 ---
 
-Mình làm đầy ổ đĩa của một server test cho tới khi PostgreSQL chết hẳn. Rồi mình sửa nó ngay trong cửa sổ TablePro vừa báo không kết nối được.
+Có những việc query không làm được, như bật lại một database đã tắt. Lúc đó bạn cần terminal, tức là chỗ để gõ lệnh cho máy chạy. Từ bản 0.93, TablePro trên Mac mở terminal thành một tab. Nó mặc định tắt, cách bật ở [cuối bài](#turn-on).
+
+## Vào server khi database tắt {#database-down}
 
 <asset-slot id="blog-terminal-tabs-1"></asset-slot>
 
-Terminal có từ TablePro 0.93. Nó dành cho ba lúc mà query editor không giúp được gì: database chết, bạn cần `psql`, hoặc script của bạn cần `psql`.
-
-## Khi database chết {#database-down}
-
-Nếu connection đi qua SSH, cửa sổ báo lỗi sẽ có nút **Open SSH Shell**. TablePro đăng nhập vào server y như lúc kết nối, nên bạn khỏi phải nhớ host hay đi tìm key.
-
-Server của mình cần bốn lệnh:
-
-```bash
-df -h /data              # đầy 100%
-ls -lh /data/backups     # thủ phạm đây
-sudo rm /data/backups/shop-2026-12-30.dump
-sudo pg_ctlcluster 17 main start
-```
-
-Xong mình bấm **Try Again** ngay phía trên shell. Các bảng hiện lại, còn shell chuyển sang một tab riêng.
-
-Lúc mọi thứ vẫn chạy bình thường, shell này nằm ở **Database > Open SSH Shell**. Nó dùng luôn kết nối SSH mà tunnel đang mở, nên không phải đăng nhập lần hai.
+Database thường chạy trên một máy khác, gọi là server. Database tắt thì server vẫn chạy, nên bạn vẫn vào sửa được.
 
 <asset-slot id="blog-terminal-tabs-2"></asset-slot>
 
-## psql đã đăng nhập sẵn {#psql}
+Bạn bấm **Open SSH Shell** ngay dưới thông báo lỗi để vào server. SSH là cách đăng nhập vào server từ xa. TablePro dùng thông tin SSH đã lưu trong connection, nên bạn không phải nhập lại. Sửa xong, bấm **Try Again**.
 
-**Database > Open in psql** mở `psql` vào đúng database bạn đang xem. Với server test của mình, TablePro đã chạy lệnh này:
+Không thấy nút này thì bạn chưa bật terminal, hoặc connection không dùng [SSH](https://docs.tablepro.app/mac/ssh). Còn nếu bạn không rành lệnh trên server, hãy báo người quản lý nó trước khi xóa gì.
 
-```bash
-psql --host=localhost --port=62599 --username=shop_app --dbname=shop
-```
-
-62599 là đầu tunnel phía máy mình. Lệnh không có password, vì ai dùng chung máy cũng đọc được command line bằng `ps`. Password nằm trong một file chỉ tài khoản của bạn mở được, và file bị xóa khi `psql` thoát.
+## Gõ lệnh psql, khỏi đăng nhập {#psql}
 
 <asset-slot id="blog-terminal-tabs-3"></asset-slot>
 
-`\crosstabview` xoay các status thành cột, còn `\gx` in một order theo chiều dọc, mỗi field một dòng. Đây là lệnh của `psql` chứ không phải SQL, nên query editor có gửi lên server cũng không chạy.
+`psql` là chương trình gõ lệnh của PostgreSQL. Các bài hướng dẫn hay dùng nó, ví dụ gõ `\dt` để xem có những bảng nào. Lệnh này không phải SQL, nên gõ vào chỗ viết query sẽ báo lỗi.
 
-MySQL, MariaDB, SQLite, Redis, MongoDB, ClickHouse, SQL Server và Oracle cũng mở bằng client riêng. Bạn cài client, TablePro tự tìm. Thiếu client nào thì app báo tên client đó.
+Bạn chọn **Database > Open in psql** là gõ được ngay. MySQL, SQLite, Redis và MongoDB cũng có chương trình riêng, ví dụ với MySQL thì menu là **Open in mysql**. Máy chưa cài thì TablePro báo bạn cần cài gì.
 
-## Script chỉ chạy được trong psql {#scripts}
-
-`\copy` cũng vậy. Nó lưu kết quả query thành file trên máy bạn:
-
-```sql
-\set ON_ERROR_STOP on
-\pset border 2
-\pset linestyle unicode
-
-select c.name, count(*) as refunds, sum(o.total) as amount
-from orders o join customers c on c.id = o.customer_id
-where o.status = 'refunded'
-group by c.name order by amount desc limit 8;
-
-\copy (select * from orders where status = 'refunded') to '/tmp/refunds.csv' csv header
-```
-
-Mở script trong query tab rồi chọn **Query > Run File in psql**. Output vẫn còn đó sau khi `psql` thoát, bấm **Run Again** để chạy lại.
+## Chạy file .sql có lệnh psql {#scripts}
 
 <asset-slot id="blog-terminal-tabs-4"></asset-slot>
 
-Nhớ giữ dòng đầu. Không có `ON_ERROR_STOP` thì gặp lỗi `psql` vẫn chạy tiếp, và vẫn thoát với code 0.
+Ai đó gửi bạn một file `.sql`, chạy thì báo lỗi. Nếu trong file có dòng bắt đầu bằng dấu `\`, file đó cần chạy bằng `psql`.
 
-## Đây là terminal thứ hai {#second-terminal}
+Bạn mở file rồi chọn **Query > Run File in psql**. File trong hình tìm các món sắp hết hàng, rồi lưu bảng `products` thành file CSV để mở bằng Excel.
 
-Bản đầu ra tháng 4/2026, một tháng sau mình gỡ. Nó nhận nhầm phím, và [không tìm thấy `psql`](https://github.com/TableProApp/TablePro/issues/1393) trên máy một bạn dùng fish với `libpq` của Homebrew. Gỡ xong thì [có người hỏi terminal đâu rồi](https://github.com/TableProApp/TablePro/issues/1729), vì mình quên xóa nó trên website.
+## Bật terminal {#turn-on}
 
-Bản mới hỏi thẳng login shell của bạn để lấy `PATH`, nên bạn gõ được lệnh nào thì nó tìm thấy lệnh đó. Phần màn hình dựa trên [libghostty-vt](https://github.com/ghostty-org/ghostty), phần của Ghostty lo việc theo dõi terminal đang hiện gì.
+<asset-slot id="blog-terminal-tabs-5"></asset-slot>
 
-## Trước khi bật {#before}
+Bạn vào **Settings > Plugins**, bật **Terminal** ở mục **Modules**.
 
-- Terminal mặc định tắt. Bật **Terminal** ở **Settings > Plugins**, mục **Modules**.
-- Safe Mode chỉ hỏi một lần lúc mở client. Sau đó nó không thấy bạn gõ gì.
-- Connection Read-Only không mở được client hay shell trên server.
-- Đóng tab khi `psql` đang chờ bạn gõ thì transaction đang mở sẽ mất mà không hỏi lại.
-- ClickHouse và MongoDB replica set đi qua tunnel thì không mở được bằng client.
-- Thoát app rồi mở lại thì tab terminal không quay lại.
-- Linux và Windows cũng có terminal tab. Nút trong cửa sổ báo lỗi thì chỉ bản Mac có.
+Hai điều nên biết trước khi gõ:
 
-Phím tắt và các chi tiết khác nằm trong [docs](https://docs.tablepro.app/mac/terminal).
+- Lệnh chạy ngay khi bạn nhấn Enter. TablePro không hỏi lại từng lệnh.
+- Connection đang để Read-Only (chỉ xem) không mở được `psql` hay terminal trên server.
+
+Linux và Windows cũng có terminal, chỉ chưa có nút **Open SSH Shell** dưới thông báo lỗi. Phần còn lại nằm trong [docs](https://docs.tablepro.app/mac/terminal) (tiếng Anh).
