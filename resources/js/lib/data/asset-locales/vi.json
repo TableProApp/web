@@ -1160,5 +1160,45 @@
         "caption": {
             "vi": "Bốn bảng từ Shop, copy sang connection Analytics."
         }
+    },
+    "blog-terminal-tabs-1": {
+        "alt": {
+            "vi": "TablePro không kết nối được tới database. Open SSH Shell mở terminal trên server, vài lệnh dọn ổ đĩa đầy và khởi động PostgreSQL. Bấm Try Again thì bảng products hiện lại."
+        },
+        "caption": {
+            "vi": "Database này tắt vì ổ đĩa đầy. Sửa xong trong cùng một cửa sổ."
+        }
+    },
+    "blog-terminal-tabs-2": {
+        "alt": {
+            "vi": "TablePro trên máy bạn và một server. Bảng và query không được PostgreSQL trả lời vì nó đang tắt. Open SSH Shell vẫn vào được terminal trên cùng server đó."
+        },
+        "caption": {
+            "vi": "Bảng không mở được, nhưng server vẫn cho bạn vào."
+        }
+    },
+    "blog-terminal-tabs-3": {
+        "alt": {
+            "vi": "Open in psql mở một tab psql cạnh các bảng. Gõ \\dt thì hiện customers, order_items, orders và products, rồi một query tìm các món còn dưới 20 cái."
+        },
+        "caption": {
+            "vi": "Gõ \\dt để xem các bảng."
+        }
+    },
+    "blog-terminal-tabs-4": {
+        "alt": {
+            "vi": "Bước 1: file stock.sql trong editor, dòng bắt đầu bằng \\copy được khoanh. Bước 2: sau khi chọn Run File in psql, tab psql liệt kê năm món và kết thúc bằng COPY 12, tức là đã lưu 12 dòng vào products.csv."
+        },
+        "caption": {
+            "vi": "Dấu ~ là thư mục cá nhân của bạn, file products.csv nằm ở đó."
+        }
+    },
+    "blog-terminal-tabs-5": {
+        "alt": {
+            "vi": "Settings của TablePro. Số 1 chỉ mục Plugins ở thanh bên, số 2 chỉ công tắc Terminal trong mục Modules, đang bật."
+        },
+        "caption": {
+            "vi": "Mục Modules nằm ngay đầu trang Plugins."
+        }
     }
 }

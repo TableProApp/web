@@ -12385,6 +12385,433 @@
         }
       },
       "legacySource": null
+    },
+    "blog-terminal-tabs-1": {
+      "kind": "video",
+      "type": "video",
+      "family": "blog",
+      "ownerRepo": "web",
+      "slot": true,
+      "handoffPriority": "P3",
+      "usedOn": [
+        {
+          "path": "/blog/terminal-tabs",
+          "section": "figure-1"
+        }
+      ],
+      "aspect": "1408:880",
+      "priority": false,
+      "theme": "both",
+      "locale": "per-locale",
+      "mobile": null,
+      "description": {
+        "en": "Clip: the Shop connection fails, a shell on its server frees the disk and starts PostgreSQL, and Try Again brings the tables back. Captioned step by step, 0.93.1.",
+        "vi": "Clip: connection Shop báo lỗi, shell trên server dọn ổ đĩa và khởi động PostgreSQL, bấm Try Again thì các bảng hiện lại. Có chú thích từng bước, bản 0.93.1."
+      },
+      "alt": {
+        "en": "TablePro can't connect to a database. Open SSH Shell opens a terminal on the server, where a few commands free the full disk and start PostgreSQL. Try Again brings back the products table.",
+        "vi": "TablePro không kết nối được tới database. Open SSH Shell mở terminal trên server, vài lệnh dọn ổ đĩa đầy và khởi động PostgreSQL. Bấm Try Again thì bảng products hiện lại."
+      },
+      "caption": {
+        "en": "A full disk stopped this database. It took one window to fix.",
+        "vi": "Database này tắt vì ổ đĩa đầy. Sửa xong trong cùng một cửa sổ."
+      },
+      "replacement": {
+        "dir": "public/images/blog",
+        "base": "blog-terminal-tabs-1"
+      },
+      "status": "supplied",
+      "src": {
+        "en": {
+          "light": {
+            "widths": [
+              1408
+            ],
+            "formats": [
+              "webp",
+              "webm",
+              "mp4"
+            ],
+            "width": 1408,
+            "height": 880
+          },
+          "dark": {
+            "widths": [
+              1408
+            ],
+            "formats": [
+              "webp",
+              "webm",
+              "mp4"
+            ],
+            "width": 1408,
+            "height": 880
+          }
+        },
+        "vi": {
+          "light": {
+            "widths": [
+              1408
+            ],
+            "formats": [
+              "webp",
+              "webm",
+              "mp4"
+            ],
+            "width": 1408,
+            "height": 880
+          },
+          "dark": {
+            "widths": [
+              1408
+            ],
+            "formats": [
+              "webp",
+              "webm",
+              "mp4"
+            ],
+            "width": 1408,
+            "height": 880
+          }
+        }
+      },
+      "legacySource": null
+    },
+    "blog-terminal-tabs-2": {
+      "kind": "figure",
+      "type": "detail",
+      "family": "blog",
+      "ownerRepo": "web",
+      "slot": true,
+      "handoffPriority": "P3",
+      "usedOn": [
+        {
+          "path": "/blog/terminal-tabs",
+          "section": "figure-2"
+        }
+      ],
+      "aspect": "1408:704",
+      "priority": false,
+      "theme": "both",
+      "locale": "per-locale",
+      "mobile": null,
+      "description": {
+        "en": "Diagram: the database on a server has stopped, and TablePro can still open a terminal on that server.",
+        "vi": "Sơ đồ: database trên server đã tắt, TablePro vẫn mở được terminal trên server đó."
+      },
+      "alt": {
+        "en": "TablePro on a Mac and a server. Tables and queries get no answer from PostgreSQL, which has stopped. Open SSH Shell still reaches a terminal on the same server.",
+        "vi": "TablePro trên máy bạn và một server. Bảng và query không được PostgreSQL trả lời vì nó đang tắt. Open SSH Shell vẫn vào được terminal trên cùng server đó."
+      },
+      "caption": {
+        "en": "Your tables can't load, but the server still lets you in.",
+        "vi": "Bảng không mở được, nhưng server vẫn cho bạn vào."
+      },
+      "replacement": {
+        "dir": "public/images/blog",
+        "base": "blog-terminal-tabs-2"
+      },
+      "status": "supplied",
+      "src": {
+        "en": {
+          "light": {
+            "widths": [
+              704,
+              1408
+            ],
+            "formats": [
+              "avif",
+              "webp"
+            ],
+            "width": 1408,
+            "height": 704
+          },
+          "dark": {
+            "widths": [
+              704,
+              1408
+            ],
+            "formats": [
+              "avif",
+              "webp"
+            ],
+            "width": 1408,
+            "height": 704
+          }
+        },
+        "vi": {
+          "light": {
+            "widths": [
+              704,
+              1408
+            ],
+            "formats": [
+              "avif",
+              "webp"
+            ],
+            "width": 1408,
+            "height": 704
+          },
+          "dark": {
+            "widths": [
+              704,
+              1408
+            ],
+            "formats": [
+              "avif",
+              "webp"
+            ],
+            "width": 1408,
+            "height": 704
+          }
+        }
+      },
+      "legacySource": null
+    },
+    "blog-terminal-tabs-3": {
+      "kind": "video",
+      "type": "video",
+      "family": "blog",
+      "ownerRepo": "web",
+      "slot": true,
+      "handoffPriority": "P3",
+      "usedOn": [
+        {
+          "path": "/blog/terminal-tabs",
+          "section": "figure-3"
+        }
+      ],
+      "aspect": "1408:880",
+      "priority": false,
+      "theme": "both",
+      "locale": "per-locale",
+      "mobile": null,
+      "description": {
+        "en": "Clip: Open in psql opens a psql tab that's already signed in, then \\dt and a short query run in it. Captioned, 0.93.1.",
+        "vi": "Clip: Open in psql mở tab psql đã đăng nhập sẵn, rồi chạy \\dt và một query ngắn. Có chú thích, bản 0.93.1."
+      },
+      "alt": {
+        "en": "Open in psql opens a psql tab next to the tables. Typing \\dt lists customers, order_items, orders and products, then a query lists the products with fewer than 20 in stock.",
+        "vi": "Open in psql mở một tab psql cạnh các bảng. Gõ \\dt thì hiện customers, order_items, orders và products, rồi một query tìm các món còn dưới 20 cái."
+      },
+      "caption": {
+        "en": "Type \\dt to see your tables.",
+        "vi": "Gõ \\dt để xem các bảng."
+      },
+      "replacement": {
+        "dir": "public/images/blog",
+        "base": "blog-terminal-tabs-3"
+      },
+      "status": "supplied",
+      "src": {
+        "en": {
+          "light": {
+            "widths": [
+              1408
+            ],
+            "formats": [
+              "webp",
+              "webm",
+              "mp4"
+            ],
+            "width": 1408,
+            "height": 880
+          },
+          "dark": {
+            "widths": [
+              1408
+            ],
+            "formats": [
+              "webp",
+              "webm",
+              "mp4"
+            ],
+            "width": 1408,
+            "height": 880
+          }
+        },
+        "vi": {
+          "light": {
+            "widths": [
+              1408
+            ],
+            "formats": [
+              "webp",
+              "webm",
+              "mp4"
+            ],
+            "width": 1408,
+            "height": 880
+          },
+          "dark": {
+            "widths": [
+              1408
+            ],
+            "formats": [
+              "webp",
+              "webm",
+              "mp4"
+            ],
+            "width": 1408,
+            "height": 880
+          }
+        }
+      },
+      "legacySource": null
+    },
+    "blog-terminal-tabs-4": {
+      "kind": "figure",
+      "type": "detail",
+      "family": "blog",
+      "ownerRepo": "web",
+      "slot": true,
+      "handoffPriority": "P3",
+      "usedOn": [
+        {
+          "path": "/blog/terminal-tabs",
+          "section": "figure-4"
+        }
+      ],
+      "aspect": "1408:990",
+      "priority": false,
+      "theme": "both",
+      "locale": "per-locale",
+      "mobile": null,
+      "description": {
+        "en": "Two cropped screenshots: stock.sql with its \\copy line ringed, and the output of Run File in psql, 0.93.1.",
+        "vi": "Hai ảnh cắt: stock.sql với dòng \\copy được khoanh, và output của Run File in psql, bản 0.93.1."
+      },
+      "alt": {
+        "en": "Step 1: stock.sql in the editor, with the line that starts with \\copy ringed. Step 2: after Run File in psql, a psql tab lists five products and ends with COPY 12, which means 12 rows were saved to products.csv.",
+        "vi": "Bước 1: file stock.sql trong editor, dòng bắt đầu bằng \\copy được khoanh. Bước 2: sau khi chọn Run File in psql, tab psql liệt kê năm món và kết thúc bằng COPY 12, tức là đã lưu 12 dòng vào products.csv."
+      },
+      "caption": {
+        "en": "The ~ is your home folder, so that's where products.csv goes.",
+        "vi": "Dấu ~ là thư mục cá nhân của bạn, file products.csv nằm ở đó."
+      },
+      "replacement": {
+        "dir": "public/images/blog",
+        "base": "blog-terminal-tabs-4"
+      },
+      "status": "supplied",
+      "src": {
+        "en": {
+          "light": {
+            "widths": [
+              704,
+              1408
+            ],
+            "formats": [
+              "avif",
+              "webp"
+            ],
+            "width": 1408,
+            "height": 990
+          },
+          "dark": {
+            "widths": [
+              704,
+              1408
+            ],
+            "formats": [
+              "avif",
+              "webp"
+            ],
+            "width": 1408,
+            "height": 990
+          }
+        },
+        "vi": {
+          "light": {
+            "widths": [
+              704,
+              1408
+            ],
+            "formats": [
+              "avif",
+              "webp"
+            ],
+            "width": 1408,
+            "height": 990
+          },
+          "dark": {
+            "widths": [
+              704,
+              1408
+            ],
+            "formats": [
+              "avif",
+              "webp"
+            ],
+            "width": 1408,
+            "height": 990
+          }
+        }
+      },
+      "legacySource": null
+    },
+    "blog-terminal-tabs-5": {
+      "kind": "figure",
+      "type": "screenshot",
+      "family": "blog",
+      "ownerRepo": "web",
+      "slot": true,
+      "handoffPriority": "P3",
+      "usedOn": [
+        {
+          "path": "/blog/terminal-tabs",
+          "section": "figure-5"
+        }
+      ],
+      "aspect": "1408:824",
+      "priority": false,
+      "theme": "both",
+      "locale": "shared",
+      "mobile": null,
+      "description": {
+        "en": "Settings on the Plugins pane with Plugins and the Terminal switch numbered, 0.93.1.",
+        "vi": "Settings ở mục Plugins, có đánh số mục Plugins và công tắc Terminal, bản 0.93.1."
+      },
+      "alt": {
+        "en": "TablePro's Settings. Number 1 marks Plugins in the sidebar, number 2 marks the Terminal switch under Modules, turned on.",
+        "vi": "Settings của TablePro. Số 1 chỉ mục Plugins ở thanh bên, số 2 chỉ công tắc Terminal trong mục Modules, đang bật."
+      },
+      "caption": {
+        "en": "Modules is at the top of the Plugins pane.",
+        "vi": "Mục Modules nằm ngay đầu trang Plugins."
+      },
+      "replacement": {
+        "dir": "public/images/blog",
+        "base": "blog-terminal-tabs-5"
+      },
+      "status": "supplied",
+      "src": {
+        "light": {
+          "widths": [
+            704,
+            1408
+          ],
+          "formats": [
+            "avif",
+            "webp"
+          ],
+          "width": 1408,
+          "height": 824
+        },
+        "dark": {
+          "widths": [
+            704,
+            1408
+          ],
+          "formats": [
+            "avif",
+            "webp"
+          ],
+          "width": 1408,
+          "height": 824
+        }
+      },
+      "legacySource": null
     }
   }
 }
