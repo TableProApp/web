@@ -12385,6 +12385,286 @@
         }
       },
       "legacySource": null
+    },
+    "blog-terminal-tabs-1": {
+      "kind": "video",
+      "type": "video",
+      "family": "blog",
+      "ownerRepo": "web",
+      "slot": true,
+      "handoffPriority": "P3",
+      "usedOn": [
+        {
+          "path": "/blog/terminal-tabs",
+          "section": "figure-1"
+        }
+      ],
+      "aspect": "1408:880",
+      "priority": false,
+      "theme": "both",
+      "locale": "shared",
+      "mobile": null,
+      "description": {
+        "en": "Clip: the Shop connection fails, a shell on its server frees the disk and starts PostgreSQL, and Try Again brings the tables back. 0.93.1.",
+        "vi": "Clip: connection Shop báo lỗi, shell trên server dọn ổ đĩa và khởi động PostgreSQL, bấm Try Again thì các bảng hiện lại. Bản 0.93.1."
+      },
+      "alt": {
+        "en": "A TablePro window that couldn't connect to Shop. Open SSH Shell puts a shell in the same window, four commands free the full disk and start PostgreSQL, and Try Again brings back the products table.",
+        "vi": "Cửa sổ TablePro báo không kết nối được tới Shop. Bấm Open SSH Shell thì shell mở ngay trong cửa sổ đó, bốn lệnh dọn ổ đĩa đầy và khởi động PostgreSQL, rồi Try Again mở lại bảng products."
+      },
+      "caption": {
+        "en": "From the error to the tables, in one window. Waiting time is cut.",
+        "vi": "Từ lúc báo lỗi tới lúc thấy lại các bảng, trong một cửa sổ. Đoạn chờ đã cắt bớt."
+      },
+      "replacement": {
+        "dir": "public/images/blog",
+        "base": "blog-terminal-tabs-1"
+      },
+      "status": "supplied",
+      "src": {
+        "light": {
+          "widths": [
+            1408
+          ],
+          "formats": [
+            "webp",
+            "webm",
+            "mp4"
+          ],
+          "width": 1408,
+          "height": 880
+        },
+        "dark": {
+          "widths": [
+            1408
+          ],
+          "formats": [
+            "webp",
+            "webm",
+            "mp4"
+          ],
+          "width": 1408,
+          "height": 880
+        }
+      },
+      "legacySource": null
+    },
+    "blog-terminal-tabs-2": {
+      "kind": "figure",
+      "type": "detail",
+      "family": "blog",
+      "ownerRepo": "web",
+      "slot": true,
+      "handoffPriority": "P3",
+      "usedOn": [
+        {
+          "path": "/blog/terminal-tabs",
+          "section": "figure-2"
+        }
+      ],
+      "aspect": "1408:704",
+      "priority": false,
+      "theme": "both",
+      "locale": "per-locale",
+      "mobile": null,
+      "description": {
+        "en": "Diagram: a table tab, psql and a server shell share the connection's SSH session.",
+        "vi": "Sơ đồ: tab bảng, psql và shell trên server dùng chung một phiên SSH của connection."
+      },
+      "alt": {
+        "en": "On the Mac, three tabs: orders, psql and deploy@shop-db. All three go through one SSH connection on port 22. The first two reach PostgreSQL on localhost:5432 of the server, the third reaches bash.",
+        "vi": "Trên máy Mac có ba tab: orders, psql và deploy@shop-db. Cả ba đi qua cùng một kết nối SSH ở port 22. Hai tab đầu tới PostgreSQL ở localhost:5432 trên server, tab thứ ba tới bash."
+      },
+      "caption": {
+        "en": "The port PostgreSQL listens on stays closed to the outside.",
+        "vi": "Port của PostgreSQL vẫn không phải mở ra ngoài."
+      },
+      "replacement": {
+        "dir": "public/images/blog",
+        "base": "blog-terminal-tabs-2"
+      },
+      "status": "supplied",
+      "src": {
+        "en": {
+          "light": {
+            "widths": [
+              704,
+              1408
+            ],
+            "formats": [
+              "avif",
+              "webp"
+            ],
+            "width": 1408,
+            "height": 704
+          },
+          "dark": {
+            "widths": [
+              704,
+              1408
+            ],
+            "formats": [
+              "avif",
+              "webp"
+            ],
+            "width": 1408,
+            "height": 704
+          }
+        },
+        "vi": {
+          "light": {
+            "widths": [
+              704,
+              1408
+            ],
+            "formats": [
+              "avif",
+              "webp"
+            ],
+            "width": 1408,
+            "height": 704
+          },
+          "dark": {
+            "widths": [
+              704,
+              1408
+            ],
+            "formats": [
+              "avif",
+              "webp"
+            ],
+            "width": 1408,
+            "height": 704
+          }
+        }
+      },
+      "legacySource": null
+    },
+    "blog-terminal-tabs-3": {
+      "kind": "figure",
+      "type": "screenshot",
+      "family": "blog",
+      "ownerRepo": "web",
+      "slot": true,
+      "handoffPriority": "P3",
+      "usedOn": [
+        {
+          "path": "/blog/terminal-tabs",
+          "section": "figure-3"
+        }
+      ],
+      "aspect": "1920:1200",
+      "priority": false,
+      "theme": "both",
+      "locale": "shared",
+      "mobile": null,
+      "description": {
+        "en": "A psql tab on the Shop connection with a pivoted result and one expanded row, 0.93.1.",
+        "vi": "Tab psql của connection Shop với một kết quả đã xoay cột và một dòng hiện dọc, bản 0.93.1."
+      },
+      "alt": {
+        "en": "A psql tab next to the orders and products tabs. Order counts per week have a column for each status, and the largest order is shown with one field per line.",
+        "vi": "Một tab psql cạnh tab orders và products. Số order theo tuần có mỗi status một cột, còn order lớn nhất hiện mỗi field một dòng."
+      },
+      "caption": {
+        "en": "Orders per week with \\crosstabview, then one row with \\gx.",
+        "vi": "Số order theo tuần với \\crosstabview, rồi một dòng với \\gx."
+      },
+      "replacement": {
+        "dir": "public/images/blog",
+        "base": "blog-terminal-tabs-3"
+      },
+      "status": "supplied",
+      "src": {
+        "light": {
+          "widths": [
+            704,
+            1408
+          ],
+          "formats": [
+            "avif",
+            "webp"
+          ],
+          "width": 1408,
+          "height": 880
+        },
+        "dark": {
+          "widths": [
+            704,
+            1408
+          ],
+          "formats": [
+            "avif",
+            "webp"
+          ],
+          "width": 1408,
+          "height": 880
+        }
+      },
+      "legacySource": null
+    },
+    "blog-terminal-tabs-4": {
+      "kind": "figure",
+      "type": "screenshot",
+      "family": "blog",
+      "ownerRepo": "web",
+      "slot": true,
+      "handoffPriority": "P3",
+      "usedOn": [
+        {
+          "path": "/blog/terminal-tabs",
+          "section": "figure-4"
+        }
+      ],
+      "aspect": "1920:1200",
+      "priority": false,
+      "theme": "both",
+      "locale": "shared",
+      "mobile": null,
+      "description": {
+        "en": "The output of Run File in psql for refunds.sql, with the exit bar below, 0.93.1.",
+        "vi": "Output của Run File in psql với refunds.sql, bên dưới là thanh báo psql đã thoát, bản 0.93.1."
+      },
+      "alt": {
+        "en": "A psql tab after refunds.sql ran: a table of eight customers with their refunds and amounts, then the COPY line. A bar below says psql exited with code 0, with Run Again and Close Tab.",
+        "vi": "Tab psql sau khi chạy refunds.sql: bảng tám khách hàng kèm số lần và số tiền refund, rồi dòng COPY. Thanh bên dưới báo psql thoát với code 0, có nút Run Again và Close Tab."
+      },
+      "caption": {
+        "en": "refunds.sql after it ran, with the CSV already on disk.",
+        "vi": "refunds.sql sau khi chạy xong, file CSV đã nằm trên máy."
+      },
+      "replacement": {
+        "dir": "public/images/blog",
+        "base": "blog-terminal-tabs-4"
+      },
+      "status": "supplied",
+      "src": {
+        "light": {
+          "widths": [
+            704,
+            1408
+          ],
+          "formats": [
+            "avif",
+            "webp"
+          ],
+          "width": 1408,
+          "height": 880
+        },
+        "dark": {
+          "widths": [
+            704,
+            1408
+          ],
+          "formats": [
+            "avif",
+            "webp"
+          ],
+          "width": 1408,
+          "height": 880
+        }
+      },
+      "legacySource": null
     }
   }
 }

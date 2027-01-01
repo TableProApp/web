@@ -1160,5 +1160,37 @@
         "caption": {
             "vi": "Bốn bảng từ Shop, copy sang connection Analytics."
         }
+    },
+    "blog-terminal-tabs-1": {
+        "alt": {
+            "vi": "Cửa sổ TablePro báo không kết nối được tới Shop. Bấm Open SSH Shell thì shell mở ngay trong cửa sổ đó, bốn lệnh dọn ổ đĩa đầy và khởi động PostgreSQL, rồi Try Again mở lại bảng products."
+        },
+        "caption": {
+            "vi": "Từ lúc báo lỗi tới lúc thấy lại các bảng, trong một cửa sổ. Đoạn chờ đã cắt bớt."
+        }
+    },
+    "blog-terminal-tabs-2": {
+        "alt": {
+            "vi": "Trên máy Mac có ba tab: orders, psql và deploy@shop-db. Cả ba đi qua cùng một kết nối SSH ở port 22. Hai tab đầu tới PostgreSQL ở localhost:5432 trên server, tab thứ ba tới bash."
+        },
+        "caption": {
+            "vi": "Port của PostgreSQL vẫn không phải mở ra ngoài."
+        }
+    },
+    "blog-terminal-tabs-3": {
+        "alt": {
+            "vi": "Một tab psql cạnh tab orders và products. Số order theo tuần có mỗi status một cột, còn order lớn nhất hiện mỗi field một dòng."
+        },
+        "caption": {
+            "vi": "Số order theo tuần với \\crosstabview, rồi một dòng với \\gx."
+        }
+    },
+    "blog-terminal-tabs-4": {
+        "alt": {
+            "vi": "Tab psql sau khi chạy refunds.sql: bảng tám khách hàng kèm số lần và số tiền refund, rồi dòng COPY. Thanh bên dưới báo psql thoát với code 0, có nút Run Again và Close Tab."
+        },
+        "caption": {
+            "vi": "refunds.sql sau khi chạy xong, file CSV đã nằm trên máy."
+        }
     }
 }

@@ -1160,5 +1160,37 @@
         "caption": {
             "en": "Four tables from Shop, going to the Analytics connection."
         }
+    },
+    "blog-terminal-tabs-1": {
+        "alt": {
+            "en": "A TablePro window that couldn't connect to Shop. Open SSH Shell puts a shell in the same window, four commands free the full disk and start PostgreSQL, and Try Again brings back the products table."
+        },
+        "caption": {
+            "en": "From the error to the tables, in one window. Waiting time is cut."
+        }
+    },
+    "blog-terminal-tabs-2": {
+        "alt": {
+            "en": "On the Mac, three tabs: orders, psql and deploy@shop-db. All three go through one SSH connection on port 22. The first two reach PostgreSQL on localhost:5432 of the server, the third reaches bash."
+        },
+        "caption": {
+            "en": "The port PostgreSQL listens on stays closed to the outside."
+        }
+    },
+    "blog-terminal-tabs-3": {
+        "alt": {
+            "en": "A psql tab next to the orders and products tabs. Order counts per week have a column for each status, and the largest order is shown with one field per line."
+        },
+        "caption": {
+            "en": "Orders per week with \\crosstabview, then one row with \\gx."
+        }
+    },
+    "blog-terminal-tabs-4": {
+        "alt": {
+            "en": "A psql tab after refunds.sql ran: a table of eight customers with their refunds and amounts, then the COPY line. A bar below says psql exited with code 0, with Run Again and Close Tab."
+        },
+        "caption": {
+            "en": "refunds.sql after it ran, with the CSV already on disk."
+        }
     }
 }
